@@ -130,6 +130,8 @@ TOOL_DEFINITIONS: list[dict] = [
         "description": (
             "Compares this stock's % move over the same horizons (today, 1 week, 2 weeks, "
             "1 month, 1 year) against its own sector's ETF (e.g. Technology stocks vs. XLK). "
+            "stock_session_date and sector_session_date say which session each side ends on: "
+            "one dated before the session you are explaining is background, not same-day evidence. "
             "Never pre-fetched — call this when you need a MORE PRECISE stock-specific-vs-"
             "industry-wide check than get_macro provides. get_macro only tells you if the "
             "whole market moved (S&P 500 / VIX); this tells you if the stock's SECTOR moved "

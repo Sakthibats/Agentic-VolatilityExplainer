@@ -3,9 +3,9 @@ from unittest.mock import MagicMock, patch
 
 import pandas as pd
 from volatility_explainer.significance import describe_move, realized_vol
+from volatility_explainer.tools._todays_close import with_todays_close
 from volatility_explainer.tools.price import (
     _regular_hours,
-    _with_todays_close,
     extended_hours,
     fetch_price_data,
 )
@@ -125,7 +125,7 @@ def test_a_quote_from_the_last_bars_session_adds_nothing():
     for traded_at in ("2026-11-06 11:00", "2026-11-06 16:00"):
         result = _fetch_with_quote(hist, {"c": 84.0, "pc": 100.0, "t": _et(traded_at)})
         assert result["changes_pct"]["1d"] == -16.0
-        assert len(_with_todays_close(hist, {"price": 84.0, "prev_close": 100.0,
+        assert len(with_todays_close(hist, {"price": 84.0, "prev_close": 100.0,
                                              "t": _et(traded_at)})) == len(hist)
 
 
@@ -135,7 +135,7 @@ def test_the_trading_day_is_read_in_new_york_time():
              "t": int(pd.Timestamp("2026-11-06 00:30", tz="UTC").timestamp())}
     hist = _sessions(_CALM)
 
-    assert _with_todays_close(hist, quote) is hist
+    assert with_todays_close(hist, quote) is hist
 
 
 def test_a_history_several_sessions_stale_is_not_bridged():
@@ -143,13 +143,13 @@ def test_a_history_several_sessions_stale_is_not_bridged():
     hist = _sessions(_CALM)
     quote = {"price": 125.0, "prev_close": 120.0, "t": _et("2026-11-10 16:00")}
 
-    assert _with_todays_close(hist, quote) is hist
+    assert with_todays_close(hist, quote) is hist
 
 
 def test_a_quote_without_a_timestamp_leaves_history_alone():
     hist = _sessions(_CALM)
 
-    assert _with_todays_close(hist, {"price": 84.0, "prev_close": 100.0}) is hist
+    assert with_todays_close(hist, {"price": 84.0, "prev_close": 100.0}) is hist
 
 
 def test_yfinance_history_failure_with_no_finnhub_returns_error_not_exception():

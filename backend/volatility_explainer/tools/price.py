@@ -3,64 +3,24 @@ built on them (computed in significance.py; this module only fetches and assembl
 
 import logging
 from datetime import date, datetime, time
-from zoneinfo import ZoneInfo
 
 from volatility_explainer.config import get_settings
 from volatility_explainer.significance import assess_moves, horizon_changes, realized_vol
+from volatility_explainer.tools._todays_close import MARKET_TZ, with_todays_close
 
 _logger = logging.getLogger(__name__)
 
-_MARKET_TZ = ZoneInfo("America/New_York")
 _REGULAR_OPEN, _REGULAR_CLOSE = time(9, 30), time(16, 0)
 
 # How far yfinance's regular close may sit from the price this run reports for an extended-
 # hours trade to be measured from it. A larger gap means the two describe different sessions.
 _SAME_CLOSE_TOLERANCE = 0.01
 
-# How far yfinance's last close may sit from the quote's previous close for the quote to be
-# taken as the very next session. Wider than rounding because yfinance closes are
-# dividend-adjusted; narrow enough that a history missing several days is not bridged.
-_PREV_CLOSE_TOLERANCE = 0.02
-
-
-def _with_todays_close(hist, quote: dict, ticker: str = ""):
-    """yfinance's daily history with the live quote added as today's close, if it is missing.
-
-    After the close, yfinance's history can still end at the PREVIOUS session while the quote
-    already shows today's: every horizon change (and the significance verdict built on them)
-    would then describe yesterday's move under today's headline number. On the first 168
-    eval fixtures, recorded at 16:30 ET, 136 disagreed by more than half a point.
-
-    The quote is added only when it is from a later trading day than the last bar (by the
-    quote's own timestamp in New York time, so weekends, holidays and pre-market quotes,
-    which still carry the last session's trade, add nothing) and its previous close matches
-    that last bar. Otherwise the history is returned unchanged.
-    """
-    traded_at, price, prev_close = quote.get("t"), quote.get("price"), quote.get("prev_close")
-    if hist is None or hist.empty or not traded_at or not price or not prev_close:
-        return hist
-    closes = hist["Close"].dropna()
-    if closes.empty:
-        return hist
-    last_bar = closes.index[-1]
-    quote_day = datetime.fromtimestamp(traded_at, tz=_MARKET_TZ).date()
-    if quote_day <= last_bar.date():
-        return hist
-    if abs(float(closes.iloc[-1]) - prev_close) / prev_close > _PREV_CLOSE_TOLERANCE:
-        _logger.warning(f"[price:{ticker}]  history ends {last_bar.date()}, quote is {quote_day}, "
-              f"but closes disagree ({float(closes.iloc[-1]):.2f} vs {prev_close:.2f}); not joined")
-        return hist
-    import pandas as pd
-
-    today = pd.DataFrame({"Close": [float(price)]},
-                         index=pd.DatetimeIndex([pd.Timestamp(quote_day, tz=last_bar.tz)]))
-    return pd.concat([hist, today])
-
 
 def _regular_hours(now: datetime | None = None) -> bool:
     """True on a weekday between 9:30 and 16:00 New York time. Holidays count as open; that
     only costs an extended-hours lookup that finds nothing."""
-    now = (now or datetime.now(_MARKET_TZ)).astimezone(_MARKET_TZ)
+    now = (now or datetime.now(MARKET_TZ)).astimezone(MARKET_TZ)
     return now.weekday() < 5 and _REGULAR_OPEN <= now.time() < _REGULAR_CLOSE
 
 
@@ -97,7 +57,7 @@ def extended_hours(info, close: float | None) -> dict | None:
         "session": session,
         "price": round(float(price), 2),
         "change_pct": round((price - close) / close * 100, 2),
-        "as_of": datetime.fromtimestamp(traded_at, tz=_MARKET_TZ).strftime("%Y-%m-%d %H:%M ET"),
+        "as_of": datetime.fromtimestamp(traded_at, tz=MARKET_TZ).strftime("%Y-%m-%d %H:%M ET"),
     }
 
 
@@ -105,7 +65,7 @@ def _session_date(quote: dict | None, info, hist) -> date | None:
     """The New York date of the regular session the reported price comes from."""
     for traded_at in ((quote or {}).get("t"), info.get("regularMarketTime") if isinstance(info, dict) else None):
         if traded_at:
-            return datetime.fromtimestamp(traded_at, tz=_MARKET_TZ).date()
+            return datetime.fromtimestamp(traded_at, tz=MARKET_TZ).date()
     if hist is not None and not hist.empty:
         return hist.index[-1].date()
     return None
@@ -161,7 +121,7 @@ def fetch_price_data(ticker: str) -> dict:
     # partial bar for today is already in `hist`, so there it is included either way.
     rv = realized_vol(hist) if hist is not None and not hist.empty else None
     if quote is not None:
-        hist = _with_todays_close(hist, quote, ticker)
+        hist = with_todays_close(hist, quote, f"price:{ticker}")
     changes = horizon_changes(hist) if hist is not None and not hist.empty else {}
     move_assessment = assess_moves(changes, rv)
 
@@ -186,7 +146,7 @@ def fetch_price_data(ticker: str) -> dict:
         # The regular session that price, change_pct and every changes_pct horizon end on.
         # Not today before the open, overnight, at weekends and on holidays.
         "session_date": session.isoformat() if session else None,
-        "session_is_today": session == datetime.now(_MARKET_TZ).date() if session else None,
+        "session_is_today": session == datetime.now(MARKET_TZ).date() if session else None,
         "realized_vol_annualized_pct": rv,
         "changes_pct": changes,
         "move_assessment": move_assessment,
