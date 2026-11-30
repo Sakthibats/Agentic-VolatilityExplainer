@@ -129,11 +129,11 @@ backend/volatility_explainer/     Python package (hatchling; pytest pythonpath =
 frontend/                         Next.js 16 App Router, static export (output: "export")
 ├── app/layout.tsx                header, providers (theme, feedback, investigation), GA4
 ├── app/page.tsx                  the investigation UI
-├── app/about/page.tsx            long-form methodology copy + how it's tested (figures mirror the README)
+├── app/about/page.tsx            long-form methodology copy + how it's tested (headlines from docs/EVALUATION.md)
 ├── app/globals.css               ★ all colour tokens: light blue / dark trading terminal
 ├── lib/api.ts                    ★ hand mirror of api/schemas.py + the SSE-over-fetch parser
 ├── lib/model-choice.ts           the chosen LLM vendor (localStorage; default OpenAI), read when a run starts
-├── lib/site.ts                   author and repo links (footer, About page)
+├── lib/site.ts                   author, repo and evaluation-report links
 ├── lib/use-typewriter.ts         paced reveal of the streamed write-up
 ├── lib/utils.ts                  cn() class merge
 └── components/
@@ -173,7 +173,7 @@ evals/                            capture.py (daily fixture recorder) · cases.p
                                   each and growing. Don't read or search them unless working on evals
 scripts/                          quality_report.py (flag rates over VOLX_SAVE_RUNS) ·
                                   benchmark_api.py (sequential vs. concurrent latency)
-docs/                             ARCHITECTURE.md · ROADMAP.md (next, known debt) · sql/ (hand-run Supabase changes)
+docs/                             ARCHITECTURE.md · EVALUATION.md (canonical eval, cost and test figures) · ROADMAP.md (next, known debt) · sql/ (hand-run Supabase changes)
 .github/workflows/                test · docker-publish · frontend-deploy · live-contracts · eval-capture
 root                              pyproject.toml (deps, ruff, pytest config) · Dockerfile ·
                                   docker-compose.yml · .env.example · PRIVACY.md
@@ -361,7 +361,8 @@ Backend paths are relative to `backend/volatility_explainer/`.
 | What the model is told | Per-tool guidance and the explanation's shape: `agent/tool_schemas.py`. Global reading, output, framing and data rules: `agent/prompts.py` |
 | Eval fixtures (daily capture) | `evals/capture.py` (selection rules, pacing) + `tests/evals/test_capture.py`; schedule in `.github/workflows/eval-capture.yml` |
 | Eval runner / scorers / report | `evals/cases.py`, `evals/replay.py`, `evals/run.py`, `evals/scorers.py`, `evals/report.py` + `tests/evals/test_replay_and_scorers.py` |
-| Running cost (README "Running cost") | `evals/cost.py` + `tests/evals/test_cost.py`; re-run it after a model, price, prompt or tool-schema change |
+| Any evaluation, cost or test figure | `docs/EVALUATION.md` is the only place they are maintained; the README and `frontend/app/about/page.tsx` quote headlines and link to it |
+| Running cost (`docs/EVALUATION.md`) | `evals/cost.py` + `tests/evals/test_cost.py`; re-run it after a model, price, prompt or tool-schema change |
 | Add or change an LLM vendor | `llm/<vendor>_provider.py` + `llm/__init__.py` (`build_provider`) + `llm/pricing.py` + `config.py` + a fake-stream test in `tests/llm/` + a case in `tests/llm/test_live_providers.py` |
 | Model prices | `llm/pricing.py` (update the date in its docstring) |
 | Write-up quality checks | `agent/quality.py` + `tests/agent/test_quality.py` (add each new bad write-up as a regression case). Report over saved runs: `scripts/quality_report.py` |

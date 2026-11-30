@@ -14,7 +14,7 @@ to the news it cites. If the evidence doesn't point to a cause, it's told to say
 
 | 800+ | 30 | Under $2 | 480 |
 |:---:|:---:|:---:|:---:|
-| investigations in the first two months | peak daily users | LLM cost per 1,000 investigations ([measured](#running-cost)) | scored runs behind the [model choice](#model-evaluation-claude-vs-openai) |
+| investigations in the first two months | peak daily users | LLM cost per 1,000 investigations ([measured](docs/EVALUATION.md#running-cost-2026-11-30)) | scored runs behind the [model choice](docs/EVALUATION.md#model-comparison-2026-11-09) |
 
 Designed, built and run solo by [Sakthivel Baskaran](https://github.com/Sakthibats): product, agent,
 backend, frontend, infrastructure and evaluation. Public since July 2026.
@@ -59,7 +59,7 @@ marked, and their figures were checked against the market. They're examples, not
 - **The agent is bounded.** It chooses what to pull from 8 market-data tools, in at most 7 turns,
   and can only finish through a structured answer.
 - **Models are chosen by measurement.** One loop runs on OpenAI or Claude, and a replay harness
-  scores both on the same recorded days. It found the production model cost 13x to 26x more than
+  scores both on the same recorded days. It found the production model cost 12x to 20x more than
   the alternatives.
 
 **Where to go next**
@@ -69,7 +69,7 @@ marked, and their figures were checked against the market. They're examples, not
 | 1 minute | [Try it live](https://market-explainer.com/) |
 | 3 minutes | [How an investigation runs](#how-an-investigation-runs) and [Architecture](#architecture) |
 | 10 minutes | [Reading the code](#reading-the-code-in-10-minutes), four files that carry the design |
-| Longer | [Failure modes and controls](#evaluation-and-safety-design) · [Claude vs. OpenAI](#model-evaluation-claude-vs-openai) · [Running cost](#running-cost) · [Decision log](AGENTS.md) |
+| Longer | [Failure modes and controls](#evaluation-and-safety-design) · [Evaluation report](docs/EVALUATION.md) · [Decision log](AGENTS.md) |
 
 ## How an investigation runs
 
@@ -147,166 +147,39 @@ not left to the prompt, and each control is pinned by tests:
 | A loop change breaks agent behaviour | Scripted fake Anthropic and OpenAI streams drive the whole loop in tests: tool choice, timeouts, turn limits, terminal tools, prose endings and citations. An API test checks that a client disconnect doesn't cancel the run | [`tests/agent/test_orchestrator.py`](tests/agent/test_orchestrator.py), [`tests/api/test_api.py`](tests/api/test_api.py) |
 
 **Not done yet** (tracked in [AGENTS.md §7](AGENTS.md#7-open-questions--good-places-to-ideate)):
-the eval below has no hand-labelled catalysts yet, so it measures grounding, structure, cost and
+the eval has no hand-labelled catalysts yet, so it measures grounding, structure, cost and
 stability but not whether the model named the *true* cause. Rate limiting and a locked-down CORS
 policy are planned for Phase 4.
 
 ## Model evaluation: Claude vs. OpenAI
 
-The agent loop talks to models only through a thin provider seam
-([`llm/`](backend/volatility_explainer/llm/)): one ~200-line adapter per vendor, and an
-orchestrator that never imports a vendor SDK. Each adapter keeps its vendor's specifics:
-Claude's explicit cache breakpoints and fine-grained tool streaming, and OpenAI's strict function
-schemas with reasoning items sent back each turn. Visitors pick the vendor per run; the model
-behind each vendor is server config, so which model runs in production comes down to measurement.
+The agent loop reaches models only through a thin provider seam
+([`llm/`](backend/volatility_explainer/llm/)), so "which model?" is a measured question. A harness
+([`evals/`](evals/README.md)) replays recorded trading days through the unchanged production loop
+and scores every answer in plain code: 40 cases, three runs each, four model setups, 480 runs.
 
-**Method.** [`evals/`](evals/) replays 40 recorded investigations through the unchanged
-production loop: every data tool serves a fixture captured after a real trading day, and nothing
-else changes. The cases mix notable moves, the day's top movers and calm control stocks, and each
-case runs 3 times per model. All 480 runs cost **$1.82** in total. Every score is plain code, with
-no judge model: [`evals/README.md`](evals/README.md) lists what each one measures.
+- **The production model at the time, Claude Haiku 4.5, was the most expensive** (12× to 20× the
+  others) and the wordiest: 88% of its explanations missed the requested length.
+- **Haiku 5.5 was cheap and fast but broke the answer schema** and refused some in-scope questions.
+  Both were fixed, re-measured, and Claude runs moved to it.
+- **GPT-6 Luna was the cheapest and most consistent**, so it became the default.
 
-| Metric (40 cases × 3 runs each) | Claude Haiku 4.5 *(production at the time)* | Claude Haiku 5.5 | GPT-6 Luna, reasoning low | GPT-6 Luna, reasoning off |
-|---|---|---|---|---|
-| Ended with a structured answer | 100% | 92% | 100% | 100% |
-| Answer fits the schema (tile cap, ranked hypotheses) | 99% | 44% | 100% | 100% |
-| Write-up with no quality flag | 8% | 88% | 88% | 88% |
-| Explanation within the 40–70 words asked for | 12% | 87% | 92% | 92% |
-| Invented citation tags (not `[n]`) | 8% | 1% | 0% | 0% |
-| % and $ figures found in the tool data | 96% | 98% | 99% | 100% |
-| Looked for news when the move was notable | 100% | 98% | 97% | 100% |
-| Model time, median / p95 | 16.7 s / 23.7 s | 8.9 s / 10.6 s | 10.4 s / 12.8 s | 10.8 s / 12.9 s |
-| **Cost per 1,000 investigations** *(warm cache, see [Running cost](#running-cost))* | **$13.11** | **$1.04** | **$0.50** | **$0.50** |
+**The main limitation:** there are no hand-labelled causes yet, so none of this shows whether the
+model named the *true* one. The figure check catches numbers that appear nowhere in the data, not a
+real number attached to the wrong fact. Labelling is the next step.
 
-Full table, including tool counts and run-to-run stability: [`evals/results/2026-11-09.md`](evals/results/2026-11-09.md).
-
-**What it found**
-- **Haiku 4.5, then the production model, costs the most and writes the longest.** It runs 13× to 26×
-  the price of the others, 88% of its explanations miss the requested length (almost all by
-  running long), and 8% use citation tags like
-  `[ref 3]` that the server can't turn into links.
-- **Haiku 5.5 is cheaper and faster, but breaks the answer schema** on 56% of its completed runs (a fifth tile,
-  or a missing hypothesis rank) and refused 9 in-scope questions as off-topic, 7 of them calm
-  stocks where the honest answer was "nothing unusual". The schema breaks happen because Claude
-  doesn't validate tool input when its input is streamed in fine-grained chunks. OpenAI's strict
-  mode does validate, and both Luna arms produced no schema violations.
-- **GPT-6 Luna was the cheapest and most consistent on these checks.** It was half the cost of
-  Haiku 5.5, with comparable latency, and turning reasoning off changed nothing measurable here.
-- **The eval also found two bugs.** First, the ticker fallback never worked on Haiku 4.5: the
-  model wraps its JSON reply in a code fence and the parse error was swallowed. That's fixed.
-  Second, after the close, yfinance's daily history lags the live quote, so "today" can be the
-  previous day's move. That is now fixed in production: `tools/price.py` joins the live quote
-  as today's close when the history doesn't have it yet. The eval keeps its own correction for
-  fixtures recorded before the fix ([details](evals/README.md#how-a-case-is-replayed)).
-
-**What changed.** Both Haiku 5.5 failures were fixed before switching: a clearer scope rule in
-the prompt, and code that re-applies the answer contract (`answer.normalize_answer`: malformed entries
-dropped, at most 4 tiles, hypotheses ranked by the order written). A re-run on the same 40 cases
-([`2026-11-10.md`](evals/results/2026-11-10.md), one run each, $0.08) had Haiku 5.5 completing
-100% of runs (up from 92%) and passing the schema check on 98% (up from 44%, mostly because the
-code now repairs the answer). Claude runs moved to Haiku 5.5 on 2026-11-10, and GPT-6 Luna became
-the default in the model picker.
-
-**Caveats.** The cost row understates production: back-to-back runs kept the prompt cache warm, and
-because each case ran three times, Luna read its own earlier repeats back from the cache (its first
-repeat alone cost $0.62 per 1,000). [Running cost](#running-cost) controls for both. The
-prompts were written and tuned against Claude, so vendor-specific prompt tuning
-could move these numbers. The quality flags are regex heuristics with known false positives (for
-example, a negated "out-of-the-ordinary" still counts as overstating). The "notable move" row
-above counts some calm days as notable: capture picked its `move` group from the lagging daily
-history, and about half of those were calm on the day replayed (the screener's top movers were
-unaffected). Case sampling now leaves those out
-([details](evals/README.md#how-a-case-is-replayed)). None of this measures
-whether the model named the *true* catalyst; that needs hand-labelled cases and a judge model,
-the next step in [`evals/README.md`](evals/README.md#next-steps-not-built). The model choice
-above rests on cost, latency and structure; it should be revisited once accuracy is measured too.
-
-```bash
-python -m evals.run --models anthropic:claude-haiku-5-5,openai:gpt-6-luna@low \
-    --cases 40 --repeats 3 --budget 5 --out evals/results/<date>.jsonl
-python -m evals.report evals/results/<date>.jsonl --write
-```
+Full tables, method and caveats: **[Evaluation report](docs/EVALUATION.md)**.
 
 ## Running cost
 
-What the LLM costs per investigation, measured on 2026-11-30 and prorated to 1,000. GPT-6 Luna
-and Claude Haiku 5.5 have **identical list prices** ($0.10 input, $0.50 output, $0.01 cache read
-and $0.125 cache write per 1M tokens), so every dollar of difference below is a difference in
-token counts.
+**Under $2 of model cost per 1,000 investigations**, measured over 120 replayed runs: $1.12 (Luna)
+to $1.88 (Haiku 5.5) when the prompt cache is cold, as at this site's traffic, and $0.60 to $0.98
+when it's warm. Both vendors list the same prices; Claude's tokenizer counts more tokens for the
+same text. Hosting and data APIs are not included.
 
-**Method.** [`evals/cost.py`](evals/cost.py) ran 30 recorded investigations once per vendor under
-each prompt-cache state, 120 runs in total, all completed, for $0.14. *Cold* means no earlier run
-left a reusable cache, which is the norm for this site: about 13 investigations a day in its
-first two months, against cache lifetimes of 5 minutes (Claude) and 30 minutes (OpenAI). *Warm* means steady traffic keeps
-the system prompt and tool list cached.
-
-| Mean per investigation | Luna, cold | Haiku 5.5, cold | Luna, warm | Haiku 5.5, warm |
-|---|---:|---:|---:|---:|
-| Uncached input tokens | 218 | 3,706 | 218 | 3,747 |
-| Cache-write tokens | 6,454 | 7,844 | 1,901 | 0 |
-| Cache-read tokens | 3,883 | 5,752 | 8,376 | 13,766 |
-| Output tokens | 504 | 945 | 507 | 937 |
-| **1 investigation** | **$0.00112** | **$0.00188** | **$0.00060** | **$0.00098** |
-| **1,000 investigations** | **$1.12** | **$1.88** | **$0.60** | **$0.98** |
-| 95% interval per 1,000 | $1.05 to $1.19 | $1.77 to $1.98 | $0.53 to $0.66 | $0.88 to $1.08 |
-| Same tokens, no prompt caching, per 1,000 | $1.31 | $2.20 | $1.30 | $2.22 |
-
-**What it shows**
-- **1,000 investigations cost under $2 in every case measured**: $1.12 (Luna) to $1.88 (Claude)
-  with a cold cache, $0.60 to $0.98 with a warm one. Claude costs about 1.65x Luna either way.
-- **The gap is tokenization, not behaviour.** Both models take about 1.75 turns and write about
-  2,300 characters of answer JSON, but Claude's final answer is about 850 tokens against Luna's
-  460. The same system prompt counts as 3,777 tokens against 2,510, and the tool list as 4,202
-  against 2,116 (both from each vendor's token-count endpoint; Claude's tool figure includes the preamble
-  Anthropic adds to tool requests).
-- **The fixed prompt is the biggest cost when the cache is cold.** Writing the system
-  prompt and tool list to the cache on turn 1 is about half of the cold cost on either vendor.
-- **Caching pays even when cold**, because turn 2 reads what turn 1 wrote: about 15% off cold,
-  about 55% off warm.
-- **Calm stocks are cheaper.** A run that answers in one turn skips the tool round: $0.82 (Luna)
-  and $1.41 (Claude) per 1,000 cold, against $1.23 and $2.05 for two turns.
-
-### Keeping token cost down
-
-Already in place:
-
-| Strategy | Effect |
-|---|---|
-| A small model on each vendor | Haiku 4.5 to 5.5 cut the cost per run about 12x in the [model evaluation](#model-evaluation-claude-vs-openai) |
-| The cheaper vendor is the default | Luna costs about 40% less than Claude for the same work |
-| Prompt caching on the system prompt and tool list | 15% (cold) to 55% (warm) off, measured above |
-| Price and events fetched before the first turn | Saves a model round trip on nearly every run |
-| Scope gate and ticker resolution in code | Most off-topic queries never reach a model |
-| Final-answer cache, 15 min, per vendor | A repeat of a bare-ticker query costs $0 |
-| At most 7 turns and 2,000 output tokens a turn, plus reasoning headroom on Luna | Bounds the worst case; the dearest measured run was $0.0023 |
-
-Not built yet. Savings are per 1,000 investigations, calculated from the measured token counts
-rather than measured:
-
-| Strategy | Luna | Claude | Trade-off |
-|---|---:|---:|---|
-| Cache the fixed prompt for longer than the default | $0.12 to $0.40 cold (12 h) | none yet (1 h breaks even near 13 Claude runs a day) | Luna needs explicit cache breakpoints, so only the fixed prompt pays the 2.5x write. The range depends on traffic and on whether a read renews the 12 hours |
-| Trim the system prompt and tool descriptions by 25% | $0.15 cold, $0.02 warm | $0.26 cold, $0.03 warm | Every rule there fixes a known failure, so each cut has to pass the eval |
-| Ask for 20% less output (shorter tiles, caveats) | $0.05 | $0.09 | Less evidence on the page |
-| Cache Claude's turn-1 data too (a second breakpoint) | n/a (automatic) | $0.05 | One more cache write on runs that end in one turn |
-| Write calm-day answers in code, no LLM | $0.82 per 1,000 calm runs, cold | $1.41 per 1,000 calm runs, cold | Loses the "nothing unusual, but here's the context" write-up |
-| Raise the 15-minute answer cache | 10% per 10 points of hit rate | same | Staler answers during market hours |
-
-Turning Luna's reasoning off would save almost nothing: it averaged 0 to 7 reasoning tokens a run. Batch and
-flex pricing are half price, but batch can't stream an answer a visitor is waiting for and flex
-trades away latency, so neither suits the live path.
-
-**Caveats.** Replay runs use real tool data but not real traffic: the mix of moves and calm days is
-the eval's, not the site's, and the cold runs add about 50 tokens to force a cold cache. Vendors
-may keep a cache longer than its minimum, so cold is the upper figure. Only LLM tokens are
-counted: not hosting, not the data APIs, and not the rare ticker lookup that needs a model.
-Reproduce it with:
-
-```bash
-python -m evals.cost run --models anthropic:claude-haiku-5-5,openai:gpt-6-luna@low \
-    --cases 30 --budget 0.30 --out evals/results/<date>-cost.jsonl
-python -m evals.cost report evals/results/<date>-cost.jsonl --write
-```
+The [report](docs/EVALUATION.md#running-cost-2026-11-30) has the token breakdown, how the earlier
+figures relate ([which to use](docs/EVALUATION.md#which-cost-figure-to-use)), and the
+[ways to trim it](docs/EVALUATION.md#keeping-token-cost-down), built and not.
 
 ## Engineering decisions
 
@@ -319,7 +192,7 @@ python -m evals.cost report evals/results/<date>-cost.jsonl --write
 - **Runs survive a closed tab.** Each investigation runs as its own task and streams over SSE. An
   abandoned run still finishes and fills the cache.
 - **Cheap to run.** Under $2 of LLM spend per 1,000 investigations
-  ([measured](#running-cost)). Free data sources work with no paid keys, the backend scales to zero, and
+  ([measured](docs/EVALUATION.md#running-cost-2026-11-30)). Free data sources work with no paid keys, the backend scales to zero, and
   caching happens at four layers.
 - **Every tradeoff is written down.** [AGENTS.md](AGENTS.md) holds the decision log, each entry
   with why, cost and when to revisit, plus the invariants the code must keep.
@@ -380,7 +253,8 @@ Each kind of information lives in one place:
 | [AGENTS.md](AGENTS.md) | The project brief: goals, invariants, decision log, open questions, a file-by-file repo map, and where to change things. Start here to work on the code, whether you're a person or an AI assistant |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Request lifecycle, the `/v1` API and SSE contract, caching, deployment, configuration |
 | [docs/ROADMAP.md](docs/ROADMAP.md) | What's next, known security and code-quality debt, and what's out of scope |
-| [evals/README.md](evals/README.md) | How the model comparison works and what each score measures |
+| [docs/EVALUATION.md](docs/EVALUATION.md) | The evaluation report: model comparison, running cost, what the tests cover, and what isn't measured. The only place these figures are maintained |
+| [evals/README.md](evals/README.md) | How to run the eval harness and what each score measures |
 | [docs/sql/](docs/sql/) | Supabase schema changes to run by hand **before** deploying the code that needs them |
 | [PRIVACY.md](PRIVACY.md) | What gets logged |
 

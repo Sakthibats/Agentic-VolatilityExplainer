@@ -39,7 +39,8 @@ python -m evals.cost run --models anthropic:claude-haiku-5-5,openai:gpt-6-luna@l
 python -m evals.cost report evals/results/<date>-cost.jsonl --write
 ```
 
-Use a new `--out` for each batch (it doesn't resume). Results: the README's "Running cost".
+Use a new `--out` for each batch (it doesn't resume). Results:
+[docs/EVALUATION.md](../docs/EVALUATION.md#running-cost-2026-11-30).
 
 ## How a case is replayed
 

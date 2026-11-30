@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { AUTHOR_NAME, AUTHOR_URL, REPO_URL } from "@/lib/site";
+import { AUTHOR_NAME, AUTHOR_URL, REPO_URL, REPORT_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About — Agentic Market Explainer",
@@ -103,11 +103,11 @@ const TOOLS = [
   },
 ];
 
-/* Figures come from the README's "Model evaluation" and "Running cost" sections; change both. */
+/* Headlines only, quoted from docs/EVALUATION.md, where the figures are maintained. */
 const TESTING = [
   {
     title: "390+ offline tests",
-    body: "Scripted fake OpenAI and Claude streams drive the real agent loop through turn limits, hanging tools, prose endings, and invented citations. Separate live checks confirm every week that the data sources still return what the code expects.",
+    body: "They cover the data tools and their fallbacks, the agent loop, scope and ticker checks, caching, the API, both vendors' adapters, and the eval harness, with no network or model calls. Scripted fake model streams drive the real loop. Separate live checks confirm every week that the data sources still return what the code expects.",
   },
   {
     title: "Replay evaluation",
@@ -115,11 +115,11 @@ const TESTING = [
   },
   {
     title: "Claude vs. OpenAI",
-    body: "The evaluation found the production model at the time, Claude Haiku 4.5, cost 13 to 26 times more than the alternatives and broke more writing rules. Claude runs moved to Haiku 5.5 after its failures were fixed, and GPT-6 Luna became the default.",
+    body: "The evaluation found the production model at the time, Claude Haiku 4.5, cost 12 to 20 times more than the alternatives and broke more writing rules. Claude runs moved to Haiku 5.5 after its failures were fixed, and GPT-6 Luna became the default.",
   },
   {
     title: "Under $2 per 1,000 investigations",
-    body: "Measured over 120 replayed runs, in model cost only: $1.12 (GPT-6 Luna) to $1.88 (Claude Haiku 5.5) with a cold prompt cache, and $0.60 to $0.98 with a warm one. Both vendors list the same prices; the gap is how many tokens each counts for the same text.",
+    body: "Measured over 120 replayed runs, counting model cost only, on both vendors and with the prompt cache both cold and warm. Both list the same prices; Claude costs more because it counts more tokens for the same text.",
   },
 ];
 
@@ -296,12 +296,11 @@ export default function AboutPage() {
           ))}
         </div>
         <p className="max-w-3xl text-sm leading-relaxed text-muted-foreground">
-          Not measured yet: whether the top-ranked cause is the <em>true</em> one. That needs
-          hand-labelled cases, which is the next step. Methods, full tables and caveats:{" "}
-          <ExternalLink href={`${REPO_URL}#model-evaluation-claude-vs-openai`}>
-            model evaluation
-          </ExternalLink>{" "}
-          and <ExternalLink href={`${REPO_URL}#running-cost`}>running cost</ExternalLink>.
+          The main limitation: there is no labelled ground truth yet, so none of this shows
+          whether the top-ranked cause is the <em>true</em> one, and a real number attached to
+          the wrong fact would pass the figure check. Hand-labelled cases are the next step.
+          Methods, full tables and caveats are in the{" "}
+          <ExternalLink href={REPORT_URL}>evaluation report</ExternalLink>.
         </p>
       </section>
 
