@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 
+import { AUTHOR_NAME, AUTHOR_URL, REPO_URL } from "@/lib/site";
+
 export const metadata: Metadata = {
   title: "About — Agentic Market Explainer",
 };
@@ -8,45 +10,45 @@ const PILLARS = [
   {
     icon: "⚙️",
     title: "Deterministic first",
-    body: "Live price, volatility, and a statistical significance check run in plain code before any reasoning happens, so no tokens get spent explaining a routine, unremarkable move.",
+    body: "Live price, volatility, and a statistical significance check run in plain code before any model call. The model reads that verdict; it never decides whether a move is unusual.",
   },
   {
     icon: "🧠",
     title: "Agentic when it counts",
-    body: "Only once a move actually looks unusual does the reasoning layer switch on, deciding for itself which evidence, news, options, macro, or earnings, is worth pulling next.",
+    body: "A bounded agent decides for itself which evidence is worth pulling: news, options, analysts, sector, or macro. A routine move usually needs none of it, so the answer stays short and cheap.",
   },
   {
     icon: "🧩",
-    title: "Built on MCP",
-    body: "Every data source is a discrete, swappable MCP (Model Context Protocol) tool, an open, ever-extendable standard, so new capabilities plug in without redesigning the reasoning loop.",
+    title: "Swappable tools and models",
+    body: "Each data source is a separate tool with its own fallback, and OpenAI and Claude run the same loop behind one interface, so either can change without redesigning the agent.",
   },
 ];
 
 const PIPELINE = [
   {
     icon: "📊",
-    title: "1. Pull price & volatility, always, no LLM call",
-    body: "Every query starts the same way: latest price, multi-horizon % change, and realized volatility are fetched deterministically in code, before the LLM is ever invoked.",
+    title: "1. Pull price, volatility & events, always, no LLM call",
+    body: "Every investigation starts the same way: latest price, multi-horizon % change, realized volatility, and the earnings and events calendar are fetched in parallel by code, before the model is invoked.",
   },
   {
     icon: "⚡",
-    title: "2. Statistical significance gate",
-    body: "Only if the move exceeds roughly 2× the stock's own realized volatility does the app fan out further. A normal 1% drift on a high-beta name doesn't trigger the same investigation as a genuine outlier.",
+    title: "2. Statistical significance verdict",
+    body: "Each horizon is compared with the stock's own realized volatility (typical below 1.5×, unusual from 2.5×) and with an absolute size floor. Code also writes the “what happened” paragraph, which you see before the model has written anything.",
   },
   {
     icon: "🔀",
-    title: "3. Parallel evidence fan-out",
-    body: "News and options data are fetched in parallel, spliced into the conversation as if the model had called them itself, with zero extra LLM round trips for this step.",
+    title: "3. Results handed over as tool calls",
+    body: "The pre-fetched price and events are spliced into the conversation as if the model had asked for them itself, which saves a model round trip.",
   },
   {
     icon: "🧠",
     title: "4. The LLM decides what else is needed",
-    body: "Reasoning is handled by a fast, low-cost model, OpenAI by default or Claude Haiku, switchable from the logo at the left of the search bar. Both run the same tool-use loop on the same data. A tool-use loop (max 7 turns) reasons about whether anything conditional is still missing, macro context, sector comparison, earnings/FOMC proximity, and calls only the tools that are genuinely relevant.",
+    body: "Reasoning is handled by a fast, low-cost model, OpenAI by default or Claude Haiku, switchable from the logo at the left of the search bar. Both run the same tool-use loop on the same data. In at most 7 turns, the model decides what is still missing, such as news, analyst actions, options, sector, or macro, and calls the relevant tools in parallel.",
   },
   {
     icon: "✅",
     title: "5. Synthesize, with a hard grounding rule",
-    body: "The model returns a single JSON contract: ranked hypotheses, confidence levels, and citations. Every number must trace back to a real tool result. Missing data says “Data unavailable” instead of being invented.",
+    body: "The model must finish by submitting one structured answer: evidence tiles, then ranked hypotheses with confidence, then the explanation. It cites headlines by number, and the server turns each number into a real link or removes it. It is instructed to say “Data unavailable” rather than invent a number.",
   },
 ];
 
@@ -61,7 +63,7 @@ const TOOLS = [
     icon: "📉",
     name: "get_options_data",
     module: "options.py",
-    body: "ATM implied volatility, IV rank, put/call ratio, and skew from the nearest options chain.",
+    body: "ATM implied volatility, where it sits across strikes in the same chain (not a historical IV rank), put/call ratio, and skew.",
   },
   {
     icon: "🎯",
@@ -73,13 +75,13 @@ const TOOLS = [
     icon: "📰",
     name: "get_news",
     module: "news.py",
-    body: "Recent headlines for the ticker over a configurable lookback window. Finnhub first, yfinance fallback.",
+    body: "Headlines for the ticker from the last 7 days. Finnhub first, yfinance fallback.",
   },
   {
     icon: "🌐",
     name: "get_macro",
     module: "macro.py",
-    body: "Market-wide indicators (VIX, S&P level), fetched once and shared, not duplicated per ticker. FRED first, yfinance VIX fallback.",
+    body: "Market-wide context, cached once and shared across tickers: VIX from FRED, or VIX and the S&P 500 daily change from the yfinance fallback.",
   },
   {
     icon: "📅",
@@ -101,6 +103,26 @@ const TOOLS = [
   },
 ];
 
+/* Figures come from the README's "Model evaluation" and "Running cost" sections; change both. */
+const TESTING = [
+  {
+    title: "390+ offline tests",
+    body: "Scripted fake OpenAI and Claude streams drive the real agent loop through turn limits, hanging tools, prose endings, and invented citations. Separate live checks confirm every week that the data sources still return what the code expects.",
+  },
+  {
+    title: "Replay evaluation",
+    body: "Recorded trading days are replayed through the production loop and scored in plain code for structure, figures that match the data, citations, length, speed, and cost. 480 runs: 40 cases, four model setups, three repeats each.",
+  },
+  {
+    title: "Claude vs. OpenAI",
+    body: "The evaluation found the production model at the time, Claude Haiku 4.5, cost 13 to 26 times more than the alternatives and broke more writing rules. Claude runs moved to Haiku 5.5 after its failures were fixed, and GPT-6 Luna became the default.",
+  },
+  {
+    title: "Under $2 per 1,000 investigations",
+    body: "Measured over 120 replayed runs, in model cost only: $1.12 (GPT-6 Luna) to $1.88 (Claude Haiku 5.5) with a cold prompt cache, and $0.60 to $0.98 with a warm one. Both vendors list the same prices; the gap is how many tokens each counts for the same text.",
+  },
+];
+
 const FAQS = [
   {
     q: "Is this financial advice?",
@@ -108,19 +130,19 @@ const FAQS = [
   },
   {
     q: "Where does the data come from?",
-    a: "Every number comes from a live API call inside one of the MCP tools: Finnhub for live quotes and news (with yfinance fallback), FRED for macro (yfinance ^VIX fallback), and yfinance for history, options chains, analyst consensus, earnings dates, and sector classification. Every tool degrades gracefully — if a source fails, it falls through to the next rather than erroring out the whole query.",
+    a: "Every number comes from a live API call inside one of these tools, or a short-lived cache of one: Finnhub for live quotes and news (with yfinance fallback), FRED for macro (yfinance ^VIX fallback), and yfinance for history, options chains, analyst consensus, earnings dates, and sector classification. Every tool degrades gracefully — if a source fails, it falls through to the next rather than erroring out the whole query.",
   },
   {
     q: "Why didn't it look at news or options for my query?",
-    a: "Because the move didn't clear the significance bar. Every horizon is scored on two axes: a relative ratio against the stock's own realized volatility, and an absolute magnitude floor. A routine 0.5% drift fails both and gets a short, cheap answer — that's a latency and cost optimization, not a coverage gap.",
+    a: "Usually because the move didn't clear the significance bar. Every horizon is scored on two axes: a relative ratio against the stock's own realized volatility, and an absolute magnitude floor. A routine 0.5% drift fails both, so the model is told to give a short answer instead of hunting for a catalyst.",
   },
   {
     q: "Can the AI make up numbers?",
-    a: "It's structurally discouraged: the final answer must be delivered through a JSON contract where every number traces back to a real tool result already in the conversation, and price/volatility are computed in plain code before the model is invoked. It can still misread a headline — verify anything you act on.",
+    a: "It's discouraged, not impossible. Price and volatility are computed in plain code, and the model is told to use only numbers from its tool results. In the 480-run model evaluation, 96% to 100% of the % and $ figures matched the recorded data, depending on the model. It can still misread a headline or attach a real number to the wrong fact, so verify anything you act on.",
   },
   {
     q: "What's the difference between this and a normal chatbot?",
-    a: "A general chatbot answers a “why did this stock move” question from stale training data and a confident guess. This app pulls real, current price, volatility, options, and news data before the model reasons about anything, and forces the answer into a contract where every figure is traceable.",
+    a: "A general chatbot answers a “why did this stock move” question from stale training data and a confident guess. This app pulls current price, volatility, and event data before the model reasons about anything, lets it fetch more evidence, and requires a structured answer whose news links come from the server, never from the model.",
   },
   {
     q: "Does this work for non-US stocks?",
@@ -131,7 +153,7 @@ const FAQS = [
 const LIMITATIONS = [
   "US-market only. Price, options, news, and macro sources are all oriented around US-listed equities and ETFs; non-US tickers aren't reliably supported and thinly-covered US names may come back with sparse evidence.",
   "No intraday tick data or Level 2 order book. Options positioning and price moves are summarized, not tick-by-tick.",
-  "The significance gate means small, “boring” moves intentionally get a shallow investigation. This is a deliberate cost/latency tradeoff, not a coverage gap to fix.",
+  "The significance check means small, “boring” moves intentionally get a shallow investigation. This is a deliberate cost/latency tradeoff, not a coverage gap to fix.",
   "Like any LLM system, outputs can be incomplete, out of date, or simply wrong. Every claim should be checked against a primary source before you act on it.",
 ];
 
@@ -162,6 +184,19 @@ function SectionLabel({ children }: { children: React.ReactNode }) {
   );
 }
 
+function ExternalLink({ href, children }: { href: string; children: React.ReactNode }) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="font-medium text-primary underline-offset-2 hover:underline"
+    >
+      {children}
+    </a>
+  );
+}
+
 export default function AboutPage() {
   return (
     <div className="space-y-12">
@@ -177,13 +212,17 @@ export default function AboutPage() {
           Every stock move gets a headline. Almost none of them get a real answer. You
           open a chatbot, ask why your position is down 8%, and it gives you a
           plausible-sounding paragraph pulled from training data that&rsquo;s months
-          old, with no idea what the price, volume, or news actually did today. We
-          built this tool because that isn&rsquo;t good enough for a retail trader
-          trying to make a real decision. Agentic Market Explainer pulls the actual
-          price, volatility, options activity, and news before it says a single word
-          about why a stock moved. It doesn&rsquo;t guess. It looks, and it shows its
-          work, so when you read the answer, you know exactly which numbers it came
-          from.
+          old, with no idea what the price, volume, or news actually did today. I
+          built this because that isn&rsquo;t good enough for anyone trying to
+          understand what happened. Agentic Market Explainer pulls the actual
+          price, volatility, and events first, then the news, options, and analyst data
+          it needs, before it says why a stock moved. It shows its work, and when the
+          evidence doesn&rsquo;t point to a cause, it is told to say so.
+        </p>
+        <p className="mt-4 text-sm text-muted-foreground">
+          Designed, built and run by <ExternalLink href={AUTHOR_URL}>{AUTHOR_NAME}</ExternalLink>.
+          The code, tests and design decisions are{" "}
+          <ExternalLink href={REPO_URL}>on GitHub</ExternalLink>.
         </p>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {PILLARS.map((p) => (
@@ -224,9 +263,9 @@ export default function AboutPage() {
         </ol>
       </section>
 
-      {/* ── MCP tools ──────────────────────────────────────────────────── */}
+      {/* ── Data tools ─────────────────────────────────────────────────── */}
       <section className="space-y-5">
-        <SectionLabel>MCP Tools</SectionLabel>
+        <SectionLabel>Data Tools</SectionLabel>
         <div className="grid gap-4 sm:grid-cols-2">
           {TOOLS.map((t) => (
             <div key={t.name + t.module} className="elevated lift rounded-xl border-0 bg-card p-5">
@@ -243,6 +282,27 @@ export default function AboutPage() {
             </div>
           ))}
         </div>
+      </section>
+
+      {/* ── How it's tested ────────────────────────────────────────────── */}
+      <section className="space-y-5">
+        <SectionLabel>How It&rsquo;s Tested</SectionLabel>
+        <div className="grid gap-4 sm:grid-cols-2">
+          {TESTING.map((t) => (
+            <div key={t.title} className="elevated rounded-xl border-0 bg-card p-5">
+              <h3 className="text-sm font-semibold">{t.title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{t.body}</p>
+            </div>
+          ))}
+        </div>
+        <p className="max-w-3xl text-sm leading-relaxed text-muted-foreground">
+          Not measured yet: whether the top-ranked cause is the <em>true</em> one. That needs
+          hand-labelled cases, which is the next step. Methods, full tables and caveats:{" "}
+          <ExternalLink href={`${REPO_URL}#model-evaluation-claude-vs-openai`}>
+            model evaluation
+          </ExternalLink>{" "}
+          and <ExternalLink href={`${REPO_URL}#running-cost`}>running cost</ExternalLink>.
+        </p>
       </section>
 
       {/* ── FAQs ───────────────────────────────────────────────────────── */}

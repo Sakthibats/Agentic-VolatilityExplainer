@@ -9,6 +9,7 @@ import { InvestigationProvider } from "@/components/investigation-provider";
 import { NavTabs } from "@/components/nav-tabs";
 import { SupportButton } from "@/components/support-button";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { AUTHOR_NAME, AUTHOR_URL, REPO_URL } from "@/lib/site";
 
 import "./globals.css";
 
@@ -99,7 +100,28 @@ export default function RootLayout({
                   Agentic Market Explainer · Data via Finnhub, yfinance &amp; FRED ·
                   Analysis by OpenAI or Claude
                 </span>
-                <FeedbackLink />
+                <span className="flex flex-wrap items-center gap-x-4 gap-y-2">
+                  <span>
+                    Built by{" "}
+                    <a
+                      href={AUTHOR_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline-offset-2 transition-colors hover:text-foreground hover:underline"
+                    >
+                      {AUTHOR_NAME}
+                    </a>
+                  </span>
+                  <a
+                    href={REPO_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline-offset-2 transition-colors hover:text-foreground hover:underline"
+                  >
+                    Source on GitHub
+                  </a>
+                  <FeedbackLink />
+                </span>
               </div>
             </div>
           </footer>
