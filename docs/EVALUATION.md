@@ -26,7 +26,7 @@ makes it repeatable, and it bounds what can be claimed:
 - **The recorded data can itself be wrong.** Until mid-November 2026, yfinance's daily history was
   usually a day behind when fixtures were recorded. Replay corrects the 1-day move, but not the
   longer horizons or the sector comparison: 181 of 338 recorded sector comparisons hold the
-  previous day's move. All 40 cases in the 2026-11-09 and 2026-11-10 runs, and 17 of the 30 in the
+  previous day's move (fixed in the tool on 2026-11-30, but fixtures keep what was recorded). All 40 cases in the 2026-11-09 and 2026-11-10 runs, and 17 of the 30 in the
   cost run, use fixtures from before 2026-11-13. Cost, structure, speed and length don't depend on
   it, and the figure check compares against whatever was shown, so those results stand. The
   *content* of those answers is not evidence of accuracy. Two of them were published as examples

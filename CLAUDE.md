@@ -73,8 +73,8 @@ Remaining steps, in order:
   weekday, so a local `main` is usually behind `origin/main`.
 - **One branch and one PR per change; the user merges.** Make it a single commit, because
   GitHub pre-fills the PR description from it, so write the commit message as the PR body.
-- **`gh` is not installed.** After pushing, give the user
-  `https://github.com/Sakthibats/Agentic-VolatilityExplainer/pull/new/<branch>`.
+- **Open PRs with `gh pr create`** (installed at `/opt/homebrew/bin/gh`, logged in) when asked to
+  raise one. Use the commit message as the body, then check the result with `gh pr checks`.
 - **Say what merging deploys:** backend/tests/Dockerfile/pyproject paths → Cloud Run;
   `frontend/` → Cloudflare Pages; docs only → nothing. The frontend may land first, so it must
   tolerate the previous backend's response.

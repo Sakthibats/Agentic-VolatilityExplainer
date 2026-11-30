@@ -167,7 +167,7 @@ def test_yf_history_has_a_close_column(yf_ticker):
 
 @_yahoo_outage_skips
 def test_yf_index_history_metadata_carries_the_quote():
-    """macro.py joins this quote as today's close when the daily history lags after the close."""
+    """_todays_close joins this quote (macro.py, sector.py) when the daily history lags a close."""
     import yfinance as yf
 
     ticker = yf.Ticker("^GSPC")

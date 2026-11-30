@@ -8,47 +8,25 @@ not treat an older one as same-day evidence.
 
 import logging
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime
-from zoneinfo import ZoneInfo
 
 from volatility_explainer.config import get_settings
 from volatility_explainer.tools._retry import with_retry
+from volatility_explainer.tools._todays_close import history_to_today
 
 _logger = logging.getLogger(__name__)
 
 VIX_SERIES_ID = "VIXCLS"
-_MARKET_TZ = ZoneInfo("America/New_York")
-
-# How far the last daily bar may sit from the quote's previous close for the quote to count as
-# the very next session (the same rule as tools/price.py): a wider gap means days are missing.
-_PREV_CLOSE_TOLERANCE = 0.02
 
 
 def _index_closes(symbol: str) -> list[tuple[str, float]]:
-    """(date, close) for an index's recent sessions, oldest first. Raises when there are none.
-
-    After the close, yfinance's daily history can still end at the previous session while its
-    own quote (history_metadata) already shows today's, so the quote is joined as today's
-    close when it is the next session. Without that, "today" would be yesterday's move.
-    """
+    """(date, close) for an index's recent sessions, oldest first, today's close included even
+    when yfinance's daily history lags (_todays_close). Raises when there are none."""
     import yfinance as yf
 
-    ticker = yf.Ticker(symbol)
-    closes = ticker.history(period="5d")["Close"].dropna()
+    closes = history_to_today(yf.Ticker(symbol), period="5d", label=f"macro:{symbol}")["Close"].dropna()
     if closes.empty:
         raise ValueError(f"no {symbol} history")
-    sessions = [(ts.date().isoformat(), float(close)) for ts, close in closes.items()]
-
-    meta = ticker.history_metadata
-    if isinstance(meta, dict):
-        traded_at, price, prev_close = (
-            meta.get("regularMarketTime"), meta.get("regularMarketPrice"), meta.get("previousClose"))
-        if traded_at and price and prev_close:
-            quote_day = datetime.fromtimestamp(traded_at, tz=_MARKET_TZ).date().isoformat()
-            last_day, last_close = sessions[-1]
-            if quote_day > last_day and abs(last_close - prev_close) / prev_close <= _PREV_CLOSE_TOLERANCE:
-                sessions.append((quote_day, float(price)))
-    return sessions
+    return [(ts.date().isoformat(), float(close)) for ts, close in closes.items()]
 
 
 def _fred_vix_closes() -> list[tuple[str, float]] | None:
