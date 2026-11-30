@@ -13,47 +13,44 @@ interface Example {
   citations: Citation[];
 }
 
-/* Verbatim from saved eval runs (evals/results/2026-11-30-cost.jsonl, warm cache): real model
-   output on recorded market data. Don't edit the wording; replace a whole example instead. */
+/* Verbatim from saved eval runs (evals/results/2026-11-30-cost.jsonl): real model output on
+   recorded market data, with each price, sector and event claim also checked against the
+   market. Don't edit the wording; replace a whole example instead, and check it the same way:
+   fixtures before 2026-11-13 can hold the previous day's sector move and longer horizons. */
 const EXAMPLES: Example[] = [
   {
-    heading: "It beat earnings. Why did it fall 15%?",
-    ticker: "DT",
-    date: "3 Nov 2026",
+    heading: "It beat earnings. Why did it fall 16%?",
+    ticker: "HPE",
+    date: "24 Nov 2026",
     model: "GPT-6 Luna",
     overview:
-      "DT is at $47.03, down 14.7% today. It usually moves up to about 2.6% a day, so today's move is unusually large for DT. Zooming out, it is down 14.1% this week (larger than usual for DT, and very large by most stocks' standards).",
+      "HPE closed at $40.19, down 16.3% today. It usually moves up to about 7.2% a day, so today's move is larger than usual for HPE, and very large by most stocks' standards. Zooming out, it is down 12.8% this week (normal for HPE, but very large by most stocks' standards) and down 16.1% over the past 2 weeks (normal for HPE, but very large by most stocks' standards). After hours it is at $39.66, down 1.3% from that close.",
     summary:
-      "DT is most likely down because investors focused on softer growth and margin signals in its earnings outlook, despite the EPS beat. The Nov. 3 earnings coverage highlighted flat net new ARR and lower net retention [2], while another report cited reduced near-term margin expectations tied to the Arize deal [4]. Target cuts from Needham and BTIG on Nov. 3 reinforce that concern, though they may be reactions to the same results.",
+      "HPE’s drop most likely reflects investors’ concerns about margins in the earnings report, despite the EPS beat; the evidence is suggestive, not conclusive. A Nov. 24 headline explicitly connected the selloff with Q4 earnings and margin fears [1]. Broader tech weakness may also have contributed, but the available market data cannot show how much.",
     topCause: {
-      hypothesis: "Earnings outlook disappointed despite EPS beat",
-      confidence: "high",
+      hypothesis: "Earnings reaction driven by margin fears",
+      confidence: "medium",
     },
     citations: [
       {
-        number: 2,
+        number: 1,
         source: "Yahoo",
-        url: "https://finnhub.io/api/news?id=1477421dd90fc821158d464610013bbb67fc36dd5fe25c72a7962e391058d1c8",
-      },
-      {
-        number: 4,
-        source: "Yahoo",
-        url: "https://finnhub.io/api/news?id=4e18e1f584ef7e419785303ad7c1c450625997c86947437e01e2d09127ab1d1d",
+        url: "https://finnhub.io/api/news?id=db54d13b7d863c9f3a1044fff8277862b2e43ec946ae9ef2cd121ba7b6d7c274",
       },
     ],
   },
   {
-    heading: "Down 16%, and no headline explains it",
-    ticker: "MTSI",
-    date: "22 Oct 2026",
+    heading: "“Why did LLY move today?” It didn't.",
+    ticker: "LLY",
+    date: "27 Nov 2026",
     model: "Claude Haiku 5.5",
     overview:
-      "MTSI is at $229.73, down 15.9% today. It usually moves up to about 4.3% a day, so today's move is unusually large for MTSI. Zooming out, it is down 18.7% over the past 2 weeks (normal for MTSI, but very large by most stocks' standards) and up 94.6% over the past year (normal for MTSI, but very large by most stocks' standards).",
+      "LLY closed at $1,392.38, up 0.0% today. It usually moves up to about 2.0% a day, so today's move is normal for LLY. Every timeframe from today to the past year is within its normal range. After hours it is at $1,398.51, up 0.4% from that close.",
     summary:
-      "The data does not show a clear cause for MTSI's 15.9% drop today. It moved against a rising tech sector, so the cause looks stock-specific, but no dated company news explains it. Earnings are not until November 5, so they are not the trigger. Treat the cause as unknown for now.",
+      "LLY did not move meaningfully today. It closed essentially flat, which is ordinary for this stock, so no specific cause is needed. No recent catalyst lines up with today's session, and the last earnings report was a month ago. After hours it rose about 0.4%, a thinly traded move with no clear reason.",
     topCause: {
-      hypothesis: "Stock-specific selling after a huge run-up, cause not identified",
-      confidence: "low",
+      hypothesis: "No special catalyst; ordinary day-to-day trading noise",
+      confidence: "high",
     },
     citations: [],
   },

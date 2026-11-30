@@ -25,29 +25,29 @@ backend, frontend, infrastructure and evaluation. Public since July 2026.
 
 ## Two real answers
 
-**The company beat earnings. Why did the stock fall 15%?** (DT, 3 Nov 2026, GPT-6 Luna)
+**The company beat earnings. Why did the stock fall 16%?** (HPE, 24 Nov 2026, GPT-6 Luna)
 
-> DT is at $47.03, down 14.7% today. It usually moves up to about 2.6% a day, so today's move is
-> unusually large for DT. […]
+> HPE closed at $40.19, down 16.3% today. It usually moves up to about 7.2% a day, so today's move
+> is larger than usual for HPE, and very large by most stocks' standards. […]
 >
-> DT is most likely down because investors focused on softer growth and margin signals in its
-> earnings outlook, despite the EPS beat. The Nov. 3 earnings coverage highlighted flat net new ARR
-> and lower net retention [2], while another report cited reduced near-term margin expectations tied
-> to the Arize deal [4]. […]
+> HPE’s drop most likely reflects investors’ concerns about margins in the earnings report, despite
+> the EPS beat; the evidence is suggestive, not conclusive. A Nov. 24 headline explicitly connected
+> the selloff with Q4 earnings and margin fears [1]. Broader tech weakness may also have
+> contributed, but the available market data cannot show how much.
 
-**Down 16%, and nothing in the headlines explains it.** (MTSI, 22 Oct 2026, Claude Haiku 5.5)
+**"Why did LLY move today?" It didn't, and the answer says so.** (LLY, 27 Nov 2026, Claude Haiku 5.5)
 
-> MTSI is at $229.73, down 15.9% today. It usually moves up to about 4.3% a day, so today's move is
-> unusually large for MTSI. […]
+> LLY closed at $1,392.38, up 0.0% today. It usually moves up to about 2.0% a day, so today's move
+> is normal for LLY. […]
 >
-> The data does not show a clear cause for MTSI's 15.9% drop today. It moved against a rising tech
-> sector, so the cause looks stock-specific, but no dated company news explains it. Earnings are not
-> until November 5, so they are not the trigger. Treat the cause as unknown for now.
+> LLY did not move meaningfully today. It closed essentially flat, which is ordinary for this stock,
+> so no specific cause is needed. No recent catalyst lines up with today's session, and the last
+> earnings report was a month ago. […]
 
-In each, **code writes the first paragraph and the model writes the second**. On the site, `[2]` and
-`[4]` link to the articles. Both are quoted from
+In each, **code writes the first paragraph and the model writes the second**. On the site, `[1]`
+links to the article. Both are quoted from
 [saved eval runs](evals/results/2026-11-30-cost.jsonl) on recorded market data, shortened where
-marked; they're examples, not an accuracy score
+marked, and their figures were checked against the market. They're examples, not an accuracy score
 ([what is and isn't measured](#evaluation-and-safety-design)).
 
 ## What makes it different
@@ -74,7 +74,7 @@ marked; they're examples, not an accuracy score
 ## How an investigation runs
 
 ```
-"why is DT down today?"
+"why is HPE down today?"
         ↓
   1. Check scope, resolve the ticker        no LLM unless it's needed
   2. Fetch price, volatility and events     always, in parallel
