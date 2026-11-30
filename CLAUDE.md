@@ -30,7 +30,8 @@ Remaining steps, in order:
    About 150 usable fixtures already exist once `cases.bucket_holds` drops the stale ones.
 2. The user labels about 40 cases.
 3. Judge scorer (catalyst rank-1 / top-3, abstention on controls, calibration; each vendor
-   judges the other's answers, agreement reported), a full eval run, a new README table.
+   judges the other's answers, agreement reported), a full eval run, a new table in
+   `docs/EVALUATION.md`.
 4. Eval fixtures moved off `main` to an orphan branch (no new credentials).
 
 ## Working rules

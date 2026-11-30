@@ -1,4 +1,4 @@
-"""evals/cost.py: the cold-cache marker, and the arithmetic behind the README's cost table."""
+"""evals/cost.py: the cold-cache marker, and the arithmetic behind docs/EVALUATION.md's cost table."""
 
 from __future__ import annotations
 
