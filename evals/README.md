@@ -10,6 +10,7 @@ cases, the same data and the same scorers for every model, so the comparison is 
 | **Cases:** a fixture plus the question a user asks about it | Built | `cases.py` |
 | **Runner:** the real loop over fixture data, N models × R repeats, spend cap, resume | Built | `replay.py`, `run.py` |
 | **Automatic scorers** (no judge model) | Built | `scorers.py`, `report.py` |
+| **Running cost:** $ per 1,000 investigations, cold and warm prompt cache | Built | `cost.py` |
 | **Labels + judge:** the true catalyst per case, scored for recall and abstention | Next step | |
 
 ## Run it
@@ -24,6 +25,21 @@ A model is `<provider>:<model>[@<reasoning effort>]`; effort applies to OpenAI r
 models. Keys come from `.env` like the app's. Re-running with the same `--out` resumes, and
 `--budget` (USD) is a hard stop across the whole file. Start with `--cases 5 --repeats 1` to
 measure cost per run before a full run.
+
+### What it costs to run
+
+`evals.run`'s cost column is for comparing models, not for budgeting: back-to-back runs keep the
+prompt cache warm, and `--repeats` above 1 lets OpenAI read a case's whole prompt back from an
+earlier repeat. `evals.cost` runs each case once per model under a forced cold cache and again
+under a warm one, keeps usage per turn, and prorates to 1,000 investigations:
+
+```bash
+python -m evals.cost run --models anthropic:claude-haiku-5-5,openai:gpt-6-luna@low \
+    --cases 30 --budget 0.30 --out evals/results/<date>-cost.jsonl
+python -m evals.cost report evals/results/<date>-cost.jsonl --write
+```
+
+Use a new `--out` for each batch (it doesn't resume). Results: the README's "Running cost".
 
 ## How a case is replayed
 

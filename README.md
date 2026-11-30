@@ -1,44 +1,88 @@
 # Agentic Market Explainer
 
-**Ask "why did TSLA move?" and get an investigation, not a chatbot guess.** Plain code computes
-whether the move is statistically unusual. Then a bounded tool-use loop (Claude or OpenAI, the
-visitor's choice) collects the evidence and must finish with a structured, cited answer.
+### A stock just moved. Was that unusual, and why?
 
-**[▶ Try it live: market-explainer.com](https://market-explainer.com/)** ·
-[How it works (About page)](https://market-explainer.com/about) ·
-[Run it locally](#quickstart) ·
-[Architecture](docs/ARCHITECTURE.md) ·
-[Design brief and decision log](AGENTS.md)
+Ask *"why is TSLA down?"* and an AI agent investigates. It decides what to pull from news,
+earnings, analysts, options, sector and the wider market, then gives you ranked causes with links
+to the news it cites. If the evidence doesn't point to a cause, it's told to say so.
+
+**[▶ Try it live](https://market-explainer.com/)** (free, no sign-up) ·
+[How it works](https://market-explainer.com/about) ·
+[Run it locally](#quickstart)
+
+<img width="1222" height="763" alt="Market Explainer answering why a stock moved: price chart, evidence tiles, ranked hypotheses and a cited explanation" src="https://github.com/user-attachments/assets/8d5fbb86-2ba6-4419-ad0b-90cb79a46b13" />
+
+| 800+ | 30 | $1 to $2 | 480 |
+|:---:|:---:|:---:|:---:|
+| investigations in the first two months | users on the busiest day | LLM cost per 1,000 investigations ([measured](#running-cost)) | scored runs behind the [model choice](#model-evaluation-claude-vs-openai) |
+
+Designed, built and run solo by [Sakthivel Baskaran](https://github.com/Sakthibats): product, agent,
+backend, frontend, infrastructure and evaluation. Public since July 2026.
 
 [![Backend: test & deploy](https://github.com/Sakthibats/Agentic-VolatilityExplainer/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/Sakthibats/Agentic-VolatilityExplainer/actions/workflows/docker-publish.yml)
 [![Frontend: lint & deploy](https://github.com/Sakthibats/Agentic-VolatilityExplainer/actions/workflows/frontend-deploy.yml/badge.svg)](https://github.com/Sakthibats/Agentic-VolatilityExplainer/actions/workflows/frontend-deploy.yml)
 [![Live data contracts (weekly)](https://github.com/Sakthibats/Agentic-VolatilityExplainer/actions/workflows/live-contracts.yml/badge.svg)](https://github.com/Sakthibats/Agentic-VolatilityExplainer/actions/workflows/live-contracts.yml)
 
-| | |
-|---|---|
-| **Built by** | [Sakthivel Baskaran](https://github.com/Sakthibats), solo: product, agent design, backend, frontend, infra, CI/CD and operations |
-| **Status** | Public and live since July 2026. Free, no sign-up |
-| **Usage** | 800+ investigations in its first two months, peaking at 30 daily users (Supabase usage log) |
-| **Runs on** | One agent loop, two vendors: visitors pick GPT-6 Luna (the default) or Claude Haiku 5.5 per run, chosen on [eval results](#model-evaluation-claude-vs-openai) · FastAPI on Cloud Run (scales to zero) · Next.js static export on Cloudflare Pages |
-| **Quality gates** | Offline pytest suite (the agent loop is driven by scripted fake Claude and OpenAI streams) · weekly live data-contract tests · quality checks on every write-up · [an eval harness](#model-evaluation-claude-vs-openai) that replays recorded market data through any model |
+## Two real answers
 
-<img width="1222" height="763" alt="Market Explainer answering why a stock moved: price chart, evidence tiles, ranked hypotheses and a cited explanation" src="https://github.com/user-attachments/assets/8d5fbb86-2ba6-4419-ad0b-90cb79a46b13" />
+**The company beat earnings. Why did the stock fall 15%?** (DT, 3 Nov 2026, GPT-6 Luna)
+
+> DT is at $47.03, down 14.7% today. It usually moves up to about 2.6% a day, so today's move is
+> unusually large for DT. […]
+>
+> DT is most likely down because investors focused on softer growth and margin signals in its
+> earnings outlook, despite the EPS beat. The Nov. 3 earnings coverage highlighted flat net new ARR
+> and lower net retention [2], while another report cited reduced near-term margin expectations tied
+> to the Arize deal [4]. […]
+
+**Down 16%, and nothing in the headlines explains it.** (MTSI, 22 Oct 2026, Claude Haiku 5.5)
+
+> MTSI is at $229.73, down 15.9% today. It usually moves up to about 4.3% a day, so today's move is
+> unusually large for MTSI. […]
+>
+> The data does not show a clear cause for MTSI's 15.9% drop today. It moved against a rising tech
+> sector, so the cause looks stock-specific, but no dated company news explains it. Earnings are not
+> until November 5, so they are not the trigger. Treat the cause as unknown for now.
+
+In each, **code writes the first paragraph and the model writes the second**. On the site, `[2]` and
+`[4]` link to the articles. Both are quoted from
+[saved eval runs](evals/results/2026-11-30-cost.jsonl) on recorded market data, shortened where
+marked; they're examples, not an accuracy score
+([what is and isn't measured](#evaluation-and-safety-design)).
+
+## What makes it different
+
+- **Code decides whether a move is unusual.** It's measured against the stock's own volatility
+  before any model runs, so calling a 1% dip a "crash" doesn't make it one.
+- **The model can't make up a link.** It cites headlines by number, and the server turns each
+  number into a real URL or removes it.
+- **The agent investigates within limits.** It chooses which evidence to pull, in at most 7 turns,
+  and can only finish through a structured answer.
+- **Models are chosen by measurement.** One loop runs on OpenAI or Claude, and a replay harness
+  scores both on the same recorded days. It found the production model cost 13x to 26x more than
+  the alternatives.
+
+**Where to go next**
+
+| If you have | Read |
+|---|---|
+| 1 minute | [Try it live](https://market-explainer.com/) |
+| 3 minutes | [How an investigation runs](#how-an-investigation-runs) and [Architecture](#architecture) |
+| 10 minutes | [Reading the code](#reading-the-code-in-10-minutes), four files that carry the design |
+| Longer | [Failure modes and controls](#evaluation-and-safety-design) · [Claude vs. OpenAI](#model-evaluation-claude-vs-openai) · [Running cost](#running-cost) · [Decision log](AGENTS.md) |
 
 ## How an investigation runs
 
 ```
-"why did AAPL drop today?"
+"why is DT down today?"
         ↓
-  1. Scope guardrail + ticker resolution    no LLM unless it's needed
-  2. Price, realized vol + event calendar   always fetched, deterministic
-  3. Significance verdict computed in code  typical / elevated / unusual, per horizon
-  4. Claude picks which tools to call       news? options? analyst? sector? macro?
-  5. Structured finish                      evidence tiles → ranked hypotheses → explanation
-        ↓
-  "AAPL is at $187.20, down 4.1% today. It usually moves up to     ← code, right after step 2
-   about 1.3% a day, so today's move is unusually large for AAPL."
-  "Most likely a reported supply-chain delay [1]; tech stocks       ← Claude, written last;
-   were flat, so this looks AAPL-specific."                          [1] linked by the server
+  1. Check scope, resolve the ticker        no LLM unless it's needed
+  2. Fetch price, volatility and events     always, in parallel
+  3. Judge the move in code                 typical / elevated / unusual, per horizon
+        → "what happened" reaches the reader here, before any model output
+  4. Model picks the evidence               news? options? analysts? sector? macro?
+  5. Model submits a structured answer      evidence tiles → ranked causes → "why", written last
+        → the server turns [n] into real links and checks the write-up
 ```
 
 ## Architecture
@@ -95,7 +139,7 @@ not left to the prompt, and each control is pinned by tests:
 | The model calls a 1% move a "crash", or plays down an 18% drop | Significance is computed **in code** against the stock's own √time-scaled realized vol, plus an absolute floor. The model reads the verdict and can't override it. The user's wording is not treated as evidence | [`significance.py`](backend/volatility_explainer/significance.py), framing rule in [`agent/prompts.py`](backend/volatility_explainer/agent/prompts.py) |
 | Invented sources or links | Headlines are numbered by the server. The model may only cite `[n]`, and the server turns each number into a real URL or removes it. A link can't come from the model | [`agent/answer.py`](backend/volatility_explainer/agent/answer.py) |
 | Free-form or unparseable output | The only ways to end a run are the `submit_analysis` or `flag_out_of_scope` tool calls, so the answer always has a schema. If the model writes prose instead, the run returns `incomplete`; the prose is never parsed | [`agent/tool_schemas.py`](backend/volatility_explainer/agent/tool_schemas.py) |
-| Runaway loops and spend | At most 7 turns, a 15 s timeout per tool, Haiku, layered caching and prompt caching | [`agent/orchestrator.py`](backend/volatility_explainer/agent/orchestrator.py) |
+| Runaway loops and spend | At most 7 turns, a 15 s timeout per tool, a small model on each vendor, layered caching and prompt caching | [`agent/orchestrator.py`](backend/volatility_explainer/agent/orchestrator.py) |
 | Off-topic use or advice-seeking | A scope guardrail runs before any LLM call, and the model has its own out-of-scope exit. The product describes past price action only; it never gives signals or recommendations | [`query/parsing.py`](backend/volatility_explainer/query/parsing.py) |
 | A data source fails | Every tool falls back to yfinance. Redis, Supabase, Finnhub and FRED are all optional, and `service.analyze()` never raises | [`tools/`](backend/volatility_explainer/tools/) |
 | An upstream API silently changes shape | Live contract tests run weekly and on PRs that touch data code. A failed scheduled run opens an issue | [`tests/tools/test_live_contracts.py`](tests/tools/test_live_contracts.py) |
@@ -132,7 +176,7 @@ no judge model: [`evals/README.md`](evals/README.md) lists what each one measure
 | % and $ figures found in the tool data | 96% | 98% | 99% | 100% |
 | Looked for news when the move was notable | 100% | 98% | 97% | 100% |
 | Model time, median / p95 | 16.7 s / 23.7 s | 8.9 s / 10.6 s | 10.4 s / 12.8 s | 10.8 s / 12.9 s |
-| **Cost per 1,000 investigations** | **$13.11** | **$1.04** | **$0.50** | **$0.50** |
+| **Cost per 1,000 investigations** *(warm cache, see [Running cost](#running-cost))* | **$13.11** | **$1.04** | **$0.50** | **$0.50** |
 
 Full table, including tool counts and run-to-run stability: [`evals/results/2026-11-09.md`](evals/results/2026-11-09.md).
 
@@ -163,7 +207,10 @@ dropped, at most 4 tiles, hypotheses ranked by the order written). A re-run on t
 code now repairs the answer). Claude runs moved to Haiku 5.5 on 2026-11-10, and GPT-6 Luna became
 the default in the model picker.
 
-**Caveats.** The prompts were written and tuned against Claude, so vendor-specific prompt tuning
+**Caveats.** The cost row understates production: back-to-back runs kept the prompt cache warm, and
+because each case ran three times, Luna read its own earlier repeats back from the cache (its first
+repeat alone cost $0.62 per 1,000). [Running cost](#running-cost) controls for both. The
+prompts were written and tuned against Claude, so vendor-specific prompt tuning
 could move these numbers. The quality flags are regex heuristics with known false positives (for
 example, a negated "out-of-the-ordinary" still counts as overstating). The "notable move" row
 above counts some calm days as notable: capture picked its `move` group from the lagging daily
@@ -180,6 +227,87 @@ python -m evals.run --models anthropic:claude-haiku-5-5,openai:gpt-6-luna@low \
 python -m evals.report evals/results/<date>.jsonl --write
 ```
 
+## Running cost
+
+What the LLM costs per investigation, measured on 2026-11-30 and prorated to 1,000. GPT-6 Luna
+and Claude Haiku 5.5 have **identical list prices** ($0.10 input, $0.50 output, $0.01 cache read
+and $0.125 cache write per 1M tokens), so every dollar of difference below is a difference in
+token counts.
+
+**Method.** [`evals/cost.py`](evals/cost.py) ran 30 recorded investigations once per vendor under
+each prompt-cache state, 120 runs in total, all completed, for $0.14. *Cold* means no earlier run
+left a reusable cache, which is the norm for this site: about 13 investigations a day in its
+first two months, against cache lifetimes of 5 minutes (Claude) and 30 minutes (OpenAI). *Warm* means steady traffic keeps
+the system prompt and tool list cached.
+
+| Mean per investigation | Luna, cold | Haiku 5.5, cold | Luna, warm | Haiku 5.5, warm |
+|---|---:|---:|---:|---:|
+| Uncached input tokens | 218 | 3,706 | 218 | 3,747 |
+| Cache-write tokens | 6,454 | 7,844 | 1,901 | 0 |
+| Cache-read tokens | 3,883 | 5,752 | 8,376 | 13,766 |
+| Output tokens | 504 | 945 | 507 | 937 |
+| **1 investigation** | **$0.00112** | **$0.00188** | **$0.00060** | **$0.00098** |
+| **1,000 investigations** | **$1.12** | **$1.88** | **$0.60** | **$0.98** |
+| 95% interval per 1,000 | $1.05 to $1.19 | $1.77 to $1.98 | $0.53 to $0.66 | $0.88 to $1.08 |
+| Same tokens, no prompt caching, per 1,000 | $1.31 | $2.20 | $1.30 | $2.22 |
+
+**What it shows**
+- **1,000 investigations cost about $1 to $2 at that traffic**, and $0.60 to $1 with steady
+  traffic. Claude costs about 1.65x Luna either way.
+- **The gap is tokenization, not behaviour.** Both models take about 1.75 turns and write about
+  2,300 characters of answer JSON, but Claude's final answer is about 850 tokens against Luna's
+  460. The same system prompt counts as 3,777 tokens against 2,510, and the tool list as 4,202
+  against 2,116 (both from each vendor's token-count endpoint; Claude's tool figure includes the preamble
+  Anthropic adds to tool requests).
+- **The fixed prompt is the biggest cost when the cache is cold.** Writing the system
+  prompt and tool list to the cache on turn 1 is about half of the cold cost on either vendor.
+- **Caching pays even when cold**, because turn 2 reads what turn 1 wrote: about 15% off cold,
+  about 55% off warm.
+- **Calm stocks are cheaper.** A run that answers in one turn skips the tool round: $0.82 (Luna)
+  and $1.41 (Claude) per 1,000 cold, against $1.23 and $2.05 for two turns.
+
+### Keeping token cost down
+
+Already in place:
+
+| Strategy | Effect |
+|---|---|
+| A small model on each vendor | Haiku 4.5 to 5.5 cut the cost per run about 12x in the [model evaluation](#model-evaluation-claude-vs-openai) |
+| The cheaper vendor is the default | Luna costs about 40% less than Claude for the same work |
+| Prompt caching on the system prompt and tool list | 15% (cold) to 55% (warm) off, measured above |
+| Price and events fetched before the first turn | Saves a model round trip on nearly every run |
+| Scope gate and ticker resolution in code | Most off-topic queries never reach a model |
+| Final-answer cache, 15 min, per vendor | A repeat of a bare-ticker query costs $0 |
+| At most 7 turns and 2,000 output tokens a turn, plus reasoning headroom on Luna | Bounds the worst case; the dearest measured run was $0.0023 |
+
+Not built yet. Savings are per 1,000 investigations, calculated from the measured token counts
+rather than measured:
+
+| Strategy | Luna | Claude | Trade-off |
+|---|---:|---:|---|
+| Cache the fixed prompt for longer than the default | $0.12 to $0.40 cold (12 h) | none yet (1 h breaks even near 13 Claude runs a day) | Luna needs explicit cache breakpoints, so only the fixed prompt pays the 2.5x write. The range depends on traffic and on whether a read renews the 12 hours |
+| Trim the system prompt and tool descriptions by 25% | $0.15 cold, $0.02 warm | $0.26 cold, $0.03 warm | Every rule there fixes a known failure, so each cut has to pass the eval |
+| Ask for 20% less output (shorter tiles, caveats) | $0.05 | $0.09 | Less evidence on the page |
+| Cache Claude's turn-1 data too (a second breakpoint) | n/a (automatic) | $0.05 | One more cache write on runs that end in one turn |
+| Write calm-day answers in code, no LLM | $0.82 per 1,000 calm runs, cold | $1.41 per 1,000 calm runs, cold | Loses the "nothing unusual, but here's the context" write-up |
+| Raise the 15-minute answer cache | 10% per 10 points of hit rate | same | Staler answers during market hours |
+
+Turning Luna's reasoning off would save almost nothing: it averaged 0 to 7 reasoning tokens a run. Batch and
+flex pricing are half price, but batch can't stream an answer a visitor is waiting for and flex
+trades away latency, so neither suits the live path.
+
+**Caveats.** Replay runs use real tool data but not real traffic: the mix of moves and calm days is
+the eval's, not the site's, and the cold runs add about 50 tokens to force a cold cache. Vendors
+may keep a cache longer than its minimum, so cold is the upper figure. Only LLM tokens are
+counted: not hosting, not the data APIs, and not the rare ticker lookup that needs a model.
+Reproduce it with:
+
+```bash
+python -m evals.cost run --models anthropic:claude-haiku-5-5,openai:gpt-6-luna@low \
+    --cases 30 --budget 0.30 --out evals/results/<date>-cost.jsonl
+python -m evals.cost report evals/results/<date>-cost.jsonl --write
+```
+
 ## Engineering decisions
 
 - **Deterministic before agentic.** Price data and the event calendar are fetched in parallel
@@ -190,7 +318,8 @@ python -m evals.report evals/results/<date>.jsonl --write
   *after* the evidence tiles and ranked hypotheses it summarises.
 - **Runs survive a closed tab.** Each investigation runs as its own task and streams over SSE. An
   abandoned run still finishes and fills the cache.
-- **Cheap to run.** Free data sources work with no paid keys, the backend scales to zero, and
+- **Cheap to run.** About $1 to $2 of LLM spend per 1,000 investigations
+  ([measured](#running-cost)). Free data sources work with no paid keys, the backend scales to zero, and
   caching happens at four layers.
 - **Every tradeoff is written down.** [AGENTS.md](AGENTS.md) holds the decision log, each entry
   with why, cost and when to revisit, plus the invariants the code must keep.
