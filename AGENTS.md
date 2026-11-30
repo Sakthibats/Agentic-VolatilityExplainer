@@ -42,7 +42,7 @@ multi-ticker comparison, anything resembling trading advice or signals.
 | Migration | Streamlit monolith → FastAPI + Next.js. Phases 0–3 ✅. **Phase 4 (metering / rate limiting) is next and not started** |
 | Backend | FastAPI, fully async, `/v1` REST + SSE, Docker → Google Cloud Run |
 | Frontend | Next.js 16 static export → Cloudflare Pages |
-| Quality gates | 394 offline pytest tests + 25 `live` tests (19 upstream data contracts, weekly; 6 LLM-vendor checks that skip without keys). ruff, eslint (blocking), tsc all clean. Heuristic quality flags on every explanation (`[quality]` log line) |
+| Quality gates | 401 offline pytest tests + 26 `live` tests (20 upstream data contracts, weekly; 6 LLM-vendor checks that skip without keys). ruff, eslint (blocking), tsc all clean. Heuristic quality flags on every explanation (`[quality]` log line) |
 | Models | Users pick the vendor per run with a model picker in the query bar: OpenAI (`OPENAI_MODEL`, default `gpt-6-luna`; the picker's default) or Claude (`ANTHROPIC_MODEL`, Haiku 5.5). Requests without `provider` use `LLM_PROVIDER` (default `anthropic`). Both run the same loop behind `llm/`; the eval harness compares models on recorded data (`evals/`, results in the README) |
 | Biggest gaps | The eval scores answers automatically but has **no labelled catalysts or judge yet**, so it can't measure whether the model found the true cause · no rate limiting and CORS `*` (deferred: traffic is low; the run log now records each request's `origin` for when it's needed) |
 
@@ -117,7 +117,7 @@ backend/volatility_explainer/     Python package (hatchling; pytest pythonpath =
 │   │                             (max pain, OI walls, term structure)
 │   ├── analyst.py                get_analyst_sentiment: up/downgrades, consensus trend, targets
 │   ├── sector.py                 get_sector_comparison: stock vs. its sector ETF, same horizons
-│   ├── macro.py                  get_macro: FRED VIX → yfinance ^VIX/^GSPC
+│   ├── macro.py                  get_macro: VIX (FRED → yfinance) + S&P 500 daily change (yfinance), each dated
 │   ├── events.py                 get_events: EPS beat/miss, next earnings, ex-div, static FOMC list
 │   └── _retry.py                 with_retry: backoff helper for flaky yfinance calls
 ├── clients/                      finnhub.py (key sent as a header) · fred.py (key stripped from
@@ -155,7 +155,7 @@ tests/                            mirrors the backend; offline by default (`pyte
 ├── test_observability.py         log format, config, and no API key in the logs even at DEBUG
 ├── marketdata/test_snapshots.py  chart history: real closes, or no points; snapshot memo
 ├── query/test_parsing.py         guardrail + resolver, incl. "no network call" assertions
-├── tools/                        one test file per tool + test_live_contracts.py (19 live tests)
+├── tools/                        one test file per tool + test_live_contracts.py (20 live tests)
 │                                 + test_live_contract_guards (its outage-skip rule, offline)
 ├── clients/                      test_redis_cache · test_api_keys (keys never in URLs or errors)
 ├── analytics/                    test_supabase_logger (queued payload, quality_flags semantics)

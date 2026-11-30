@@ -166,6 +166,17 @@ def test_yf_history_has_a_close_column(yf_ticker):
 
 
 @_yahoo_outage_skips
+def test_yf_index_history_metadata_carries_the_quote():
+    """macro.py joins this quote as today's close when the daily history lags after the close."""
+    import yfinance as yf
+
+    ticker = yf.Ticker("^GSPC")
+    assert not ticker.history(period="5d").empty
+    for key in ("regularMarketPrice", "regularMarketTime", "previousClose"):
+        assert ticker.history_metadata.get(key), key
+
+
+@_yahoo_outage_skips
 def test_yf_news_items_carry_a_content_dict(yf_ticker):
     """news.py's yfinance fallback reads item['content']['title'] and nested url dicts."""
     raw = yf_ticker.news
