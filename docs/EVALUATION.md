@@ -42,11 +42,15 @@ lag, or with the sector and longer horizons corrected. Steps:
 
 Three experiments have produced cost figures. They answer different questions:
 
-| Experiment | Design | Haiku 5.5 / Luna, per 1,000 | Use it for |
+| Experiment | Design | Per 1,000 | Use it for |
 |---|---|---:|---|
-| [2026-11-09](../evals/results/2026-11-09.md) model comparison | 40 cases × 3 runs × 4 setups, back to back | $1.04 / $0.50 as recorded, $1.04 / $0.62 first run only | Comparing models in the same conditions |
-| [2026-11-10](../evals/results/2026-11-10.md) re-run after fixes | Same 40 cases, mostly one run each | $1.12 / $0.63 | Checking the Haiku 5.5 fixes |
-| [2026-11-30](../evals/results/2026-11-30-cost.md) running cost | 30 cases × 1 run, with the prompt cache forced cold, then warm | $1.88 / $1.12 cold, $0.98 / $0.60 warm | **Budgeting. This is the figure to quote** |
+| [2026-11-09](../evals/results/2026-11-09.md) model comparison | 40 cases × 3 runs × 4 setups, back to back | As recorded: Haiku 4.5 $13.11, Haiku 5.5 $1.04, Luna $0.50. First run only: $12.55, $1.04, $0.62 | Comparing models in the same conditions |
+| [2026-11-10](../evals/results/2026-11-10.md) re-run after fixes | Same 40 cases, mostly one run each | Haiku 5.5 $1.12, Luna $0.63 (warm) | Checking the Haiku 5.5 fixes |
+| [2026-11-30](../evals/results/2026-11-30-cost.md) running cost | 30 cases × 1 run, with the prompt cache forced cold, then warm | Cold: Haiku 5.5 $1.88, Luna $1.12. Warm: $0.98, $0.60 | **Budgeting. This is the figure to quote** |
+
+So the switch from Haiku 4.5 took the cost from about $13 to under $2 per 1,000 in every case
+measured since. Haiku 4.5 was measured warm only, so $13.11 to $1.12 is the like-for-like pair for
+Haiku 5.5, both from warm runs.
 
 They agree once two effects are separated:
 
@@ -214,14 +218,14 @@ python -m evals.cost report evals/results/<date>-cost.jsonl --write
 
 ## What the tests cover
 
-394 offline tests on 2026-11-30 (quoted as "390+"; the current count is in
+406 offline tests on 2026-11-30 (quoted as "400+"; the current count is in
 [AGENTS.md §3](../AGENTS.md#3-status-snapshot)). They run on every pull request that touches code,
 with no network, keys or model calls. Older copies of the README gave 241, the count in October
 2026, before the provider seam, the eval harness and the reliability work were added.
 
 | Area | Tests | What they pin |
 |---|---:|---|
-| Data tools and fallbacks | 114 | Each tool's output, its yfinance fallback, outages, the live suite's skip rule |
+| Data tools and fallbacks | 126 | Each tool's output, its yfinance fallback, outages, the live suite's skip rule |
 | Agent loop and write-up checks | 64 | Scripted fake model streams: tool choice, timeouts, turn limits, prose endings, invented citations, real bad write-ups |
 | Scope guardrail and ticker resolution | 41 | What's in scope, and that resolving a ticker makes no network call unless needed |
 | Caching and API-key safety | 37 | Cache lifetimes; keys never in URLs or errors |
@@ -231,7 +235,7 @@ with no network, keys or model calls. Older copies of the README gave 241, the c
 | Significance model | 25 | Bands, verdicts, the "what happened" paragraph |
 | Snapshots, logging, usage log | 23 | Chart data, log format, what is stored |
 
-Separately, 25 **live** tests check the outside world and are not in that count: 19 data-source
+Separately, 26 **live** tests check the outside world and are not in that count: 20 data-source
 contracts that run every week (and open an issue on failure), and 6 that send each LLM vendor the
 app's real request, which skip without keys.
 

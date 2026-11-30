@@ -20,19 +20,22 @@ The brief is enough to start any task without walking the repo:
   `frontend/node_modules/` (except the Next docs below), `frontend/out/`, `frontend/package-lock.json`.
 - If the code contradicts the brief, trust the code, then fix the brief in the same change.
 
-## Current focus (as of 2026-11-11; update or delete as steps land)
+## Current focus (paused 2026-11-30)
 
-Goal: the README shows whether the agent finds the *true* cause (AGENTS §7 open question 1).
-Remaining steps, in order:
+The project is wrapped up for now: live, deployed, no open PRs or half-done work. If it is picked
+up again, the goal is to show whether the agent finds the *true* cause (AGENTS §7 open question 1;
+why that is the main limitation: `docs/EVALUATION.md`). Steps, in order:
 
 1. Labelling kit: `python -m evals.label` shows a case's move and headlines and records the
    catalyst, "cause not in the data", "no catalyst" or "unclear" to a committed labels file.
-   About 150 usable fixtures already exist once `cases.bucket_holds` drops the stale ones.
+   Use fixtures from 2026-11-16 on: earlier ones mostly hold the previous day's sector move and
+   stale longer horizons, and fixtures before 2026-12 have no S&P 500 figure.
 2. The user labels about 40 cases.
 3. Judge scorer (catalyst rank-1 / top-3, abstention on controls, calibration; each vendor
    judges the other's answers, agreement reported), a full eval run, a new table in
    `docs/EVALUATION.md`.
-4. Eval fixtures moved off `main` to an orphan branch (no new credentials).
+4. Eval fixtures moved off `main` to an orphan branch (no new credentials). The capture workflow
+   keeps committing to `main` every weekday meanwhile.
 
 ## Working rules
 
