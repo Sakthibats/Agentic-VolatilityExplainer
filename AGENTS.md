@@ -129,15 +129,17 @@ backend/volatility_explainer/     Python package (hatchling; pytest pythonpath =
 frontend/                         Next.js 16 App Router, static export (output: "export")
 ├── app/layout.tsx                header, providers (theme, feedback, investigation), GA4
 ├── app/page.tsx                  the investigation UI
-├── app/about/page.tsx            long-form methodology copy
+├── app/about/page.tsx            long-form methodology copy + how it's tested (figures mirror the README)
 ├── app/globals.css               ★ all colour tokens: light blue / dark trading terminal
 ├── lib/api.ts                    ★ hand mirror of api/schemas.py + the SSE-over-fetch parser
 ├── lib/model-choice.ts           the chosen LLM vendor (localStorage; default OpenAI), read when a run starts
+├── lib/site.ts                   author and repo links (footer, About page)
 ├── lib/use-typewriter.ts         paced reveal of the streamed write-up
 ├── lib/utils.ts                  cn() class merge
 └── components/
     ├── investigation-provider.tsx  run state + SSE; in the root layout so navigation keeps the stream
     ├── query-bar · timeline (InvestigationLog) · evidence-tiles (AGENT_ICONS) · hypotheses
+    ├── example-answers.tsx       two saved eval answers, verbatim, shown before the first query
     ├── md.tsx                    **bold** + [n] → citation links from result.citations
     ├── price-chart · stats-panel · nav-tabs · theme-toggle · model-picker (vendor logo + menu, in query-bar)
     ├── vendor-icons              OpenAI / Claude marks (MIT, lobe-icons), monochrome

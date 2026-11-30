@@ -7,6 +7,7 @@ import {
   ShieldAlert,
 } from "lucide-react";
 import { EvidenceTiles } from "@/components/evidence-tiles";
+import { ExampleAnswers } from "@/components/example-answers";
 import { isWebUrl, Md } from "@/components/md";
 import { Hypotheses } from "@/components/hypotheses";
 import { useInvestigation } from "@/components/investigation-provider";
@@ -234,6 +235,8 @@ export default function Home() {
           </section>
         </div>
       )}
+
+      {phase === "idle" && <ExampleAnswers />}
 
       {runCount > 0 && (
         <p className="text-right text-[11px] text-muted-foreground">
