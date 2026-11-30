@@ -12,9 +12,9 @@ to the news it cites. If the evidence doesn't point to a cause, it's told to say
 
 <img width="1222" height="763" alt="Market Explainer answering why a stock moved: price chart, evidence tiles, ranked hypotheses and a cited explanation" src="https://github.com/user-attachments/assets/8d5fbb86-2ba6-4419-ad0b-90cb79a46b13" />
 
-| 800+ | 30 | $1 to $2 | 480 |
+| 800+ | 30 | Under $2 | 480 |
 |:---:|:---:|:---:|:---:|
-| investigations in the first two months | users on the busiest day | LLM cost per 1,000 investigations ([measured](#running-cost)) | scored runs behind the [model choice](#model-evaluation-claude-vs-openai) |
+| investigations in the first two months | peak daily users | LLM cost per 1,000 investigations ([measured](#running-cost)) | scored runs behind the [model choice](#model-evaluation-claude-vs-openai) |
 
 Designed, built and run solo by [Sakthivel Baskaran](https://github.com/Sakthibats): product, agent,
 backend, frontend, infrastructure and evaluation. Public since July 2026.
@@ -56,7 +56,7 @@ marked; they're examples, not an accuracy score
   before any model runs, so calling a 1% dip a "crash" doesn't make it one.
 - **The model can't make up a link.** It cites headlines by number, and the server turns each
   number into a real URL or removes it.
-- **The agent investigates within limits.** It chooses which evidence to pull, in at most 7 turns,
+- **The agent is bounded.** It chooses what to pull from 8 market-data tools, in at most 7 turns,
   and can only finish through a structured answer.
 - **Models are chosen by measurement.** One loop runs on OpenAI or Claude, and a replay harness
   scores both on the same recorded days. It found the production model cost 13x to 26x more than
@@ -252,8 +252,8 @@ the system prompt and tool list cached.
 | Same tokens, no prompt caching, per 1,000 | $1.31 | $2.20 | $1.30 | $2.22 |
 
 **What it shows**
-- **1,000 investigations cost about $1 to $2 at that traffic**, and $0.60 to $1 with steady
-  traffic. Claude costs about 1.65x Luna either way.
+- **1,000 investigations cost under $2 in every case measured**: $1.12 (Luna) to $1.88 (Claude)
+  with a cold cache, $0.60 to $0.98 with a warm one. Claude costs about 1.65x Luna either way.
 - **The gap is tokenization, not behaviour.** Both models take about 1.75 turns and write about
   2,300 characters of answer JSON, but Claude's final answer is about 850 tokens against Luna's
   460. The same system prompt counts as 3,777 tokens against 2,510, and the tool list as 4,202
@@ -318,7 +318,7 @@ python -m evals.cost report evals/results/<date>-cost.jsonl --write
   *after* the evidence tiles and ranked hypotheses it summarises.
 - **Runs survive a closed tab.** Each investigation runs as its own task and streams over SSE. An
   abandoned run still finishes and fills the cache.
-- **Cheap to run.** About $1 to $2 of LLM spend per 1,000 investigations
+- **Cheap to run.** Under $2 of LLM spend per 1,000 investigations
   ([measured](#running-cost)). Free data sources work with no paid keys, the backend scales to zero, and
   caching happens at four layers.
 - **Every tradeoff is written down.** [AGENTS.md](AGENTS.md) holds the decision log, each entry
