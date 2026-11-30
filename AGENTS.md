@@ -4,7 +4,7 @@
 > this into). It is written to be enough on its own to reason about goals, tradeoffs, and where to
 > change things. Deeper references: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) ·
 > [docs/ROADMAP.md](docs/ROADMAP.md) (next steps and known debt).
-> Last reviewed: 2026-11-11.
+> Last reviewed: 2026-11-30.
 
 ## 1. What this is
 
@@ -42,7 +42,7 @@ multi-ticker comparison, anything resembling trading advice or signals.
 | Migration | Streamlit monolith → FastAPI + Next.js. Phases 0–3 ✅. **Phase 4 (metering / rate limiting) is next and not started** |
 | Backend | FastAPI, fully async, `/v1` REST + SSE, Docker → Google Cloud Run |
 | Frontend | Next.js 16 static export → Cloudflare Pages |
-| Quality gates | 386 offline pytest tests + 25 `live` tests (19 upstream data contracts, weekly; 6 LLM-vendor checks that skip without keys). ruff, eslint (blocking), tsc all clean. Heuristic quality flags on every explanation (`[quality]` log line) |
+| Quality gates | 394 offline pytest tests + 25 `live` tests (19 upstream data contracts, weekly; 6 LLM-vendor checks that skip without keys). ruff, eslint (blocking), tsc all clean. Heuristic quality flags on every explanation (`[quality]` log line) |
 | Models | Users pick the vendor per run with a model picker in the query bar: OpenAI (`OPENAI_MODEL`, default `gpt-6-luna`; the picker's default) or Claude (`ANTHROPIC_MODEL`, Haiku 5.5). Requests without `provider` use `LLM_PROVIDER` (default `anthropic`). Both run the same loop behind `llm/`; the eval harness compares models on recorded data (`evals/`, results in the README) |
 | Biggest gaps | The eval scores answers automatically but has **no labelled catalysts or judge yet**, so it can't measure whether the model found the true cause · no rate limiting and CORS `*` (deferred: traffic is low; the run log now records each request's `origin` for when it's needed) |
 
@@ -161,11 +161,12 @@ tests/                            mirrors the backend; offline by default (`pyte
 │                                 stream through the real loop) · test_provider_clients (timeouts,
 │                                 one client per provider, each vendor's out-of-credits error) ·
 │                                 test_live_providers (pytest -m live)
-└── evals/                        test_capture (selection) · test_replay_and_scorers (isolation, scorers)
+└── evals/                        test_capture (selection) · test_replay_and_scorers (isolation, scorers) ·
+                                  test_cost (cold-cache marker, cost arithmetic)
 
 evals/                            capture.py (daily fixture recorder) · cases.py · replay.py (fixture
                                   data through the real loop) · run.py (models x repeats, $ cap) ·
-                                  scorers.py · report.py · README.md · results/ (committed runs + tables)
+                                  scorers.py · report.py · cost.py ($ per 1,000, cold/warm cache) · README.md · results/ (committed runs + tables)
                                   fixtures/<day>/<TICKER>.json: bot-committed each weekday, ~10 KB
                                   each and growing. Don't read or search them unless working on evals
 scripts/                          quality_report.py (flag rates over VOLX_SAVE_RUNS) ·
@@ -358,6 +359,7 @@ Backend paths are relative to `backend/volatility_explainer/`.
 | What the model is told | Per-tool guidance and the explanation's shape: `agent/tool_schemas.py`. Global reading, output, framing and data rules: `agent/prompts.py` |
 | Eval fixtures (daily capture) | `evals/capture.py` (selection rules, pacing) + `tests/evals/test_capture.py`; schedule in `.github/workflows/eval-capture.yml` |
 | Eval runner / scorers / report | `evals/cases.py`, `evals/replay.py`, `evals/run.py`, `evals/scorers.py`, `evals/report.py` + `tests/evals/test_replay_and_scorers.py` |
+| Running cost (README "Running cost") | `evals/cost.py` + `tests/evals/test_cost.py`; re-run it after a model, price, prompt or tool-schema change |
 | Add or change an LLM vendor | `llm/<vendor>_provider.py` + `llm/__init__.py` (`build_provider`) + `llm/pricing.py` + `config.py` + a fake-stream test in `tests/llm/` + a case in `tests/llm/test_live_providers.py` |
 | Model prices | `llm/pricing.py` (update the date in its docstring) |
 | Write-up quality checks | `agent/quality.py` + `tests/agent/test_quality.py` (add each new bad write-up as a regression case). Report over saved runs: `scripts/quality_report.py` |
@@ -387,6 +389,7 @@ python scripts/quality_report.py runs.jsonl   # quality-flag rates; --show <flag
 python -m evals.capture --dry-run             # today's eval-fixture selection (no LLM calls)
 python -m evals.run --models anthropic:claude-haiku-5-5,openai:gpt-6-luna@low --cases 5 --repeats 1 --budget 0.5 --out /tmp/pilot.jsonl
 python -m evals.report evals/results/2026-11-09.jsonl   # comparison table from a results file
+python -m evals.cost report evals/results/2026-11-30-cost.jsonl   # $ per 1,000 investigations
 pytest -m live tests/llm                      # each vendor still accepts our exact request
 
 cd frontend && npm install
