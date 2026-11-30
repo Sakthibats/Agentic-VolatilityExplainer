@@ -81,7 +81,7 @@ const TOOLS = [
     icon: "🌐",
     name: "get_macro",
     module: "macro.py",
-    body: "Market-wide context, cached once and shared across tickers: VIX from FRED, or VIX and the S&P 500 daily change from the yfinance fallback.",
+    body: "Market-wide context, cached once and shared across tickers: VIX from FRED (yfinance fallback) and the S&P 500's daily change from yfinance, each with its own date.",
   },
   {
     icon: "📅",

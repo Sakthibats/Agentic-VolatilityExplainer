@@ -58,6 +58,8 @@ Use a new `--out` for each batch (it doesn't resume). Results: the README's "Run
   reads the active fixture instead of the network, and the tool caches are off. The fixture
   sits in a context variable, so concurrent replays never see each other's data. A provider
   error is recorded as `status: "error"`, not raised.
+- **`get_macro` on older fixtures.** Until 2026-11-30 the tool returned only VIX when a FRED key was
+  set, so almost every fixture recorded before then has no S&P 500 figure.
 - **One correction to the data.** Fixtures are captured at 16:30 ET, before yfinance's daily
   history includes that day's bar. Until `tools/price.py` was fixed (2026-11) that meant the recorded "1-day" change and the significance verdict
   built on it describe the previous day, while `change_pct` comes from the live quote (they

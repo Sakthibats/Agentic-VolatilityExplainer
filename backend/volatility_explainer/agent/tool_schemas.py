@@ -150,8 +150,11 @@ TOOL_DEFINITIONS: list[dict] = [
     {
         "name": "get_macro",
         "description": (
-            "Fetch macro indicators: VIX level and S&P 500 daily change. "
+            "Fetch macro indicators: VIX level and S&P 500 daily change, each with the date of the "
+            "session it describes (vix_date, sp500_date). "
             "Call this to determine if a move is stock-specific or part of a broader market move. "
+            "VIX can be a day older than the move: a figure dated before the session you are "
+            "explaining is background, not same-day evidence. "
             "If VIX spiked and SPX dropped broadly, that is market context — not a stock catalyst."
         ),
         "input_schema": {
