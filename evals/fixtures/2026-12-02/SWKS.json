@@ -1,0 +1,306 @@
+{
+ "schema": 1,
+ "ticker": "SWKS",
+ "trading_day": "2026-12-02",
+ "captured_at": "2026-12-02T16:59:00+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -7.23,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -7.26% \u2014 elevated relative to this stock's own typical volatility (expected ~3.82%, 1.9x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "SWKS",
+   "price": 78.25,
+   "prev_close": 84.35,
+   "change_pct": -7.23,
+   "session_date": "2026-12-02",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 60.7,
+   "changes_pct": {
+    "1d": -7.26,
+    "1w": -3.37,
+    "2w": -8.97,
+    "1mo": -8.15,
+    "1y": 21.3,
+    "ytd": 24.0
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -7.26% \u2014 elevated relative to this stock's own typical volatility (expected ~3.82%, 1.9x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   }
+  },
+  "get_news": {
+   "ticker": "SWKS",
+   "headlines": [
+    {
+     "headline": "Is Skyworks Solutions (SWKS) Priced For Perfection On Earnings?",
+     "summary": "Skyworks Solutions has seen its share price move around in recent years, and the big question now is whether the current US$86.66 level is properly supported by the earnings the business is...",
+     "datetime": 1796015417,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=169faca1dd535848aedf7572df536d32d3808fd8a8858aec13e711b0655975a5"
+    },
+    {
+     "headline": "S&P 500 Top Movers: Semiconductor and Tech Stocks Lead Today's Session",
+     "summary": "S&P 500 top movers for today's US session: Sandisk and Coherent led gainers, while Vertex Pharmaceuticals fell after a PDUFA date extension.",
+     "datetime": 1795800948,
+     "source": "ChartMill",
+     "url": "https://finnhub.io/api/news?id=2e66300af99b2d08ba57abe526a1050a165e4d5d4ae90ba8011b81eacab8af66"
+    },
+    {
+     "headline": "Skyworks (SWKS) Stock Is Up 6.5% Today Along With Chip Rally",
+     "summary": "On Friday, Nov. 27, Skyworks rose 6.5% as chip stocks rallied, without company-specific news",
+     "datetime": 1795797937,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=c8df959a07ed1f5343283db2befe0af7dea3ba07e9069186bc9f604c0c4e09fa"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "SWKS",
+   "expiry": "2026-12-18",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 53.0,
+   "iv_chain_percentile": 9,
+   "skew_points": 5.8,
+   "put_call_ratio": 0.51,
+   "total_put_oi": 3988,
+   "total_call_oi": 7792
+  },
+  "get_options_positioning": {
+   "ticker": "SWKS",
+   "spot": 78.22,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 80.0,
+   "resistance_walls": [
+    {
+     "strike": 135.0,
+     "open_interest": 3293
+    },
+    {
+     "strike": 90.0,
+     "open_interest": 630
+    },
+    {
+     "strike": 87.5,
+     "open_interest": 483
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 60.0,
+     "open_interest": 471
+    },
+    {
+     "strike": 67.5,
+     "open_interest": 384
+    },
+    {
+     "strike": 80.0,
+     "open_interest": 305
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 53.0
+    }
+   ],
+   "term_structure_trend": "Insufficient data",
+   "unusual_activity": [],
+   "otm_call_oi": 6911,
+   "otm_put_oi": 3085,
+   "positioning_lean_score": 0.38,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "SWKS",
+   "as_of": "2026-12-02",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-11-10",
+     "days_ago": 22,
+     "firm": "JP Morgan",
+     "action": "maintained",
+     "from_grade": "Neutral",
+     "to_grade": "Neutral",
+     "price_target_from": 65.0,
+     "price_target_to": 77.0,
+     "is_rating_change": false,
+     "description": "JP Morgan maintained its Neutral rating on SWKS and raised its price target from $65.0 to $77.0"
+    },
+    {
+     "date": "2026-11-05",
+     "days_ago": 27,
+     "firm": "Barclays",
+     "action": "downgrade",
+     "from_grade": "Overweight",
+     "to_grade": "Equal-Weight",
+     "price_target_from": 70.0,
+     "price_target_to": 79.0,
+     "is_rating_change": true,
+     "description": "Barclays downgraded SWKS from Overweight to Equal-Weight and raised its price target from $70.0 to $79.0"
+    },
+    {
+     "date": "2026-11-04",
+     "days_ago": 28,
+     "firm": "Citigroup",
+     "action": "maintained",
+     "from_grade": "Neutral",
+     "to_grade": "Neutral",
+     "price_target_from": 90.0,
+     "price_target_to": 79.0,
+     "is_rating_change": false,
+     "description": "Citigroup maintained its Neutral rating on SWKS and cut its price target from $90.0 to $79.0"
+    },
+    {
+     "date": "2026-11-04",
+     "days_ago": 28,
+     "firm": "TD Cowen",
+     "action": "maintained",
+     "from_grade": "Hold",
+     "to_grade": "Hold",
+     "price_target_from": 65.0,
+     "price_target_to": 75.0,
+     "is_rating_change": false,
+     "description": "TD Cowen maintained its Hold rating on SWKS and raised its price target from $65.0 to $75.0"
+    },
+    {
+     "date": "2026-11-04",
+     "days_ago": 28,
+     "firm": "RBC Capital",
+     "action": "maintained",
+     "from_grade": "Sector Perform",
+     "to_grade": "Sector Perform",
+     "price_target_from": 95.0,
+     "price_target_to": 80.0,
+     "is_rating_change": false,
+     "description": "RBC Capital maintained its Sector Perform rating on SWKS and cut its price target from $95.0 to $80.0"
+    }
+   ],
+   "consensus": {
+    "rating": "hold",
+    "score": 3.08,
+    "verdict": "neutral",
+    "analysts": 25,
+    "counts": {
+     "strongBuy": 0,
+     "buy": 2,
+     "hold": 20,
+     "sell": 2,
+     "strongSell": 1
+    },
+    "trend": "deteriorating",
+    "trend_detail": "consensus softened over 2 months (score 3.0 to 3.08; bearish ratings 2 to 3)"
+   },
+   "price_target": {
+    "mean": 79.11,
+    "median": 78.0,
+    "high": 107.0,
+    "low": 58.0,
+    "current_price": 78.22,
+    "dispersion_pct": 61.9,
+    "upside_vs_mean_pct": 1.1,
+    "upside_vs_median_pct": -0.3
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "SWKS",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-02",
+   "sector_session_date": "2026-12-02",
+   "comparison": {
+    "1w": {
+     "stock_change_pct": -3.37,
+     "sector_etf_change_pct": 4.23,
+     "relative_to_sector_pct": -7.6
+    },
+    "1mo": {
+     "stock_change_pct": -8.15,
+     "sector_etf_change_pct": -6.02,
+     "relative_to_sector_pct": -2.13
+    },
+    "1y": {
+     "stock_change_pct": 21.3,
+     "sector_etf_change_pct": 14.95,
+     "relative_to_sector_pct": 6.35
+    },
+    "2w": {
+     "stock_change_pct": -8.97,
+     "sector_etf_change_pct": 0.29,
+     "relative_to_sector_pct": -9.26
+    },
+    "1d": {
+     "stock_change_pct": -7.26,
+     "sector_etf_change_pct": -1.09,
+     "relative_to_sector_pct": -6.17
+    },
+    "ytd": {
+     "stock_change_pct": 24.0,
+     "sector_etf_change_pct": 13.88,
+     "relative_to_sector_pct": 10.12
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 19.26,
+   "vix_prev_close": 21.96,
+   "vix_change": -2.7,
+   "vix_date": "2026-12-01",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.04,
+   "sp500_date": "2026-12-02"
+  },
+  "get_events": {
+   "ticker": "SWKS",
+   "as_of": "2026-12-02",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 7,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-01",
+     "description": "SWKS Q1 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 61,
+     "eps_estimate": 1.2766
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-03",
+     "description": "SWKS reported Q4 2026 earnings after the close \u2014 EPS 1.28 vs 1.2981 expected (miss, -1.4%)",
+     "source": "finnhub",
+     "days_ago": 29,
+     "eps_actual": 1.28,
+     "eps_estimate": 1.2981,
+     "surprise": "miss",
+     "surprise_pct": -1.4,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

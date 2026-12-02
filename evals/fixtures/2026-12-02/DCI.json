@@ -1,0 +1,278 @@
+{
+ "schema": 1,
+ "ticker": "DCI",
+ "trading_day": "2026-12-02",
+ "captured_at": "2026-12-02T16:58:41+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 8.51,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 8.5% \u2014 unusual for this stock (about 3.05x its normal move for that span, expected ~2.78%)",
+   "this week: 12.05% \u2014 elevated relative to this stock's own typical volatility (expected ~6.23%, 1.94x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 9.73% \u2014 typical relative to this stock's own typical volatility (expected ~8.80%, 1.11x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "DCI",
+   "price": 92.79,
+   "prev_close": 85.51,
+   "change_pct": 8.51,
+   "session_date": "2026-12-02",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 44.2,
+   "changes_pct": {
+    "1d": 8.5,
+    "1w": 12.05,
+    "2w": 9.73,
+    "1mo": 8.73,
+    "1y": 6.73,
+    "ytd": 4.18
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 8.5% \u2014 unusual for this stock (about 3.05x its normal move for that span, expected ~2.78%)",
+     "this week: 12.05% \u2014 elevated relative to this stock's own typical volatility (expected ~6.23%, 1.94x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 9.73% \u2014 typical relative to this stock's own typical volatility (expected ~8.80%, 1.11x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   }
+  },
+  "get_news": {
+   "ticker": "DCI",
+   "headlines": [
+    {
+     "headline": "Compared to Estimates, Donaldson (DCI) Q1 Earnings: A Look at Key Metrics",
+     "summary": "Although the revenue and EPS for Donaldson (DCI) give a sense of how its business performed in the quarter ended October 2026, it might be worth considering how some key metrics compare with Wall...",
+     "datetime": 1796218203,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e4da793ab88a50493a78ec23cd886f44cb9893a9896ded00e5866ed6b93259c1"
+    },
+    {
+     "headline": "Donaldson (NYSE:DCI) Beats on Earnings as Margin Strength Drives Raised Guidance",
+     "summary": "Donaldson (DCI) beat Q1 EPS estimates, matched revenue, and raised FY27 guidance on stronger margins, sending shares higher premarket.",
+     "datetime": 1796215235,
+     "source": "ChartMill",
+     "url": "https://finnhub.io/api/news?id=5cfeb42abad55a3be117579c9f10633657fdab50b8e63a3eeb5f7d919f4e7835"
+    },
+    {
+     "headline": "Donaldson Shares Rise 4% as Company Raises Fiscal 2027 Earnings and Operating Margin Guidance",
+     "summary": "Donaldson Company (NYSE:DCI) shares advanced 4% after the filtration products manufacturer increased its fiscal 2027 earnings and operating margin forecasts, following first-quarter results that...",
+     "datetime": 1796211739,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=96d8ea46a680b20e9fd5af9ca6987098d5a70d226da07392bddf9db6abfcbb82"
+    },
+    {
+     "headline": "Donaldson Company, Inc. Reports Record First Quarter Fiscal 2027 Sales of $1.03 Billion",
+     "summary": "",
+     "datetime": 1796210960,
+     "source": "Fintel",
+     "url": "https://finnhub.io/api/news?id=4ef61987a2863e9f8149d4215704f7a7779d45c341b0c5c53cd9d1df5ccdad67"
+    },
+    {
+     "headline": "Donaldson (DCI) Q1 Earnings and Revenues Top Estimates",
+     "summary": "Donaldson (DCI) delivered earnings and revenue surprises of +10.31% and +1.24%, respectively, for the quarter ended October 2026. Do the numbers hold clues to what lies ahead for the stock?",
+     "datetime": 1796209801,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=4a6d9e7b9dfdecf69b2c27c1eec8f9fdca04b314d1278199211fc3d95510af50"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "DCI",
+   "expiry": "2026-12-18",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 18.4,
+   "iv_chain_percentile": 29,
+   "skew_points": -30.5,
+   "put_call_ratio": 0.41,
+   "total_put_oi": 46,
+   "total_call_oi": 113
+  },
+  "get_options_positioning": {
+   "ticker": "DCI",
+   "spot": 92.78,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 85.0,
+   "resistance_walls": [
+    {
+     "strike": 90.0,
+     "open_interest": 61
+    },
+    {
+     "strike": 95.0,
+     "open_interest": 32
+    },
+    {
+     "strike": 100.0,
+     "open_interest": 19
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 80.0,
+     "open_interest": 31
+    },
+    {
+     "strike": 85.0,
+     "open_interest": 15
+    },
+    {
+     "strike": 90.0,
+     "open_interest": 0
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 18.4
+    }
+   ],
+   "term_structure_trend": "Insufficient data",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 100.0,
+     "volume": 1186,
+     "open_interest": 19,
+     "vol_oi_ratio": 62.4,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 51,
+   "otm_put_oi": 46,
+   "positioning_lean_score": 0.05,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "DCI",
+   "as_of": "2026-12-02",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "hold",
+    "score": 2.75,
+    "verdict": "neutral",
+    "analysts": 8,
+    "counts": {
+     "strongBuy": 0,
+     "buy": 2,
+     "hold": 6,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 1 months (score 3.0 to 2.75; bearish ratings 1 to 0)"
+   },
+   "price_target": {
+    "mean": 100.4,
+    "median": 95.0,
+    "high": 123.0,
+    "low": 79.0,
+    "current_price": 92.78,
+    "dispersion_pct": 43.8,
+    "upside_vs_mean_pct": 8.2,
+    "upside_vs_median_pct": 2.4
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "DCI",
+   "sector": "Industrials",
+   "sector_etf": "XLI",
+   "stock_session_date": "2026-12-02",
+   "sector_session_date": "2026-12-02",
+   "comparison": {
+    "1w": {
+     "stock_change_pct": 12.05,
+     "sector_etf_change_pct": 5.8,
+     "relative_to_sector_pct": 6.25
+    },
+    "1mo": {
+     "stock_change_pct": 8.73,
+     "sector_etf_change_pct": 0.75,
+     "relative_to_sector_pct": 7.98
+    },
+    "1y": {
+     "stock_change_pct": 6.73,
+     "sector_etf_change_pct": 14.2,
+     "relative_to_sector_pct": -7.47
+    },
+    "2w": {
+     "stock_change_pct": 9.73,
+     "sector_etf_change_pct": 3.78,
+     "relative_to_sector_pct": 5.95
+    },
+    "1d": {
+     "stock_change_pct": 8.5,
+     "sector_etf_change_pct": 0.57,
+     "relative_to_sector_pct": 7.93
+    },
+    "ytd": {
+     "stock_change_pct": 4.18,
+     "sector_etf_change_pct": 9.1,
+     "relative_to_sector_pct": -4.92
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 19.26,
+   "vix_prev_close": 21.96,
+   "vix_change": -2.7,
+   "vix_date": "2026-12-01",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.04,
+   "sp500_date": "2026-12-02"
+  },
+  "get_events": {
+   "ticker": "DCI",
+   "as_of": "2026-12-02",
+   "events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-02",
+     "description": "DCI Q1 2027 earnings scheduled (before the open)",
+     "source": "finnhub",
+     "days_until": 0,
+     "eps_estimate": 0.984,
+     "hour": "bmo"
+    },
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-09",
+     "source": "yfinance",
+     "description": "DCI goes ex-dividend \u2014 expect a mechanical price drop of roughly the dividend",
+     "days_until": 7
+    },
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 7,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-24",
+     "description": "DCI Q2 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 84,
+     "eps_estimate": 0.9032
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

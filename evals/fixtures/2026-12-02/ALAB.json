@@ -1,0 +1,374 @@
+{
+ "schema": 1,
+ "ticker": "ALAB",
+ "trading_day": "2026-12-02",
+ "captured_at": "2026-12-02T16:58:54+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -12.91,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -12.96% \u2014 typical relative to this stock's own typical volatility (expected ~10.34%, 1.25x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: -14.22% \u2014 typical relative to this stock's own typical volatility (expected ~47.37%, 0.3x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "ALAB",
+   "price": 197.11,
+   "prev_close": 226.33,
+   "change_pct": -12.91,
+   "session_date": "2026-12-02",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 164.1,
+   "changes_pct": {
+    "1d": -12.96,
+    "1w": 2.98,
+    "2w": -6.9,
+    "1mo": -14.22,
+    "1y": 19.26,
+    "ytd": 9.72
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -12.96% \u2014 typical relative to this stock's own typical volatility (expected ~10.34%, 1.25x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: -14.22% \u2014 typical relative to this stock's own typical volatility (expected ~47.37%, 0.3x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   }
+  },
+  "get_news": {
+   "ticker": "ALAB",
+   "headlines": [
+    {
+     "headline": "What Changed For Astera Labs Stock, And What Didn't?",
+     "summary": "If you own Astera Labs, or nearly bought it, the past nine months have been a lot to sit through. The stock closed at about $226 on Tuesday, Dec 1, up about 90% from its March 6 close, while the S&P...",
+     "datetime": 1796226294,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=8839b7f60455827f7e50d92fe40f58e6ec6bc89128d0a31c2148641d1598ac81"
+    },
+    {
+     "headline": "Astera Labs, Coherent, Applied Optoelectronics Drop. Why Marvell Hit Networking Stocks.",
+     "summary": "Astera Labs stock was dropping alongside Coherent and Applied Optoelectronics as Marvell earnings sent jitters through the networking sector.",
+     "datetime": 1796224500,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=6308008a636d4c9fbd22ec2eaabe38986a1c5569bc8a13058051bbd095b75d8f"
+    },
+    {
+     "headline": "Amazon Trainium Deal Could Reshape The Case For Astera Labs Stock",
+     "summary": "Amazon previously announced plans to sell its Trainium AI systems to customers outside AWS from late 2027. This move ties directly into Astera Labs through a warrant agreement allowing up to US$6.5b...",
+     "datetime": 1796224484,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=48c9690fc361fa047cdd50d58feca4e9236a1b6237d49656616339b1665fa446"
+    },
+    {
+     "headline": "Astera Labs (ALAB) Stock Looks Fully Valued On Future Cash Flow",
+     "summary": "Astera Labs has delivered a sharp share price run over the past year, which naturally puts the spotlight on whether the current valuation can be explained by the cash the business is expected to...",
+     "datetime": 1796220740,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=1f406ff880c16295842a38e99b19fb8a4a3a79120790b3de6550e41d9ffe5d5d"
+    },
+    {
+     "headline": "Astera Labs stock falls premarket on Credo margin outlook, insider filings",
+     "summary": "Investing.com -- Astera Labs Inc (NASDAQ:ALAB) shares dropped roughly 7.5% in premarket trading Wednesday as investors weighed margin headwinds from a key rival alongside planned insider stock sales...",
+     "datetime": 1796219904,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=68a6edcae0415b2b393e30e3cf5215fff99ca1e8d747c570bbbb2957f422f962"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "ALAB",
+   "expiry": "2026-12-18",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 101.6,
+   "iv_chain_percentile": 5,
+   "skew_points": 0.0,
+   "put_call_ratio": 0.91,
+   "total_put_oi": 18675,
+   "total_call_oi": 20575
+  },
+  "get_options_positioning": {
+   "ticker": "ALAB",
+   "spot": 197.11,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 240.0,
+   "resistance_walls": [
+    {
+     "strike": 350.0,
+     "open_interest": 1388
+    },
+    {
+     "strike": 450.0,
+     "open_interest": 1351
+    },
+    {
+     "strike": 300.0,
+     "open_interest": 1301
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 200.0,
+     "open_interest": 1462
+    },
+    {
+     "strike": 220.0,
+     "open_interest": 1402
+    },
+    {
+     "strike": 150.0,
+     "open_interest": 1260
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 101.6
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 96.4
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 91.2
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 340.0,
+     "volume": 134,
+     "open_interest": 72,
+     "vol_oi_ratio": 1.9,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 205.0,
+     "volume": 138,
+     "open_interest": 80,
+     "vol_oi_ratio": 1.7,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 240.0,
+     "volume": 144,
+     "open_interest": 799,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 330.0,
+     "volume": 110,
+     "open_interest": 705,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 150.0,
+     "volume": 227,
+     "open_interest": 1260,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 18665,
+   "otm_put_oi": 9530,
+   "positioning_lean_score": 0.32,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "ALAB",
+   "as_of": "2026-12-02",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-11-05",
+     "days_ago": 27,
+     "firm": "BMO Capital",
+     "action": "initiated coverage",
+     "from_grade": null,
+     "to_grade": "Outperform",
+     "price_target_from": null,
+     "price_target_to": 375.0,
+     "is_rating_change": false,
+     "description": "BMO Capital initiated coverage of ALAB at Outperform with a $375.0 price target"
+    },
+    {
+     "date": "2026-11-04",
+     "days_ago": 28,
+     "firm": "UBS",
+     "action": "maintained",
+     "from_grade": "Neutral",
+     "to_grade": "Neutral",
+     "price_target_from": 300.0,
+     "price_target_to": 290.0,
+     "is_rating_change": false,
+     "description": "UBS maintained its Neutral rating on ALAB and cut its price target from $300.0 to $290.0"
+    },
+    {
+     "date": "2026-11-04",
+     "days_ago": 28,
+     "firm": "TD Cowen",
+     "action": "maintained",
+     "from_grade": "Hold",
+     "to_grade": "Hold",
+     "price_target_from": 300.0,
+     "price_target_to": 225.0,
+     "is_rating_change": false,
+     "description": "TD Cowen maintained its Hold rating on ALAB and cut its price target from $300.0 to $225.0"
+    },
+    {
+     "date": "2026-11-04",
+     "days_ago": 28,
+     "firm": "Morgan Stanley",
+     "action": "maintained",
+     "from_grade": "Overweight",
+     "to_grade": "Overweight",
+     "price_target_from": 382.0,
+     "price_target_to": 389.0,
+     "is_rating_change": false,
+     "description": "Morgan Stanley maintained its Overweight rating on ALAB and raised its price target from $382.0 to $389.0"
+    },
+    {
+     "date": "2026-11-04",
+     "days_ago": 28,
+     "firm": "RBC Capital",
+     "action": "maintained",
+     "from_grade": "Outperform",
+     "to_grade": "Outperform",
+     "price_target_from": 500.0,
+     "price_target_to": 400.0,
+     "is_rating_change": false,
+     "description": "RBC Capital maintained its Outperform rating on ALAB and cut its price target from $500.0 to $400.0"
+    }
+   ],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.04,
+    "verdict": "leaning bullish",
+    "analysts": 25,
+    "counts": {
+     "strongBuy": 6,
+     "buy": 12,
+     "hold": 7,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 2 months (score 2.0 to 2.04)"
+   },
+   "price_target": {
+    "mean": 338.87,
+    "median": 325.0,
+    "high": 465.0,
+    "low": 225.0,
+    "current_price": 197.0,
+    "dispersion_pct": 70.8,
+    "upside_vs_mean_pct": 72.0,
+    "upside_vs_median_pct": 65.0
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "ALAB",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-02",
+   "sector_session_date": "2026-12-02",
+   "comparison": {
+    "1w": {
+     "stock_change_pct": 2.98,
+     "sector_etf_change_pct": 4.21,
+     "relative_to_sector_pct": -1.23
+    },
+    "1mo": {
+     "stock_change_pct": -14.22,
+     "sector_etf_change_pct": -6.04,
+     "relative_to_sector_pct": -8.18
+    },
+    "1y": {
+     "stock_change_pct": 19.26,
+     "sector_etf_change_pct": 14.92,
+     "relative_to_sector_pct": 4.34
+    },
+    "2w": {
+     "stock_change_pct": -6.9,
+     "sector_etf_change_pct": 0.27,
+     "relative_to_sector_pct": -7.17
+    },
+    "1d": {
+     "stock_change_pct": -12.96,
+     "sector_etf_change_pct": -1.11,
+     "relative_to_sector_pct": -11.85
+    },
+    "ytd": {
+     "stock_change_pct": 9.72,
+     "sector_etf_change_pct": 13.85,
+     "relative_to_sector_pct": -4.13
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 19.26,
+   "vix_prev_close": 21.96,
+   "vix_change": -2.7,
+   "vix_date": "2026-12-01",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.03,
+   "sp500_date": "2026-12-02"
+  },
+  "get_events": {
+   "ticker": "ALAB",
+   "as_of": "2026-12-02",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 7,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-08",
+     "description": "ALAB Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 68,
+     "eps_estimate": 1.6783,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-03",
+     "description": "ALAB reported Q3 2026 earnings after the close \u2014 EPS 1.32 vs 1.2149 expected (beat, +8.7%)",
+     "source": "finnhub",
+     "days_ago": 29,
+     "eps_actual": 1.32,
+     "eps_estimate": 1.2149,
+     "surprise": "beat",
+     "surprise_pct": 8.7,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

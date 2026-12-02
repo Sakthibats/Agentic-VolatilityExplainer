@@ -1,0 +1,316 @@
+{
+ "schema": 1,
+ "ticker": "MSFT",
+ "trading_day": "2026-12-02",
+ "captured_at": "2026-12-02T16:58:07+00:00",
+ "selected_as": "control",
+ "change_pct": -0.76,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "MSFT",
+   "price": 471.86,
+   "prev_close": 475.46,
+   "change_pct": -0.76,
+   "session_date": "2026-12-02",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 36.8,
+   "changes_pct": {
+    "1d": -0.72,
+    "1w": -4.86,
+    "2w": -6.58,
+    "1mo": -6.74,
+    "1y": -2.22,
+    "ytd": 0.63
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   }
+  },
+  "get_news": {
+   "ticker": "MSFT",
+   "headlines": [
+    {
+     "headline": "Microsoft Stock Could Be Undervalued Heading Into 2027",
+     "summary": "Microsoft cannot build AI capacity fast enough to meet demand, yet the stock has been sliding for a month. Analysts, backlog numbers, and a bold price target point to a gap that the market may be...",
+     "datetime": 1796225607,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=f3bab91375802556f4e8c93736671fe8245dd23f32f3ecd9936f8b41cfd23855"
+    },
+    {
+     "headline": "Warren Buffett dies at 96: What the greatest investor taught us",
+     "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead,...",
+     "datetime": 1796225456,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=4fa16d121d291519e9e1243bbd8381b4a94f09111e4d35593423556b5b2bd3c7"
+    },
+    {
+     "headline": "GitLab Stock Soars 28% After Earnings Crush Its Own Guidance",
+     "summary": "GitLab's shares blew past a 52-week high the moment its numbers landed, yet past post-earnings rallies have a habit of fading. One level on the next close will show whether buyers are really holding...",
+     "datetime": 1796225288,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=94f9e526da4f576dc7ae06954bd7bfced7941683c229a682e94f1263cfd1fd03"
+    },
+    {
+     "headline": "Could Microsoft Stock Fall To $340 In A Year?",
+     "summary": "For questions about this article or underlying research, email help@trefis.com.",
+     "datetime": 1796224198,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ba75ebe907bd97e0d2201aa44d8a99392e31b62f0a9a82b73d08683f8c61e1b9"
+    },
+    {
+     "headline": "MongoDB Earnings Beat But Stock Slides. Here's Why.",
+     "summary": "MongoDB stock tumbled despite the database software company reporting fiscal third quarter results ahead of estimates.",
+     "datetime": 1796224052,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=48c8705b5d2d71dfa29270da17bc61a7b106cdd2fb374f07b8a24e12e670c7a6"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "MSFT",
+   "expiry": "2026-12-18",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 33.1,
+   "iv_chain_percentile": 10,
+   "skew_points": 4.1,
+   "put_call_ratio": 0.37,
+   "total_put_oi": 269731,
+   "total_call_oi": 724034
+  },
+  "get_options_positioning": {
+   "ticker": "MSFT",
+   "spot": 472.02,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 475.0,
+   "resistance_walls": [
+    {
+     "strike": 575.0,
+     "open_interest": 130610
+    },
+    {
+     "strike": 625.0,
+     "open_interest": 103850
+    },
+    {
+     "strike": 525.0,
+     "open_interest": 55092
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 475.0,
+     "open_interest": 18203
+    },
+    {
+     "strike": 480.0,
+     "open_interest": 12566
+    },
+    {
+     "strike": 500.0,
+     "open_interest": 12230
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 33.1
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 32.8
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 32.5
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 565.0,
+     "volume": 3240,
+     "open_interest": 1,
+     "vol_oi_ratio": 3240.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 190.0,
+     "volume": 270,
+     "open_interest": 1,
+     "vol_oi_ratio": 270.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 590.0,
+     "volume": 113,
+     "open_interest": 0,
+     "vol_oi_ratio": 113.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 555.0,
+     "volume": 564,
+     "open_interest": 29,
+     "vol_oi_ratio": 19.4,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 665.0,
+     "volume": 1079,
+     "open_interest": 1565,
+     "vol_oi_ratio": 0.7,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 646936,
+   "otm_put_oi": 176395,
+   "positioning_lean_score": 0.57,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "MSFT",
+   "as_of": "2026-12-02",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.81,
+    "verdict": "leaning bullish",
+    "analysts": 58,
+    "counts": {
+     "strongBuy": 14,
+     "buy": 41,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 2 months (score 1.78 to 1.81)"
+   },
+   "price_target": {
+    "mean": 636.18,
+    "median": 630.0,
+    "high": 870.0,
+    "low": 440.0,
+    "current_price": 472.02,
+    "dispersion_pct": 67.6,
+    "upside_vs_mean_pct": 34.8,
+    "upside_vs_median_pct": 33.5
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "MSFT",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-02",
+   "sector_session_date": "2026-12-02",
+   "comparison": {
+    "1w": {
+     "stock_change_pct": -4.86,
+     "sector_etf_change_pct": 4.23,
+     "relative_to_sector_pct": -9.09
+    },
+    "1mo": {
+     "stock_change_pct": -6.74,
+     "sector_etf_change_pct": -6.01,
+     "relative_to_sector_pct": -0.73
+    },
+    "1y": {
+     "stock_change_pct": -2.22,
+     "sector_etf_change_pct": 14.95,
+     "relative_to_sector_pct": -17.17
+    },
+    "2w": {
+     "stock_change_pct": -6.58,
+     "sector_etf_change_pct": 0.3,
+     "relative_to_sector_pct": -6.88
+    },
+    "1d": {
+     "stock_change_pct": -0.72,
+     "sector_etf_change_pct": -1.09,
+     "relative_to_sector_pct": 0.37
+    },
+    "ytd": {
+     "stock_change_pct": 0.63,
+     "sector_etf_change_pct": 13.88,
+     "relative_to_sector_pct": -13.25
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 19.26,
+   "vix_prev_close": 21.96,
+   "vix_change": -2.7,
+   "vix_date": "2026-12-01",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.04,
+   "sp500_date": "2026-12-02"
+  },
+  "get_events": {
+   "ticker": "MSFT",
+   "as_of": "2026-12-02",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 7,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-01-26",
+     "description": "MSFT Q2 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 55,
+     "eps_estimate": 4.9621
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-11-19",
+     "source": "yfinance",
+     "description": "MSFT went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 13
+    },
+    {
+     "type": "earnings",
+     "date": "2026-10-28",
+     "description": "MSFT reported quarterly earnings after the close \u2014 EPS 4.89 vs 4.72 expected (beat, +3.6%)",
+     "source": "yfinance",
+     "days_ago": 35,
+     "eps_actual": 4.89,
+     "eps_estimate": 4.72,
+     "surprise": "beat",
+     "surprise_pct": 3.6,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

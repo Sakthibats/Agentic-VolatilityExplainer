@@ -1,0 +1,294 @@
+{
+ "schema": 1,
+ "ticker": "ARGX",
+ "trading_day": "2026-12-02",
+ "captured_at": "2026-12-02T16:58:27+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 16.91,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 16.92% \u2014 unusual for this stock (about 3.98x its normal move for that span, expected ~4.25%)",
+   "this week: 16.97% \u2014 elevated relative to this stock's own typical volatility (expected ~9.51%, 1.78x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 21.76% \u2014 elevated relative to this stock's own typical volatility (expected ~13.45%, 1.62x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 31.86% \u2014 elevated relative to this stock's own typical volatility (expected ~19.49%, 1.64x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "ARGX",
+   "price": 1153.67,
+   "prev_close": 986.78,
+   "change_pct": 16.91,
+   "session_date": "2026-12-02",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 67.5,
+   "changes_pct": {
+    "1d": 16.92,
+    "1w": 16.97,
+    "2w": 21.76,
+    "1mo": 31.86,
+    "1y": 28.92,
+    "ytd": 37.35
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 16.92% \u2014 unusual for this stock (about 3.98x its normal move for that span, expected ~4.25%)",
+     "this week: 16.97% \u2014 elevated relative to this stock's own typical volatility (expected ~9.51%, 1.78x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 21.76% \u2014 elevated relative to this stock's own typical volatility (expected ~13.45%, 1.62x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 31.86% \u2014 elevated relative to this stock's own typical volatility (expected ~19.49%, 1.64x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   }
+  },
+  "get_news": {
+   "ticker": "ARGX",
+   "headlines": [
+    {
+     "headline": "ARGX Stock On Track To Hit Record High \u2013 Argenx Eyes Second Drug Launch After Multifocal Motor Neuropathy Treatment Shows Promise",
+     "summary": "Empasiprubart showed greater improvements in grip strength, limb function, and the ability to perform daily activities across key secondary endpoints after 24 weeks.",
+     "datetime": 1796208059,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a1c802b9f37b1a857e28e55ed59682f14d9deb3b8a8ad95c2b931ec440bd1d39"
+    },
+    {
+     "headline": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Trade Mixed as Trump Hails \u2018Most Significant Bipartisan Victory\u2019 After Permitting Reform Bill\u2014 MRVL, OKTA, CRDO in Focus (UPDATED)",
+     "summary": "U.S. stocks were mixed on Wednesday, as the Dow Jones, S&amp;P 500, and Nasdaq 100 index futures advanced, following Tuesday&#39;s higher close.",
+     "datetime": 1796203964,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=49eb60c716998e1ef0cf84fc834dad0634771b4c6e18d641061d4d155dfb8656"
+    },
+    {
+     "headline": "Argenx hits record high after study meets main goal in neuromuscular disease",
+     "summary": "Investing.com -- Shares of Argenx hit a record high Wednesday after the Belgium-listed drugmaker said its Phase 3 study of empasiprubart in a rare neuromuscular disease met its primary endpoint.",
+     "datetime": 1796201648,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=31204304a76905c6d0cdd6bc92926e23f1f85a55328b0c3bb983f95d4396118d"
+    },
+    {
+     "headline": "12 Health Care Stocks Moving In Wednesday's Pre-Market Session",
+     "summary": "Gainers\n\nPasithea Therapeutics (NASDAQ:KTTA) stock rose 18.9% to $0.55 during Wednesday&#39;s pre-market session. The market value of their outstanding shares is at $17.0 million. \nMapLight...",
+     "datetime": 1796198735,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=76b8fc438c83e599d4016a3cadb39312a8d29b1844c45b1be70efc40e85489f0"
+    },
+    {
+     "headline": "Argenx Stock Hits 52-Week High - Here's Why",
+     "summary": "Argenx (ARGX) hits a 52-week high after Phase 3 EMPASSION trial data shows empasiprubart outperforms IVIg in MMN patients.",
+     "datetime": 1796195251,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=24bb1e8dc6cd6ba67836f84cd97e57cc48176b93c13048bab613bee8b8e75d71"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "ARGX",
+   "expiry": "2026-12-18",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 143.7,
+   "iv_chain_percentile": 40,
+   "skew_points": -7.2,
+   "put_call_ratio": 1.24,
+   "total_put_oi": 2842,
+   "total_call_oi": 2300
+  },
+  "get_options_positioning": {
+   "ticker": "ARGX",
+   "spot": 1153.72,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 930.0,
+   "resistance_walls": [
+    {
+     "strike": 990.0,
+     "open_interest": 231
+    },
+    {
+     "strike": 940.0,
+     "open_interest": 173
+    },
+    {
+     "strike": 1040.0,
+     "open_interest": 170
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 900.0,
+     "open_interest": 523
+    },
+    {
+     "strike": 840.0,
+     "open_interest": 367
+    },
+    {
+     "strike": 920.0,
+     "open_interest": 357
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 143.7
+    }
+   ],
+   "term_structure_trend": "Insufficient data",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 1100.0,
+     "volume": 106,
+     "open_interest": 1,
+     "vol_oi_ratio": 106.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 920.0,
+     "volume": 257,
+     "open_interest": 357,
+     "vol_oi_ratio": 0.7,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 950.0,
+     "volume": 220,
+     "open_interest": 331,
+     "vol_oi_ratio": 0.7,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 483,
+   "otm_put_oi": 2842,
+   "positioning_lean_score": -0.71,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "ARGX",
+   "as_of": "2026-12-02",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.84,
+    "verdict": "leaning bullish",
+    "analysts": 25,
+    "counts": {
+     "strongBuy": 7,
+     "buy": 15,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 2 months (score 1.84 to 1.84)"
+   },
+   "price_target": {
+    "mean": 1149.74,
+    "median": 1130.0,
+    "high": 1353.0,
+    "low": 861.0,
+    "current_price": 1153.72,
+    "dispersion_pct": 42.8,
+    "upside_vs_mean_pct": -0.3,
+    "upside_vs_median_pct": -2.1
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "ARGX",
+   "sector": "Healthcare",
+   "sector_etf": "XLV",
+   "stock_session_date": "2026-12-02",
+   "sector_session_date": "2026-12-02",
+   "comparison": {
+    "1w": {
+     "stock_change_pct": 16.97,
+     "sector_etf_change_pct": -0.24,
+     "relative_to_sector_pct": 17.21
+    },
+    "1mo": {
+     "stock_change_pct": 31.86,
+     "sector_etf_change_pct": -0.18,
+     "relative_to_sector_pct": 32.04
+    },
+    "1y": {
+     "stock_change_pct": 28.92,
+     "sector_etf_change_pct": 20.64,
+     "relative_to_sector_pct": 8.28
+    },
+    "2w": {
+     "stock_change_pct": 21.76,
+     "sector_etf_change_pct": -0.52,
+     "relative_to_sector_pct": 22.28
+    },
+    "1d": {
+     "stock_change_pct": 16.92,
+     "sector_etf_change_pct": 1.92,
+     "relative_to_sector_pct": 15.0
+    },
+    "ytd": {
+     "stock_change_pct": 37.35,
+     "sector_etf_change_pct": 19.96,
+     "relative_to_sector_pct": 17.39
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 19.26,
+   "vix_prev_close": 21.96,
+   "vix_change": -2.7,
+   "vix_date": "2026-12-01",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.03,
+   "sp500_date": "2026-12-02"
+  },
+  "get_events": {
+   "ticker": "ARGX",
+   "as_of": "2026-12-02",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 7,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-25",
+     "description": "ARGX Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 85,
+     "eps_estimate": 7.6702,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-10-22",
+     "description": "ARGX reported quarterly earnings before the open \u2014 EPS 7.8 vs -27.83 expected (beat, +128.0%)",
+     "source": "yfinance",
+     "days_ago": 41,
+     "eps_actual": 7.8,
+     "eps_estimate": -27.83,
+     "surprise": "beat",
+     "surprise_pct": 128.0,
+     "hour": "bmo"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

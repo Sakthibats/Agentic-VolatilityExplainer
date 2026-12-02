@@ -1,0 +1,298 @@
+{
+ "schema": 1,
+ "ticker": "SMMT",
+ "trading_day": "2026-12-02",
+ "captured_at": "2026-12-02T16:58:34+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 13.46,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 13.5% \u2014 typical relative to this stock's own typical volatility (expected ~22.43%, 0.6x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 153.81% \u2014 unusual for this stock (about 3.07x its normal move for that span, expected ~50.16%)",
+   "the past 2 weeks: 149.77% \u2014 elevated relative to this stock's own typical volatility (expected ~70.94%, 2.11x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 80.07% \u2014 typical relative to this stock's own typical volatility (expected ~102.80%, 0.78x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past year: 54.4% \u2014 typical relative to this stock's own typical volatility (expected ~356.10%, 0.15x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "SMMT",
+   "price": 26.64,
+   "prev_close": 23.48,
+   "change_pct": 13.46,
+   "session_date": "2026-12-02",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 356.1,
+   "changes_pct": {
+    "1d": 13.5,
+    "1w": 153.81,
+    "2w": 149.77,
+    "1mo": 80.07,
+    "1y": 54.4,
+    "ytd": 52.11
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 13.5% \u2014 typical relative to this stock's own typical volatility (expected ~22.43%, 0.6x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 153.81% \u2014 unusual for this stock (about 3.07x its normal move for that span, expected ~50.16%)",
+     "the past 2 weeks: 149.77% \u2014 elevated relative to this stock's own typical volatility (expected ~70.94%, 2.11x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 80.07% \u2014 typical relative to this stock's own typical volatility (expected ~102.80%, 0.78x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past year: 54.4% \u2014 typical relative to this stock's own typical volatility (expected ~356.10%, 0.15x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   }
+  },
+  "get_news": {
+   "ticker": "SMMT",
+   "headlines": [
+    {
+     "headline": "This MSA Safety Analyst Turns Bullish; Here Are Top 5 Upgrades For Wednesday",
+     "summary": "Analysts upgraded Vestis, Amgen, Ironwood, MSA Safety and Summit Therapeutics, raising price targets and outlooks.",
+     "datetime": 1796204730,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=1f4ddf93f72ec9ed873e04d768ab7c043cd9bd1b3872053b479dddd7a69c2d81"
+    },
+    {
+     "headline": "Wolfe Research Upgrades Summit Therapeutics to Outperform, Announces $37 Price Target",
+     "summary": "Wolfe Research  analyst Kalpit Patel   upgrades Summit Therapeutics (NASDAQ:SMMT) from Peer Perform to Outperform and announces $37 price target.",
+     "datetime": 1796201738,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=1739aa57f2a0884099b63749139a015b5baf5a272762afab6ec9dadb74fc8925"
+    },
+    {
+     "headline": "Summit Therapeutics (SMMT) Just Soared 15%. Is it Setting Up for a Pivotal Moment?",
+     "summary": "Summit Therapeutics Inc. (NASDAQ:SMMT) is one of the 10 Stocks Making Double-Digit Gains Look Easy. Summit Therapeutics grew its share price by 15.04 percent on Tuesday to end at $16.65 as investors...",
+     "datetime": 1796177193,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=39dfc33cb1fb02aee8b2cf0a8268c87e8c59c1886903dfb69c1d148cbde7a597"
+    },
+    {
+     "headline": "Summit Therapeutics Stock Skyrockets After Its Lung Cancer Drug Outperforms Keytruda",
+     "summary": "The biotech's leading drug candidate did exceptionally well in a head-to-head trial.",
+     "datetime": 1796166986,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=d53acb3cb9eeb9b19cf022561aee2dc7ecf37926d1da6bf428fb7e8abcef9dc1"
+    },
+    {
+     "headline": "Hancock Whitney And 2 High Growth Stocks To Watch",
+     "summary": "South Korea\u2019s record semiconductor exports and the very large jump in chip shipments show how much money is now chasing data, AI and high-end computing. That kind of spending often flows to companies...",
+     "datetime": 1796163039,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=9349ca21ce6fd8fa7f171fb03997e1dd1e188e5bdd7e91f0f1bba4fbdfd113e9"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "SMMT",
+   "expiry": "2026-12-18",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 84.6,
+   "iv_chain_percentile": 17,
+   "skew_points": 0.8,
+   "put_call_ratio": 0.84,
+   "total_put_oi": 8336,
+   "total_call_oi": 9904
+  },
+  "get_options_positioning": {
+   "ticker": "SMMT",
+   "spot": 26.65,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 15.0,
+   "resistance_walls": [
+    {
+     "strike": 20.0,
+     "open_interest": 3251
+    },
+    {
+     "strike": 25.0,
+     "open_interest": 1852
+    },
+    {
+     "strike": 16.0,
+     "open_interest": 1315
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 10.0,
+     "open_interest": 4573
+    },
+    {
+     "strike": 18.0,
+     "open_interest": 698
+    },
+    {
+     "strike": 14.0,
+     "open_interest": 573
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 84.6
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 139.5
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 123.6
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 11.5,
+     "volume": 107,
+     "open_interest": 157,
+     "vol_oi_ratio": 0.7,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 25.0,
+     "volume": 1223,
+     "open_interest": 1852,
+     "vol_oi_ratio": 0.7,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 42,
+   "otm_put_oi": 8336,
+   "positioning_lean_score": -0.99,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "SMMT",
+   "as_of": "2026-12-02",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.41,
+    "verdict": "leaning bullish",
+    "analysts": 17,
+    "counts": {
+     "strongBuy": 1,
+     "buy": 10,
+     "hold": 5,
+     "sell": 0,
+     "strongSell": 1
+    },
+    "trend": "deteriorating",
+    "trend_detail": "consensus softened over 3 months (score 2.29 to 2.41; bearish ratings 0 to 1)"
+   },
+   "price_target": {
+    "mean": 29.2,
+    "median": 32.11,
+    "high": 42.29,
+    "low": 8.29,
+    "current_price": 26.65,
+    "dispersion_pct": 116.4,
+    "upside_vs_mean_pct": 9.6,
+    "upside_vs_median_pct": 20.5
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "SMMT",
+   "sector": "Healthcare",
+   "sector_etf": "XLV",
+   "stock_session_date": "2026-12-02",
+   "sector_session_date": "2026-12-02",
+   "comparison": {
+    "1w": {
+     "stock_change_pct": 153.81,
+     "sector_etf_change_pct": -0.24,
+     "relative_to_sector_pct": 154.05
+    },
+    "1mo": {
+     "stock_change_pct": 80.07,
+     "sector_etf_change_pct": -0.18,
+     "relative_to_sector_pct": 80.25
+    },
+    "1y": {
+     "stock_change_pct": 54.4,
+     "sector_etf_change_pct": 20.64,
+     "relative_to_sector_pct": 33.76
+    },
+    "2w": {
+     "stock_change_pct": 149.77,
+     "sector_etf_change_pct": -0.52,
+     "relative_to_sector_pct": 150.29
+    },
+    "1d": {
+     "stock_change_pct": 13.5,
+     "sector_etf_change_pct": 1.92,
+     "relative_to_sector_pct": 11.58
+    },
+    "ytd": {
+     "stock_change_pct": 52.11,
+     "sector_etf_change_pct": 19.96,
+     "relative_to_sector_pct": 32.15
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 19.26,
+   "vix_prev_close": 21.96,
+   "vix_change": -2.7,
+   "vix_date": "2026-12-01",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.03,
+   "sp500_date": "2026-12-02"
+  },
+  "get_events": {
+   "ticker": "SMMT",
+   "as_of": "2026-12-02",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 7,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-22",
+     "description": "SMMT Q4 2026 earnings scheduled (before the open)",
+     "source": "finnhub",
+     "days_until": 82,
+     "eps_estimate": -0.3322,
+     "hour": "bmo"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-04",
+     "description": "SMMT reported Q3 2026 earnings after the close \u2014 EPS -0.26 vs -0.2863 expected (beat, +9.2%)",
+     "source": "finnhub",
+     "days_ago": 28,
+     "eps_actual": -0.26,
+     "eps_estimate": -0.2863,
+     "surprise": "beat",
+     "surprise_pct": 9.2,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

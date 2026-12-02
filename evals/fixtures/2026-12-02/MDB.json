@@ -1,0 +1,328 @@
+{
+ "schema": 1,
+ "ticker": "MDB",
+ "trading_day": "2026-12-02",
+ "captured_at": "2026-12-02T16:58:47+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -16.94,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -17.18% \u2014 unusual for this stock (about 3.12x its normal move for that span, expected ~5.51%)",
+   "this week: -9.8% \u2014 typical relative to this stock's own typical volatility (expected ~12.33%, 0.8x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past month: -15.79% \u2014 typical relative to this stock's own typical volatility (expected ~25.26%, 0.63x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "MDB",
+   "price": 279.08,
+   "prev_close": 336,
+   "change_pct": -16.94,
+   "session_date": "2026-12-02",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 87.5,
+   "changes_pct": {
+    "1d": -17.18,
+    "1w": -9.8,
+    "2w": -6.82,
+    "1mo": -15.79,
+    "1y": -15.39,
+    "ytd": -30.37
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -17.18% \u2014 unusual for this stock (about 3.12x its normal move for that span, expected ~5.51%)",
+     "this week: -9.8% \u2014 typical relative to this stock's own typical volatility (expected ~12.33%, 0.8x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past month: -15.79% \u2014 typical relative to this stock's own typical volatility (expected ~25.26%, 0.63x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   }
+  },
+  "get_news": {
+   "ticker": "MDB",
+   "headlines": [
+    {
+     "headline": "BMO Capital Maintains Outperform on MongoDB, Lowers Price Target to $360",
+     "summary": "BMO Capital  analyst Keith Bachman   maintains MongoDB (NASDAQ:MDB) with a Outperform and lowers the price target from $420 to $360.",
+     "datetime": 1796204661,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=568dea81e4965edacce4925e90f3f865e6fa4f867adcf5dc50454f2260afa2db"
+    },
+    {
+     "headline": "Amgen To Rally Around 18%? Here Are 10 Top Analyst Forecasts For Wednesday",
+     "summary": "Analysts raised targets for ASAN, OKTA, GTLB, VSTS and AMGN; cut MDB, ABTC and CRDO. VSTS and AMGN were upgraded.",
+     "datetime": 1796204382,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=7a121c6a58d946c6baed9bd007e24a66e86156487eaa0a6b782c1e8480fafba1"
+    },
+    {
+     "headline": "Stephens & Co. Reiterates Equal-Weight on MongoDB, Maintains $372 Price Target",
+     "summary": "Stephens &amp; Co.  analyst Brett Huff   reiterates MongoDB (NASDAQ:MDB) with a Equal-Weight and maintains $372 price target.",
+     "datetime": 1796203745,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=7098c79bb124ae5fb7b40f068d2ebef76a972ffb2cf0bdbb5154bb5e8a3774fb"
+    },
+    {
+     "headline": "Rosenblatt Maintains Buy on MongoDB, Lowers Price Target to $430",
+     "summary": "Rosenblatt  analyst Blair Abernethy   maintains MongoDB (NASDAQ:MDB) with a Buy and lowers the price target from $445 to $430.",
+     "datetime": 1796202414,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=919ef06b71afd439f237ef683198e281dc8c9f5982b8e04bbab6e9951b6a8043"
+    },
+    {
+     "headline": "Marvell Posts Mixed Q3 Results, Joins Credo Technology, MongoDB And Other Big Stocks Moving Lower In Wednesday\u2019s Pre-Market Session",
+     "summary": "U.S. futures mixed; Marvell slid 8% after mixed results despite strong guidance. Ardent, Credo, MongoDB, Okta and others also fell premarket.",
+     "datetime": 1796202190,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=7f5c85f601e66fc41867168ac2e05877b09fa3656ab5183446c663a7f062c492"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "MDB",
+   "expiry": "2026-12-18",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 59.4,
+   "iv_chain_percentile": 6,
+   "skew_points": -7.7,
+   "put_call_ratio": 1.05,
+   "total_put_oi": 26640,
+   "total_call_oi": 25375
+  },
+  "get_options_positioning": {
+   "ticker": "MDB",
+   "spot": 278.27,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 330.0,
+   "resistance_walls": [
+    {
+     "strike": 390.0,
+     "open_interest": 3045
+    },
+    {
+     "strike": 370.0,
+     "open_interest": 2056
+    },
+    {
+     "strike": 550.0,
+     "open_interest": 1912
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 270.0,
+     "open_interest": 1719
+    },
+    {
+     "strike": 250.0,
+     "open_interest": 1487
+    },
+    {
+     "strike": 150.0,
+     "open_interest": 1208
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 59.4
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 56.8
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 57.0
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 295.0,
+     "volume": 117,
+     "open_interest": 10,
+     "vol_oi_ratio": 11.7,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 300.0,
+     "volume": 373,
+     "open_interest": 288,
+     "vol_oi_ratio": 1.3,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 355.0,
+     "volume": 106,
+     "open_interest": 164,
+     "vol_oi_ratio": 0.6,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 350.0,
+     "volume": 821,
+     "open_interest": 1694,
+     "vol_oi_ratio": 0.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 260.0,
+     "volume": 227,
+     "open_interest": 1176,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 23682,
+   "otm_put_oi": 18069,
+   "positioning_lean_score": 0.13,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "MDB",
+   "as_of": "2026-12-02",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-11-10",
+     "days_ago": 22,
+     "firm": "BTIG",
+     "action": "initiated coverage",
+     "from_grade": null,
+     "to_grade": "Buy",
+     "price_target_from": null,
+     "price_target_to": 417.0,
+     "is_rating_change": false,
+     "description": "BTIG initiated coverage of MDB at Buy with a $417.0 price target"
+    }
+   ],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.98,
+    "verdict": "leaning bullish",
+    "analysts": 42,
+    "counts": {
+     "strongBuy": 8,
+     "buy": 27,
+     "hold": 7,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.02 to 1.98)"
+   },
+   "price_target": {
+    "mean": 443.0,
+    "median": 445.0,
+    "high": 560.0,
+    "low": 335.0,
+    "current_price": 278.27,
+    "dispersion_pct": 50.8,
+    "upside_vs_mean_pct": 59.2,
+    "upside_vs_median_pct": 59.9
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "MDB",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-02",
+   "sector_session_date": "2026-12-02",
+   "comparison": {
+    "1w": {
+     "stock_change_pct": -9.8,
+     "sector_etf_change_pct": 4.21,
+     "relative_to_sector_pct": -14.01
+    },
+    "1mo": {
+     "stock_change_pct": -15.79,
+     "sector_etf_change_pct": -6.04,
+     "relative_to_sector_pct": -9.75
+    },
+    "1y": {
+     "stock_change_pct": -15.39,
+     "sector_etf_change_pct": 14.92,
+     "relative_to_sector_pct": -30.31
+    },
+    "2w": {
+     "stock_change_pct": -6.82,
+     "sector_etf_change_pct": 0.27,
+     "relative_to_sector_pct": -7.09
+    },
+    "1d": {
+     "stock_change_pct": -17.18,
+     "sector_etf_change_pct": -1.11,
+     "relative_to_sector_pct": -16.07
+    },
+    "ytd": {
+     "stock_change_pct": -30.37,
+     "sector_etf_change_pct": 13.85,
+     "relative_to_sector_pct": -44.22
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 19.26,
+   "vix_prev_close": 21.96,
+   "vix_change": -2.7,
+   "vix_date": "2026-12-01",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.03,
+   "sp500_date": "2026-12-02"
+  },
+  "get_events": {
+   "ticker": "MDB",
+   "as_of": "2026-12-02",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 7,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-01",
+     "description": "MDB Q4 2027 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 89,
+     "eps_estimate": 1.7443,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-01",
+     "description": "MDB reported Q3 2027 earnings after the close \u2014 EPS 1.68 vs 1.6273 expected (beat, +3.2%)",
+     "source": "finnhub",
+     "days_ago": 1,
+     "eps_actual": 1.68,
+     "eps_estimate": 1.6273,
+     "surprise": "beat",
+     "surprise_pct": 3.2,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}
