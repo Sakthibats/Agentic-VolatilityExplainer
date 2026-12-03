@@ -1,0 +1,382 @@
+{
+ "schema": 1,
+ "ticker": "AMD",
+ "trading_day": "2026-12-03",
+ "captured_at": "2026-12-03T21:07:19+00:00",
+ "selected_as": "move",
+ "change_pct": 7.15,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 7.14% \u2014 typical relative to this stock's own typical volatility (expected ~8.36%, 0.85x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 20.79% \u2014 typical relative to this stock's own typical volatility (expected ~18.69%, 1.11x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past year: 127.85% \u2014 typical relative to this stock's own typical volatility (expected ~132.70%, 0.96x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "AMD",
+   "price": 490.49,
+   "prev_close": 457.75,
+   "change_pct": 7.15,
+   "session_date": "2026-12-03",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 132.7,
+   "changes_pct": {
+    "1d": 7.14,
+    "1w": 20.79,
+    "2w": -7.49,
+    "1mo": 1.35,
+    "1y": 127.85,
+    "ytd": 119.46
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 7.14% \u2014 typical relative to this stock's own typical volatility (expected ~8.36%, 0.85x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 20.79% \u2014 typical relative to this stock's own typical volatility (expected ~18.69%, 1.11x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past year: 127.85% \u2014 typical relative to this stock's own typical volatility (expected ~132.70%, 0.96x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 490.5,
+    "change_pct": 0.0,
+    "as_of": "2026-12-03 16:07 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "AMD",
+   "headlines": [
+    {
+     "headline": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
+     "summary": "Advanced Micro Devices has been on a powerful multi year run in the market, and the question now is whether the cash the business can produce really lines up with where the stock trades today. Over...",
+     "datetime": 1796324905,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=65b79907e2c87dd2d09a424aecc2810ab5725c424ddd83ae4491b5a4714449fc"
+    },
+    {
+     "headline": "Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill",
+     "summary": "Following Nvidia (NVDA) CEO Jensen Huang's three-and-a-half-hour Senate Banking Committee hearing, the Yahoo Finance team hits the set to share their main takeaways. The panel includes Yahoo Finance...",
+     "datetime": 1796323871,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=1f82fcf8cb52db6d4a8c9c3b299fa127b4c87e7892bff5f1f59108e6a32ebaaa"
+    },
+    {
+     "headline": "Macron: Data Center Dependency on Nvidia Is \u201cVery, Very High.\u201d That\u2019s Good News for Nvidia, for Now",
+     "summary": "Key TakeawaysFrench President Emmanuel Macron said anyone building data centers today needs Nvidia, and that the dependency on it is \u201cvery, very high. \u201dThat supports Nvidia\u2019s sovereign AI sales while...",
+     "datetime": 1796314420,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=7131191c32e32d99a16d0edc30d2ce8a04eaf0fbfab9f04a1f24c6f9071f49f2"
+    },
+    {
+     "headline": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
+     "summary": "Chip traders are sorting the semiconductor group into winners and losers, and one AI giant is stuck under a Washington spotlight. Is this a lasting rotation, or just one morning of nervous selling...",
+     "datetime": 1796313959,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=90b9c9cc4a8f9c377a99b7daacda00888fd269c41011f92300df1011aef7f7c3"
+    },
+    {
+     "headline": "AMD Jumps 8% on Waymo Deal. Its Robotaxi Chips Live in a $1.1 Billion Segment",
+     "summary": "Key TakeawaysAMD shares jumped 8% on Tuesday after Waymo signed a multiyear deal to use AMD\u2019s x86 embedded processors in its driverless vehicles. The chips land in AMD\u2019s embedded segment, where...",
+     "datetime": 1796312137,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=12d866fe5e7830cbce4f9eb39ed21e7c20f666616df6b0b9e188618c9e112602"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "AMD",
+   "expiry": "2026-12-18",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 70.8,
+   "iv_chain_percentile": 7,
+   "skew_points": 4.7,
+   "put_call_ratio": 0.86,
+   "total_put_oi": 244863,
+   "total_call_oi": 283397
+  },
+  "get_options_positioning": {
+   "ticker": "AMD",
+   "spot": 490.43,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 390.0,
+   "resistance_walls": [
+    {
+     "strike": 490.0,
+     "open_interest": 11294
+    },
+    {
+     "strike": 600.0,
+     "open_interest": 8949
+    },
+    {
+     "strike": 700.0,
+     "open_interest": 6627
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 400.0,
+     "open_interest": 13980
+    },
+    {
+     "strike": 100.0,
+     "open_interest": 12743
+    },
+    {
+     "strike": 350.0,
+     "open_interest": 9621
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 70.8
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 67.2
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 65.2
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 650.0,
+     "volume": 133,
+     "open_interest": 8,
+     "vol_oi_ratio": 16.6,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 467.5,
+     "volume": 228,
+     "open_interest": 24,
+     "vol_oi_ratio": 9.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 462.5,
+     "volume": 621,
+     "open_interest": 89,
+     "vol_oi_ratio": 7.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 467.5,
+     "volume": 528,
+     "open_interest": 189,
+     "vol_oi_ratio": 2.8,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 457.5,
+     "volume": 603,
+     "open_interest": 281,
+     "vol_oi_ratio": 2.1,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 156071,
+   "otm_put_oi": 219086,
+   "positioning_lean_score": -0.17,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "AMD",
+   "as_of": "2026-12-03",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-11-12",
+     "days_ago": 21,
+     "firm": "B of A Securities",
+     "action": "maintained",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 650.0,
+     "price_target_to": 700.0,
+     "is_rating_change": false,
+     "description": "B of A Securities maintained its Buy rating on AMD and raised its price target from $650.0 to $700.0"
+    },
+    {
+     "date": "2026-11-12",
+     "days_ago": 21,
+     "firm": "RBC Capital",
+     "action": "reiterated",
+     "from_grade": "Sector Perform",
+     "to_grade": "Sector Perform",
+     "price_target_from": 540.0,
+     "price_target_to": 540.0,
+     "is_rating_change": false,
+     "description": "RBC Capital reiterated its Sector Perform rating on AMD with a $540.0 price target"
+    },
+    {
+     "date": "2026-11-12",
+     "days_ago": 21,
+     "firm": "William Blair",
+     "action": "upgrade",
+     "from_grade": "Market Perform",
+     "to_grade": "Outperform",
+     "price_target_from": null,
+     "price_target_to": null,
+     "is_rating_change": true,
+     "description": "William Blair upgraded AMD from Market Perform to Outperform"
+    },
+    {
+     "date": "2026-11-09",
+     "days_ago": 24,
+     "firm": "Oppenheimer",
+     "action": "upgrade",
+     "from_grade": "Perform",
+     "to_grade": "Outperform",
+     "price_target_from": null,
+     "price_target_to": 600.0,
+     "is_rating_change": true,
+     "description": "Oppenheimer upgraded AMD from Perform to Outperform with a $600.0 price target"
+    },
+    {
+     "date": "2026-11-04",
+     "days_ago": 29,
+     "firm": "UBS",
+     "action": "maintained",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 730.0,
+     "price_target_to": 700.0,
+     "is_rating_change": false,
+     "description": "UBS maintained its Buy rating on AMD and cut its price target from $730.0 to $700.0"
+    }
+   ],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.0,
+    "verdict": "leaning bullish",
+    "analysts": 54,
+    "counts": {
+     "strongBuy": 6,
+     "buy": 42,
+     "hold": 6,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 2.11 to 2.0; bearish ratings 0 to 0)"
+   },
+   "price_target": {
+    "mean": 646.82,
+    "median": 650.0,
+    "high": 1250.0,
+    "low": 500.0,
+    "current_price": 490.43,
+    "dispersion_pct": 116.0,
+    "upside_vs_mean_pct": 31.9,
+    "upside_vs_median_pct": 32.5
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "AMD",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-03",
+   "sector_session_date": "2026-12-03",
+   "comparison": {
+    "1y": {
+     "stock_change_pct": 127.85,
+     "sector_etf_change_pct": 16.11,
+     "relative_to_sector_pct": 111.74
+    },
+    "1mo": {
+     "stock_change_pct": 1.35,
+     "sector_etf_change_pct": -5.34,
+     "relative_to_sector_pct": 6.69
+    },
+    "ytd": {
+     "stock_change_pct": 119.46,
+     "sector_etf_change_pct": 16.21,
+     "relative_to_sector_pct": 103.25
+    },
+    "1d": {
+     "stock_change_pct": 7.14,
+     "sector_etf_change_pct": 1.84,
+     "relative_to_sector_pct": 5.3
+    },
+    "1w": {
+     "stock_change_pct": 20.79,
+     "sector_etf_change_pct": 7.25,
+     "relative_to_sector_pct": 13.54
+    },
+    "2w": {
+     "stock_change_pct": -7.49,
+     "sector_etf_change_pct": 2.0,
+     "relative_to_sector_pct": -9.49
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.38,
+   "vix_prev_close": 19.26,
+   "vix_change": -0.88,
+   "vix_date": "2026-12-02",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.06,
+   "sp500_date": "2026-12-03"
+  },
+  "get_events": {
+   "ticker": "AMD",
+   "as_of": "2026-12-03",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 6,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-01",
+     "description": "AMD Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 60,
+     "eps_estimate": 2.9756,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-03",
+     "description": "AMD reported Q3 2026 earnings after the close \u2014 EPS 2.09 vs 1.9704 expected (beat, +6.1%)",
+     "source": "finnhub",
+     "days_ago": 30,
+     "eps_actual": 2.09,
+     "eps_estimate": 1.9704,
+     "surprise": "beat",
+     "surprise_pct": 6.1,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

@@ -1,0 +1,311 @@
+{
+ "schema": 1,
+ "ticker": "MU",
+ "trading_day": "2026-12-03",
+ "captured_at": "2026-12-03T21:07:40+00:00",
+ "selected_as": "move",
+ "change_pct": 5.78,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 5.78% \u2014 typical relative to this stock's own typical volatility (expected ~8.76%, 0.66x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "this week: 26.59% \u2014 typical relative to this stock's own typical volatility (expected ~19.58%, 1.36x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past year: 218.16% \u2014 elevated relative to this stock's own typical volatility (expected ~139.00%, 1.57x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "MU",
+   "price": 761.1,
+   "prev_close": 719.51,
+   "change_pct": 5.78,
+   "session_date": "2026-12-03",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 139.0,
+   "changes_pct": {
+    "1d": 5.78,
+    "1w": 26.59,
+    "2w": 7.92,
+    "1mo": -10.99,
+    "1y": 218.16,
+    "ytd": 141.47
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 5.78% \u2014 typical relative to this stock's own typical volatility (expected ~8.76%, 0.66x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "this week: 26.59% \u2014 typical relative to this stock's own typical volatility (expected ~19.58%, 1.36x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past year: 218.16% \u2014 elevated relative to this stock's own typical volatility (expected ~139.00%, 1.57x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 762.0,
+    "change_pct": 0.12,
+    "as_of": "2026-12-03 16:07 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "MU",
+   "headlines": [
+    {
+     "headline": "Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding \u201cDespite a Reversal in Investor Sentiment\u201d",
+     "summary": "Key TakeawaysMicron rose 5% after Goldman Sachs upgraded it to Buy and cut its price target to $1,100 from $1,250. Goldman sees tight DRAM supply through 2027 and resilient server demand, which...",
+     "datetime": 1796323062,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=275b8d08e1529b139517207d850e5ab7909448ff2414102afb0c5d223aa67e01"
+    },
+    {
+     "headline": "ASE Technology Soars 5%, Amkor Up 5% as Chip Stocks Rebound",
+     "summary": "Key TakeawaysASE Technology rose 5% today in a broad chip rally, alongside Amkor, NXP and Monolithic Power. ASE had no news of its own: the rally followed Goldman Sachs\u2019s new chip calls and a...",
+     "datetime": 1796321704,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=d7b5758fd23ec7fa31fd84ed9669cf7c8de57e12dec592a121acba1b41003ea9"
+    },
+    {
+     "headline": "Prediction: Micron Technology Stock Will Go Parabolic After Dec. 17",
+     "summary": "Micron will report its quarterly results this month, and I won't be surprised if the stock jumps sharply on a better-than-expected outlook.",
+     "datetime": 1796320741,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=feca838b9394c21a90a28a5432336bc25d12c2737da262800feed4c01da0a770"
+    },
+    {
+     "headline": "Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much?",
+     "summary": "Companies that paid the Trump tariffs are now getting their money back. Who got the biggest payouts? How did they account for tariff refunds?",
+     "datetime": 1796320514,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=6e0e202df4bffa3369007132fb6aa8e1afe35eccde3db10e5ba37407a15c8369"
+    },
+    {
+     "headline": "Why Micron Stock Is Up Today",
+     "summary": "Chip stocks are jumping, but a new rating is helping.",
+     "datetime": 1796319602,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3592f7ba55489a56ffa179503259f23c6646995f45a0ec76067c902e3aba66d7"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "MU",
+   "expiry": "2026-12-18",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 85.6,
+   "iv_chain_percentile": 7,
+   "skew_points": 5.8,
+   "put_call_ratio": 0.99,
+   "total_put_oi": 341207,
+   "total_call_oi": 346060
+  },
+  "get_options_positioning": {
+   "ticker": "MU",
+   "spot": 761.1,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 710.0,
+   "resistance_walls": [
+    {
+     "strike": 900.0,
+     "open_interest": 13402
+    },
+    {
+     "strike": 1000.0,
+     "open_interest": 12976
+    },
+    {
+     "strike": 800.0,
+     "open_interest": 11860
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 400.0,
+     "open_interest": 10670
+    },
+    {
+     "strike": 360.0,
+     "open_interest": 10543
+    },
+    {
+     "strike": 800.0,
+     "open_interest": 10373
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 85.6
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 77.7
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 73.4
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 445.0,
+     "volume": 501,
+     "open_interest": 42,
+     "vol_oi_ratio": 11.9,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 637.5,
+     "volume": 231,
+     "open_interest": 57,
+     "vol_oi_ratio": 4.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 695.0,
+     "volume": 321,
+     "open_interest": 81,
+     "vol_oi_ratio": 4.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 745.0,
+     "volume": 559,
+     "open_interest": 247,
+     "vol_oi_ratio": 2.3,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 695.0,
+     "volume": 297,
+     "open_interest": 136,
+     "vol_oi_ratio": 2.2,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 261116,
+   "otm_put_oi": 287851,
+   "positioning_lean_score": -0.05,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "MU",
+   "as_of": "2026-12-03",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.92,
+    "verdict": "leaning bullish",
+    "analysts": 49,
+    "counts": {
+     "strongBuy": 8,
+     "buy": 37,
+     "hold": 4,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.94 to 1.92)"
+   },
+   "price_target": {
+    "mean": 1499.69,
+    "median": 1520.0,
+    "high": 3000.0,
+    "low": 361.0,
+    "current_price": 761.1,
+    "dispersion_pct": 176.0,
+    "upside_vs_mean_pct": 97.0,
+    "upside_vs_median_pct": 99.7
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "MU",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-03",
+   "sector_session_date": "2026-12-03",
+   "comparison": {
+    "1y": {
+     "stock_change_pct": 218.16,
+     "sector_etf_change_pct": 16.11,
+     "relative_to_sector_pct": 202.05
+    },
+    "1mo": {
+     "stock_change_pct": -10.99,
+     "sector_etf_change_pct": -5.34,
+     "relative_to_sector_pct": -5.65
+    },
+    "ytd": {
+     "stock_change_pct": 141.47,
+     "sector_etf_change_pct": 16.21,
+     "relative_to_sector_pct": 125.26
+    },
+    "1d": {
+     "stock_change_pct": 5.78,
+     "sector_etf_change_pct": 1.84,
+     "relative_to_sector_pct": 3.94
+    },
+    "1w": {
+     "stock_change_pct": 26.59,
+     "sector_etf_change_pct": 7.25,
+     "relative_to_sector_pct": 19.34
+    },
+    "2w": {
+     "stock_change_pct": 7.92,
+     "sector_etf_change_pct": 2.0,
+     "relative_to_sector_pct": 5.92
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.38,
+   "vix_prev_close": 19.26,
+   "vix_change": -0.88,
+   "vix_date": "2026-12-02",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.06,
+   "sp500_date": "2026-12-03"
+  },
+  "get_events": {
+   "ticker": "MU",
+   "as_of": "2026-12-03",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 6,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2026-12-17",
+     "description": "MU Q1 2027 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 14,
+     "eps_estimate": 39.3915,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

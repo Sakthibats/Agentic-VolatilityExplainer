@@ -1,0 +1,303 @@
+{
+ "schema": 1,
+ "ticker": "JPM",
+ "trading_day": "2026-12-03",
+ "captured_at": "2026-12-03T21:07:12+00:00",
+ "selected_as": "control",
+ "change_pct": -1.29,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "JPM",
+   "price": 320.91,
+   "prev_close": 325.1,
+   "change_pct": -1.29,
+   "session_date": "2026-12-03",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 27.1,
+   "changes_pct": {
+    "1d": -1.28,
+    "1w": 1.33,
+    "2w": -0.98,
+    "1mo": -5.04,
+    "1y": 6.25,
+    "ytd": 0.51
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 320.87,
+    "change_pct": -0.01,
+    "as_of": "2026-12-03 16:05 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "JPM",
+   "headlines": [
+    {
+     "headline": "JPMorgan Chase (JPM) Hit By Cyber Incident That Delayed Payments And Disrupted Banking",
+     "summary": "JPMorgan Chase (NYSE:JPM) reported a cybersecurity related technical incident that caused transaction delays and service disruptions for some customers. The disruption affected online and mobile...",
+     "datetime": 1796324899,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=39bcffae9064ada5292e6c2c471c06497cd15a47a69bf2f066c252f7ea704b4c"
+    },
+    {
+     "headline": "Anthropic Stock (ANT) Pops 5% Before the Bell, Chasing New All-Time High",
+     "summary": "Shares of AI developer Anthropic (ANT) popped by 4.71% to $117.05 in Thursday\u2019s pre-market session. If the gains hold through the regular session, the stock could set a new all-time high. Anthropic...",
+     "datetime": 1796323129,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=28dc0b54f9ff210fa9410c913dc39b117cd0514e693bf0fcd1278dacfbc36b25"
+    },
+    {
+     "headline": "JPMorgan Signals Qualtrics Loan to Stay \u2018Hung\u2019 After Low Bids",
+     "summary": "JPMorgan Chase & Co. has paused a bond deal for software firm Qualtrics International Inc., after discussions with investors broke down over the sale price, according to people familiar with the...",
+     "datetime": 1796316106,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ba500003b1bd1d801f39b2f1e16a02145a7020f5c59f530cbec317781263e2c8"
+    },
+    {
+     "headline": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+     "summary": "Hours before Jensen Huang's first public, televised grilling in front of the Senate Banking Committee, the 8:30 team breaks down what Nvidia's general counsel revealed that Huang \"didn't recall\", and...",
+     "datetime": 1796315597,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3aee8624addd6b07ab9c6dc9ff740e630e6fc125caebab2941b5614d789542d8"
+    },
+    {
+     "headline": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting.",
+     "summary": "Michael Burry just shorted ten household names, and two of them anchor Berkshire Hathaway's portfolio. His reasoning draws on how 'safe' stocks fared in past crashes, and it may change how you think...",
+     "datetime": 1796315538,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=cc7e68f418bd2f9b148799293b2e379731a121f61cfe9301881517784fdb5fae"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "JPM",
+   "expiry": "2026-12-18",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 26.8,
+   "iv_chain_percentile": 5,
+   "skew_points": 2.9,
+   "put_call_ratio": 1.01,
+   "total_put_oi": 63416,
+   "total_call_oi": 62544
+  },
+  "get_options_positioning": {
+   "ticker": "JPM",
+   "spot": 320.95,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 327.5,
+   "resistance_walls": [
+    {
+     "strike": 360.0,
+     "open_interest": 5681
+    },
+    {
+     "strike": 340.0,
+     "open_interest": 5287
+    },
+    {
+     "strike": 365.0,
+     "open_interest": 4817
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 300.0,
+     "open_interest": 5275
+    },
+    {
+     "strike": 320.0,
+     "open_interest": 4318
+    },
+    {
+     "strike": 310.0,
+     "open_interest": 3641
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 26.8
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 25.1
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 24.5
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 140.0,
+     "volume": 305,
+     "open_interest": 0,
+     "vol_oi_ratio": 305.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 405.0,
+     "volume": 255,
+     "open_interest": 0,
+     "vol_oi_ratio": 255.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 145.0,
+     "volume": 185,
+     "open_interest": 0,
+     "vol_oi_ratio": 185.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 105.0,
+     "volume": 135,
+     "open_interest": 0,
+     "vol_oi_ratio": 135.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 355.0,
+     "volume": 5576,
+     "open_interest": 1051,
+     "vol_oi_ratio": 5.3,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 53148,
+   "otm_put_oi": 48300,
+   "positioning_lean_score": 0.05,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "JPM",
+   "as_of": "2026-12-03",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.22,
+    "verdict": "leaning bullish",
+    "analysts": 27,
+    "counts": {
+     "strongBuy": 5,
+     "buy": 11,
+     "hold": 11,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 2.29 to 2.22; bearish ratings 0 to 0)"
+   },
+   "price_target": {
+    "mean": 374.12,
+    "median": 373.5,
+    "high": 425.0,
+    "low": 312.0,
+    "current_price": 320.94,
+    "dispersion_pct": 30.2,
+    "upside_vs_mean_pct": 16.6,
+    "upside_vs_median_pct": 16.4
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "JPM",
+   "sector": "Financial Services",
+   "sector_etf": "XLF",
+   "stock_session_date": "2026-12-03",
+   "sector_session_date": "2026-12-03",
+   "comparison": {
+    "1y": {
+     "stock_change_pct": 6.25,
+     "sector_etf_change_pct": 8.79,
+     "relative_to_sector_pct": -2.54
+    },
+    "1mo": {
+     "stock_change_pct": -5.04,
+     "sector_etf_change_pct": -1.05,
+     "relative_to_sector_pct": -3.99
+    },
+    "ytd": {
+     "stock_change_pct": 0.51,
+     "sector_etf_change_pct": 4.28,
+     "relative_to_sector_pct": -3.77
+    },
+    "1d": {
+     "stock_change_pct": -1.28,
+     "sector_etf_change_pct": -1.08,
+     "relative_to_sector_pct": -0.2
+    },
+    "1w": {
+     "stock_change_pct": 1.33,
+     "sector_etf_change_pct": 0.14,
+     "relative_to_sector_pct": 1.19
+    },
+    "2w": {
+     "stock_change_pct": -0.98,
+     "sector_etf_change_pct": 0.3,
+     "relative_to_sector_pct": -1.28
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.38,
+   "vix_prev_close": 19.26,
+   "vix_change": -0.88,
+   "vix_date": "2026-12-02",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.06,
+   "sp500_date": "2026-12-03"
+  },
+  "get_events": {
+   "ticker": "JPM",
+   "as_of": "2026-12-03",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 6,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-01-14",
+     "description": "JPM Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 42,
+     "eps_estimate": 5.8843,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

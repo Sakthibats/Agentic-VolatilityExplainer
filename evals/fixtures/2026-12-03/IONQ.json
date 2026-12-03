@@ -1,0 +1,372 @@
+{
+ "schema": 1,
+ "ticker": "IONQ",
+ "trading_day": "2026-12-03",
+ "captured_at": "2026-12-03T21:08:01+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 20.32,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 20.32% \u2014 elevated relative to this stock's own typical volatility (expected ~9.70%, 2.09x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 47.15% \u2014 elevated relative to this stock's own typical volatility (expected ~21.69%, 2.17x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 47.53% \u2014 elevated relative to this stock's own typical volatility (expected ~30.68%, 1.55x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 15.51% \u2014 typical relative to this stock's own typical volatility (expected ~44.46%, 0.35x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "IONQ",
+   "price": 34.64,
+   "prev_close": 28.79,
+   "change_pct": 20.32,
+   "session_date": "2026-12-03",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 154.0,
+   "changes_pct": {
+    "1d": 20.32,
+    "1w": 47.15,
+    "2w": 47.53,
+    "1mo": 15.51,
+    "1y": -26.19,
+    "ytd": -25.94
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 20.32% \u2014 elevated relative to this stock's own typical volatility (expected ~9.70%, 2.09x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 47.15% \u2014 elevated relative to this stock's own typical volatility (expected ~21.69%, 2.17x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 47.53% \u2014 elevated relative to this stock's own typical volatility (expected ~30.68%, 1.55x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 15.51% \u2014 typical relative to this stock's own typical volatility (expected ~44.46%, 0.35x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 34.31,
+    "change_pct": -0.95,
+    "as_of": "2026-12-03 16:07 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "IONQ",
+   "headlines": [
+    {
+     "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
+     "summary": "Bitcoin crash: an NSA push for post-quantum encryption sinks Strategy, Coinbase and Circle, while Cloudflare, Palo Alto and Quantinuum rally.",
+     "datetime": 1796292506,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=fa012df42e71768bb8f03417ec2ca80b397aa410d157b596a05414e134e40d11"
+    },
+    {
+     "headline": "Why Is SEALSQ Stock Soaring Thursday?",
+     "summary": "SEALSQ surges 40% to $4.22 premarket on Paris dual listing and quantum security push. RSI at 80 signals overbought",
+     "datetime": 1796291041,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=87bf2c2106e8e85ae56b9fc85efd3866e09f378aef85b7bd44e6bc53ff560196"
+    },
+    {
+     "headline": "Quantum X Labs' QuantumQ Security Says It Mathematically Determined Exact Number Of Identical Copies Of A Phase-Encoded Quantum Message That Can Be Encrypted Using A Single Secret Key Using IBM And IonQ Technologies; Files Patent On The Technology",
+     "summary": "\u00a0Quantum X Labs Ltd. (NASDAQ:QXL) (&#34;Quantum X Labs&#34; or the &#34;Company&#34;), a leading quantum technology company developing quantum computing, quantum sensing, quantum error correction and...",
+     "datetime": 1796289835,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=62826a48a1949dbc77f567233c49889eb8460c458d9d42d4d44a3151594a2676"
+    },
+    {
+     "headline": "IBM And Arm Announce Strategic Collaboration To Develop Dual-Architecture Hardware For Future AI And Data Intensive Enterprise Workloads",
+     "summary": "",
+     "datetime": 1796287730,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=55ace0e511b939d844c13076758644edac71c61e3b814eb1b7c619ddd71660eb"
+    },
+    {
+     "headline": "IonQ Stock Is Soaring Thursday: What's Going On?",
+     "summary": "IonQ (IONQ) surged over 9% in premarket trading as quantum computing stocks rallied despite broader market futures weakness.",
+     "datetime": 1796281549,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=903d509f416a6f6ab93bab0a81638c52976255f0f1e1bb08a3a60e887de932f4"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "IONQ",
+   "expiry": "2026-12-18",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 102.8,
+   "iv_chain_percentile": 21,
+   "skew_points": -3.7,
+   "put_call_ratio": 0.67,
+   "total_put_oi": 52548,
+   "total_call_oi": 78419
+  },
+  "get_options_positioning": {
+   "ticker": "IONQ",
+   "spot": 34.64,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 30.0,
+   "resistance_walls": [
+    {
+     "strike": 40.0,
+     "open_interest": 13091
+    },
+    {
+     "strike": 45.0,
+     "open_interest": 10965
+    },
+    {
+     "strike": 35.0,
+     "open_interest": 8999
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 30.0,
+     "open_interest": 11856
+    },
+    {
+     "strike": 35.0,
+     "open_interest": 8558
+    },
+    {
+     "strike": 25.0,
+     "open_interest": 6461
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 102.8
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 98.4
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 93.4
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 31.0,
+     "volume": 576,
+     "open_interest": 3,
+     "vol_oi_ratio": 192.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 31.0,
+     "volume": 6175,
+     "open_interest": 1976,
+     "vol_oi_ratio": 3.1,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 19.0,
+     "volume": 141,
+     "open_interest": 102,
+     "vol_oi_ratio": 1.4,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 29.0,
+     "volume": 732,
+     "open_interest": 716,
+     "vol_oi_ratio": 1.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 29.0,
+     "volume": 603,
+     "open_interest": 658,
+     "vol_oi_ratio": 0.9,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 64151,
+   "otm_put_oi": 41918,
+   "positioning_lean_score": 0.21,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "IONQ",
+   "as_of": "2026-12-03",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-11-07",
+     "days_ago": 26,
+     "firm": "Jefferies",
+     "action": "maintained",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 80.0,
+     "price_target_to": 65.0,
+     "is_rating_change": false,
+     "description": "Jefferies maintained its Buy rating on IONQ and cut its price target from $80.0 to $65.0"
+    },
+    {
+     "date": "2026-11-06",
+     "days_ago": 27,
+     "firm": "B. Riley Securities",
+     "action": "reiterated",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 75.0,
+     "price_target_to": 70.0,
+     "is_rating_change": false,
+     "description": "B. Riley Securities reiterated its Buy rating on IONQ and cut its price target from $75.0 to $70.0"
+    },
+    {
+     "date": "2026-11-06",
+     "days_ago": 27,
+     "firm": "Cantor Fitzgerald",
+     "action": "maintained",
+     "from_grade": "Overweight",
+     "to_grade": "Overweight",
+     "price_target_from": 70.0,
+     "price_target_to": 60.0,
+     "is_rating_change": false,
+     "description": "Cantor Fitzgerald maintained its Overweight rating on IONQ and cut its price target from $70.0 to $60.0"
+    },
+    {
+     "date": "2026-11-06",
+     "days_ago": 27,
+     "firm": "Needham",
+     "action": "maintained",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 65.0,
+     "price_target_to": 48.0,
+     "is_rating_change": false,
+     "description": "Needham maintained its Buy rating on IONQ and cut its price target from $65.0 to $48.0"
+    }
+   ],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.07,
+    "verdict": "leaning bullish",
+    "analysts": 14,
+    "counts": {
+     "strongBuy": 1,
+     "buy": 11,
+     "hold": 2,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 2 months (score 2.07 to 2.07)"
+   },
+   "price_target": {
+    "mean": 54.27,
+    "median": 50.0,
+    "high": 70.0,
+    "low": 40.0,
+    "current_price": 34.64,
+    "dispersion_pct": 55.3,
+    "upside_vs_mean_pct": 56.7,
+    "upside_vs_median_pct": 44.3
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "IONQ",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-03",
+   "sector_session_date": "2026-12-03",
+   "comparison": {
+    "1y": {
+     "stock_change_pct": -26.19,
+     "sector_etf_change_pct": 16.11,
+     "relative_to_sector_pct": -42.3
+    },
+    "1mo": {
+     "stock_change_pct": 15.51,
+     "sector_etf_change_pct": -5.34,
+     "relative_to_sector_pct": 20.85
+    },
+    "ytd": {
+     "stock_change_pct": -25.94,
+     "sector_etf_change_pct": 16.21,
+     "relative_to_sector_pct": -42.15
+    },
+    "1d": {
+     "stock_change_pct": 20.32,
+     "sector_etf_change_pct": 1.84,
+     "relative_to_sector_pct": 18.48
+    },
+    "1w": {
+     "stock_change_pct": 47.15,
+     "sector_etf_change_pct": 7.25,
+     "relative_to_sector_pct": 39.9
+    },
+    "2w": {
+     "stock_change_pct": 47.53,
+     "sector_etf_change_pct": 2.0,
+     "relative_to_sector_pct": 45.53
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.38,
+   "vix_prev_close": 19.26,
+   "vix_change": -0.88,
+   "vix_date": "2026-12-02",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.06,
+   "sp500_date": "2026-12-03"
+  },
+  "get_events": {
+   "ticker": "IONQ",
+   "as_of": "2026-12-03",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 6,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-23",
+     "description": "IONQ Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 82,
+     "eps_estimate": -0.4174,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-05",
+     "description": "IONQ reported Q3 2026 earnings after the close \u2014 EPS -0.29 vs -0.3882 expected (beat, +25.3%)",
+     "source": "finnhub",
+     "days_ago": 28,
+     "eps_actual": -0.29,
+     "eps_estimate": -0.3882,
+     "surprise": "beat",
+     "surprise_pct": 25.3,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

@@ -1,0 +1,365 @@
+{
+ "schema": 1,
+ "ticker": "QNT",
+ "trading_day": "2026-12-03",
+ "captured_at": "2026-12-03T21:07:54+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 27.64,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 27.64% \u2014 unusual for this stock (about 2.56x its normal move for that span, expected ~10.81%)",
+   "this week: 72.82% \u2014 unusual for this stock (about 3.01x its normal move for that span, expected ~24.17%)",
+   "the past 2 weeks: 75.52% \u2014 elevated relative to this stock's own typical volatility (expected ~34.18%, 2.21x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 72.4% \u2014 typical relative to this stock's own typical volatility (expected ~49.54%, 1.46x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "QNT",
+   "price": 56.15,
+   "prev_close": 43.99,
+   "change_pct": 27.64,
+   "session_date": "2026-12-03",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 171.6,
+   "changes_pct": {
+    "1d": 27.64,
+    "1w": 72.82,
+    "2w": 75.52,
+    "1mo": 72.4,
+    "1y": null,
+    "ytd": -7.01
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 27.64% \u2014 unusual for this stock (about 2.56x its normal move for that span, expected ~10.81%)",
+     "this week: 72.82% \u2014 unusual for this stock (about 3.01x its normal move for that span, expected ~24.17%)",
+     "the past 2 weeks: 75.52% \u2014 elevated relative to this stock's own typical volatility (expected ~34.18%, 2.21x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 72.4% \u2014 typical relative to this stock's own typical volatility (expected ~49.54%, 1.46x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 56.25,
+    "change_pct": 0.18,
+    "as_of": "2026-12-03 16:07 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "QNT",
+   "headlines": [
+    {
+     "headline": "Quantinuum Stock Rises Thursday: What's Going On?",
+     "summary": "Quantinuum shares are trading higher Thursday after the NSA urged adoption of post-quantum cryptography to combat AI-driven threats.",
+     "datetime": 1796293364,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=12773a21ab63d26eb2874fc48a4e61d192af809cee6f45740825d545675c5eda"
+    },
+    {
+     "headline": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
+     "summary": "Bitcoin crash: an NSA push for post-quantum encryption sinks Strategy, Coinbase and Circle, while Cloudflare, Palo Alto and Quantinuum rally.",
+     "datetime": 1796292506,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=fa012df42e71768bb8f03417ec2ca80b397aa410d157b596a05414e134e40d11"
+    },
+    {
+     "headline": "Quantinuum (QNT) Puts Valuation Back In Focus On Quantum Computing Breakthrough",
+     "summary": "Quantinuum (QNT) heads into its UBS Global Technology and AI Conference appearance just after reporting a quantum industry first: a universal, fault-tolerant logical computation guided by real-time...",
+     "datetime": 1796282069,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=bbedf7fb7980415e2e4577e41ae985d7177a61f9c8e8484459d164c4b1afd55a"
+    },
+    {
+     "headline": "Shares of semiconductor and chip companies are trading lower due to volatility initiated from South Korea after Samsung and SK Hynix fell, dragging down the KOPSI and U.S. peers. Also, weakness within the industry may result from growing energy costs after the U.S. and Iran exchanged blows and President Trump's recent comments.",
+     "summary": "",
+     "datetime": 1796281088,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=1670beef4ee4fb5f5fc8204f1e90ac023b43f181ff3d4ebb999904052ffb4d10"
+    },
+    {
+     "headline": "Quantinuum Soars 12% on Real-Time GPU Decoding Breakthrough: \u201cThe Quantum Industry\u2019s First\u201d",
+     "summary": "Key TakeawaysQuantinuum shares jumped 12% after it showed a fault-tolerant computation guided by real-time GPU decoding. The result is a real step toward its 2029 Apollo computer, and it raises the...",
+     "datetime": 1796264040,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3a1b747132aed5c66e318a6270a47a4f539e5a3c8ba8c76201dd1dcc5d6ab862"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "QNT",
+   "expiry": "2026-12-18",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 122.2,
+   "iv_chain_percentile": 25,
+   "skew_points": -6.5,
+   "put_call_ratio": 1.34,
+   "total_put_oi": 7341,
+   "total_call_oi": 5470
+  },
+  "get_options_positioning": {
+   "ticker": "QNT",
+   "spot": 56.15,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 35.0,
+   "resistance_walls": [
+    {
+     "strike": 40.0,
+     "open_interest": 1397
+    },
+    {
+     "strike": 45.0,
+     "open_interest": 1324
+    },
+    {
+     "strike": 35.0,
+     "open_interest": 667
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 33.0,
+     "open_interest": 1152
+    },
+    {
+     "strike": 35.0,
+     "open_interest": 831
+    },
+    {
+     "strike": 25.0,
+     "open_interest": 812
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 122.2
+    }
+   ],
+   "term_structure_trend": "Insufficient data",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 47.0,
+     "volume": 126,
+     "open_interest": 10,
+     "vol_oi_ratio": 12.6,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 50.0,
+     "volume": 507,
+     "open_interest": 52,
+     "vol_oi_ratio": 9.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 55.0,
+     "volume": 1112,
+     "open_interest": 140,
+     "vol_oi_ratio": 7.9,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 50.0,
+     "volume": 1124,
+     "open_interest": 272,
+     "vol_oi_ratio": 4.1,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 45.0,
+     "volume": 178,
+     "open_interest": 139,
+     "vol_oi_ratio": 1.3,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 0,
+   "otm_put_oi": 7341,
+   "positioning_lean_score": -1.0,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "QNT",
+   "as_of": "2026-12-03",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-11-09",
+     "days_ago": 24,
+     "firm": "B of A Securities",
+     "action": "maintained",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 85.0,
+     "price_target_to": 50.0,
+     "is_rating_change": false,
+     "description": "B of A Securities maintained its Buy rating on QNT and cut its price target from $85.0 to $50.0"
+    },
+    {
+     "date": "2026-11-07",
+     "days_ago": 26,
+     "firm": "Jefferies",
+     "action": "maintained",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 85.0,
+     "price_target_to": 65.0,
+     "is_rating_change": false,
+     "description": "Jefferies maintained its Buy rating on QNT and cut its price target from $85.0 to $65.0"
+    },
+    {
+     "date": "2026-11-06",
+     "days_ago": 27,
+     "firm": "JP Morgan",
+     "action": "maintained",
+     "from_grade": "Overweight",
+     "to_grade": "Overweight",
+     "price_target_from": 97.0,
+     "price_target_to": 80.0,
+     "is_rating_change": false,
+     "description": "JP Morgan maintained its Overweight rating on QNT and cut its price target from $97.0 to $80.0"
+    },
+    {
+     "date": "2026-11-06",
+     "days_ago": 27,
+     "firm": "Cantor Fitzgerald",
+     "action": "maintained",
+     "from_grade": "Overweight",
+     "to_grade": "Overweight",
+     "price_target_from": 90.0,
+     "price_target_to": 55.0,
+     "is_rating_change": false,
+     "description": "Cantor Fitzgerald maintained its Overweight rating on QNT and cut its price target from $90.0 to $55.0"
+    },
+    {
+     "date": "2026-11-06",
+     "days_ago": 27,
+     "firm": "Needham",
+     "action": "maintained",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 100.0,
+     "price_target_to": 60.0,
+     "is_rating_change": false,
+     "description": "Needham maintained its Buy rating on QNT and cut its price target from $100.0 to $60.0"
+    }
+   ],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.79,
+    "verdict": "leaning bullish",
+    "analysts": 14,
+    "counts": {
+     "strongBuy": 3,
+     "buy": 11,
+     "hold": 0,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 2 months (score 1.92 to 1.79; bearish ratings 0 to 0)"
+   },
+   "price_target": {
+    "mean": 71.15,
+    "median": 60.0,
+    "high": 155.0,
+    "low": 50.0,
+    "current_price": 56.15,
+    "dispersion_pct": 147.6,
+    "upside_vs_mean_pct": 26.7,
+    "upside_vs_median_pct": 6.9
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "QNT",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-03",
+   "sector_session_date": "2026-12-03",
+   "comparison": {
+    "1y": {
+     "stock_change_pct": null,
+     "sector_etf_change_pct": 16.11,
+     "relative_to_sector_pct": null
+    },
+    "1mo": {
+     "stock_change_pct": 72.4,
+     "sector_etf_change_pct": -5.34,
+     "relative_to_sector_pct": 77.74
+    },
+    "ytd": {
+     "stock_change_pct": -7.01,
+     "sector_etf_change_pct": 16.21,
+     "relative_to_sector_pct": -23.22
+    },
+    "1d": {
+     "stock_change_pct": 27.64,
+     "sector_etf_change_pct": 1.84,
+     "relative_to_sector_pct": 25.8
+    },
+    "1w": {
+     "stock_change_pct": 72.82,
+     "sector_etf_change_pct": 7.25,
+     "relative_to_sector_pct": 65.57
+    },
+    "2w": {
+     "stock_change_pct": 75.52,
+     "sector_etf_change_pct": 2.0,
+     "relative_to_sector_pct": 73.52
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.38,
+   "vix_prev_close": 19.26,
+   "vix_change": -0.88,
+   "vix_date": "2026-12-02",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.06,
+   "sp500_date": "2026-12-03"
+  },
+  "get_events": {
+   "ticker": "QNT",
+   "as_of": "2026-12-03",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 6,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-05",
+     "description": "QNT reported Q3 2026 earnings after the close \u2014 EPS -0.29 vs -0.3669 expected (beat, +21.0%)",
+     "source": "finnhub",
+     "days_ago": 28,
+     "eps_actual": -0.29,
+     "eps_estimate": -0.3669,
+     "surprise": "beat",
+     "surprise_pct": 21.0,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

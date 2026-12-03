@@ -1,0 +1,302 @@
+{
+ "schema": 1,
+ "ticker": "DXCM",
+ "trading_day": "2026-12-03",
+ "captured_at": "2026-12-03T21:08:08+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -15.92,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -15.92% \u2014 unusual for this stock (about 3.66x its normal move for that span, expected ~4.35%)",
+   "this week: -15.68% \u2014 elevated relative to this stock's own typical volatility (expected ~9.73%, 1.61x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: -13.31% \u2014 typical relative to this stock's own typical volatility (expected ~13.77%, 0.97x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past month: -13.78% \u2014 typical relative to this stock's own typical volatility (expected ~19.95%, 0.69x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "DXCM",
+   "price": 71.54,
+   "prev_close": 85.09,
+   "change_pct": -15.92,
+   "session_date": "2026-12-03",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 69.1,
+   "changes_pct": {
+    "1d": -15.92,
+    "1w": -15.68,
+    "2w": -13.31,
+    "1mo": -13.78,
+    "1y": 11.0,
+    "ytd": 7.51
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -15.92% \u2014 unusual for this stock (about 3.66x its normal move for that span, expected ~4.35%)",
+     "this week: -15.68% \u2014 elevated relative to this stock's own typical volatility (expected ~9.73%, 1.61x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: -13.31% \u2014 typical relative to this stock's own typical volatility (expected ~13.77%, 0.97x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past month: -13.78% \u2014 typical relative to this stock's own typical volatility (expected ~19.95%, 0.69x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 71.3,
+    "change_pct": -0.34,
+    "as_of": "2026-12-03 16:05 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "DXCM",
+   "headlines": [
+    {
+     "headline": "DexCom\u2019s Proposed Medicare Expansion Looks Like a Win\u2014Until You Read the Fine Print",
+     "summary": "The proposal would cover glucose monitors for more people with Type 2 diabetes, but Baird sees a smaller opportunity than it previously expected.",
+     "datetime": 1796317320,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=7190d3cb9cdea2665534d18e18ee1375ac06119eb35c42758f2458452e14eb5a"
+    },
+    {
+     "headline": "DexCom Sinks 15% as Medicare Proposes Narrower-Than-Expected Glucose Monitor Coverage",
+     "summary": "Key TakeawaysDexCom shares fell 15% after Medicare\u2019s contractors proposed narrower-than-expected glucose monitor coverage for Type 2 patients who don\u2019t take insulin. Baird downgraded DexCom to...",
+     "datetime": 1796313217,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b83caf9b8efad9a40bc6ac507aca1eeca6c9c4193956da3787d80ef6b6361be8"
+    },
+    {
+     "headline": "Abbott, Dexcom Collapse. Medicare Recommends Glucose Coverage \u2014 For Some.",
+     "summary": "Dexcom and Abbott stocks collapsed Thursday after Medicare proposed covering CGMs for some type 2 diabetes patients \u2014 but not all.",
+     "datetime": 1796313032,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=dcc76b860e26e628b494106c92e891ca5c37c023aa693c01070403e00e0cd21e"
+    },
+    {
+     "headline": "DexCom's CGM Partnership With Sequel Expands Diabetes Care Options",
+     "summary": "DXCM's partnership with Sequel Med Tech aims to expand CGM adoption and patient choice by integrating its G7 sensors with automated insulin delivery.",
+     "datetime": 1796312340,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=34c64e538c9c8419e711ec0f01e326ccd6feecf807ed6b953e07c92fff61d9c3"
+    },
+    {
+     "headline": "S&P 500 Premarket Movers: Cybersecurity and Software Stocks Gain, Crypto and Payments Fall",
+     "summary": "S&P 500 premarket movers: cybersecurity and enterprise-software shares gained before the open, including PANW, CRWD, OKTA, FFIV and FTNT, while COIN, CRM and HOOD declined.",
+     "datetime": 1796304957,
+     "source": "ChartMill",
+     "url": "https://finnhub.io/api/news?id=dea933ded57ddfa2d8aa27832f8342b7f85334e4257481633dd0e44c7e5eeaae"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "DXCM",
+   "expiry": "2026-12-18",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 53.2,
+   "iv_chain_percentile": 12,
+   "skew_points": 1.5,
+   "put_call_ratio": 0.69,
+   "total_put_oi": 8996,
+   "total_call_oi": 13119
+  },
+  "get_options_positioning": {
+   "ticker": "DXCM",
+   "spot": 71.54,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 83.0,
+   "resistance_walls": [
+    {
+     "strike": 85.0,
+     "open_interest": 2703
+    },
+    {
+     "strike": 100.0,
+     "open_interest": 2260
+    },
+    {
+     "strike": 90.0,
+     "open_interest": 2217
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 55.0,
+     "open_interest": 1841
+    },
+    {
+     "strike": 50.0,
+     "open_interest": 1097
+    },
+    {
+     "strike": 83.0,
+     "open_interest": 1014
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 53.2
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 54.1
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 66.3
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 72.0,
+     "volume": 1097,
+     "open_interest": 41,
+     "vol_oi_ratio": 26.8,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 83.0,
+     "volume": 1000,
+     "open_interest": 1014,
+     "vol_oi_ratio": 1.0,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 11764,
+   "otm_put_oi": 5488,
+   "positioning_lean_score": 0.36,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "DXCM",
+   "as_of": "2026-12-03",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.97,
+    "verdict": "leaning bullish",
+    "analysts": 29,
+    "counts": {
+     "strongBuy": 4,
+     "buy": 22,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.0 to 1.97)"
+   },
+   "price_target": {
+    "mean": 99.15,
+    "median": 97.0,
+    "high": 120.0,
+    "low": 79.0,
+    "current_price": 71.54,
+    "dispersion_pct": 41.4,
+    "upside_vs_mean_pct": 38.6,
+    "upside_vs_median_pct": 35.6
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "DXCM",
+   "sector": "Healthcare",
+   "sector_etf": "XLV",
+   "stock_session_date": "2026-12-03",
+   "sector_session_date": "2026-12-03",
+   "comparison": {
+    "1y": {
+     "stock_change_pct": 11.0,
+     "sector_etf_change_pct": 20.21,
+     "relative_to_sector_pct": -9.21
+    },
+    "1mo": {
+     "stock_change_pct": -13.78,
+     "sector_etf_change_pct": -0.83,
+     "relative_to_sector_pct": -12.95
+    },
+    "ytd": {
+     "stock_change_pct": 7.51,
+     "sector_etf_change_pct": 18.81,
+     "relative_to_sector_pct": -11.3
+    },
+    "1d": {
+     "stock_change_pct": -15.92,
+     "sector_etf_change_pct": -0.73,
+     "relative_to_sector_pct": -15.19
+    },
+    "1w": {
+     "stock_change_pct": -15.68,
+     "sector_etf_change_pct": -0.64,
+     "relative_to_sector_pct": -15.04
+    },
+    "2w": {
+     "stock_change_pct": -13.31,
+     "sector_etf_change_pct": 0.73,
+     "relative_to_sector_pct": -14.04
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.38,
+   "vix_prev_close": 19.26,
+   "vix_change": -0.88,
+   "vix_date": "2026-12-02",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.06,
+   "sp500_date": "2026-12-03"
+  },
+  "get_events": {
+   "ticker": "DXCM",
+   "as_of": "2026-12-03",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 6,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-10",
+     "description": "DXCM Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 69,
+     "eps_estimate": 0.7338,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-10-29",
+     "description": "DXCM reported quarterly earnings after the close \u2014 EPS 0.73 vs 0.67 expected (beat, +9.0%)",
+     "source": "yfinance",
+     "days_ago": 35,
+     "eps_actual": 0.73,
+     "eps_estimate": 0.67,
+     "surprise": "beat",
+     "surprise_pct": 9.0,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

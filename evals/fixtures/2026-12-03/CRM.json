@@ -1,0 +1,324 @@
+{
+ "schema": 1,
+ "ticker": "CRM",
+ "trading_day": "2026-12-03",
+ "captured_at": "2026-12-03T21:07:26+00:00",
+ "selected_as": "move",
+ "change_pct": -4.93,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: -4.8% \u2014 elevated for this stock (about 1.58x its normal move for that span, expected ~3.04%)",
+   "this week: -7.13% \u2014 typical relative to this stock's own typical volatility (expected ~6.79%, 1.05x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past month: -17.58% \u2014 typical relative to this stock's own typical volatility (expected ~13.91%, 1.26x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "CRM",
+   "price": 182.88,
+   "prev_close": 192.37,
+   "change_pct": -4.93,
+   "session_date": "2026-12-03",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 48.2,
+   "changes_pct": {
+    "1d": -4.8,
+    "1w": -7.13,
+    "2w": -3.81,
+    "1mo": -17.58,
+    "1y": -21.31,
+    "ytd": -27.29
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: -4.8% \u2014 elevated for this stock (about 1.58x its normal move for that span, expected ~3.04%)",
+     "this week: -7.13% \u2014 typical relative to this stock's own typical volatility (expected ~6.79%, 1.05x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past month: -17.58% \u2014 typical relative to this stock's own typical volatility (expected ~13.91%, 1.26x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 182.19,
+    "change_pct": -0.38,
+    "as_of": "2026-12-03 16:06 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "CRM",
+   "headlines": [
+    {
+     "headline": "Waiting On IGV To Catch Chips? History Is Mixed",
+     "summary": "If you own a software fund, or software stocks such as Salesforce, the past year has been hard to watch. The iShares Expanded Tech-Software fund (IGV) lost about 5% over the past year with dividends...",
+     "datetime": 1796326599,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=322b7ce486f736e9a4466fbd451f9fbf79678955d4ec9f9e3639bd1b6a0d7f42"
+    },
+    {
+     "headline": "Salesforce shares fall 6% as weaker guidance overshadows AI momentum",
+     "summary": "Salesforce Inc (NYSE:CRM, XETRA:FOO), the United States-based software company, fell 6% to $181.63 on Thursday after weaker-than-expected fourth-quarter guidance overshadowed strong quarterly...",
+     "datetime": 1796326080,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=8e0effd223e5ede6da1cb08fff381bc1bc881a82bd93f34b2ffe4569ccb7ad18"
+    },
+    {
+     "headline": "Stock Market Today: Dow Slips as Nasdaq Rebounds; Bitcoin Slides While Nvidia Rivals Rally (Live Coverage)",
+     "summary": "Futures tumbled while bitcoin dived on new encryption fears, but cybersecurity stocks soared. Nvidia CEO Jensen Huang faces a Senate hearing.",
+     "datetime": 1796323371,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=1107e2b1791166ad18101883052559087b132344b04925a76276021a57f188c0"
+    },
+    {
+     "headline": "Stock Market Today, Dec. 3: Wall Street's AI Trade Takes a Turn as Cybersecurity Stocks Surge and Nvidia CEO Faces Congress",
+     "summary": "The AI trade is taking a turn as cybersecurity stocks surge and Nvidia faces congressional scrutiny over chip exports to China.",
+     "datetime": 1796319751,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=eda13a891207da6d8e8ea525bed0eeffdcfcc3f80e055fe5d8fb9b05307ee2e5"
+    },
+    {
+     "headline": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today\u2019s Market",
+     "summary": "Nvidia CEO Jensen Huang testifies before Congress cybersecurity stocks soar on an encryption technology warning.",
+     "datetime": 1796319600,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=f4bfc51f7ba0897e0961e30f7600fe532b763ee60374a1df94bf847c22cec0e9"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "CRM",
+   "expiry": "2026-12-18",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 44.2,
+   "iv_chain_percentile": 9,
+   "skew_points": 8.1,
+   "put_call_ratio": 0.75,
+   "total_put_oi": 56647,
+   "total_call_oi": 75999
+  },
+  "get_options_positioning": {
+   "ticker": "CRM",
+   "spot": 183.14,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 207.5,
+   "resistance_walls": [
+    {
+     "strike": 550.0,
+     "open_interest": 7814
+    },
+    {
+     "strike": 220.0,
+     "open_interest": 5872
+    },
+    {
+     "strike": 250.0,
+     "open_interest": 5717
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 200.0,
+     "open_interest": 4095
+    },
+    {
+     "strike": 170.0,
+     "open_interest": 4082
+    },
+    {
+     "strike": 180.0,
+     "open_interest": 4070
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 44.2
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 44.5
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 41.3
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 177.5,
+     "volume": 414,
+     "open_interest": 2,
+     "vol_oi_ratio": 207.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 182.5,
+     "volume": 170,
+     "open_interest": 18,
+     "vol_oi_ratio": 9.4,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 180.0,
+     "volume": 2823,
+     "open_interest": 779,
+     "vol_oi_ratio": 3.6,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 162.5,
+     "volume": 290,
+     "open_interest": 135,
+     "vol_oi_ratio": 2.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 182.5,
+     "volume": 196,
+     "open_interest": 97,
+     "vol_oi_ratio": 2.0,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 72569,
+   "otm_put_oi": 28232,
+   "positioning_lean_score": 0.44,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "CRM",
+   "as_of": "2026-12-03",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.18,
+    "verdict": "leaning bullish",
+    "analysts": 55,
+    "counts": {
+     "strongBuy": 7,
+     "buy": 33,
+     "hold": 14,
+     "sell": 0,
+     "strongSell": 1
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 2.27 to 2.18; bearish ratings 2 to 1)"
+   },
+   "price_target": {
+    "mean": 262.07,
+    "median": 260.0,
+    "high": 475.0,
+    "low": 165.0,
+    "current_price": 183.14,
+    "dispersion_pct": 118.3,
+    "upside_vs_mean_pct": 43.1,
+    "upside_vs_median_pct": 42.0
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "CRM",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-03",
+   "sector_session_date": "2026-12-03",
+   "comparison": {
+    "1y": {
+     "stock_change_pct": -21.31,
+     "sector_etf_change_pct": 16.11,
+     "relative_to_sector_pct": -37.42
+    },
+    "1mo": {
+     "stock_change_pct": -17.58,
+     "sector_etf_change_pct": -5.34,
+     "relative_to_sector_pct": -12.24
+    },
+    "ytd": {
+     "stock_change_pct": -27.29,
+     "sector_etf_change_pct": 16.21,
+     "relative_to_sector_pct": -43.5
+    },
+    "1d": {
+     "stock_change_pct": -4.8,
+     "sector_etf_change_pct": 1.84,
+     "relative_to_sector_pct": -6.64
+    },
+    "1w": {
+     "stock_change_pct": -7.13,
+     "sector_etf_change_pct": 7.25,
+     "relative_to_sector_pct": -14.38
+    },
+    "2w": {
+     "stock_change_pct": -3.81,
+     "sector_etf_change_pct": 2.0,
+     "relative_to_sector_pct": -5.81
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.38,
+   "vix_prev_close": 19.26,
+   "vix_change": -0.88,
+   "vix_date": "2026-12-02",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.06,
+   "sp500_date": "2026-12-03"
+  },
+  "get_events": {
+   "ticker": "CRM",
+   "as_of": "2026-12-03",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 6,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-23",
+     "description": "CRM Q4 2027 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 82,
+     "eps_estimate": 3.5805,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-02",
+     "description": "CRM reported Q3 2027 earnings after the close \u2014 EPS 4.14 vs 3.4723 expected (beat, +19.2%)",
+     "source": "finnhub",
+     "days_ago": 1,
+     "eps_actual": 4.14,
+     "eps_estimate": 3.4723,
+     "surprise": "beat",
+     "surprise_pct": 19.2,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

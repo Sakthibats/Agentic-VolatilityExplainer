@@ -1,0 +1,350 @@
+{
+ "schema": 1,
+ "ticker": "MSTR",
+ "trading_day": "2026-12-03",
+ "captured_at": "2026-12-03T21:08:15+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -15.49,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -15.49% \u2014 unusual for this stock (about 2.64x its normal move for that span, expected ~5.86%)",
+   "this week: -11.26% \u2014 typical relative to this stock's own typical volatility (expected ~13.11%, 0.86x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past 2 weeks: -21.43% \u2014 typical relative to this stock's own typical volatility (expected ~18.55%, 1.16x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: -47.68% \u2014 elevated relative to this stock's own typical volatility (expected ~26.88%, 1.77x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past year: -60.87% \u2014 typical relative to this stock's own typical volatility (expected ~93.10%, 0.65x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "MSTR",
+   "price": 70.96,
+   "prev_close": 83.97,
+   "change_pct": -15.49,
+   "session_date": "2026-12-03",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 93.1,
+   "changes_pct": {
+    "1d": -15.49,
+    "1w": -11.26,
+    "2w": -21.43,
+    "1mo": -47.68,
+    "1y": -60.87,
+    "ytd": -54.85
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -15.49% \u2014 unusual for this stock (about 2.64x its normal move for that span, expected ~5.86%)",
+     "this week: -11.26% \u2014 typical relative to this stock's own typical volatility (expected ~13.11%, 0.86x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past 2 weeks: -21.43% \u2014 typical relative to this stock's own typical volatility (expected ~18.55%, 1.16x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: -47.68% \u2014 elevated relative to this stock's own typical volatility (expected ~26.88%, 1.77x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past year: -60.87% \u2014 typical relative to this stock's own typical volatility (expected ~93.10%, 0.65x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 71.0,
+    "change_pct": 0.06,
+    "as_of": "2026-12-03 16:08 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "MSTR",
+   "headlines": [
+    {
+     "headline": "Lattice Semiconductor Soars 16% on NSA Encryption Warning: Cloudflare CEO Warns \u201cDo Not Ignore This\u201d",
+     "summary": "Key TakeawaysLattice Semiconductor jumped 16% on an NSA encryption warning that also lifted Quantinuum, IonQ and Netskope and sank Strategy. Lattice already sells chips built to the NSA\u2019s own...",
+     "datetime": 1796326565,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=4c1c42d3dffc8924a329742c56770076d90f12e72a3152ad1c788c9e652fed0e"
+    },
+    {
+     "headline": "Bitcoin crash drags Strategy, Coinbase, Circle stocks down",
+     "summary": "Bitcoin miners and other crypto stocks fell as the apex cryptocurrency slid and the rest of the crypto sector followed.",
+     "datetime": 1796320669,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0b8875f912470ba56927f00443683affae425796e26d636b5184f8dc0cba8423"
+    },
+    {
+     "headline": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today\u2019s Market",
+     "summary": "Nvidia CEO Jensen Huang testifies before Congress cybersecurity stocks soar on an encryption technology warning.",
+     "datetime": 1796319600,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=f4bfc51f7ba0897e0961e30f7600fe532b763ee60374a1df94bf847c22cec0e9"
+    },
+    {
+     "headline": "Bitcoin Rebounds at the Wall Street Open as Crypto CEOs Calm Encryption Fears",
+     "summary": "Bitcoin rebounds at the Wall Street open as Saylor and CZ calm encryption fears stoked by an Elon Musk post.",
+     "datetime": 1796318994,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e752378b35b2de493e196c3cad9868ca04db914ce5d0e008eb2d01e7994c1fe5"
+    },
+    {
+     "headline": "NRG Energy (NRG): Core Power Fundamentals Intact Despite Short-Term Texas Audit Headwinds",
+     "summary": "Hotchkis & Wiley, an investment management company, released its third-quarter 2026 investor letter for the \u201cMid-Cap Value Strategy.\u201d The copy of the letter can be downloaded here. The portfolio...",
+     "datetime": 1796315664,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=de007d58d65b885880dc1a50ff55783cc8daef2c56e4aa85c8b9fd0589f2cf23"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "MSTR",
+   "expiry": "2026-12-18",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 121.1,
+   "iv_chain_percentile": 22,
+   "skew_points": 15.0,
+   "put_call_ratio": 0.84,
+   "total_put_oi": 232161,
+   "total_call_oi": 275523
+  },
+  "get_options_positioning": {
+   "ticker": "MSTR",
+   "spot": 70.96,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 100.0,
+   "resistance_walls": [
+    {
+     "strike": 1080.0,
+     "open_interest": 18118
+    },
+    {
+     "strike": 160.0,
+     "open_interest": 15098
+    },
+    {
+     "strike": 100.0,
+     "open_interest": 14134
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 5.0,
+     "open_interest": 18872
+    },
+    {
+     "strike": 70.0,
+     "open_interest": 17255
+    },
+    {
+     "strike": 45.0,
+     "open_interest": 16668
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 121.1
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 114.7
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 113.8
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 510.0,
+     "volume": 116,
+     "open_interest": 0,
+     "vol_oi_ratio": 116.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 72.0,
+     "volume": 1909,
+     "open_interest": 106,
+     "vol_oi_ratio": 18.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 73.0,
+     "volume": 1760,
+     "open_interest": 116,
+     "vol_oi_ratio": 15.2,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 74.0,
+     "volume": 932,
+     "open_interest": 132,
+     "vol_oi_ratio": 7.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 160.0,
+     "volume": 1302,
+     "open_interest": 230,
+     "vol_oi_ratio": 5.7,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 273740,
+   "otm_put_oi": 136167,
+   "positioning_lean_score": 0.34,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "MSTR",
+   "as_of": "2026-12-03",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-11-09",
+     "days_ago": 24,
+     "firm": "Cantor Fitzgerald",
+     "action": "reiterated",
+     "from_grade": "Overweight",
+     "to_grade": "Overweight",
+     "price_target_from": 208.0,
+     "price_target_to": 208.0,
+     "is_rating_change": false,
+     "description": "Cantor Fitzgerald reiterated its Overweight rating on MSTR with a $208.0 price target"
+    },
+    {
+     "date": "2026-11-03",
+     "days_ago": 30,
+     "firm": "B. Riley Securities",
+     "action": "maintained",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 195.0,
+     "price_target_to": 180.0,
+     "is_rating_change": false,
+     "description": "B. Riley Securities maintained its Buy rating on MSTR and cut its price target from $195.0 to $180.0"
+    }
+   ],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.0,
+    "verdict": "leaning bullish",
+    "analysts": 16,
+    "counts": {
+     "strongBuy": 2,
+     "buy": 13,
+     "hold": 0,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "trend": "deteriorating",
+    "trend_detail": "consensus softened over 3 months (score 1.94 to 2.0; bearish ratings 0 to 1)"
+   },
+   "price_target": {
+    "mean": 222.38,
+    "median": 211.5,
+    "high": 435.0,
+    "low": 59.0,
+    "current_price": 70.96,
+    "dispersion_pct": 169.1,
+    "upside_vs_mean_pct": 213.4,
+    "upside_vs_median_pct": 198.1
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "MSTR",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-03",
+   "sector_session_date": "2026-12-03",
+   "comparison": {
+    "1y": {
+     "stock_change_pct": -60.87,
+     "sector_etf_change_pct": 16.11,
+     "relative_to_sector_pct": -76.98
+    },
+    "1mo": {
+     "stock_change_pct": -47.68,
+     "sector_etf_change_pct": -5.34,
+     "relative_to_sector_pct": -42.34
+    },
+    "ytd": {
+     "stock_change_pct": -54.85,
+     "sector_etf_change_pct": 16.21,
+     "relative_to_sector_pct": -71.06
+    },
+    "1d": {
+     "stock_change_pct": -15.49,
+     "sector_etf_change_pct": 1.84,
+     "relative_to_sector_pct": -17.33
+    },
+    "1w": {
+     "stock_change_pct": -11.26,
+     "sector_etf_change_pct": 7.25,
+     "relative_to_sector_pct": -18.51
+    },
+    "2w": {
+     "stock_change_pct": -21.43,
+     "sector_etf_change_pct": 2.0,
+     "relative_to_sector_pct": -23.43
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.38,
+   "vix_prev_close": 19.26,
+   "vix_change": -0.88,
+   "vix_date": "2026-12-02",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.06,
+   "sp500_date": "2026-12-03"
+  },
+  "get_events": {
+   "ticker": "MSTR",
+   "as_of": "2026-12-03",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 6,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-03",
+     "description": "MSTR Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 62,
+     "eps_estimate": 4.0504,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-10-29",
+     "description": "MSTR reported quarterly earnings after the close \u2014 EPS 44.75 vs 22.89 expected (beat, +95.5%)",
+     "source": "yfinance",
+     "days_ago": 35,
+     "eps_actual": 44.75,
+     "eps_estimate": 22.89,
+     "surprise": "beat",
+     "surprise_pct": 95.5,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

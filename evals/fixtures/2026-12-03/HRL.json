@@ -1,0 +1,326 @@
+{
+ "schema": 1,
+ "ticker": "HRL",
+ "trading_day": "2026-12-03",
+ "captured_at": "2026-12-03T21:08:22+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -11.6,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -11.6% \u2014 unusual for this stock (about 3.88x its normal move for that span, expected ~2.99%)",
+   "this week: -15.5% \u2014 elevated relative to this stock's own typical volatility (expected ~6.68%, 2.32x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: -15.72% \u2014 elevated for this stock (about 1.66x its normal move for that span, expected ~9.44%)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "HRL",
+   "price": 19.51,
+   "prev_close": 22.07,
+   "change_pct": -11.6,
+   "session_date": "2026-12-03",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 47.4,
+   "changes_pct": {
+    "1d": -11.6,
+    "1w": -15.5,
+    "2w": -15.72,
+    "1mo": -8.23,
+    "1y": -10.81,
+    "ytd": -11.96
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -11.6% \u2014 unusual for this stock (about 3.88x its normal move for that span, expected ~2.99%)",
+     "this week: -15.5% \u2014 elevated relative to this stock's own typical volatility (expected ~6.68%, 2.32x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: -15.72% \u2014 elevated for this stock (about 1.66x its normal move for that span, expected ~9.44%)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 19.53,
+    "change_pct": 0.09,
+    "as_of": "2026-12-03 16:07 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "HRL",
+   "headlines": [
+    {
+     "headline": "Hormel Foods Fiscal Fourth-Quarter Results, 2027 Earnings Outlook Miss Street Views",
+     "summary": "Hormel Foods' (HRL) fiscal fourth-quarter results lagged Wall Street's estimates, while its full-yea",
+     "datetime": 1796319907,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=90a39df92019ee1e13a3168eaee6254392717e1f61740ca2d70db95aa1eddaae"
+    },
+    {
+     "headline": "Hormel Foods Q4 Earnings Call Highlights",
+     "summary": "Hormel Foods (NYSE:HRL) expects fiscal 2027 adjusted earnings to decline from the prior year as it increases marketing spending, contends with freight costs and absorbs higher interest expenses tied...",
+     "datetime": 1796318156,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=86f0c61a2e370dae8d3fcb034cc8da13da871b0362a7d7df8418fd7f49d2f669"
+    },
+    {
+     "headline": "Hormel Raised Its Dividend for the 61st Straight Year, Then the Stock Fell More Than 14% in a Morning. It Pays $1.18 a Share and Earned 92 Cents. What a 66-Year-Old With 2,000 Shares Should Check Now",
+     "summary": "Hormel lifted its dividend to $1.18 a share on Nov. 23, then fell more than 14% on the morning of Dec. 3 after its results and outlook missed estimates. It earned 92 cents a share last year. Here is...",
+     "datetime": 1796316046,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=dadb8dead2b42419bb8855c42d9df7ab037ca094440aed9fa854179a7980eb48"
+    },
+    {
+     "headline": "Quantum Stocks Soar on Encryption Concerns; Salesforce Falls on Outlook | Stock Movers",
+     "summary": "On this episode of Stock Movers: - Cybersecurity and Quantum stocks, including the likes of CrowdStrike (CRWD) and Quantum Computing (QNT) are soaring amid growing concern that the encryption...",
+     "datetime": 1796313098,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=55eca78a25455b68b821b6ef2cf9088874104a7335aaaf9bc942d8ab0a18c5b5"
+    },
+    {
+     "headline": "Hormel Sinks 14% on Profit Outlook Far Below Forecasts: CEO Says It\u2019s \u201cThe Right Time to Invest\u201d",
+     "summary": "Key TakeawaysHormel Foods fell 14% after guiding fiscal 2027 adjusted EPS of $1. 32 to $1.",
+     "datetime": 1796310823,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=921c0e8afcb24fc75a7865ed14ffdb1d1903d428d8cb13aa5e4b723b60fc10e5"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "HRL",
+   "expiry": "2026-12-18",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 40.7,
+   "iv_chain_percentile": 7,
+   "skew_points": -11.5,
+   "put_call_ratio": 0.3,
+   "total_put_oi": 4886,
+   "total_call_oi": 16551
+  },
+  "get_options_positioning": {
+   "ticker": "HRL",
+   "spot": 19.51,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 21.0,
+   "resistance_walls": [
+    {
+     "strike": 24.0,
+     "open_interest": 5420
+    },
+    {
+     "strike": 25.0,
+     "open_interest": 2017
+    },
+    {
+     "strike": 23.0,
+     "open_interest": 1956
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 21.0,
+     "open_interest": 1391
+    },
+    {
+     "strike": 20.0,
+     "open_interest": 766
+    },
+    {
+     "strike": 19.0,
+     "open_interest": 733
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 40.7
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 36.0
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 33.7
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 22.0,
+     "volume": 481,
+     "open_interest": 386,
+     "vol_oi_ratio": 1.2,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 21.0,
+     "volume": 1021,
+     "open_interest": 1391,
+     "vol_oi_ratio": 0.7,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 18.0,
+     "volume": 307,
+     "open_interest": 432,
+     "vol_oi_ratio": 0.7,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 20.0,
+     "volume": 291,
+     "open_interest": 451,
+     "vol_oi_ratio": 0.6,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 21.0,
+     "volume": 127,
+     "open_interest": 705,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 16241,
+   "otm_put_oi": 1312,
+   "positioning_lean_score": 0.85,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "HRL",
+   "as_of": "2026-12-03",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.5,
+    "verdict": "leaning bullish",
+    "analysts": 10,
+    "counts": {
+     "strongBuy": 2,
+     "buy": 1,
+     "hold": 7,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.5 to 2.5)"
+   },
+   "price_target": {
+    "mean": 25.36,
+    "median": 26.0,
+    "high": 28.0,
+    "low": 23.0,
+    "current_price": 19.51,
+    "dispersion_pct": 19.7,
+    "upside_vs_mean_pct": 30.0,
+    "upside_vs_median_pct": 33.3
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "HRL",
+   "sector": "Consumer Defensive",
+   "sector_etf": "XLP",
+   "stock_session_date": "2026-12-03",
+   "sector_session_date": "2026-12-03",
+   "comparison": {
+    "1y": {
+     "stock_change_pct": -10.81,
+     "sector_etf_change_pct": 19.58,
+     "relative_to_sector_pct": -30.39
+    },
+    "1mo": {
+     "stock_change_pct": -8.23,
+     "sector_etf_change_pct": 3.07,
+     "relative_to_sector_pct": -11.3
+    },
+    "ytd": {
+     "stock_change_pct": -11.96,
+     "sector_etf_change_pct": 20.28,
+     "relative_to_sector_pct": -32.24
+    },
+    "1d": {
+     "stock_change_pct": -11.6,
+     "sector_etf_change_pct": 0.01,
+     "relative_to_sector_pct": -11.61
+    },
+    "1w": {
+     "stock_change_pct": -15.5,
+     "sector_etf_change_pct": -0.67,
+     "relative_to_sector_pct": -14.83
+    },
+    "2w": {
+     "stock_change_pct": -15.72,
+     "sector_etf_change_pct": 0.55,
+     "relative_to_sector_pct": -16.27
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.38,
+   "vix_prev_close": 19.26,
+   "vix_change": -0.88,
+   "vix_date": "2026-12-02",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.06,
+   "sp500_date": "2026-12-03"
+  },
+  "get_events": {
+   "ticker": "HRL",
+   "as_of": "2026-12-03",
+   "events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-03",
+     "description": "HRL Q4 2026 earnings scheduled (before the open)",
+     "source": "finnhub",
+     "days_until": 0,
+     "eps_estimate": 0.376,
+     "hour": "bmo"
+    },
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 6,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "ex_dividend",
+     "date": "2027-01-11",
+     "source": "yfinance",
+     "description": "HRL goes ex-dividend \u2014 expect a mechanical price drop of roughly the dividend",
+     "days_until": 39
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-24",
+     "description": "HRL Q1 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 83,
+     "eps_estimate": 0.3734
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

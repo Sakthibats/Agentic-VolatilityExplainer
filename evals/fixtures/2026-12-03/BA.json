@@ -1,0 +1,316 @@
+{
+ "schema": 1,
+ "ticker": "BA",
+ "trading_day": "2026-12-03",
+ "captured_at": "2026-12-03T21:07:05+00:00",
+ "selected_as": "control",
+ "change_pct": 0.39,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "BA",
+   "price": 173.57,
+   "prev_close": 172.9,
+   "change_pct": 0.39,
+   "session_date": "2026-12-03",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 29.2,
+   "changes_pct": {
+    "1d": 0.36,
+    "1w": 5.47,
+    "2w": 6.52,
+    "1mo": 0.13,
+    "1y": -15.51,
+    "ytd": -23.81
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 173.04,
+    "change_pct": -0.3,
+    "as_of": "2026-12-03 16:05 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "BA",
+   "headlines": [
+    {
+     "headline": "Embraer quietly pursues multimillion-dollar airplane deal",
+     "summary": "The airplane manufacturer signed a deal with British flag carrier British Airways.",
+     "datetime": 1796324248,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=db3a59b6c973d0665910ac4c3ab9c4e180fcd9297434a0ea87a52a648859b416"
+    },
+    {
+     "headline": "What Toronto Dominion Bank (TD) Said on Its Q4 Earnings Call",
+     "summary": "Toronto Dominion Bank (NYSE:TD) reported higher fourth-quarter earnings and raised its profitability and cost-savings targets, as executives outlined plans to continue share buybacks while investing...",
+     "datetime": 1796321629,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=dcc090ed21950478e4c02d93876a11bc1b0d7eb00d63e05baffea630a68cbe64"
+    },
+    {
+     "headline": "Lockheed\u2019s New Missile Shows a Path Forward for Defense Primes",
+     "summary": "The defense company introduced a new, lower-cost JASSM missile.",
+     "datetime": 1796310000,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=d8fae2b87e5a3acebceca0016a0220434c1b4222a9a21f11bf2ec699d402673a"
+    },
+    {
+     "headline": "GA Telesis Solidifies its Position as Leader in Next Generation Inventory with Acquisition of Airbus A220-300 for Disassembly",
+     "summary": "GA Telesis, LLC (\"GAT\"), a global leader in integrated aviation solutions and aircraft lifecycle management, announced today the acquisition of its first Airbus A220-300 aircraft for disassembly. The...",
+     "datetime": 1796306400,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=5282dfae0c17a1c9d6355d0d34d81661844b3d44a97ec8d06509984564fa2e19"
+    },
+    {
+     "headline": "How Huang's Hearing Will Unfold",
+     "summary": "Jensen Huang's closed-door interview with two House committees on Tuesday reportedly lasted some 12 hours.",
+     "datetime": 1796295826,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=69ef7091168d5e1a7ac938ae0bfecfe873bcb500c89c2af356f538aac53ffdf5"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "BA",
+   "expiry": "2026-12-18",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 35.0,
+   "iv_chain_percentile": 6,
+   "skew_points": 3.3,
+   "put_call_ratio": 0.53,
+   "total_put_oi": 75391,
+   "total_call_oi": 142417
+  },
+  "get_options_positioning": {
+   "ticker": "BA",
+   "spot": 173.53,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 175.0,
+   "resistance_walls": [
+    {
+     "strike": 300.0,
+     "open_interest": 15188
+    },
+    {
+     "strike": 250.0,
+     "open_interest": 13916
+    },
+    {
+     "strike": 240.0,
+     "open_interest": 13262
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 155.0,
+     "open_interest": 12069
+    },
+    {
+     "strike": 150.0,
+     "open_interest": 10332
+    },
+    {
+     "strike": 160.0,
+     "open_interest": 9442
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 35.0
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 32.8
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 32.3
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 270.0,
+     "volume": 1480,
+     "open_interest": 0,
+     "vol_oi_ratio": 1480.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 290.0,
+     "volume": 330,
+     "open_interest": 0,
+     "vol_oi_ratio": 330.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 255.0,
+     "volume": 263,
+     "open_interest": 0,
+     "vol_oi_ratio": 263.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 345.0,
+     "volume": 168,
+     "open_interest": 108,
+     "vol_oi_ratio": 1.6,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 182.5,
+     "volume": 213,
+     "open_interest": 260,
+     "vol_oi_ratio": 0.8,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 129475,
+   "otm_put_oi": 57141,
+   "positioning_lean_score": 0.39,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "BA",
+   "as_of": "2026-12-03",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.93,
+    "verdict": "leaning bullish",
+    "analysts": 28,
+    "counts": {
+     "strongBuy": 5,
+     "buy": 20,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.93 to 1.93)"
+   },
+   "price_target": {
+    "mean": 233.04,
+    "median": 235.0,
+    "high": 305.0,
+    "low": 157.0,
+    "current_price": 173.53,
+    "dispersion_pct": 63.5,
+    "upside_vs_mean_pct": 34.3,
+    "upside_vs_median_pct": 35.4
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "BA",
+   "sector": "Industrials",
+   "sector_etf": "XLI",
+   "stock_session_date": "2026-12-03",
+   "sector_session_date": "2026-12-03",
+   "comparison": {
+    "1y": {
+     "stock_change_pct": -15.51,
+     "sector_etf_change_pct": 14.08,
+     "relative_to_sector_pct": -29.59
+    },
+    "1mo": {
+     "stock_change_pct": 0.13,
+     "sector_etf_change_pct": 0.57,
+     "relative_to_sector_pct": -0.44
+    },
+    "ytd": {
+     "stock_change_pct": -23.81,
+     "sector_etf_change_pct": 9.93,
+     "relative_to_sector_pct": -33.74
+    },
+    "1d": {
+     "stock_change_pct": 0.36,
+     "sector_etf_change_pct": 0.83,
+     "relative_to_sector_pct": -0.47
+    },
+    "1w": {
+     "stock_change_pct": 5.47,
+     "sector_etf_change_pct": 5.74,
+     "relative_to_sector_pct": -0.27
+    },
+    "2w": {
+     "stock_change_pct": 6.52,
+     "sector_etf_change_pct": 4.64,
+     "relative_to_sector_pct": 1.88
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.38,
+   "vix_prev_close": 19.26,
+   "vix_change": -0.88,
+   "vix_date": "2026-12-02",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.06,
+   "sp500_date": "2026-12-03"
+  },
+  "get_events": {
+   "ticker": "BA",
+   "as_of": "2026-12-03",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 6,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-01-25",
+     "description": "BA Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 53,
+     "eps_estimate": -0.8478,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-10-27",
+     "description": "BA reported quarterly earnings before the open \u2014 EPS -0.34 vs -0.2 expected (miss, -70.0%)",
+     "source": "yfinance",
+     "days_ago": 37,
+     "eps_actual": -0.34,
+     "eps_estimate": -0.2,
+     "surprise": "miss",
+     "surprise_pct": -70.0,
+     "hour": "bmo"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

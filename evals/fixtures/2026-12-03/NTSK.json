@@ -1,0 +1,343 @@
+{
+ "schema": 1,
+ "ticker": "NTSK",
+ "trading_day": "2026-12-03",
+ "captured_at": "2026-12-03T21:07:47+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 30.76,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 30.76% \u2014 unusual for this stock (about 3.75x its normal move for that span, expected ~8.21%)",
+   "this week: 40.05% \u2014 elevated relative to this stock's own typical volatility (expected ~18.35%, 2.18x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 57.54% \u2014 elevated relative to this stock's own typical volatility (expected ~25.96%, 2.22x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 69.55% \u2014 elevated relative to this stock's own typical volatility (expected ~37.61%, 1.85x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past year: 107.1% \u2014 typical relative to this stock's own typical volatility (expected ~130.30%, 0.82x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "NTSK",
+   "price": 37.03,
+   "prev_close": 28.32,
+   "change_pct": 30.76,
+   "session_date": "2026-12-03",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 130.3,
+   "changes_pct": {
+    "1d": 30.76,
+    "1w": 40.05,
+    "2w": 57.54,
+    "1mo": 69.55,
+    "1y": 107.1,
+    "ytd": 119.11
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 30.76% \u2014 unusual for this stock (about 3.75x its normal move for that span, expected ~8.21%)",
+     "this week: 40.05% \u2014 elevated relative to this stock's own typical volatility (expected ~18.35%, 2.18x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 57.54% \u2014 elevated relative to this stock's own typical volatility (expected ~25.96%, 2.22x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 69.55% \u2014 elevated relative to this stock's own typical volatility (expected ~37.61%, 1.85x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past year: 107.1% \u2014 typical relative to this stock's own typical volatility (expected ~130.30%, 0.82x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 37.03,
+    "change_pct": 0.0,
+    "as_of": "2026-12-03 16:07 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "NTSK",
+   "headlines": [
+    {
+     "headline": "Amerx Reiterates Hold on Netskopeto Hold",
+     "summary": "Amerx  analyst Casey Ryan   reiterates Netskope (NASDAQ:NTSK) from Hold to Hold.",
+     "datetime": 1796293752,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=568b0f1cc6f62c455b39135043b10b9f13be030e60869b902ceef0e45c01b117"
+    },
+    {
+     "headline": "Citizens Maintains Market Outperform on Netskope, Raises Price Target to $37",
+     "summary": "Citizens  analyst Rustam Kanga   maintains Netskope (NASDAQ:NTSK) with a Market Outperform and raises the price target from $27 to $37.",
+     "datetime": 1796291766,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=9cc08a198c1bf72c60abb764ee9442dac3caa68e655435301b93d9cf75df0329"
+    },
+    {
+     "headline": "Mizuho Maintains Neutral on Netskope, Raises Price Target to $23",
+     "summary": "Mizuho  analyst Gregg Moskowitz   maintains Netskope (NASDAQ:NTSK) with a Neutral and raises the price target from $19 to $23.",
+     "datetime": 1796291557,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=f6ce166bc7b287d2bcc7a3dcf8e3c4b28d39f4539007f819e191522bf6b61380"
+    },
+    {
+     "headline": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as Scott Bessent Touts \u2018Unequivocal Success\u2019 in Iran\u2019s Operation Economic Outcast\u2014 CRM, SNOW, MSTR in Focus (UPDATED)",
+     "summary": "U.S. stocks were lower on Thursday, as the Dow Jones, S&amp;P 500, and Nasdaq 100 index futures declined, following Wednesday&#39;s mixed close.",
+     "datetime": 1796290665,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=995b9d9707a271280f533b73514bdd1d91ec347a66fbd063e05a15ebd2f6d459"
+    },
+    {
+     "headline": "Keybanc Maintains Overweight on Netskope, Raises Price Target to $37",
+     "summary": "Keybanc  analyst Eric Heath   maintains Netskope (NASDAQ:NTSK) with a Overweight and raises the price target from $30 to $37.",
+     "datetime": 1796290338,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=c3afd9eef6073abe213237f2f7ebea6f24881822e47632e708eb87ef78646efe"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "NTSK",
+   "expiry": "2026-12-18",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 93.5,
+   "iv_chain_percentile": 21,
+   "skew_points": 6.4,
+   "put_call_ratio": 0.33,
+   "total_put_oi": 11961,
+   "total_call_oi": 36249
+  },
+  "get_options_positioning": {
+   "ticker": "NTSK",
+   "spot": 37.03,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 20.0,
+   "resistance_walls": [
+    {
+     "strike": 22.5,
+     "open_interest": 12151
+    },
+    {
+     "strike": 30.0,
+     "open_interest": 3390
+    },
+    {
+     "strike": 29.0,
+     "open_interest": 2700
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 20.0,
+     "open_interest": 1877
+    },
+    {
+     "strike": 19.0,
+     "open_interest": 1534
+    },
+    {
+     "strike": 17.5,
+     "open_interest": 1064
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 93.5
+    }
+   ],
+   "term_structure_trend": "Insufficient data",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 35.0,
+     "volume": 166,
+     "open_interest": 1,
+     "vol_oi_ratio": 166.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 30.0,
+     "volume": 1359,
+     "open_interest": 124,
+     "vol_oi_ratio": 11.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 32.0,
+     "volume": 303,
+     "open_interest": 31,
+     "vol_oi_ratio": 9.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 36.0,
+     "volume": 595,
+     "open_interest": 93,
+     "vol_oi_ratio": 6.4,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 37.0,
+     "volume": 2129,
+     "open_interest": 1091,
+     "vol_oi_ratio": 2.0,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 0,
+   "otm_put_oi": 11961,
+   "positioning_lean_score": -1.0,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "NTSK",
+   "as_of": "2026-12-03",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-11-12",
+     "days_ago": 21,
+     "firm": "Mizuho",
+     "action": "maintained",
+     "from_grade": "Neutral",
+     "to_grade": "Neutral",
+     "price_target_from": 16.0,
+     "price_target_to": 19.0,
+     "is_rating_change": false,
+     "description": "Mizuho maintained its Neutral rating on NTSK and raised its price target from $16.0 to $19.0"
+    },
+    {
+     "date": "2026-11-09",
+     "days_ago": 24,
+     "firm": "RBC Capital",
+     "action": "maintained",
+     "from_grade": "Outperform",
+     "to_grade": "Outperform",
+     "price_target_from": 20.0,
+     "price_target_to": 23.0,
+     "is_rating_change": false,
+     "description": "RBC Capital maintained its Outperform rating on NTSK and raised its price target from $20.0 to $23.0"
+    },
+    {
+     "date": "2026-11-04",
+     "days_ago": 29,
+     "firm": "Cantor Fitzgerald",
+     "action": "initiated coverage",
+     "from_grade": null,
+     "to_grade": "Overweight",
+     "price_target_from": null,
+     "price_target_to": 28.0,
+     "is_rating_change": false,
+     "description": "Cantor Fitzgerald initiated coverage of NTSK at Overweight with a $28.0 price target"
+    }
+   ],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.95,
+    "verdict": "leaning bullish",
+    "analysts": 19,
+    "counts": {
+     "strongBuy": 4,
+     "buy": 12,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "deteriorating",
+    "trend_detail": "consensus softened over 3 months (score 1.83 to 1.95; bearish ratings 0 to 0)"
+   },
+   "price_target": {
+    "mean": 33.32,
+    "median": 35.0,
+    "high": 38.0,
+    "low": 23.0,
+    "current_price": 37.03,
+    "dispersion_pct": 45.0,
+    "upside_vs_mean_pct": -10.0,
+    "upside_vs_median_pct": -5.5
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "NTSK",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-03",
+   "sector_session_date": "2026-12-03",
+   "comparison": {
+    "1y": {
+     "stock_change_pct": 107.1,
+     "sector_etf_change_pct": 16.11,
+     "relative_to_sector_pct": 90.99
+    },
+    "1mo": {
+     "stock_change_pct": 69.55,
+     "sector_etf_change_pct": -5.34,
+     "relative_to_sector_pct": 74.89
+    },
+    "ytd": {
+     "stock_change_pct": 119.11,
+     "sector_etf_change_pct": 16.21,
+     "relative_to_sector_pct": 102.9
+    },
+    "1d": {
+     "stock_change_pct": 30.76,
+     "sector_etf_change_pct": 1.84,
+     "relative_to_sector_pct": 28.92
+    },
+    "1w": {
+     "stock_change_pct": 40.05,
+     "sector_etf_change_pct": 7.25,
+     "relative_to_sector_pct": 32.8
+    },
+    "2w": {
+     "stock_change_pct": 57.54,
+     "sector_etf_change_pct": 2.0,
+     "relative_to_sector_pct": 55.54
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.38,
+   "vix_prev_close": 19.26,
+   "vix_change": -0.88,
+   "vix_date": "2026-12-02",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.06,
+   "sp500_date": "2026-12-03"
+  },
+  "get_events": {
+   "ticker": "NTSK",
+   "as_of": "2026-12-03",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 6,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-02",
+     "description": "NTSK reported Q3 2027 earnings after the close \u2014 EPS -0.01 vs -0.0349 expected (beat, +71.3%)",
+     "source": "finnhub",
+     "days_ago": 1,
+     "eps_actual": -0.01,
+     "eps_estimate": -0.0349,
+     "surprise": "beat",
+     "surprise_pct": 71.3,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}
