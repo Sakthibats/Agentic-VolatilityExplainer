@@ -1,0 +1,389 @@
+{
+ "schema": 1,
+ "ticker": "NVDA",
+ "trading_day": "2026-12-04",
+ "captured_at": "2026-12-05T03:00:56+00:00",
+ "selected_as": "move",
+ "change_pct": -7.81,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -7.81% \u2014 typical relative to this stock's own typical volatility (expected ~8.65%, 0.9x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: -7.61% \u2014 typical relative to this stock's own typical volatility (expected ~19.34%, 0.39x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past month: -30.53% \u2014 typical relative to this stock's own typical volatility (expected ~39.64%, 0.77x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "NVDA",
+   "price": 138.81,
+   "prev_close": 150.57,
+   "change_pct": -7.81,
+   "session_date": "2026-12-04",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 137.3,
+   "changes_pct": {
+    "1d": -7.81,
+    "1w": -7.61,
+    "2w": -4.76,
+    "1mo": -30.53,
+    "1y": -22.4,
+    "ytd": -26.21
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -7.81% \u2014 typical relative to this stock's own typical volatility (expected ~8.65%, 0.9x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: -7.61% \u2014 typical relative to this stock's own typical volatility (expected ~19.34%, 0.39x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past month: -30.53% \u2014 typical relative to this stock's own typical volatility (expected ~39.64%, 0.77x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 133.63,
+    "change_pct": -3.73,
+    "as_of": "2026-12-04 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "NVDA",
+   "headlines": [
+    {
+     "headline": "Nvidia delays quarterly report over Huang\u2019s affair",
+     "summary": "Nvidia has delayed filing its quarterly report over the investigation into Jensen Huang\u2019s affair with a senior executive.",
+     "datetime": 1796434489,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=dafcfc045137d73bc3e110eb67c1afc1462f24ee31897e5a2f3703a52656406a"
+    },
+    {
+     "headline": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
+     "summary": "Nvidia said in a filing with the SEC that it is still investigating whether Jensen Huang's affair with Alice Huang violated U.S. laws or company policies.",
+     "datetime": 1796434471,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ba6f4af217d9bb919da870490f140ab4ef74a22e7c8f1585e489b6bd07e48c46"
+    },
+    {
+     "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+     "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+     "datetime": 1796434148,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=aa8f6a552be031bfbaa26ada48304326002be81a05d74c85203e55152f46cd1a"
+    },
+    {
+     "headline": "Nebius Group (NBIS) is Losing Big Ahead of This Crucial Event",
+     "summary": "Nebius Group NV (NASDAQ:NBIS) is one of the 10 Stocks Investors Are Fleeing. Nebius Group dropped its share price by 11.49 percent on Friday to finish at $101.65, mirroring pessimism in the broader...",
+     "datetime": 1796434106,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=789a9e0bae2194834a0d4d564d8026106a9b65efb1b511d123f0cfe551c5b735"
+    },
+    {
+     "headline": "Is a Japan-Style Downturn Possible in the U.S.?",
+     "summary": "The Japanese stock market crashed in 1990 and didn\u2019t exceed its previous peak until 2024. Could such a long-term bear market happen in the U.S.?",
+     "datetime": 1796433602,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=2af4926adbbd187d0aee74566864f754aecb803cac60bd88eb3996ccc11e40b5"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "NVDA",
+   "expiry": "2026-12-24",
+   "days_to_expiry": 19,
+   "atm_iv_pct": 66.0,
+   "iv_chain_percentile": 4,
+   "skew_points": 2.9,
+   "put_call_ratio": 0.63,
+   "total_put_oi": 83048,
+   "total_call_oi": 131232
+  },
+  "get_options_positioning": {
+   "ticker": "NVDA",
+   "spot": 138.81,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 165.0,
+   "resistance_walls": [
+    {
+     "strike": 170.0,
+     "open_interest": 109547
+    },
+    {
+     "strike": 200.0,
+     "open_interest": 92800
+    },
+    {
+     "strike": 190.0,
+     "open_interest": 87532
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 200.0,
+     "open_interest": 72820
+    },
+    {
+     "strike": 120.0,
+     "open_interest": 61826
+    },
+    {
+     "strike": 80.0,
+     "open_interest": 56644
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 71.2
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 19,
+     "atm_iv_pct": 66.0
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 26,
+     "atm_iv_pct": 61.6
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 22.0,
+     "volume": 5288,
+     "open_interest": 2,
+     "vol_oi_ratio": 2644.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 39.0,
+     "volume": 2575,
+     "open_interest": 0,
+     "vol_oi_ratio": 2575.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 38.0,
+     "volume": 1935,
+     "open_interest": 0,
+     "vol_oi_ratio": 1935.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 280.0,
+     "volume": 564,
+     "open_interest": 116,
+     "vol_oi_ratio": 4.9,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 240.0,
+     "volume": 1387,
+     "open_interest": 288,
+     "vol_oi_ratio": 4.8,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 1718966,
+   "otm_put_oi": 903520,
+   "positioning_lean_score": 0.31,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "NVDA",
+   "as_of": "2026-12-05",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-11-12",
+     "days_ago": 23,
+     "firm": "Melius Research",
+     "action": "downgrade",
+     "from_grade": "Buy",
+     "to_grade": "Hold",
+     "price_target_from": 315.0,
+     "price_target_to": 185.0,
+     "is_rating_change": true,
+     "description": "Melius Research downgraded NVDA from Buy to Hold and cut its price target from $315.0 to $185.0"
+    },
+    {
+     "date": "2026-11-12",
+     "days_ago": 23,
+     "firm": "DA Davidson",
+     "action": "maintained",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 300.0,
+     "price_target_to": 200.0,
+     "is_rating_change": false,
+     "description": "DA Davidson maintained its Buy rating on NVDA and cut its price target from $300.0 to $200.0"
+    },
+    {
+     "date": "2026-11-12",
+     "days_ago": 23,
+     "firm": "Craig-Hallum",
+     "action": "downgrade",
+     "from_grade": "Buy",
+     "to_grade": "Hold",
+     "price_target_from": null,
+     "price_target_to": 180.0,
+     "is_rating_change": true,
+     "description": "Craig-Hallum downgraded NVDA from Buy to Hold with a $180.0 price target"
+    },
+    {
+     "date": "2026-11-12",
+     "days_ago": 23,
+     "firm": "B of A Securities",
+     "action": "maintained",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 350.0,
+     "price_target_to": 280.0,
+     "is_rating_change": false,
+     "description": "B of A Securities maintained its Buy rating on NVDA and cut its price target from $350.0 to $280.0"
+    },
+    {
+     "date": "2026-11-12",
+     "days_ago": 23,
+     "firm": "BMO Capital",
+     "action": "maintained",
+     "from_grade": "Outperform",
+     "to_grade": "Outperform",
+     "price_target_from": 340.0,
+     "price_target_to": 240.0,
+     "is_rating_change": false,
+     "description": "BMO Capital maintained its Outperform rating on NVDA and cut its price target from $340.0 to $240.0"
+    }
+   ],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.1,
+    "verdict": "leaning bullish",
+    "analysts": 63,
+    "counts": {
+     "strongBuy": 10,
+     "buy": 39,
+     "hold": 12,
+     "sell": 2,
+     "strongSell": 0
+    },
+    "trend": "deteriorating",
+    "trend_detail": "consensus softened over 3 months (score 1.9 to 2.1; bearish ratings 1 to 2)"
+   },
+   "price_target": {
+    "mean": 239.11,
+    "median": 235.0,
+    "high": 369.0,
+    "low": 130.0,
+    "current_price": 138.81,
+    "dispersion_pct": 100.0,
+    "upside_vs_mean_pct": 72.3,
+    "upside_vs_median_pct": 69.3
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "NVDA",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-04",
+   "sector_session_date": "2026-12-04",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": -4.76,
+     "sector_etf_change_pct": 0.07,
+     "relative_to_sector_pct": -4.83
+    },
+    "1mo": {
+     "stock_change_pct": -30.53,
+     "sector_etf_change_pct": -8.89,
+     "relative_to_sector_pct": -21.64
+    },
+    "1y": {
+     "stock_change_pct": -22.4,
+     "sector_etf_change_pct": 11.48,
+     "relative_to_sector_pct": -33.88
+    },
+    "1d": {
+     "stock_change_pct": -7.81,
+     "sector_etf_change_pct": -3.76,
+     "relative_to_sector_pct": -4.05
+    },
+    "1w": {
+     "stock_change_pct": -7.61,
+     "sector_etf_change_pct": 0.41,
+     "relative_to_sector_pct": -8.02
+    },
+    "ytd": {
+     "stock_change_pct": -26.21,
+     "sector_etf_change_pct": 11.84,
+     "relative_to_sector_pct": -38.05
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.46,
+   "vix_prev_close": 18.38,
+   "vix_change": 0.08,
+   "vix_date": "2026-12-03",
+   "vix_source": "fred",
+   "sp500_change_pct": -1.47,
+   "sp500_date": "2026-12-04"
+  },
+  "get_events": {
+   "ticker": "NVDA",
+   "as_of": "2026-12-05",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 4,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-23",
+     "description": "NVDA Q4 2027 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 80,
+     "eps_estimate": 2.9375,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-02",
+     "source": "yfinance",
+     "description": "NVDA went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 3
+    },
+    {
+     "type": "earnings",
+     "date": "2026-11-17",
+     "description": "NVDA reported Q3 2027 earnings after the close \u2014 EPS 2.68 vs 2.5252 expected (beat, +6.1%)",
+     "source": "finnhub",
+     "days_ago": 18,
+     "eps_actual": 2.68,
+     "eps_estimate": 2.5252,
+     "surprise": "beat",
+     "surprise_pct": 6.1,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

@@ -1,0 +1,315 @@
+{
+ "schema": 1,
+ "ticker": "DOCU",
+ "trading_day": "2026-12-04",
+ "captured_at": "2026-12-05T03:01:24+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 15.07,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 15.07% \u2014 unusual for this stock (about 3.49x its normal move for that span, expected ~4.32%)",
+   "this week: 9.38% \u2014 typical relative to this stock's own typical volatility (expected ~9.65%, 0.97x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past 2 weeks: 17.61% \u2014 typical relative to this stock's own typical volatility (expected ~13.65%, 1.29x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "DOCU",
+   "price": 88.28,
+   "prev_close": 76.72,
+   "change_pct": 15.07,
+   "session_date": "2026-12-04",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 68.5,
+   "changes_pct": {
+    "1d": 15.07,
+    "1w": 9.38,
+    "2w": 17.61,
+    "1mo": 9.66,
+    "1y": 25.01,
+    "ytd": 36.13
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 15.07% \u2014 unusual for this stock (about 3.49x its normal move for that span, expected ~4.32%)",
+     "this week: 9.38% \u2014 typical relative to this stock's own typical volatility (expected ~9.65%, 0.97x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past 2 weeks: 17.61% \u2014 typical relative to this stock's own typical volatility (expected ~13.65%, 1.29x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 87.78,
+    "change_pct": -0.57,
+    "as_of": "2026-12-04 19:58 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "DOCU",
+   "headlines": [
+    {
+     "headline": "DocuSign stock soars 15% to highest level in 18 months. Why one analyst thinks it's a buy.",
+     "summary": "Docusign shares rallied to a new 18-month high Friday on the back of a solid earnings report and bullish commentary from analysts.",
+     "datetime": 1796421323,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=562c7dba3ea669de2704b733a81fbe52f830492fb585ed3eaefa91a31efc7646"
+    },
+    {
+     "headline": "Docusign Stock Has Nearly Doubled From Its Low. Time to Take Profits?",
+     "summary": "Docusign beat estimates, raised guidance, and sent its shares climbing after hours, yet the company still grows revenue in single digits. Does the market's rich price tag demand more than AI contract...",
+     "datetime": 1796419369,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=12d9ca7fc4c90afcc213e2ac7d93e245e607d6e8a7460d4bfb01d6ee59eedef0"
+    },
+    {
+     "headline": "DocuSign earnings analysis: questions answered and next catalysts",
+     "summary": "Investing.com -- DocuSign Inc (DOCU) is trading at $88.17 (+14.93%) as of Dec 4, 3:02 PM EST. That is just under its 52-week high of $93.34, with a market cap of about $16.5B.",
+     "datetime": 1796416888,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=9391e06a24db585197dde32d3bab8143fb1841e5706e79136a2a941fd59879e0"
+    },
+    {
+     "headline": "DocuSign Jumped 14% After Earnings. Here\u2019s How Much That Move Was Worth to WCLD",
+     "summary": "DocuSign rallied hard on a day when the Nasdaq slid and NVIDIA stumbled, yet owners of one cloud fund barely felt it. The reason lies in how the fund divides its money, and it cuts both ways.",
+     "datetime": 1796415465,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=4156403471ca8f9cf0f786b28942a9a68de76d09c16ebc761c43d2aacd9e6c09"
+    },
+    {
+     "headline": "DocuSign\u2019s agreement management tools gain traction, but Yorkville Ives sticks with neutral stance",
+     "summary": "Yorkville Ives & Co has retained its 'in line' rating and US$72 price target on DocuSign Inc (NASDAQ:DOCU, the United States-based electronic signature software company, despite a stronger quarterly...",
+     "datetime": 1796413440,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=c753ac2930f8ca6a58023a5442957a37200fd364ece0d54a8745604331fbe08b"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "DOCU",
+   "expiry": "2026-12-24",
+   "days_to_expiry": 19,
+   "atm_iv_pct": 53.9,
+   "iv_chain_percentile": 10,
+   "skew_points": 11.1,
+   "put_call_ratio": 1.77,
+   "total_put_oi": 1174,
+   "total_call_oi": 665
+  },
+  "get_options_positioning": {
+   "ticker": "DOCU",
+   "spot": 88.28,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 67.5,
+   "resistance_walls": [
+    {
+     "strike": 95.0,
+     "open_interest": 2165
+    },
+    {
+     "strike": 65.0,
+     "open_interest": 1604
+    },
+    {
+     "strike": 75.0,
+     "open_interest": 1085
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 25.0,
+     "open_interest": 2690
+    },
+    {
+     "strike": 30.0,
+     "open_interest": 1392
+    },
+    {
+     "strike": 40.0,
+     "open_interest": 911
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 51.6
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 19,
+     "atm_iv_pct": 53.9
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 26,
+     "atm_iv_pct": 54.0
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 90.0,
+     "volume": 245,
+     "open_interest": 0,
+     "vol_oi_ratio": 245.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 83.0,
+     "volume": 1011,
+     "open_interest": 11,
+     "vol_oi_ratio": 91.9,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 85.0,
+     "volume": 631,
+     "open_interest": 10,
+     "vol_oi_ratio": 63.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 160.0,
+     "volume": 551,
+     "open_interest": 156,
+     "vol_oi_ratio": 3.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 100.0,
+     "volume": 797,
+     "open_interest": 542,
+     "vol_oi_ratio": 1.5,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 5803,
+   "otm_put_oi": 13743,
+   "positioning_lean_score": -0.41,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "DOCU",
+   "as_of": "2026-12-05",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "hold",
+    "score": 2.79,
+    "verdict": "neutral",
+    "analysts": 19,
+    "counts": {
+     "strongBuy": 2,
+     "buy": 2,
+     "hold": 14,
+     "sell": 0,
+     "strongSell": 1
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.8 to 2.79)"
+   },
+   "price_target": {
+    "mean": 76.53,
+    "median": 75.0,
+    "high": 90.0,
+    "low": 61.0,
+    "current_price": 88.28,
+    "dispersion_pct": 37.9,
+    "upside_vs_mean_pct": -13.3,
+    "upside_vs_median_pct": -15.0
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "DOCU",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-04",
+   "sector_session_date": "2026-12-04",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": 17.61,
+     "sector_etf_change_pct": 0.07,
+     "relative_to_sector_pct": 17.54
+    },
+    "1mo": {
+     "stock_change_pct": 9.66,
+     "sector_etf_change_pct": -8.89,
+     "relative_to_sector_pct": 18.55
+    },
+    "1y": {
+     "stock_change_pct": 25.01,
+     "sector_etf_change_pct": 11.48,
+     "relative_to_sector_pct": 13.53
+    },
+    "1d": {
+     "stock_change_pct": 15.07,
+     "sector_etf_change_pct": -3.76,
+     "relative_to_sector_pct": 18.83
+    },
+    "1w": {
+     "stock_change_pct": 9.38,
+     "sector_etf_change_pct": 0.41,
+     "relative_to_sector_pct": 8.97
+    },
+    "ytd": {
+     "stock_change_pct": 36.13,
+     "sector_etf_change_pct": 11.84,
+     "relative_to_sector_pct": 24.29
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.46,
+   "vix_prev_close": 18.38,
+   "vix_change": 0.08,
+   "vix_date": "2026-12-03",
+   "vix_source": "fred",
+   "sp500_change_pct": -1.47,
+   "sp500_date": "2026-12-04"
+  },
+  "get_events": {
+   "ticker": "DOCU",
+   "as_of": "2026-12-05",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 4,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-03",
+     "description": "DOCU reported Q3 2027 earnings after the close \u2014 EPS 1.25 vs 1.2009 expected (beat, +4.1%)",
+     "source": "finnhub",
+     "days_ago": 2,
+     "eps_actual": 1.25,
+     "eps_estimate": 1.2009,
+     "surprise": "beat",
+     "surprise_pct": 4.1,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

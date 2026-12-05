@@ -1,0 +1,323 @@
+{
+ "schema": 1,
+ "ticker": "GOOGL",
+ "trading_day": "2026-12-04",
+ "captured_at": "2026-12-05T03:00:29+00:00",
+ "selected_as": "control",
+ "change_pct": -2.17,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "GOOGL",
+   "price": 285.39,
+   "prev_close": 291.71,
+   "change_pct": -2.17,
+   "session_date": "2026-12-04",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 46.6,
+   "changes_pct": {
+    "1d": -2.17,
+    "1w": 3.79,
+    "2w": 4.67,
+    "1mo": -1.23,
+    "1y": -10.48,
+    "ytd": -9.27
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 281.89,
+    "change_pct": -1.23,
+    "as_of": "2026-12-04 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "GOOGL",
+   "headlines": [
+    {
+     "headline": "Google reveals major deadline amid quantum risks",
+     "summary": "Websites have until March 15, 2027, to replace certificates that rely on the affected keys or face warnings in Chrome.",
+     "datetime": 1796432400,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=282581c2aa31f8ea18a7ba74299a2723a354feb5fc21c345839514e96fe56f6b"
+    },
+    {
+     "headline": "Standard Chartered revises Bitcoin price targets on AI threats",
+     "summary": "Standard Chartered revises Bitcoin\u2019s price targets through 2030.",
+     "datetime": 1796429211,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e0ef2896a0a85320342aed243a705acd40ab85911f4f24922b12f593019a398c"
+    },
+    {
+     "headline": "Warren Buffett: How He Did It",
+     "summary": "What was his secret sauce? Deep research, a focus on blue-chip companies, and the ability to make quick decisions.",
+     "datetime": 1796424840,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3925e63f93f05aadc86f2a68fbaea8ea9da6ced8710027728e98c215b743417c"
+    },
+    {
+     "headline": "We Found a Use for AI: SEC Filings",
+     "summary": "Companies appear to be using artificial intelligence to write reports filed with the SEC.",
+     "datetime": 1796424600,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=d97ccc29aeabafa013988720213ab0656979d34ede52513392189c02a7963203"
+    },
+    {
+     "headline": "Fortanix Provides Organizations with a Clear Path to Post-Quantum Cryptography Migration Following NSA's Call for Immediate Action",
+     "summary": "SANTA CLARA, Calif., December 04, 2026--Fortanix\u00ae Inc., a global leader in data and AI security and pioneer of Confidential Computing, today highlights its established platform for helping...",
+     "datetime": 1796424120,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=14de9ed2dd30f379b92f62f1bab4abdb25fd3158bc11c28f1349702b8027bef8"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "GOOGL",
+   "expiry": "2026-12-24",
+   "days_to_expiry": 19,
+   "atm_iv_pct": 39.9,
+   "iv_chain_percentile": 2,
+   "skew_points": 1.5,
+   "put_call_ratio": 0.58,
+   "total_put_oi": 8724,
+   "total_call_oi": 15108
+  },
+  "get_options_positioning": {
+   "ticker": "GOOGL",
+   "spot": 285.39,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 290.0,
+   "resistance_walls": [
+    {
+     "strike": 300.0,
+     "open_interest": 36939
+    },
+    {
+     "strike": 310.0,
+     "open_interest": 26157
+    },
+    {
+     "strike": 380.0,
+     "open_interest": 19684
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 290.0,
+     "open_interest": 14537
+    },
+    {
+     "strike": 250.0,
+     "open_interest": 13552
+    },
+    {
+     "strike": 300.0,
+     "open_interest": 12748
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 40.4
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 19,
+     "atm_iv_pct": 39.9
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 26,
+     "atm_iv_pct": 37.4
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 475.0,
+     "volume": 670,
+     "open_interest": 0,
+     "vol_oi_ratio": 670.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 415.0,
+     "volume": 124,
+     "open_interest": 0,
+     "vol_oi_ratio": 124.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 490.0,
+     "volume": 106,
+     "open_interest": 0,
+     "vol_oi_ratio": 106.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 317.5,
+     "volume": 397,
+     "open_interest": 38,
+     "vol_oi_ratio": 10.4,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 282.5,
+     "volume": 207,
+     "open_interest": 177,
+     "vol_oi_ratio": 1.2,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 343239,
+   "otm_put_oi": 163739,
+   "positioning_lean_score": 0.35,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "GOOGL",
+   "as_of": "2026-12-05",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.92,
+    "verdict": "leaning bullish",
+    "analysts": 59,
+    "counts": {
+     "strongBuy": 11,
+     "buy": 42,
+     "hold": 6,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.87 to 1.92)"
+   },
+   "price_target": {
+    "mean": 394.39,
+    "median": 390.0,
+    "high": 500.0,
+    "low": 300.0,
+    "current_price": 285.39,
+    "dispersion_pct": 50.7,
+    "upside_vs_mean_pct": 38.2,
+    "upside_vs_median_pct": 36.7
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "GOOGL",
+   "sector": "Communication Services",
+   "sector_etf": "XLC",
+   "stock_session_date": "2026-12-04",
+   "sector_session_date": "2026-12-04",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": 4.67,
+     "sector_etf_change_pct": 5.13,
+     "relative_to_sector_pct": -0.46
+    },
+    "1mo": {
+     "stock_change_pct": -1.23,
+     "sector_etf_change_pct": 2.92,
+     "relative_to_sector_pct": -4.15
+    },
+    "1y": {
+     "stock_change_pct": -10.48,
+     "sector_etf_change_pct": -5.01,
+     "relative_to_sector_pct": -5.47
+    },
+    "1d": {
+     "stock_change_pct": -2.17,
+     "sector_etf_change_pct": -0.55,
+     "relative_to_sector_pct": -1.62
+    },
+    "1w": {
+     "stock_change_pct": 3.79,
+     "sector_etf_change_pct": 0.51,
+     "relative_to_sector_pct": 3.28
+    },
+    "ytd": {
+     "stock_change_pct": -9.27,
+     "sector_etf_change_pct": -6.75,
+     "relative_to_sector_pct": -2.52
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.46,
+   "vix_prev_close": 18.38,
+   "vix_change": 0.08,
+   "vix_date": "2026-12-03",
+   "vix_source": "fred",
+   "sp500_change_pct": -1.47,
+   "sp500_date": "2026-12-04"
+  },
+  "get_events": {
+   "ticker": "GOOGL",
+   "as_of": "2026-12-05",
+   "events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-07",
+     "source": "yfinance",
+     "description": "GOOGL goes ex-dividend \u2014 expect a mechanical price drop of roughly the dividend",
+     "days_until": 2
+    },
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 4,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-02",
+     "description": "GOOGL Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 59,
+     "eps_estimate": 3.2257,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-10-28",
+     "description": "GOOGL reported quarterly earnings after the close \u2014 EPS 2.12 vs 3.01 expected (miss, -29.6%)",
+     "source": "yfinance",
+     "days_ago": 38,
+     "eps_actual": 2.12,
+     "eps_estimate": 3.01,
+     "surprise": "miss",
+     "surprise_pct": -29.6,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

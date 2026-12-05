@@ -1,0 +1,323 @@
+{
+ "schema": 1,
+ "ticker": "NBIS",
+ "trading_day": "2026-12-04",
+ "captured_at": "2026-12-05T03:01:51+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -11.49,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -11.49% \u2014 typical relative to this stock's own typical volatility (expected ~10.66%, 1.08x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 13.63% \u2014 typical relative to this stock's own typical volatility (expected ~23.83%, 0.57x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: -28.17% \u2014 typical relative to this stock's own typical volatility (expected ~48.84%, 0.58x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "NBIS",
+   "price": 101.65,
+   "prev_close": 114.85,
+   "change_pct": -11.49,
+   "session_date": "2026-12-04",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 169.2,
+   "changes_pct": {
+    "1d": -11.49,
+    "1w": 13.63,
+    "2w": 4.88,
+    "1mo": -28.17,
+    "1y": 2.76,
+    "ytd": 13.01
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -11.49% \u2014 typical relative to this stock's own typical volatility (expected ~10.66%, 1.08x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 13.63% \u2014 typical relative to this stock's own typical volatility (expected ~23.83%, 0.57x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: -28.17% \u2014 typical relative to this stock's own typical volatility (expected ~48.84%, 0.58x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 98.73,
+    "change_pct": -2.87,
+    "as_of": "2026-12-04 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "NBIS",
+   "headlines": [
+    {
+     "headline": "Nebius Group (NBIS) is Losing Big Ahead of This Crucial Event",
+     "summary": "Nebius Group NV (NASDAQ:NBIS) is one of the 10 Stocks Investors Are Fleeing. Nebius Group dropped its share price by 11.49 percent on Friday to finish at $101.65, mirroring pessimism in the broader...",
+     "datetime": 1796434106,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=789a9e0bae2194834a0d4d564d8026106a9b65efb1b511d123f0cfe551c5b735"
+    },
+    {
+     "headline": "Nebius Group Maps Out Financing for $45 Billion AI Buildout and 1-Gigawatt Expansion",
+     "summary": "Nebius Group (NASDAQ:NBIS) plans to add 1 gigawatt of capacity in 2027 and expects customer prepayments and asset-backed financing to cover much of its projected capital spending, Head of Investor...",
+     "datetime": 1796429529,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0ab81ce7857196a8c7394fa168f9987a3ecc542acc10ecda40d49572c3757a04"
+    },
+    {
+     "headline": "Sector Update: Tech Stocks Fall Late Afternoon",
+     "summary": "Tech stocks slumped late Friday afternoon with the State Street Technology Select Sector SPDR ETF (X",
+     "datetime": 1796416722,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=58c14754a44d6196361e3471d24bab82be8e1cb6da4e3e541e07a74360c0de15"
+    },
+    {
+     "headline": "IREN Just Plunged 10% as OpenAI\u2019s Revenue Report Hits AI Cloud Stocks. Here\u2019s What It Means for a 66-Year-Old With $100,000 in IREN",
+     "summary": "A single report on OpenAI's revenue pace sent neocloud stocks reeling, and IREN's heavy debt and uncommitted funding make the jolt hit harder for retirees. What should a shareholder near retirement...",
+     "datetime": 1796414744,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=8162ebea19a56472d7b4a5b52fce8e16882a155963b145b53ce570d0dfbaadbc"
+    },
+    {
+     "headline": "Nebius Stocks Tumble 11.89% as Neocloud Selloff Deepens on OpenAI Report",
+     "summary": "Nebius grew revenue 571% last quarter, yet investors dumped AI cloud providers on fears that model developers will slow spending.",
+     "datetime": 1796409358,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e2e00aa6b067d325e82722e415c4a28b9b630afbca3ac2b47a21715229bb86bc"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "NBIS",
+   "expiry": "2026-12-24",
+   "days_to_expiry": 19,
+   "atm_iv_pct": 114.4,
+   "iv_chain_percentile": 32,
+   "skew_points": -4.7,
+   "put_call_ratio": 0.6,
+   "total_put_oi": 6446,
+   "total_call_oi": 10822
+  },
+  "get_options_positioning": {
+   "ticker": "NBIS",
+   "spot": 101.65,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 125.0,
+   "resistance_walls": [
+    {
+     "strike": 180.0,
+     "open_interest": 11978
+    },
+    {
+     "strike": 300.0,
+     "open_interest": 10975
+    },
+    {
+     "strike": 230.0,
+     "open_interest": 10834
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 80.0,
+     "open_interest": 9094
+    },
+    {
+     "strike": 140.0,
+     "open_interest": 6211
+    },
+    {
+     "strike": 23.0,
+     "open_interest": 5566
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 122.7
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 19,
+     "atm_iv_pct": 114.4
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 26,
+     "atm_iv_pct": 110.0
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 280.0,
+     "volume": 326,
+     "open_interest": 0,
+     "vol_oi_ratio": 326.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 300.0,
+     "volume": 290,
+     "open_interest": 0,
+     "vol_oi_ratio": 290.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 107.0,
+     "volume": 567,
+     "open_interest": 10,
+     "vol_oi_ratio": 56.7,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 112.0,
+     "volume": 512,
+     "open_interest": 15,
+     "vol_oi_ratio": 34.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 108.0,
+     "volume": 158,
+     "open_interest": 10,
+     "vol_oi_ratio": 15.8,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 147712,
+   "otm_put_oi": 74586,
+   "positioning_lean_score": 0.33,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "NBIS",
+   "as_of": "2026-12-05",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.13,
+    "verdict": "leaning bullish",
+    "analysts": 23,
+    "counts": {
+     "strongBuy": 4,
+     "buy": 13,
+     "hold": 5,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 2.38 to 2.13; bearish ratings 2 to 1)"
+   },
+   "price_target": {
+    "mean": 226.62,
+    "median": 223.0,
+    "high": 380.0,
+    "low": 84.0,
+    "current_price": 101.65,
+    "dispersion_pct": 130.6,
+    "upside_vs_mean_pct": 122.9,
+    "upside_vs_median_pct": 119.4
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "NBIS",
+   "sector": "Communication Services",
+   "sector_etf": "XLC",
+   "stock_session_date": "2026-12-04",
+   "sector_session_date": "2026-12-04",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": 4.88,
+     "sector_etf_change_pct": 5.13,
+     "relative_to_sector_pct": -0.25
+    },
+    "1mo": {
+     "stock_change_pct": -28.17,
+     "sector_etf_change_pct": 2.92,
+     "relative_to_sector_pct": -31.09
+    },
+    "1y": {
+     "stock_change_pct": 2.76,
+     "sector_etf_change_pct": -5.01,
+     "relative_to_sector_pct": 7.77
+    },
+    "1d": {
+     "stock_change_pct": -11.49,
+     "sector_etf_change_pct": -0.55,
+     "relative_to_sector_pct": -10.94
+    },
+    "1w": {
+     "stock_change_pct": 13.63,
+     "sector_etf_change_pct": 0.51,
+     "relative_to_sector_pct": 13.12
+    },
+    "ytd": {
+     "stock_change_pct": 13.01,
+     "sector_etf_change_pct": -6.75,
+     "relative_to_sector_pct": 19.76
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.46,
+   "vix_prev_close": 18.38,
+   "vix_change": 0.08,
+   "vix_date": "2026-12-03",
+   "vix_source": "fred",
+   "sp500_change_pct": -1.47,
+   "sp500_date": "2026-12-04"
+  },
+  "get_events": {
+   "ticker": "NBIS",
+   "as_of": "2026-12-05",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 4,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-10",
+     "description": "NBIS Q4 2026 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 67,
+     "eps_estimate": -0.7905
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-12",
+     "description": "NBIS reported Q3 2026 earnings before the open \u2014 EPS 0.305 vs -0.7021 expected (beat, +143.4%)",
+     "source": "finnhub",
+     "days_ago": 23,
+     "eps_actual": 0.305,
+     "eps_estimate": -0.7021,
+     "surprise": "beat",
+     "surprise_pct": 143.4,
+     "hour": "bmo"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

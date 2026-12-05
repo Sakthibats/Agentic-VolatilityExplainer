@@ -1,0 +1,381 @@
+{
+ "schema": 1,
+ "ticker": "CRWV",
+ "trading_day": "2026-12-04",
+ "captured_at": "2026-12-05T03:01:44+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -12.23,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -12.23% \u2014 typical relative to this stock's own typical volatility (expected ~10.08%, 1.21x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 8.58% \u2014 typical relative to this stock's own typical volatility (expected ~22.54%, 0.38x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past year: -39.59% \u2014 typical relative to this stock's own typical volatility (expected ~160.00%, 0.25x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "CRWV",
+   "price": 47.94,
+   "prev_close": 54.62,
+   "change_pct": -12.23,
+   "session_date": "2026-12-04",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 160.0,
+   "changes_pct": {
+    "1d": -12.23,
+    "1w": 8.58,
+    "2w": 6.75,
+    "1mo": -0.99,
+    "1y": -39.59,
+    "ytd": -39.56
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -12.23% \u2014 typical relative to this stock's own typical volatility (expected ~10.08%, 1.21x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 8.58% \u2014 typical relative to this stock's own typical volatility (expected ~22.54%, 0.38x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past year: -39.59% \u2014 typical relative to this stock's own typical volatility (expected ~160.00%, 0.25x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 46.46,
+    "change_pct": -3.09,
+    "as_of": "2026-12-04 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "CRWV",
+   "headlines": [
+    {
+     "headline": "CoreWeave (CRWV) Faces Wall Street Reality Check",
+     "summary": "CoreWeave Inc. (NASDAQ:CRWV) is one of the 10 Stocks Investors Are Fleeing. CoreWeave snapped a five-day winning streak on Friday, slashing 12.23 percent to close at $47.94 apiece, tracking the...",
+     "datetime": 1796435240,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ab698a8c77ab57bb927f6eac08008e3ec1c41f43ce76043e3cd23bb8d5eeb367"
+    },
+    {
+     "headline": "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
+     "summary": "One customer accounts for roughly 45% of this company's contracted backlog.",
+     "datetime": 1796422666,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=246689310c2b4cd94b41ca416d693bf2755c473021bb1e9ded672283f0a4975a"
+    },
+    {
+     "headline": "Bernstein Sees SpaceX Nearly Doubling as Its First Orbital Data Center Launches in Late 2027. Here\u2019s What It Takes",
+     "summary": "Key TakeawaysBernstein has an Outperform rating and a $268 price target on SpaceX, roughly double where the stock trades, ahead of its first orbital data center launch in late 2027. The target needs...",
+     "datetime": 1796421262,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=25d005eb117130de6c94a08355437912dc058ebafd4d276239f6744007309d51"
+    },
+    {
+     "headline": "Sector Update: Tech Stocks Fall Late Afternoon",
+     "summary": "Tech stocks slumped late Friday afternoon with the State Street Technology Select Sector SPDR ETF (X",
+     "datetime": 1796416722,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=58c14754a44d6196361e3471d24bab82be8e1cb6da4e3e541e07a74360c0de15"
+    },
+    {
+     "headline": "IREN Just Plunged 10% as OpenAI\u2019s Revenue Report Hits AI Cloud Stocks. Here\u2019s What It Means for a 66-Year-Old With $100,000 in IREN",
+     "summary": "A single report on OpenAI's revenue pace sent neocloud stocks reeling, and IREN's heavy debt and uncommitted funding make the jolt hit harder for retirees. What should a shareholder near retirement...",
+     "datetime": 1796414744,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=8162ebea19a56472d7b4a5b52fce8e16882a155963b145b53ce570d0dfbaadbc"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "CRWV",
+   "expiry": "2026-12-24",
+   "days_to_expiry": 19,
+   "atm_iv_pct": 105.7,
+   "iv_chain_percentile": 26,
+   "skew_points": 2.8,
+   "put_call_ratio": 0.61,
+   "total_put_oi": 12012,
+   "total_call_oi": 19636
+  },
+  "get_options_positioning": {
+   "ticker": "CRWV",
+   "spot": 47.94,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 60.0,
+   "resistance_walls": [
+    {
+     "strike": 70.0,
+     "open_interest": 24298
+    },
+    {
+     "strike": 72.5,
+     "open_interest": 20871
+    },
+    {
+     "strike": 55.0,
+     "open_interest": 20130
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 40.0,
+     "open_interest": 24905
+    },
+    {
+     "strike": 30.0,
+     "open_interest": 21444
+    },
+    {
+     "strike": 60.0,
+     "open_interest": 19191
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 113.0
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 19,
+     "atm_iv_pct": 105.7
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 26,
+     "atm_iv_pct": 102.4
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 48.0,
+     "volume": 1078,
+     "open_interest": 294,
+     "vol_oi_ratio": 3.7,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 46.5,
+     "volume": 180,
+     "open_interest": 80,
+     "vol_oi_ratio": 2.2,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 49.0,
+     "volume": 1497,
+     "open_interest": 780,
+     "vol_oi_ratio": 1.9,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 47.0,
+     "volume": 1038,
+     "open_interest": 639,
+     "vol_oi_ratio": 1.6,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 42.0,
+     "volume": 1600,
+     "open_interest": 1451,
+     "vol_oi_ratio": 1.1,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 283587,
+   "otm_put_oi": 144306,
+   "positioning_lean_score": 0.33,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "CRWV",
+   "as_of": "2026-12-05",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-11-12",
+     "days_ago": 23,
+     "firm": "Barclays",
+     "action": "maintained",
+     "from_grade": "Equal-Weight",
+     "to_grade": "Equal-Weight",
+     "price_target_from": 105.0,
+     "price_target_to": 85.0,
+     "is_rating_change": false,
+     "description": "Barclays maintained its Equal-Weight rating on CRWV and cut its price target from $105.0 to $85.0"
+    },
+    {
+     "date": "2026-11-12",
+     "days_ago": 23,
+     "firm": "Macquarie",
+     "action": "maintained",
+     "from_grade": "Outperform",
+     "to_grade": "Outperform",
+     "price_target_from": 130.0,
+     "price_target_to": 120.0,
+     "is_rating_change": false,
+     "description": "Macquarie maintained its Outperform rating on CRWV and cut its price target from $130.0 to $120.0"
+    },
+    {
+     "date": "2026-11-12",
+     "days_ago": 23,
+     "firm": "Argus Research",
+     "action": "maintained",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 150.0,
+     "price_target_to": 100.0,
+     "is_rating_change": false,
+     "description": "Argus Research maintained its Buy rating on CRWV and cut its price target from $150.0 to $100.0"
+    },
+    {
+     "date": "2026-11-11",
+     "days_ago": 24,
+     "firm": "Citigroup",
+     "action": "maintained",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 128.0,
+     "price_target_to": 149.0,
+     "is_rating_change": false,
+     "description": "Citigroup maintained its Buy rating on CRWV and raised its price target from $128.0 to $149.0"
+    },
+    {
+     "date": "2026-11-11",
+     "days_ago": 24,
+     "firm": "DA Davidson",
+     "action": "maintained",
+     "from_grade": "Neutral",
+     "to_grade": "Neutral",
+     "price_target_from": 100.0,
+     "price_target_to": 45.0,
+     "is_rating_change": false,
+     "description": "DA Davidson maintained its Neutral rating on CRWV and cut its price target from $100.0 to $45.0"
+    }
+   ],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.16,
+    "verdict": "leaning bullish",
+    "analysts": 43,
+    "counts": {
+     "strongBuy": 8,
+     "buy": 24,
+     "hold": 8,
+     "sell": 2,
+     "strongSell": 1
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.17 to 2.16)"
+   },
+   "price_target": {
+    "mean": 111.22,
+    "median": 110.0,
+    "high": 268.0,
+    "low": 39.0,
+    "current_price": 47.94,
+    "dispersion_pct": 205.9,
+    "upside_vs_mean_pct": 132.0,
+    "upside_vs_median_pct": 129.5
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "CRWV",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-04",
+   "sector_session_date": "2026-12-04",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": 6.75,
+     "sector_etf_change_pct": 0.07,
+     "relative_to_sector_pct": 6.68
+    },
+    "1mo": {
+     "stock_change_pct": -0.99,
+     "sector_etf_change_pct": -8.89,
+     "relative_to_sector_pct": 7.9
+    },
+    "1y": {
+     "stock_change_pct": -39.59,
+     "sector_etf_change_pct": 11.48,
+     "relative_to_sector_pct": -51.07
+    },
+    "1d": {
+     "stock_change_pct": -12.23,
+     "sector_etf_change_pct": -3.76,
+     "relative_to_sector_pct": -8.47
+    },
+    "1w": {
+     "stock_change_pct": 8.58,
+     "sector_etf_change_pct": 0.41,
+     "relative_to_sector_pct": 8.17
+    },
+    "ytd": {
+     "stock_change_pct": -39.56,
+     "sector_etf_change_pct": 11.84,
+     "relative_to_sector_pct": -51.4
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.46,
+   "vix_prev_close": 18.38,
+   "vix_change": 0.08,
+   "vix_date": "2026-12-03",
+   "vix_source": "fred",
+   "sp500_change_pct": -1.47,
+   "sp500_date": "2026-12-04"
+  },
+  "get_events": {
+   "ticker": "CRWV",
+   "as_of": "2026-12-05",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 4,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-26",
+     "description": "CRWV Q4 2026 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 83,
+     "eps_estimate": -0.612
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-10",
+     "description": "CRWV reported Q3 2026 earnings after the close \u2014 EPS -0.95 vs -1.1821 expected (beat, +19.6%)",
+     "source": "finnhub",
+     "days_ago": 25,
+     "eps_actual": -0.95,
+     "eps_estimate": -1.1821,
+     "surprise": "beat",
+     "surprise_pct": 19.6,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

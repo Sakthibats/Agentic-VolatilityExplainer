@@ -1,0 +1,315 @@
+{
+ "schema": 1,
+ "ticker": "AVGO",
+ "trading_day": "2026-12-04",
+ "captured_at": "2026-12-05T03:00:43+00:00",
+ "selected_as": "move",
+ "change_pct": -7.82,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -7.82% \u2014 elevated relative to this stock's own typical volatility (expected ~5.08%, 1.54x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "AVGO",
+   "price": 317.18,
+   "prev_close": 344.08,
+   "change_pct": -7.82,
+   "session_date": "2026-12-04",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 80.6,
+   "changes_pct": {
+    "1d": -7.82,
+    "1w": 1.55,
+    "2w": -8.5,
+    "1mo": -2.55,
+    "1y": -16.05,
+    "ytd": -8.25
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -7.82% \u2014 elevated relative to this stock's own typical volatility (expected ~5.08%, 1.54x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 312.2,
+    "change_pct": -1.57,
+    "as_of": "2026-12-04 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "AVGO",
+   "headlines": [
+    {
+     "headline": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs",
+     "summary": "Nvidia (NVDA) stock was down 7.6% on Friday, despite praise from a top Wall Street analyst. Goldman Sachs analyst James Schneider reiterated his support for Nvidia in a note to clients today. That...",
+     "datetime": 1796424729,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=33576907d4838ddaf8218c6c647ad317f4a3a7b4ecf59f4d6c20a2ea12fd7e68"
+    },
+    {
+     "headline": "Here's Why Broadcom Inc. (AVGO) Fell More Than Broader Market",
+     "summary": "In the closing of the recent trading day, Broadcom Inc. (AVGO) stood at $316.92, denoting a -7.89% move from the preceding trading day.",
+     "datetime": 1796420703,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=838d8bf14ad5dc0cdcbb76997ad3365388649715322ac90e20ed8ade201e7d51"
+    },
+    {
+     "headline": "Wall Street Braces for Wild Swing in Broadcom Stock",
+     "summary": "Lofty growth expectations are creating an increasingly difficult hurdle.",
+     "datetime": 1796415284,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b5a39a320ae4bfa26cf5946d94f2c7af42ff98091d0b0619d15c321ed84494ba"
+    },
+    {
+     "headline": "Broadcom Stocks Drop 6.31% Five Days Before Earnings as OpenAI Doubts Spread",
+     "summary": "Broadcom builds OpenAI's 10-gigawatt custom accelerator racks, a program now under scrutiny after a report that OpenAI's sales are stalling.",
+     "datetime": 1796408682,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3828e1dd4a2aac72b4a04ee426756c5cddaa3140044de6b4bed30131b5e88c55"
+    },
+    {
+     "headline": "\u2018There Is No Situation or Explanation That Will Make This Look Good or Normal,\u2019 Says Futurum\u2019s Daniel Newman. NVIDIA Just Tumbled 8% on Another Filing Delay",
+     "summary": "NVIDIA's quarterly report is overdue, its former CEO just faced the Senate, and AMD and Broadcom are sliding right alongside it. Is the missing filing the real problem, or is something bigger...",
+     "datetime": 1796407363,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=6a63d20fa3debbfc69434c05e465481cd7df5f13b7764efecb9bda360dbaea9d"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "AVGO",
+   "expiry": "2026-12-24",
+   "days_to_expiry": 19,
+   "atm_iv_pct": 70.2,
+   "iv_chain_percentile": 14,
+   "skew_points": 2.7,
+   "put_call_ratio": 0.6,
+   "total_put_oi": 8051,
+   "total_call_oi": 13417
+  },
+  "get_options_positioning": {
+   "ticker": "AVGO",
+   "spot": 317.18,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 330.0,
+   "resistance_walls": [
+    {
+     "strike": 380.0,
+     "open_interest": 16025
+    },
+    {
+     "strike": 400.0,
+     "open_interest": 14860
+    },
+    {
+     "strike": 360.0,
+     "open_interest": 13245
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 300.0,
+     "open_interest": 14897
+    },
+    {
+     "strike": 310.0,
+     "open_interest": 14879
+    },
+    {
+     "strike": 320.0,
+     "open_interest": 12507
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 78.9
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 19,
+     "atm_iv_pct": 70.2
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 26,
+     "atm_iv_pct": 64.2
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 620.0,
+     "volume": 250,
+     "open_interest": 0,
+     "vol_oi_ratio": 250.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 312.5,
+     "volume": 1430,
+     "open_interest": 385,
+     "vol_oi_ratio": 3.7,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 307.5,
+     "volume": 623,
+     "open_interest": 208,
+     "vol_oi_ratio": 3.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 460.0,
+     "volume": 220,
+     "open_interest": 81,
+     "vol_oi_ratio": 2.7,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 470.0,
+     "volume": 223,
+     "open_interest": 90,
+     "vol_oi_ratio": 2.5,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 174976,
+   "otm_put_oi": 168136,
+   "positioning_lean_score": 0.02,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "AVGO",
+   "as_of": "2026-12-05",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.9,
+    "verdict": "leaning bullish",
+    "analysts": 50,
+    "counts": {
+     "strongBuy": 8,
+     "buy": 39,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.92 to 1.9)"
+   },
+   "price_target": {
+    "mean": 519.17,
+    "median": 520.0,
+    "high": 660.0,
+    "low": 398.47,
+    "current_price": 317.18,
+    "dispersion_pct": 50.4,
+    "upside_vs_mean_pct": 63.7,
+    "upside_vs_median_pct": 63.9
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "AVGO",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-04",
+   "sector_session_date": "2026-12-04",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": -8.5,
+     "sector_etf_change_pct": 0.07,
+     "relative_to_sector_pct": -8.57
+    },
+    "1mo": {
+     "stock_change_pct": -2.55,
+     "sector_etf_change_pct": -8.89,
+     "relative_to_sector_pct": 6.34
+    },
+    "1y": {
+     "stock_change_pct": -16.05,
+     "sector_etf_change_pct": 11.48,
+     "relative_to_sector_pct": -27.53
+    },
+    "1d": {
+     "stock_change_pct": -7.82,
+     "sector_etf_change_pct": -3.76,
+     "relative_to_sector_pct": -4.06
+    },
+    "1w": {
+     "stock_change_pct": 1.55,
+     "sector_etf_change_pct": 0.41,
+     "relative_to_sector_pct": 1.14
+    },
+    "ytd": {
+     "stock_change_pct": -8.25,
+     "sector_etf_change_pct": 11.84,
+     "relative_to_sector_pct": -20.09
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.46,
+   "vix_prev_close": 18.38,
+   "vix_change": 0.08,
+   "vix_date": "2026-12-03",
+   "vix_source": "fred",
+   "sp500_change_pct": -1.47,
+   "sp500_date": "2026-12-04"
+  },
+  "get_events": {
+   "ticker": "AVGO",
+   "as_of": "2026-12-05",
+   "events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-09",
+     "description": "AVGO Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 4,
+     "eps_estimate": 3.8908,
+     "hour": "amc"
+    },
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 4,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-02",
+     "description": "AVGO Q1 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 87,
+     "eps_estimate": 4.1676
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

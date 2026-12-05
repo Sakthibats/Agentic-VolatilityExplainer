@@ -1,0 +1,314 @@
+{
+ "schema": 1,
+ "ticker": "ORCL",
+ "trading_day": "2026-12-04",
+ "captured_at": "2026-12-05T03:01:03+00:00",
+ "selected_as": "move",
+ "change_pct": -9.44,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -9.44% \u2014 elevated relative to this stock's own typical volatility (expected ~5.17%, 1.83x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: -8.97% \u2014 typical relative to this stock's own typical volatility (expected ~11.55%, 0.78x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past 2 weeks: -11.8% \u2014 typical relative to this stock's own typical volatility (expected ~16.33%, 0.72x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past month: -21.18% \u2014 typical relative to this stock's own typical volatility (expected ~23.67%, 0.89x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past year: -52.43% \u2014 typical relative to this stock's own typical volatility (expected ~82.00%, 0.64x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "ORCL",
+   "price": 97.52,
+   "prev_close": 107.69,
+   "change_pct": -9.44,
+   "session_date": "2026-12-04",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 82.0,
+   "changes_pct": {
+    "1d": -9.44,
+    "1w": -8.97,
+    "2w": -11.8,
+    "1mo": -21.18,
+    "1y": -52.43,
+    "ytd": -49.5
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -9.44% \u2014 elevated relative to this stock's own typical volatility (expected ~5.17%, 1.83x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: -8.97% \u2014 typical relative to this stock's own typical volatility (expected ~11.55%, 0.78x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past 2 weeks: -11.8% \u2014 typical relative to this stock's own typical volatility (expected ~16.33%, 0.72x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past month: -21.18% \u2014 typical relative to this stock's own typical volatility (expected ~23.67%, 0.89x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past year: -52.43% \u2014 typical relative to this stock's own typical volatility (expected ~82.00%, 0.64x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 96.26,
+    "change_pct": -1.29,
+    "as_of": "2026-12-04 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "ORCL",
+   "headlines": [
+    {
+     "headline": "Standard Chartered revises Bitcoin price targets on AI threats",
+     "summary": "Standard Chartered revises Bitcoin\u2019s price targets through 2030.",
+     "datetime": 1796429211,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e0ef2896a0a85320342aed243a705acd40ab85911f4f24922b12f593019a398c"
+    },
+    {
+     "headline": "\u2018Priced for Trouble,\u2019 Says Investor About Oracle Stock",
+     "summary": "Few companies have more riding on OpenAI\u2019s sales than Oracle (NYSE:ORCL), and that is showing on Friday. Late Thursday, the Wall Street Journal reported that the ChatGPT maker is falling short of its...",
+     "datetime": 1796424020,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=8b3fcdaa4ebe2146ecf2b6a157f3a31d52d529e9c6bed739026383db69ec8366"
+    },
+    {
+     "headline": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
+     "summary": "on what we know, what we don't, and two things worth doing about itST. LOUIS, MO / ACCESS Newswire / December 4, 2026 / Yesterday the NSA, CISA and the Office of the National Cyber Director put out a...",
+     "datetime": 1796423700,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=32073df38e89fd167b1ca683781151a702c17d6d7c534422878f01da63fd5c1c"
+    },
+    {
+     "headline": "OpenAI Is Missing Its Growth Target. That Could Be Terrible News for Oracle Stock.",
+     "summary": "Oracle has borrowed heavily to build data centers for a customer whose growth suddenly looks a lot less certain.",
+     "datetime": 1796422742,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=9746cdc23a012711f097339ee75f3631ee504da879c230f77167b29b8bb3b983"
+    },
+    {
+     "headline": "Stock Market Today, Dec. 4: Oracle Falls After Report OpenAI Revenue Stalled Near $50 Billion",
+     "summary": "Investors are pricing in more than one worry as Oracle's credit spreads hit a record ahead of its December 14 results, today, Dec. 4, 2026.",
+     "datetime": 1796422639,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=97f834832f96c29dce8bbf9733d404a4a4c38c956beec823ceef75bb37b3bac7"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "ORCL",
+   "expiry": "2026-12-24",
+   "days_to_expiry": 19,
+   "atm_iv_pct": 95.5,
+   "iv_chain_percentile": 26,
+   "skew_points": 1.0,
+   "put_call_ratio": 0.31,
+   "total_put_oi": 10192,
+   "total_call_oi": 33013
+  },
+  "get_options_positioning": {
+   "ticker": "ORCL",
+   "spot": 97.52,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 135.0,
+   "resistance_walls": [
+    {
+     "strike": 150.0,
+     "open_interest": 40538
+    },
+    {
+     "strike": 140.0,
+     "open_interest": 37606
+    },
+    {
+     "strike": 250.0,
+     "open_interest": 29240
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 90.0,
+     "open_interest": 35100
+    },
+    {
+     "strike": 150.0,
+     "open_interest": 24276
+    },
+    {
+     "strike": 100.0,
+     "open_interest": 23431
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 108.2
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 19,
+     "atm_iv_pct": 95.5
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 26,
+     "atm_iv_pct": 87.5
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 99.0,
+     "volume": 588,
+     "open_interest": 14,
+     "vol_oi_ratio": 42.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 98.0,
+     "volume": 551,
+     "open_interest": 19,
+     "vol_oi_ratio": 29.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 190.0,
+     "volume": 336,
+     "open_interest": 84,
+     "vol_oi_ratio": 4.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 97.0,
+     "volume": 241,
+     "open_interest": 68,
+     "vol_oi_ratio": 3.5,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 98.0,
+     "volume": 455,
+     "open_interest": 153,
+     "vol_oi_ratio": 3.0,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 466847,
+   "otm_put_oi": 105631,
+   "positioning_lean_score": 0.63,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "ORCL",
+   "as_of": "2026-12-05",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.0,
+    "verdict": "leaning bullish",
+    "analysts": 42,
+    "counts": {
+     "strongBuy": 7,
+     "buy": 29,
+     "hold": 5,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.05 to 2.0)"
+   },
+   "price_target": {
+    "mean": 236.18,
+    "median": 225.0,
+    "high": 400.0,
+    "low": 110.0,
+    "current_price": 97.52,
+    "dispersion_pct": 122.8,
+    "upside_vs_mean_pct": 142.2,
+    "upside_vs_median_pct": 130.7
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "ORCL",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-04",
+   "sector_session_date": "2026-12-04",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": -11.8,
+     "sector_etf_change_pct": 0.07,
+     "relative_to_sector_pct": -11.87
+    },
+    "1mo": {
+     "stock_change_pct": -21.18,
+     "sector_etf_change_pct": -8.89,
+     "relative_to_sector_pct": -12.29
+    },
+    "1y": {
+     "stock_change_pct": -52.43,
+     "sector_etf_change_pct": 11.48,
+     "relative_to_sector_pct": -63.91
+    },
+    "1d": {
+     "stock_change_pct": -9.44,
+     "sector_etf_change_pct": -3.76,
+     "relative_to_sector_pct": -5.68
+    },
+    "1w": {
+     "stock_change_pct": -8.97,
+     "sector_etf_change_pct": 0.41,
+     "relative_to_sector_pct": -9.38
+    },
+    "ytd": {
+     "stock_change_pct": -49.5,
+     "sector_etf_change_pct": 11.84,
+     "relative_to_sector_pct": -61.34
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.46,
+   "vix_prev_close": 18.38,
+   "vix_change": 0.08,
+   "vix_date": "2026-12-03",
+   "vix_source": "fred",
+   "sp500_change_pct": -1.47,
+   "sp500_date": "2026-12-04"
+  },
+  "get_events": {
+   "ticker": "ORCL",
+   "as_of": "2026-12-05",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 4,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2026-12-14",
+     "description": "ORCL Q2 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 9,
+     "eps_estimate": 1.9338
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

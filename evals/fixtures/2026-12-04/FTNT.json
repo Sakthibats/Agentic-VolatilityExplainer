@@ -1,0 +1,328 @@
+{
+ "schema": 1,
+ "ticker": "FTNT",
+ "trading_day": "2026-12-04",
+ "captured_at": "2026-12-05T03:01:30+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 8.31,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 8.31% \u2014 elevated relative to this stock's own typical volatility (expected ~3.90%, 2.13x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 27.8% \u2014 unusual for this stock (about 3.19x its normal move for that span, expected ~8.72%)",
+   "the past 2 weeks: 35.59% \u2014 unusual for this stock (about 2.89x its normal move for that span, expected ~12.33%)",
+   "the past month: 37.76% \u2014 elevated relative to this stock's own typical volatility (expected ~17.87%, 2.11x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past year: 115.38% \u2014 elevated relative to this stock's own typical volatility (expected ~61.90%, 1.86x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "FTNT",
+   "price": 178.25,
+   "prev_close": 164.58,
+   "change_pct": 8.31,
+   "session_date": "2026-12-04",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 61.9,
+   "changes_pct": {
+    "1d": 8.31,
+    "1w": 27.8,
+    "2w": 35.59,
+    "1mo": 37.76,
+    "1y": 115.38,
+    "ytd": 128.88
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 8.31% \u2014 elevated relative to this stock's own typical volatility (expected ~3.90%, 2.13x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 27.8% \u2014 unusual for this stock (about 3.19x its normal move for that span, expected ~8.72%)",
+     "the past 2 weeks: 35.59% \u2014 unusual for this stock (about 2.89x its normal move for that span, expected ~12.33%)",
+     "the past month: 37.76% \u2014 elevated relative to this stock's own typical volatility (expected ~17.87%, 2.11x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past year: 115.38% \u2014 elevated relative to this stock's own typical volatility (expected ~61.90%, 1.86x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 177.55,
+    "change_pct": -0.39,
+    "as_of": "2026-12-04 19:52 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "FTNT",
+   "headlines": [
+    {
+     "headline": "The Case for Cybersecurity Stock Fortinet Getting a Billings Bump in 2027",
+     "summary": "Shares of firms whose products deter malicious attacks have been on the rise ever since a federal warning about the need for better protection.",
+     "datetime": 1796421840,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=17f4d281a9f2ac5cc4a4787e5a6c3e10d4758357483823aa59b4cbef4abb914a"
+    },
+    {
+     "headline": "This Is the Year's Top Stock -- and It's Not Even Close",
+     "summary": "Just 15 S&P 500 stocks have doubled this year. One is up 734%.",
+     "datetime": 1796419037,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=7eb5cf2db13fb880b4d08db8efccf24cde6e84650320ffca18f6b02210fd2f68"
+    },
+    {
+     "headline": "Stock Market Today: Nasdaq Tumbles On OpenAI Revenue Fears; AI Stocks, Nvidia Get A Jolt (Live Coverage)",
+     "summary": "The Dow slipped and the Nasdaq dived as AI stocks sold off on OpenAI and Nvidia reports. Employment unexpectedly fell in November.",
+     "datetime": 1796403668,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=27fb92e7e516397da59236d38e12365b673b4bc136698b1470b6a938fca648df"
+    },
+    {
+     "headline": "Why Cybersecurity Stocks Surged Thursday, and Why the Premium May Be Worth It",
+     "summary": "A federal warning about AI and encryption sent security stocks soaring. CrowdStrike, with Cloudflare and Fortinet alongside, is asking investors to pay up for the growth ahead.",
+     "datetime": 1796399822,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=64051e887acec7d5e573438283ecce599225cea1d4137457501d3d4588a4c559"
+    },
+    {
+     "headline": "Stock Market Today: Dow Flat, Nasdaq Tumbles Amid Jobs Report Stunner; AI Stocks Get A Jolt (Live Coverage)",
+     "summary": "The Dow rose while the Nasdaq dived as AI stocks sold off on OpenAI and Nvidia reports. Employment unexpectedly fell in November.",
+     "datetime": 1796398669,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a0d22c00f5fe5e60d85c5ec8669ccdffdf5e74581f8270a20f112604a90918be"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "FTNT",
+   "expiry": "2026-12-24",
+   "days_to_expiry": 19,
+   "atm_iv_pct": 58.0,
+   "iv_chain_percentile": 5,
+   "skew_points": -5.8,
+   "put_call_ratio": 0.89,
+   "total_put_oi": 874,
+   "total_call_oi": 977
+  },
+  "get_options_positioning": {
+   "ticker": "FTNT",
+   "spot": 178.25,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 130.0,
+   "resistance_walls": [
+    {
+     "strike": 175.0,
+     "open_interest": 1858
+    },
+    {
+     "strike": 170.0,
+     "open_interest": 1437
+    },
+    {
+     "strike": 140.0,
+     "open_interest": 1374
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 60.0,
+     "open_interest": 2073
+    },
+    {
+     "strike": 125.0,
+     "open_interest": 1289
+    },
+    {
+     "strike": 130.0,
+     "open_interest": 1158
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 61.0
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 19,
+     "atm_iv_pct": 58.0
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 26,
+     "atm_iv_pct": 57.0
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 175.0,
+     "volume": 113,
+     "open_interest": 28,
+     "vol_oi_ratio": 4.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 190.0,
+     "volume": 1212,
+     "open_interest": 493,
+     "vol_oi_ratio": 2.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 150.0,
+     "volume": 220,
+     "open_interest": 488,
+     "vol_oi_ratio": 0.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 185.0,
+     "volume": 366,
+     "open_interest": 898,
+     "vol_oi_ratio": 0.4,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 200.0,
+     "volume": 436,
+     "open_interest": 1267,
+     "vol_oi_ratio": 0.3,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 6377,
+   "otm_put_oi": 17107,
+   "positioning_lean_score": -0.46,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "FTNT",
+   "as_of": "2026-12-05",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "hold",
+    "score": 2.91,
+    "verdict": "neutral",
+    "analysts": 43,
+    "counts": {
+     "strongBuy": 2,
+     "buy": 6,
+     "hold": 30,
+     "sell": 4,
+     "strongSell": 1
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.89 to 2.91)"
+   },
+   "price_target": {
+    "mean": 145.03,
+    "median": 140.0,
+    "high": 199.0,
+    "low": 110.0,
+    "current_price": 178.25,
+    "dispersion_pct": 61.4,
+    "upside_vs_mean_pct": -18.6,
+    "upside_vs_median_pct": -21.5
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "FTNT",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-04",
+   "sector_session_date": "2026-12-04",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": 35.59,
+     "sector_etf_change_pct": 0.07,
+     "relative_to_sector_pct": 35.52
+    },
+    "1mo": {
+     "stock_change_pct": 37.76,
+     "sector_etf_change_pct": -8.89,
+     "relative_to_sector_pct": 46.65
+    },
+    "1y": {
+     "stock_change_pct": 115.38,
+     "sector_etf_change_pct": 11.48,
+     "relative_to_sector_pct": 103.9
+    },
+    "1d": {
+     "stock_change_pct": 8.31,
+     "sector_etf_change_pct": -3.76,
+     "relative_to_sector_pct": 12.07
+    },
+    "1w": {
+     "stock_change_pct": 27.8,
+     "sector_etf_change_pct": 0.41,
+     "relative_to_sector_pct": 27.39
+    },
+    "ytd": {
+     "stock_change_pct": 128.88,
+     "sector_etf_change_pct": 11.84,
+     "relative_to_sector_pct": 117.04
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.46,
+   "vix_prev_close": 18.38,
+   "vix_change": 0.08,
+   "vix_date": "2026-12-03",
+   "vix_source": "fred",
+   "sp500_change_pct": -1.47,
+   "sp500_date": "2026-12-04"
+  },
+  "get_events": {
+   "ticker": "FTNT",
+   "as_of": "2026-12-05",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 4,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-03",
+     "description": "FTNT Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 60,
+     "eps_estimate": 0.9575,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-10-28",
+     "description": "FTNT reported quarterly earnings after the close \u2014 EPS 0.91 vs 0.86 expected (beat, +5.8%)",
+     "source": "yfinance",
+     "days_ago": 38,
+     "eps_actual": 0.91,
+     "eps_estimate": 0.86,
+     "surprise": "beat",
+     "surprise_pct": 5.8,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

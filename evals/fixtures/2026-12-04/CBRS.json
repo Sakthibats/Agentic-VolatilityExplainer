@@ -1,0 +1,339 @@
+{
+ "schema": 1,
+ "ticker": "CBRS",
+ "trading_day": "2026-12-04",
+ "captured_at": "2026-12-05T03:01:37+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -17.71,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -17.71% \u2014 elevated relative to this stock's own typical volatility (expected ~9.52%, 1.86x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 11.8% \u2014 typical relative to this stock's own typical volatility (expected ~21.30%, 0.55x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past 2 weeks: 21.16% \u2014 typical relative to this stock's own typical volatility (expected ~30.12%, 0.7x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 14.71% \u2014 typical relative to this stock's own typical volatility (expected ~43.65%, 0.34x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "CBRS",
+   "price": 105.36,
+   "prev_close": 128.03,
+   "change_pct": -17.71,
+   "session_date": "2026-12-04",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 151.2,
+   "changes_pct": {
+    "1d": -17.71,
+    "1w": 11.8,
+    "2w": 21.16,
+    "1mo": 14.71,
+    "1y": null,
+    "ytd": -66.13
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -17.71% \u2014 elevated relative to this stock's own typical volatility (expected ~9.52%, 1.86x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 11.8% \u2014 typical relative to this stock's own typical volatility (expected ~21.30%, 0.55x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past 2 weeks: 21.16% \u2014 typical relative to this stock's own typical volatility (expected ~30.12%, 0.7x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 14.71% \u2014 typical relative to this stock's own typical volatility (expected ~43.65%, 0.34x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 101.85,
+    "change_pct": -3.33,
+    "as_of": "2026-12-04 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "CBRS",
+   "headlines": [
+    {
+     "headline": "Strategy Sinks 9% as Bitcoin Hits 28-Month Low on Quantum Fears: Saylor Says There\u2019s \u201cNo Credible Quantum Computer\u201d",
+     "summary": "Key TakeawaysStrategy fell 9% today as quantum fears sent bitcoin to its lowest since August 2024. Cerebras, Astera Labs and Seagate fell on a report that OpenAI\u2019s revenue trails its internal target.",
+     "datetime": 1796424644,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=c91054ed75801dcd5ec875caca916643a015e199eba1bb11cbcb10cf936a4404"
+    },
+    {
+     "headline": "Cerebras Hitched Its Wagon to Nvidia. Then Nvidia Had a Week.",
+     "summary": "Nvidia and Cerebras have joined forces to bring instantaneous inference instead of competing.",
+     "datetime": 1796420706,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=cfaeb8985798e1c3fef41658e5724df5c49e844b86396e042b6e9d1126eebc26"
+    },
+    {
+     "headline": "SpaceX Falls 5% as OpenAI\u2019s Stalled Revenue Drags AI Compute Stocks Lower",
+     "summary": "Key TakeawaysSpaceX fell 5% after The Wall Street Journal reported OpenAI\u2019s revenue had stalled nearly 20% below its internal fourth-quarter target. More than half of SpaceX\u2019s revenue comes from...",
+     "datetime": 1796401699,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=27eac2d652ae4fc199a19b33461a7eb0c494b276bef46528eda9acd460e3d776"
+    },
+    {
+     "headline": "Super Micro Sinks 6%, Dell Down 4% as Reported OpenAI Revenue Shortfall Hits AI Server Makers",
+     "summary": "Key TakeawaysSuper Micro fell 6% after a report that OpenAI\u2019s annualized revenue stalled at about $50 billion, nearly 20% below its internal target. Dell and Cerebras fell too, since AI hardware...",
+     "datetime": 1796401067,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3c34b52549ce37dce945811181157fbe03ececedebba5677ccd5fc850fba2d13"
+    },
+    {
+     "headline": "Nvidia stock drops amid renewed AI trade jitters",
+     "summary": "Nvidia stock fell more than 7% Friday.",
+     "datetime": 1796396068,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3ce3eef0d621f1de8e051946544dd561f3b83c216e31370dc2bfeda5237fe4fb"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "CBRS",
+   "expiry": "2026-12-24",
+   "days_to_expiry": 19,
+   "atm_iv_pct": 101.3,
+   "iv_chain_percentile": 22,
+   "skew_points": -6.8,
+   "put_call_ratio": 0.5,
+   "total_put_oi": 2249,
+   "total_call_oi": 4494
+  },
+  "get_options_positioning": {
+   "ticker": "CBRS",
+   "spot": 105.36,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 104.0,
+   "resistance_walls": [
+    {
+     "strike": 125.0,
+     "open_interest": 3260
+    },
+    {
+     "strike": 150.0,
+     "open_interest": 2549
+    },
+    {
+     "strike": 130.0,
+     "open_interest": 2274
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 75.0,
+     "open_interest": 1298
+    },
+    {
+     "strike": 80.0,
+     "open_interest": 1111
+    },
+    {
+     "strike": 85.0,
+     "open_interest": 956
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 108.8
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 19,
+     "atm_iv_pct": 101.3
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 26,
+     "atm_iv_pct": 102.0
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 118.0,
+     "volume": 113,
+     "open_interest": 0,
+     "vol_oi_ratio": 113.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 121.0,
+     "volume": 104,
+     "open_interest": 1,
+     "vol_oi_ratio": 104.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 96.0,
+     "volume": 192,
+     "open_interest": 6,
+     "vol_oi_ratio": 32.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 97.0,
+     "volume": 202,
+     "open_interest": 21,
+     "vol_oi_ratio": 9.6,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 110.0,
+     "volume": 3942,
+     "open_interest": 422,
+     "vol_oi_ratio": 9.3,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 20877,
+   "otm_put_oi": 10044,
+   "positioning_lean_score": 0.35,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "CBRS",
+   "as_of": "2026-12-05",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-11-09",
+     "days_ago": 26,
+     "firm": "Morgan Stanley",
+     "action": "maintained",
+     "from_grade": "Overweight",
+     "to_grade": "Overweight",
+     "price_target_from": 279.0,
+     "price_target_to": 178.0,
+     "is_rating_change": false,
+     "description": "Morgan Stanley maintained its Overweight rating on CBRS and cut its price target from $279.0 to $178.0"
+    },
+    {
+     "date": "2026-11-09",
+     "days_ago": 26,
+     "firm": "Wedbush",
+     "action": "maintained",
+     "from_grade": "Outperform",
+     "to_grade": "Outperform",
+     "price_target_from": 290.0,
+     "price_target_to": 190.0,
+     "is_rating_change": false,
+     "description": "Wedbush maintained its Outperform rating on CBRS and cut its price target from $290.0 to $190.0"
+    }
+   ],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.73,
+    "verdict": "leaning bullish",
+    "analysts": 11,
+    "counts": {
+     "strongBuy": 3,
+     "buy": 8,
+     "hold": 0,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 1.82 to 1.73; bearish ratings 0 to 0)"
+   },
+   "price_target": {
+    "mean": 210.18,
+    "median": 205.0,
+    "high": 280.0,
+    "low": 155.0,
+    "current_price": 105.36,
+    "dispersion_pct": 59.5,
+    "upside_vs_mean_pct": 99.5,
+    "upside_vs_median_pct": 94.6
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "CBRS",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-04",
+   "sector_session_date": "2026-12-04",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": 21.16,
+     "sector_etf_change_pct": 0.07,
+     "relative_to_sector_pct": 21.09
+    },
+    "1mo": {
+     "stock_change_pct": 14.71,
+     "sector_etf_change_pct": -8.89,
+     "relative_to_sector_pct": 23.6
+    },
+    "1y": {
+     "stock_change_pct": null,
+     "sector_etf_change_pct": 11.48,
+     "relative_to_sector_pct": null
+    },
+    "1d": {
+     "stock_change_pct": -17.71,
+     "sector_etf_change_pct": -3.76,
+     "relative_to_sector_pct": -13.95
+    },
+    "1w": {
+     "stock_change_pct": 11.8,
+     "sector_etf_change_pct": 0.41,
+     "relative_to_sector_pct": 11.39
+    },
+    "ytd": {
+     "stock_change_pct": -66.13,
+     "sector_etf_change_pct": 11.84,
+     "relative_to_sector_pct": -77.97
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.46,
+   "vix_prev_close": 18.38,
+   "vix_change": 0.08,
+   "vix_date": "2026-12-03",
+   "vix_source": "fred",
+   "sp500_change_pct": -1.47,
+   "sp500_date": "2026-12-04"
+  },
+  "get_events": {
+   "ticker": "CBRS",
+   "as_of": "2026-12-05",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 4,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-12",
+     "description": "CBRS reported Q3 2026 earnings after the close \u2014 EPS 0.12 vs -0.1446 expected (beat, +183.0%)",
+     "source": "finnhub",
+     "days_ago": 23,
+     "eps_actual": 0.12,
+     "eps_estimate": -0.1446,
+     "surprise": "beat",
+     "surprise_pct": 183.0,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

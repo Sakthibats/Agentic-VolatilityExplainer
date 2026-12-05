@@ -1,0 +1,341 @@
+{
+ "schema": 1,
+ "ticker": "INTC",
+ "trading_day": "2026-12-04",
+ "captured_at": "2026-12-05T03:00:49+00:00",
+ "selected_as": "move",
+ "change_pct": -7.22,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -7.22% \u2014 typical relative to this stock's own typical volatility (expected ~6.29%, 1.15x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past year: 33.71% \u2014 typical relative to this stock's own typical volatility (expected ~99.90%, 0.34x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "INTC",
+   "price": 58.51,
+   "prev_close": 63.06,
+   "change_pct": -7.22,
+   "session_date": "2026-12-04",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 99.9,
+   "changes_pct": {
+    "1d": -7.22,
+    "1w": 1.93,
+    "2w": 5.01,
+    "1mo": 0.41,
+    "1y": 33.71,
+    "ytd": 48.58
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -7.22% \u2014 typical relative to this stock's own typical volatility (expected ~6.29%, 1.15x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past year: 33.71% \u2014 typical relative to this stock's own typical volatility (expected ~99.90%, 0.34x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 57.05,
+    "change_pct": -2.5,
+    "as_of": "2026-12-04 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "INTC",
+   "headlines": [
+    {
+     "headline": "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer\u2019s AI Chip Ramp",
+     "summary": "ASML Holding (ENXTAM:ASML) is facing scrutiny after a key fabrication machine delivery to Terafab was postponed in late 2026. Terafab, the Tesla and SpaceX semiconductor venture, is reporting unready...",
+     "datetime": 1796429975,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a213c38d12b81639f64f36dd8baefe84eae7e1ca16ab9a4769c3b19f36c19a1d"
+    },
+    {
+     "headline": "Space Exploration Technologies (SPCX) Rethinks Chip Plans As Terafab Delays Force Partner Search",
+     "summary": "Space Exploration Technologies (NasdaqGS: SPCX) is facing Terafab joint venture delays linked to critical chip equipment readiness in late 2026. The Terafab semiconductor project backed by SpaceX and...",
+     "datetime": 1796429859,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=6ea52eebdeaf41d22d15f0b5418b98ff613d68be6331d333d6d251b3f6183437"
+    },
+    {
+     "headline": "Trump Says TSMC Has \u201cClose to 100% of the Market.\u201d Its $265 Billion U.S. Investment Has a Price",
+     "summary": "Key TakeawaysPresident Trump praised TSMC\u2019s $265 billion U. S.",
+     "datetime": 1796421558,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=96167643eb66897ba3eaf2599f4908dbff211f01e5696468ddc72fdad8afffc7"
+    },
+    {
+     "headline": "Why Intel (INTC) Dipped More Than Broader Market Today",
+     "summary": "In the latest trading session, Intel (INTC) closed at $58.83, marking a -6.72% move from the previous day.",
+     "datetime": 1796420703,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=41b16287c5462812345466b30b1c68c63514056a4d3c9e18b4a1f0ea0fc341fc"
+    },
+    {
+     "headline": "Stocks with strong January 2027 catalysts: earnings, FDA dates and more",
+     "summary": "Investing.com -- January could bring a fresh set of catalysts for stocks, from quarterly earnings reports and product launches to regulatory decisions and investor events.",
+     "datetime": 1796417552,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=86e6871a75797f9d4a4c0e39978026da5f163f9acac4c077aa4a138babb374d2"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "INTC",
+   "expiry": "2026-12-24",
+   "days_to_expiry": 19,
+   "atm_iv_pct": 75.7,
+   "iv_chain_percentile": 12,
+   "skew_points": -2.3,
+   "put_call_ratio": 0.55,
+   "total_put_oi": 13141,
+   "total_call_oi": 23909
+  },
+  "get_options_positioning": {
+   "ticker": "INTC",
+   "spot": 58.51,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 55.0,
+   "resistance_walls": [
+    {
+     "strike": 70.0,
+     "open_interest": 85230
+    },
+    {
+     "strike": 60.0,
+     "open_interest": 49171
+    },
+    {
+     "strike": 55.0,
+     "open_interest": 41748
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 50.0,
+     "open_interest": 37033
+    },
+    {
+     "strike": 20.0,
+     "open_interest": 28703
+    },
+    {
+     "strike": 80.0,
+     "open_interest": 26095
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 78.7
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 19,
+     "atm_iv_pct": 75.7
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 26,
+     "atm_iv_pct": 71.8
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 170.0,
+     "volume": 117,
+     "open_interest": 0,
+     "vol_oi_ratio": 117.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 53.0,
+     "volume": 9329,
+     "open_interest": 482,
+     "vol_oi_ratio": 19.4,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 51.0,
+     "volume": 2522,
+     "open_interest": 386,
+     "vol_oi_ratio": 6.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 59.0,
+     "volume": 1634,
+     "open_interest": 848,
+     "vol_oi_ratio": 1.9,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 57.0,
+     "volume": 750,
+     "open_interest": 968,
+     "vol_oi_ratio": 0.8,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 572704,
+   "otm_put_oi": 391054,
+   "positioning_lean_score": 0.19,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "INTC",
+   "as_of": "2026-12-05",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-11-12",
+     "days_ago": 23,
+     "firm": "B of A Securities",
+     "action": "maintained",
+     "from_grade": "Neutral",
+     "to_grade": "Neutral",
+     "price_target_from": 100.0,
+     "price_target_to": 80.0,
+     "is_rating_change": false,
+     "description": "B of A Securities maintained its Neutral rating on INTC and cut its price target from $100.0 to $80.0"
+    }
+   ],
+   "consensus": {
+    "rating": "hold",
+    "score": 2.69,
+    "verdict": "neutral",
+    "analysts": 49,
+    "counts": {
+     "strongBuy": 2,
+     "buy": 12,
+     "hold": 34,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 2 months (score 2.73 to 2.69)"
+   },
+   "price_target": {
+    "mean": 89.21,
+    "median": 85.0,
+    "high": 160.0,
+    "low": 60.0,
+    "current_price": 58.51,
+    "dispersion_pct": 112.1,
+    "upside_vs_mean_pct": 52.5,
+    "upside_vs_median_pct": 45.3
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "INTC",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-04",
+   "sector_session_date": "2026-12-04",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": 5.01,
+     "sector_etf_change_pct": 0.07,
+     "relative_to_sector_pct": 4.94
+    },
+    "1mo": {
+     "stock_change_pct": 0.41,
+     "sector_etf_change_pct": -8.89,
+     "relative_to_sector_pct": 9.3
+    },
+    "1y": {
+     "stock_change_pct": 33.71,
+     "sector_etf_change_pct": 11.48,
+     "relative_to_sector_pct": 22.23
+    },
+    "1d": {
+     "stock_change_pct": -7.22,
+     "sector_etf_change_pct": -3.76,
+     "relative_to_sector_pct": -3.46
+    },
+    "1w": {
+     "stock_change_pct": 1.93,
+     "sector_etf_change_pct": 0.41,
+     "relative_to_sector_pct": 1.52
+    },
+    "ytd": {
+     "stock_change_pct": 48.58,
+     "sector_etf_change_pct": 11.84,
+     "relative_to_sector_pct": 36.74
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.46,
+   "vix_prev_close": 18.38,
+   "vix_change": 0.08,
+   "vix_date": "2026-12-03",
+   "vix_source": "fred",
+   "sp500_change_pct": -1.47,
+   "sp500_date": "2026-12-04"
+  },
+  "get_events": {
+   "ticker": "INTC",
+   "as_of": "2026-12-05",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 4,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-01-20",
+     "description": "INTC Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 46,
+     "eps_estimate": 0.2541,
+     "hour": "amc"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-01-28",
+     "description": "INTC quarterly earnings scheduled (after the close)",
+     "source": "yfinance",
+     "days_until": 54,
+     "eps_estimate": 0.25,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-10-29",
+     "description": "INTC reported quarterly earnings after the close \u2014 EPS 0.52 vs 0.4 expected (beat, +30.0%)",
+     "source": "yfinance",
+     "days_ago": 37,
+     "eps_actual": 0.52,
+     "eps_estimate": 0.4,
+     "surprise": "beat",
+     "surprise_pct": 30.0,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

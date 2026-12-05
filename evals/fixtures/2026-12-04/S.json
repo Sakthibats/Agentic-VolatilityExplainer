@@ -1,0 +1,319 @@
+{
+ "schema": 1,
+ "ticker": "S",
+ "trading_day": "2026-12-04",
+ "captured_at": "2026-12-05T03:01:16+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 19.98,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 19.98% \u2014 unusual for this stock (about 3.38x its normal move for that span, expected ~5.91%)",
+   "this week: 26.1% \u2014 elevated relative to this stock's own typical volatility (expected ~13.21%, 1.98x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 32.82% \u2014 elevated relative to this stock's own typical volatility (expected ~18.69%, 1.76x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 35.76% \u2014 typical relative to this stock's own typical volatility (expected ~27.08%, 1.32x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past year: 88.03% \u2014 typical relative to this stock's own typical volatility (expected ~93.80%, 0.94x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "S",
+   "price": 31.89,
+   "prev_close": 26.58,
+   "change_pct": 19.98,
+   "session_date": "2026-12-04",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 93.8,
+   "changes_pct": {
+    "1d": 19.98,
+    "1w": 26.1,
+    "2w": 32.82,
+    "1mo": 35.76,
+    "1y": 88.03,
+    "ytd": 117.83
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 19.98% \u2014 unusual for this stock (about 3.38x its normal move for that span, expected ~5.91%)",
+     "this week: 26.1% \u2014 elevated relative to this stock's own typical volatility (expected ~13.21%, 1.98x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 32.82% \u2014 elevated relative to this stock's own typical volatility (expected ~18.69%, 1.76x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 35.76% \u2014 typical relative to this stock's own typical volatility (expected ~27.08%, 1.32x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past year: 88.03% \u2014 typical relative to this stock's own typical volatility (expected ~93.80%, 0.94x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 31.95,
+    "change_pct": 0.19,
+    "as_of": "2026-12-04 20:00 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "S",
+   "headlines": [
+    {
+     "headline": "Here's Why SentinelOne Stock Surged on Friday",
+     "summary": "AI-powered threats are making effective cybersecurity solutions even more critical.",
+     "datetime": 1796429106,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=fbdb22fbf3152775fc7180a67863a6b6ddc1ac47711c07591f7849cbaa1d351d"
+    },
+    {
+     "headline": "The Case for Cybersecurity Stock Fortinet Getting a Billings Bump in 2027",
+     "summary": "Shares of firms whose products deter malicious attacks have been on the rise ever since a federal warning about the need for better protection.",
+     "datetime": 1796421840,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=17f4d281a9f2ac5cc4a4787e5a6c3e10d4758357483823aa59b4cbef4abb914a"
+    },
+    {
+     "headline": "Stock Market Today: Nasdaq Tumbles On OpenAI Revenue Fears; AI Stocks, Nvidia Get A Jolt (Live Coverage)",
+     "summary": "The Dow slipped and the Nasdaq dived as AI stocks sold off on OpenAI and Nvidia reports. Employment unexpectedly fell in November.",
+     "datetime": 1796419699,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=27fb92e7e516397da59236d38e12365b673b4bc136698b1470b6a938fca648df"
+    },
+    {
+     "headline": "SentinelOne earnings analysis: questions answered and next catalysts",
+     "summary": "Investing.com -- SentinelOne Inc (S) reported FY2027 Q3 on Dec 3, 2026, and the market reacted strongly. The stock was $32.08 (+20.69%) as of Dec 4, 3:03 PM EST, at a 52-week high of $32.23. Market...",
+     "datetime": 1796417341,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0c30a52821323d468dd0effcda34adf57f1ef1e856e404fe142e3bcb3f24765b"
+    },
+    {
+     "headline": "SentinelOne Poised for Sustained Growth Amid Solid Cybersecurity Demand, Wedbush Says",
+     "summary": "SentinelOne (S) looks set to continue reaping gains from strong demand across its cybersecurity prod",
+     "datetime": 1796416140,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=d3089fa1f72296516f42aff0aa026c7a8f08ff5646dde823ff9e03e096a73c00"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "S",
+   "expiry": "2026-12-24",
+   "days_to_expiry": 19,
+   "atm_iv_pct": 79.2,
+   "iv_chain_percentile": 11,
+   "skew_points": 7.6,
+   "put_call_ratio": 0.46,
+   "total_put_oi": 285,
+   "total_call_oi": 623
+  },
+  "get_options_positioning": {
+   "ticker": "S",
+   "spot": 31.89,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 20.0,
+   "resistance_walls": [
+    {
+     "strike": 25.0,
+     "open_interest": 8412
+    },
+    {
+     "strike": 30.0,
+     "open_interest": 4146
+    },
+    {
+     "strike": 21.0,
+     "open_interest": 3874
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 21.0,
+     "open_interest": 2107
+    },
+    {
+     "strike": 13.0,
+     "open_interest": 1546
+    },
+    {
+     "strike": 20.0,
+     "open_interest": 1345
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 68.4
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 19,
+     "atm_iv_pct": 79.2
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 26,
+     "atm_iv_pct": 82.7
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 30.0,
+     "volume": 262,
+     "open_interest": 69,
+     "vol_oi_ratio": 3.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 29.5,
+     "volume": 338,
+     "open_interest": 121,
+     "vol_oi_ratio": 2.8,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 32.0,
+     "volume": 612,
+     "open_interest": 238,
+     "vol_oi_ratio": 2.6,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 31.0,
+     "volume": 215,
+     "open_interest": 96,
+     "vol_oi_ratio": 2.2,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 25.0,
+     "volume": 110,
+     "open_interest": 490,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 2945,
+   "otm_put_oi": 11645,
+   "positioning_lean_score": -0.6,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "S",
+   "as_of": "2026-12-05",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.38,
+    "verdict": "leaning bullish",
+    "analysts": 34,
+    "counts": {
+     "strongBuy": 3,
+     "buy": 15,
+     "hold": 16,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.35 to 2.38)"
+   },
+   "price_target": {
+    "mean": 28.52,
+    "median": 28.0,
+    "high": 36.0,
+    "low": 17.5,
+    "current_price": 31.89,
+    "dispersion_pct": 64.9,
+    "upside_vs_mean_pct": -10.6,
+    "upside_vs_median_pct": -12.2
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "S",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-04",
+   "sector_session_date": "2026-12-04",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": 32.82,
+     "sector_etf_change_pct": 0.07,
+     "relative_to_sector_pct": 32.75
+    },
+    "1mo": {
+     "stock_change_pct": 35.76,
+     "sector_etf_change_pct": -8.89,
+     "relative_to_sector_pct": 44.65
+    },
+    "1y": {
+     "stock_change_pct": 88.03,
+     "sector_etf_change_pct": 11.48,
+     "relative_to_sector_pct": 76.55
+    },
+    "1d": {
+     "stock_change_pct": 19.98,
+     "sector_etf_change_pct": -3.76,
+     "relative_to_sector_pct": 23.74
+    },
+    "1w": {
+     "stock_change_pct": 26.1,
+     "sector_etf_change_pct": 0.41,
+     "relative_to_sector_pct": 25.69
+    },
+    "ytd": {
+     "stock_change_pct": 117.83,
+     "sector_etf_change_pct": 11.84,
+     "relative_to_sector_pct": 105.99
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.46,
+   "vix_prev_close": 18.38,
+   "vix_change": 0.08,
+   "vix_date": "2026-12-03",
+   "vix_source": "fred",
+   "sp500_change_pct": -1.47,
+   "sp500_date": "2026-12-04"
+  },
+  "get_events": {
+   "ticker": "S",
+   "as_of": "2026-12-05",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 4,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-03",
+     "description": "S reported Q3 2027 earnings after the close \u2014 EPS 0.11 vs 0.0941 expected (beat, +16.9%)",
+     "source": "finnhub",
+     "days_ago": 2,
+     "eps_actual": 0.11,
+     "eps_estimate": 0.0941,
+     "surprise": "beat",
+     "surprise_pct": 16.9,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

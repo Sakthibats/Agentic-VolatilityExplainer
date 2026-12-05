@@ -1,0 +1,332 @@
+{
+ "schema": 1,
+ "ticker": "MSFT",
+ "trading_day": "2026-12-04",
+ "captured_at": "2026-12-05T03:01:10+00:00",
+ "selected_as": "move",
+ "change_pct": -3.66,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -3.66% \u2014 elevated for this stock (about 2.23x its normal move for that span, expected ~1.64%)",
+   "this week: -8.69% \u2014 elevated for this stock (about 2.36x its normal move for that span, expected ~3.68%)",
+   "the past 2 weeks: -9.69% \u2014 elevated for this stock (about 1.86x its normal move for that span, expected ~5.20%)",
+   "the past month: -18.88% \u2014 unusual relative to this stock's own typical volatility (expected ~7.53%, 2.51x), but elevated in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "MSFT",
+   "price": 450,
+   "prev_close": 467.11,
+   "change_pct": -3.66,
+   "session_date": "2026-12-04",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 26.1,
+   "changes_pct": {
+    "1d": -3.66,
+    "1w": -8.69,
+    "2w": -9.69,
+    "1mo": -18.88,
+    "1y": -5.02,
+    "ytd": -4.06
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -3.66% \u2014 elevated for this stock (about 2.23x its normal move for that span, expected ~1.64%)",
+     "this week: -8.69% \u2014 elevated for this stock (about 2.36x its normal move for that span, expected ~3.68%)",
+     "the past 2 weeks: -9.69% \u2014 elevated for this stock (about 1.86x its normal move for that span, expected ~5.20%)",
+     "the past month: -18.88% \u2014 unusual relative to this stock's own typical volatility (expected ~7.53%, 2.51x), but elevated in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 446.49,
+    "change_pct": -0.78,
+    "as_of": "2026-12-04 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "MSFT",
+   "headlines": [
+    {
+     "headline": "Taking a Tech Giant\u2019s Buyout at 58, He Plans to Wait Until 70 for His Biggest Social Security Check. His Wife, 4 Years Older, Can\u2019t Collect Her Spousal Check Until He Files: The Wait Costs Her $151,200",
+     "summary": "A 58-year-old's plan to maximize his Social Security looks flawless on paper, until his wife discovers that her check hinges on a filing date he controls. The trade-off pits her income now against...",
+     "datetime": 1796430733,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a6a9aed60fa79e8b8da6b955a390b3d3a856065a9b697087f91daaa6147c30b0"
+    },
+    {
+     "headline": "Nebius Group Maps Out Financing for $45 Billion AI Buildout and 1-Gigawatt Expansion",
+     "summary": "Nebius Group (NASDAQ:NBIS) plans to add 1 gigawatt of capacity in 2027 and expects customer prepayments and asset-backed financing to cover much of its projected capital spending, Head of Investor...",
+     "datetime": 1796429529,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0ab81ce7857196a8c7394fa168f9987a3ecc542acc10ecda40d49572c3757a04"
+    },
+    {
+     "headline": "Standard Chartered revises Bitcoin price targets on AI threats",
+     "summary": "Standard Chartered revises Bitcoin\u2019s price targets through 2030.",
+     "datetime": 1796429211,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e0ef2896a0a85320342aed243a705acd40ab85911f4f24922b12f593019a398c"
+    },
+    {
+     "headline": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
+     "summary": "on what we know, what we don't, and two things worth doing about itST. LOUIS, MO / ACCESS Newswire / December 4, 2026 / Yesterday the NSA, CISA and the Office of the National Cyber Director put out a...",
+     "datetime": 1796423700,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=32073df38e89fd167b1ca683781151a702c17d6d7c534422878f01da63fd5c1c"
+    },
+    {
+     "headline": "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
+     "summary": "One customer accounts for roughly 45% of this company's contracted backlog.",
+     "datetime": 1796422666,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=246689310c2b4cd94b41ca416d693bf2755c473021bb1e9ded672283f0a4975a"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "MSFT",
+   "expiry": "2026-12-24",
+   "days_to_expiry": 19,
+   "atm_iv_pct": 37.8,
+   "iv_chain_percentile": 5,
+   "skew_points": 2.8,
+   "put_call_ratio": 0.23,
+   "total_put_oi": 11022,
+   "total_call_oi": 47104
+  },
+  "get_options_positioning": {
+   "ticker": "MSFT",
+   "spot": 450.0,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-18",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 475.0,
+   "resistance_walls": [
+    {
+     "strike": 575.0,
+     "open_interest": 130508
+    },
+    {
+     "strike": 625.0,
+     "open_interest": 104678
+    },
+    {
+     "strike": 525.0,
+     "open_interest": 55912
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 475.0,
+     "open_interest": 17969
+    },
+    {
+     "strike": 500.0,
+     "open_interest": 12188
+    },
+    {
+     "strike": 480.0,
+     "open_interest": 12064
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-18",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 38.3
+    },
+    {
+     "expiry": "2026-12-24",
+     "days_to_expiry": 19,
+     "atm_iv_pct": 37.8
+    },
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 26,
+     "atm_iv_pct": 35.4
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 565.0,
+     "volume": 2805,
+     "open_interest": 0,
+     "vol_oi_ratio": 2805.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 190.0,
+     "volume": 270,
+     "open_interest": 1,
+     "vol_oi_ratio": 270.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 590.0,
+     "volume": 113,
+     "open_interest": 0,
+     "vol_oi_ratio": 113.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 570.0,
+     "volume": 542,
+     "open_interest": 75,
+     "vol_oi_ratio": 7.2,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 455.0,
+     "volume": 1168,
+     "open_interest": 1028,
+     "vol_oi_ratio": 1.1,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 685690,
+   "otm_put_oi": 142080,
+   "positioning_lean_score": 0.66,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "MSFT",
+   "as_of": "2026-12-05",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.81,
+    "verdict": "leaning bullish",
+    "analysts": 58,
+    "counts": {
+     "strongBuy": 14,
+     "buy": 41,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.78 to 1.81)"
+   },
+   "price_target": {
+    "mean": 636.18,
+    "median": 630.0,
+    "high": 870.0,
+    "low": 440.0,
+    "current_price": 450.0,
+    "dispersion_pct": 67.6,
+    "upside_vs_mean_pct": 41.4,
+    "upside_vs_median_pct": 40.0
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "MSFT",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-04",
+   "sector_session_date": "2026-12-04",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": -9.69,
+     "sector_etf_change_pct": 0.07,
+     "relative_to_sector_pct": -9.76
+    },
+    "1mo": {
+     "stock_change_pct": -18.88,
+     "sector_etf_change_pct": -8.89,
+     "relative_to_sector_pct": -9.99
+    },
+    "1y": {
+     "stock_change_pct": -5.02,
+     "sector_etf_change_pct": 11.48,
+     "relative_to_sector_pct": -16.5
+    },
+    "1d": {
+     "stock_change_pct": -3.66,
+     "sector_etf_change_pct": -3.76,
+     "relative_to_sector_pct": 0.1
+    },
+    "1w": {
+     "stock_change_pct": -8.69,
+     "sector_etf_change_pct": 0.41,
+     "relative_to_sector_pct": -9.1
+    },
+    "ytd": {
+     "stock_change_pct": -4.06,
+     "sector_etf_change_pct": 11.84,
+     "relative_to_sector_pct": -15.9
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 18.46,
+   "vix_prev_close": 18.38,
+   "vix_change": 0.08,
+   "vix_date": "2026-12-03",
+   "vix_source": "fred",
+   "sp500_change_pct": -1.47,
+   "sp500_date": "2026-12-04"
+  },
+  "get_events": {
+   "ticker": "MSFT",
+   "as_of": "2026-12-05",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2026-12-09",
+     "days_until": 4,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-01-26",
+     "description": "MSFT Q2 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 52,
+     "eps_estimate": 4.9621
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-11-19",
+     "source": "yfinance",
+     "description": "MSFT went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 16
+    },
+    {
+     "type": "earnings",
+     "date": "2026-10-28",
+     "description": "MSFT reported quarterly earnings after the close \u2014 EPS 4.89 vs 4.72 expected (beat, +3.6%)",
+     "source": "yfinance",
+     "days_ago": 38,
+     "eps_actual": 4.89,
+     "eps_estimate": 4.72,
+     "surprise": "beat",
+     "surprise_pct": 3.6,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}
