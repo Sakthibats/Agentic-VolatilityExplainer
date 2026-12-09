@@ -129,13 +129,16 @@ backend/volatility_explainer/     Python package (hatchling; pytest pythonpath =
 └── analytics/supabase_logger.py  optional usage log: bounded queue, background worker
 
 frontend/                         Next.js 16 App Router, static export (output: "export")
-├── app/layout.tsx                header, providers (theme, feedback, investigation), GA4
+├── app/layout.tsx                header, providers (theme, feedback, investigation), GA4, default SEO metadata
 ├── app/page.tsx                  the investigation UI
 ├── app/about/page.tsx            long-form methodology copy + how it's tested (headlines from docs/EVALUATION.md)
+├── app/sitemap.ts · robots.ts    built to static sitemap.xml / robots.txt (force-static)
 ├── app/globals.css               ★ all colour tokens: light blue / dark trading terminal
+├── public/og-image.png           link-preview image (1200x630), swappable
+├── public/_headers               Cloudflare Pages headers: noindex on the *.pages.dev copy
 ├── lib/api.ts                    ★ hand mirror of api/schemas.py + the SSE-over-fetch parser
 ├── lib/model-choice.ts           the chosen LLM vendor (localStorage; default OpenAI), read when a run starts
-├── lib/site.ts                   author, repo and evaluation-report links
+├── lib/site.ts                   site URL, name, description, preview image; author, repo and report links
 ├── lib/use-typewriter.ts         paced reveal of the streamed write-up
 ├── lib/utils.ts                  cn() class merge
 └── components/

@@ -9,7 +9,15 @@ import { InvestigationProvider } from "@/components/investigation-provider";
 import { NavTabs } from "@/components/nav-tabs";
 import { SupportButton } from "@/components/support-button";
 import { ThemeToggle } from "@/components/theme-toggle";
-import { AUTHOR_NAME, AUTHOR_URL, REPO_URL } from "@/lib/site";
+import {
+  AUTHOR_NAME,
+  AUTHOR_URL,
+  OG_IMAGE,
+  REPO_URL,
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_URL,
+} from "@/lib/site";
 
 import "./globals.css";
 
@@ -18,10 +26,23 @@ const geistSans = Geist({
   subsets: ["latin"],
 });
 
+// The defaults for every page. A page that sets `openGraph` replaces this object wholesale
+// (Next merges metadata shallowly), so app/about/page.tsx repeats siteName, type and the image.
 export const metadata: Metadata = {
-  title: "Agentic Market Explainer",
-  description:
-    "Ask why a stock moved and get a real investigation — live data, ranked hypotheses, traceable sources.",
+  metadataBase: new URL(SITE_URL),
+  title: SITE_NAME,
+  description: SITE_DESCRIPTION,
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    siteName: SITE_NAME,
+    url: "/",
+    title: SITE_NAME,
+    description: SITE_DESCRIPTION,
+    locale: "en_US",
+    images: [OG_IMAGE],
+  },
+  twitter: { card: "summary_large_image", images: [OG_IMAGE] },
 };
 
 export default function RootLayout({

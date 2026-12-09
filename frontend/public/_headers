@@ -1,0 +1,5 @@
+# Cloudflare Pages response headers (next.config `headers` doesn't work in a static export).
+# The same build is also served at market-explainer.pages.dev; keep that copy out of search
+# results so it doesn't compete with market-explainer.com. Preview deployments are already noindex.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
