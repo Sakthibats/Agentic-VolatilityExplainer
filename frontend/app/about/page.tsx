@@ -1,9 +1,33 @@
 import type { Metadata } from "next";
 
-import { AUTHOR_NAME, AUTHOR_URL, REPO_URL, REPORT_URL } from "@/lib/site";
+import {
+  AUTHOR_NAME,
+  AUTHOR_URL,
+  OG_IMAGE,
+  REPO_URL,
+  REPORT_URL,
+  SITE_NAME,
+} from "@/lib/site";
+
+const TITLE = `About — ${SITE_NAME}`;
+const DESCRIPTION =
+  "How the agent investigates a stock move: price and volatility computed in code first, then a bounded tool-use loop that pulls news, options, analysts, sector and macro data, with every source linked.";
 
 export const metadata: Metadata = {
-  title: "About — Agentic Market Explainer",
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: { canonical: "/about" },
+  // Replaces the layout's openGraph object wholesale, so siteName, type and the image are
+  // repeated here.
+  openGraph: {
+    type: "website",
+    siteName: SITE_NAME,
+    url: "/about",
+    title: TITLE,
+    description: DESCRIPTION,
+    locale: "en_US",
+    images: [OG_IMAGE],
+  },
 };
 
 const PILLARS = [

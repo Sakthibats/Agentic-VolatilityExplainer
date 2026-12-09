@@ -67,6 +67,9 @@ export default function Home() {
 
   return (
     <div className="space-y-6">
+      {/* The page's one h1, for search engines and screen readers. The visible name sits in
+          the shared header, which can't hold it: About has its own h1. */}
+      <h1 className="sr-only">Agentic Market Explainer: why did a stock move?</h1>
       <p className="sr-only" role="status" aria-live="polite">
         {liveStatus}
       </p>

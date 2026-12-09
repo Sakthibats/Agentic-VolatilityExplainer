@@ -182,6 +182,15 @@ life of the process. Redis calls time out after 2 s, so a hung Redis degrades to
   `app/globals.css`.
 - **Analytics:** GA4 via `components/analytics.tsx`, production builds only.
 - **Static export:** `next build` writes `frontend/out/`; there is no Node server in production.
+- **Search and link previews:** every page is prerendered HTML with its own title, description,
+  canonical URL (`market-explainer.com`) and Open Graph / X card tags, set in the `metadata`
+  exports from constants in `lib/site.ts`. The preview image is a plain file,
+  `public/og-image.png`. A page that sets `openGraph` replaces the layout's object wholesale, so
+  it must list `OG_IMAGE` again. `app/sitemap.ts` and `app/robots.ts` are built to static files
+  (`dynamic = "force-static"` is required under `output: "export"`). The same build is also
+  served at `market-explainer.pages.dev`; `public/_headers` marks that host `noindex`, because
+  `next.config` headers don't apply to a static export. Only Home and About can be indexed:
+  answers are generated in the browser and never stored.
 
 ---
 
