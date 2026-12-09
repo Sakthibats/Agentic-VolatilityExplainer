@@ -106,7 +106,7 @@ const TOOLS = [
 /* Headlines only, quoted from docs/EVALUATION.md, where the figures are maintained. */
 const TESTING = [
   {
-    title: "390+ offline tests",
+    title: "400+ offline tests",
     body: "They cover the data tools and their fallbacks, the agent loop, scope and ticker checks, caching, the API, both vendors' adapters, and the eval harness, with no network or model calls. Scripted fake model streams drive the real loop. Separate live checks confirm every week that the data sources still return what the code expects.",
   },
   {

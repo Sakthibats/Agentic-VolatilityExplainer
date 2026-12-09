@@ -58,6 +58,8 @@ From a grep-based scan plus targeted reading, not a full audit. Paths are relati
 | Severity | Issue | Fix |
 |---|---|---|
 | 🟠 Medium | Eval fixtures from before 2026-11-13 mostly hold stale longer horizons and sector moves; `replay.normalize_price` corrects only the 1-day move ([details](EVALUATION.md#the-main-limitation-no-causal-ground-truth)) | Label later fixtures, or correct these before labelling |
+| 🟡 Low | `get_macro` prefers FRED's VIX, which is published a day late. It is dated, so not misleading, but yfinance already has the latest session | Prefer yfinance's VIX, with FRED as the fallback |
+| 🟢 Low | The About page roadmap says query history is "In progress" and crypto and multi-ticker are "Planned"; nothing here commits to them | Reword or remove |
 | 🟡 Low | The `query_log` table isn't defined in the repo, only later changes (`docs/sql/`). A fresh Supabase project can't be rebuilt, and nothing checks the logger's payload against the table | A full `create table` in `docs/sql/`; Supabase CLI migrations later |
 | 🟢 Low | `frontend/lib/api.ts` mirrors `api/schemas.py` by hand, with no drift check | Candidate 5 |
 

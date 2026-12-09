@@ -38,7 +38,7 @@ multi-ticker comparison, anything resembling trading advice or signals.
 
 | Area | State |
 |---|---|
-| Product | Live. Single-ticker investigations, price chart + stats sidebar, About page, feedback (mailto), buy-me-a-coffee link |
+| Product | Live; development paused 2026-11-30 (next steps: CLAUDE.md "Current focus"). Single-ticker investigations, price chart + stats sidebar, About page, feedback (mailto), buy-me-a-coffee link |
 | Migration | Streamlit monolith → FastAPI + Next.js. Phases 0–3 ✅. **Phase 4 (metering / rate limiting) is next and not started** |
 | Backend | FastAPI, fully async, `/v1` REST + SSE, Docker → Google Cloud Run |
 | Frontend | Next.js 16 static export → Cloudflare Pages |
