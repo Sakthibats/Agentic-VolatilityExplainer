@@ -27,3 +27,17 @@ Set `NEXT_PUBLIC_API_URL` to point at the backend (defaults to `http://localhost
 - The frontend and backend deploy separately, and this one usually goes live first, so tolerate
   fields the previous backend doesn't send yet (see the `citations` default in
   `components/investigation-provider.tsx`).
+- SEO and link previews come from the `metadata` exports in `app/layout.tsx` and each page,
+  built from the constants in `lib/site.ts` (site URL, name, description, preview image):
+  - **Canonical URL.** Every page points to `https://market-explainer.com`. The same build is
+    also served at `market-explainer.pages.dev`, which `public/_headers` marks `noindex`
+    (`headers` in `next.config.ts` don't apply to a static export).
+  - **Preview image.** `public/og-image.png` is a plain 1200×630 file; replace it to change the
+    preview. A page that sets its own `openGraph` replaces the layout's object, image included,
+    so list `OG_IMAGE` again there (see `app/about/page.tsx`).
+  - **Sitemap and robots.** `app/sitemap.ts` and `app/robots.ts` build to static `sitemap.xml`
+    and `robots.txt`. Under `output: "export"` they need `dynamic = "force-static"`. A new page
+    goes in `app/sitemap.ts` too.
+  - **Search Console.** The sitemap is submitted in Google Search Console, which tracks
+    indexing. Test a changed preview with LinkedIn's Post Inspector, which also refreshes its
+    cached copy.
