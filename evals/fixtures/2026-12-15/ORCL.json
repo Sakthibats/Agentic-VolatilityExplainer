@@ -1,0 +1,314 @@
+{
+ "schema": 1,
+ "ticker": "ORCL",
+ "trading_day": "2026-12-15",
+ "captured_at": "2026-12-15T15:36:12+00:00",
+ "selected_as": "move",
+ "change_pct": 9.27,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 9.22% \u2014 elevated relative to this stock's own typical volatility (expected ~5.18%, 1.78x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 10.81% \u2014 typical relative to this stock's own typical volatility (expected ~11.58%, 0.93x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past month: -14.09% \u2014 typical relative to this stock's own typical volatility (expected ~23.73%, 0.59x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past year: -42.55% \u2014 typical relative to this stock's own typical volatility (expected ~82.20%, 0.52x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "ORCL",
+   "price": 107.74,
+   "prev_close": 98.6,
+   "change_pct": 9.27,
+   "session_date": "2026-12-15",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 82.2,
+   "changes_pct": {
+    "1d": 9.22,
+    "1w": 10.81,
+    "2w": -1.41,
+    "1mo": -14.09,
+    "1y": -42.55,
+    "ytd": -44.24
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 9.22% \u2014 elevated relative to this stock's own typical volatility (expected ~5.18%, 1.78x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 10.81% \u2014 typical relative to this stock's own typical volatility (expected ~11.58%, 0.93x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past month: -14.09% \u2014 typical relative to this stock's own typical volatility (expected ~23.73%, 0.59x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past year: -42.55% \u2014 typical relative to this stock's own typical volatility (expected ~82.20%, 0.52x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   }
+  },
+  "get_news": {
+   "ticker": "ORCL",
+   "headlines": [
+    {
+     "headline": "ORCL vs NET: balance sheet and valuation compared",
+     "summary": "Investing.com -- Oracle Corporation (ORCL) offers stronger current earnings and valuation support. Cloudflare Inc (NET) offers faster growth, but its valuation leaves far less margin for...",
+     "datetime": 1797341959,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=5ae398fca3013e17fd7231da10c7dc7b899ad3c7539090172acf1fa85e99f012"
+    },
+    {
+     "headline": "S&P 500 Premarket Gainers: Oracle Leads With 5.49% Rise",
+     "summary": "S&P 500 premarket gainers led by Oracle at 5.49%, followed by Teradyne, Micron, Coherent, CenterPoint Energy, Comcast, Marvell, Tesla, Bloom Energy and Sandisk.",
+     "datetime": 1797341740,
+     "source": "ChartMill",
+     "url": "https://finnhub.io/api/news?id=73050b5d3401512d635cee6d29576cd0e69a9d2ccd5fdecb0a323c1ff90a69cc"
+    },
+    {
+     "headline": "Oracle Introduces Single-Contract Purchasing Model for Cloud and AI Services",
+     "summary": "Oracle (NYSE:ORCL) has launched Oracle Cloud Universal Credits, a purchasing programme that enables customers to access eligible cloud computing and artificial intelligence services through a single...",
+     "datetime": 1797341163,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=2947ad77966e9a762f688f73e00adbb9397e3a43c5757dc8fbe75b46b8494502"
+    },
+    {
+     "headline": "Oracle\u2019s Backlog Just Shrank by $26 Billion",
+     "summary": "Oracle beat on revenue and earnings, yet its contract backlog slipped for a reason the company did not control. A new federal chip rule pulled deals out of the count, and the stock's recovery now...",
+     "datetime": 1797340974,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=7eb821cd3863e40b0155dbad97989191ac169e58de756655b41e170481992d7c"
+    },
+    {
+     "headline": "TSX futures edge up as gold firms ahead of U.S. producer price gauge",
+     "summary": "Investing.com - Futures linked to Canada\u2019s main stock index rose on Tuesday, buoyed by a climb in gold prices as investors awaited the release of fresh U.S. inflation data.",
+     "datetime": 1797340689,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=97a79baffe056bc2f3113710edef30d6810b22e4897d797c9076f9d06e1e1f8f"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "ORCL",
+   "expiry": "2026-12-31",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 62.1,
+   "iv_chain_percentile": 4,
+   "skew_points": 3.7,
+   "put_call_ratio": 0.92,
+   "total_put_oi": 21583,
+   "total_call_oi": 23378
+  },
+  "get_options_positioning": {
+   "ticker": "ORCL",
+   "spot": 107.69,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 105.0,
+   "resistance_walls": [
+    {
+     "strike": 120.0,
+     "open_interest": 3032
+    },
+    {
+     "strike": 130.0,
+     "open_interest": 2332
+    },
+    {
+     "strike": 121.0,
+     "open_interest": 2306
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 90.0,
+     "open_interest": 6041
+    },
+    {
+     "strike": 100.0,
+     "open_interest": 4035
+    },
+    {
+     "strike": 95.0,
+     "open_interest": 2577
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 62.1
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 24,
+     "atm_iv_pct": 63.3
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 91.0,
+     "volume": 142,
+     "open_interest": 0,
+     "vol_oi_ratio": 142.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 108.0,
+     "volume": 135,
+     "open_interest": 20,
+     "vol_oi_ratio": 6.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 145.0,
+     "volume": 434,
+     "open_interest": 311,
+     "vol_oi_ratio": 1.4,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 96.0,
+     "volume": 121,
+     "open_interest": 94,
+     "vol_oi_ratio": 1.3,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 110.0,
+     "volume": 116,
+     "open_interest": 248,
+     "vol_oi_ratio": 0.5,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 19815,
+   "otm_put_oi": 18664,
+   "positioning_lean_score": 0.03,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "ORCL",
+   "as_of": "2026-12-15",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.0,
+    "verdict": "leaning bullish",
+    "analysts": 43,
+    "counts": {
+     "strongBuy": 7,
+     "buy": 30,
+     "hold": 5,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.05 to 2.0)"
+   },
+   "price_target": {
+    "mean": 212.43,
+    "median": 205.5,
+    "high": 400.0,
+    "low": 100.0,
+    "current_price": 107.69,
+    "dispersion_pct": 141.2,
+    "upside_vs_mean_pct": 97.3,
+    "upside_vs_median_pct": 90.8
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "ORCL",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-15",
+   "sector_session_date": "2026-12-15",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": -14.09,
+     "sector_etf_change_pct": -10.08,
+     "relative_to_sector_pct": -4.01
+    },
+    "1d": {
+     "stock_change_pct": 9.22,
+     "sector_etf_change_pct": -0.05,
+     "relative_to_sector_pct": 9.27
+    },
+    "1w": {
+     "stock_change_pct": 10.81,
+     "sector_etf_change_pct": -4.04,
+     "relative_to_sector_pct": 14.85
+    },
+    "1y": {
+     "stock_change_pct": -42.55,
+     "sector_etf_change_pct": 7.1,
+     "relative_to_sector_pct": -49.65
+    },
+    "2w": {
+     "stock_change_pct": -1.41,
+     "sector_etf_change_pct": -7.51,
+     "relative_to_sector_pct": 6.1
+    },
+    "ytd": {
+     "stock_change_pct": -44.24,
+     "sector_etf_change_pct": 6.49,
+     "relative_to_sector_pct": -50.73
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 24.61,
+   "vix_prev_close": 23.25,
+   "vix_change": 1.36,
+   "vix_date": "2026-12-14",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.34,
+   "sp500_date": "2026-12-15"
+  },
+  "get_events": {
+   "ticker": "ORCL",
+   "as_of": "2026-12-15",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 43,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-08",
+     "description": "ORCL Q3 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 83,
+     "eps_estimate": 2.0668
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-14",
+     "description": "ORCL reported Q2 2027 earnings after the close \u2014 EPS 2.04 vs 1.9322 expected (beat, +5.6%)",
+     "source": "finnhub",
+     "days_ago": 1,
+     "eps_actual": 2.04,
+     "eps_estimate": 1.9322,
+     "surprise": "beat",
+     "surprise_pct": 5.6,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

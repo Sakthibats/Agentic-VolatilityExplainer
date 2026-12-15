@@ -1,0 +1,295 @@
+{
+ "schema": 1,
+ "ticker": "DIS",
+ "trading_day": "2026-12-15",
+ "captured_at": "2026-12-15T15:35:56+00:00",
+ "selected_as": "control",
+ "change_pct": -0.22,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "DIS",
+   "price": 131.92,
+   "prev_close": 132.21,
+   "change_pct": -0.22,
+   "session_date": "2026-12-15",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 26.1,
+   "changes_pct": {
+    "1d": -0.19,
+    "1w": -0.83,
+    "2w": 0.75,
+    "1mo": 10.92,
+    "1y": 19.96,
+    "ytd": 18.88
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   }
+  },
+  "get_news": {
+   "ticker": "DIS",
+   "headlines": [
+    {
+     "headline": "What's Going On With Skydance Stock Tuesday?",
+     "summary": "Skydance stock rises premarket as Dune: Part Three nears release, but Jim Cramer flags its $87B debt load.",
+     "datetime": 1797322512,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=5312c66333cae05e81384169ebf72a69d94b90ff554111783479b2972c806886"
+    },
+    {
+     "headline": "5 Best High Growth Stocks to Buy as Investors Look Beyond Big Tech",
+     "summary": "For years, owning a growth portfolio implied investing in some mega-cap names within the broader technology space. 2026 has surely tested that assumption to a great extent. Investors have been keen...",
+     "datetime": 1797298122,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=5750568f7101c931557d081a1550626eebd3e6081bd5b0a070d14b82d7cd5be2"
+    },
+    {
+     "headline": "\u2018DunesDay\u2019 Hype Builds as AMC and Skydance Brace for Double Debut",
+     "summary": "The movie industry is stoking hopes for record-setting box office sales.",
+     "datetime": 1797275280,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=d77250751eab8000702f82c834868a3feab1d4794538113a9b97b7e0ca419aa9"
+    },
+    {
+     "headline": "Disney's New CEO Is Outrunning Eisner and Iger. Is It Real?",
+     "summary": "Disney's stock has climbed since its parks chief took the top job. Here is how that stacks up against every CEO since Michael Eisner, and what is behind the rally.",
+     "datetime": 1797268021,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=2d0310a9490d235fbecd98d671aa9e8c84d9baaae043d9a63d738f22b75d05e7"
+    },
+    {
+     "headline": "Jefferies Maintains Buy on Walt Disney, Raises Price Target to $155",
+     "summary": "Jefferies  analyst James Heaney   maintains Walt Disney (NYSE:DIS) with a Buy and raises the price target from $140 to $155.",
+     "datetime": 1797263575,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=f5abf94612ebf210d19a93e219cc29b60346b6d3a7e5eb0c773b6b3ece420cb0"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "DIS",
+   "expiry": "2026-12-31",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 26.1,
+   "iv_chain_percentile": 2,
+   "skew_points": 4.9,
+   "put_call_ratio": 0.88,
+   "total_put_oi": 2794,
+   "total_call_oi": 3158
+  },
+  "get_options_positioning": {
+   "ticker": "DIS",
+   "spot": 131.96,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 125.0,
+   "resistance_walls": [
+    {
+     "strike": 135.0,
+     "open_interest": 933
+    },
+    {
+     "strike": 131.0,
+     "open_interest": 416
+    },
+    {
+     "strike": 140.0,
+     "open_interest": 407
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 120.0,
+     "open_interest": 560
+    },
+    {
+     "strike": 124.0,
+     "open_interest": 451
+    },
+    {
+     "strike": 119.0,
+     "open_interest": 226
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 26.1
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 24,
+     "atm_iv_pct": 27.8
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 105.0,
+     "volume": 300,
+     "open_interest": 16,
+     "vol_oi_ratio": 18.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 125.0,
+     "volume": 164,
+     "open_interest": 110,
+     "vol_oi_ratio": 1.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 120.0,
+     "volume": 349,
+     "open_interest": 560,
+     "vol_oi_ratio": 0.6,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 1525,
+   "otm_put_oi": 2619,
+   "positioning_lean_score": -0.26,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "DIS",
+   "as_of": "2026-12-15",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.97,
+    "verdict": "leaning bullish",
+    "analysts": 33,
+    "counts": {
+     "strongBuy": 7,
+     "buy": 21,
+     "hold": 4,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.97 to 1.97)"
+   },
+   "price_target": {
+    "mean": 137.55,
+    "median": 135.5,
+    "high": 195.0,
+    "low": 86.0,
+    "current_price": 131.96,
+    "dispersion_pct": 79.2,
+    "upside_vs_mean_pct": 4.2,
+    "upside_vs_median_pct": 2.7
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "DIS",
+   "sector": "Communication Services",
+   "sector_etf": "XLC",
+   "stock_session_date": "2026-12-15",
+   "sector_session_date": "2026-12-15",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": 10.92,
+     "sector_etf_change_pct": 0.23,
+     "relative_to_sector_pct": 10.69
+    },
+    "1d": {
+     "stock_change_pct": -0.19,
+     "sector_etf_change_pct": 0.08,
+     "relative_to_sector_pct": -0.27
+    },
+    "1w": {
+     "stock_change_pct": -0.83,
+     "sector_etf_change_pct": -2.53,
+     "relative_to_sector_pct": 1.7
+    },
+    "1y": {
+     "stock_change_pct": 19.96,
+     "sector_etf_change_pct": -5.37,
+     "relative_to_sector_pct": 25.33
+    },
+    "2w": {
+     "stock_change_pct": 0.75,
+     "sector_etf_change_pct": -1.76,
+     "relative_to_sector_pct": 2.51
+    },
+    "ytd": {
+     "stock_change_pct": 18.88,
+     "sector_etf_change_pct": -5.96,
+     "relative_to_sector_pct": 24.84
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 24.61,
+   "vix_prev_close": 23.25,
+   "vix_change": 1.36,
+   "vix_date": "2026-12-14",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.35,
+   "sp500_date": "2026-12-15"
+  },
+  "get_events": {
+   "ticker": "DIS",
+   "as_of": "2026-12-15",
+   "events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-16",
+     "source": "yfinance",
+     "description": "DIS goes ex-dividend \u2014 expect a mechanical price drop of roughly the dividend",
+     "days_until": 1
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 43,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-01",
+     "description": "DIS Q1 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 48,
+     "eps_estimate": 2.1035
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-17",
+     "description": "DIS reported Q4 2026 earnings before the open \u2014 EPS 1.77 vs 1.6909 expected (beat, +4.7%)",
+     "source": "finnhub",
+     "days_ago": 28,
+     "eps_actual": 1.77,
+     "eps_estimate": 1.6909,
+     "surprise": "beat",
+     "surprise_pct": 4.7,
+     "hour": "bmo"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

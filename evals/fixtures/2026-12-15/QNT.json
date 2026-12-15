@@ -1,0 +1,283 @@
+{
+ "schema": 1,
+ "ticker": "QNT",
+ "trading_day": "2026-12-15",
+ "captured_at": "2026-12-15T15:36:31+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 6.81,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 7.23% \u2014 typical relative to this stock's own typical volatility (expected ~8.49%, 0.85x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 38.89% \u2014 typical relative to this stock's own typical volatility (expected ~26.85%, 1.45x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 53.84% \u2014 typical relative to this stock's own typical volatility (expected ~38.91%, 1.38x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "QNT",
+   "price": 54.25,
+   "prev_close": 50.79,
+   "change_pct": 6.81,
+   "session_date": "2026-12-15",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 134.8,
+   "changes_pct": {
+    "1d": 7.23,
+    "1w": 4.81,
+    "2w": 38.89,
+    "1mo": 53.84,
+    "1y": null,
+    "ytd": -9.8
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 7.23% \u2014 typical relative to this stock's own typical volatility (expected ~8.49%, 0.85x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 38.89% \u2014 typical relative to this stock's own typical volatility (expected ~26.85%, 1.45x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 53.84% \u2014 typical relative to this stock's own typical volatility (expected ~38.91%, 1.38x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   }
+  },
+  "get_news": {
+   "ticker": "QNT",
+   "headlines": [
+    {
+     "headline": "Monarch Quantum Secures $40M from Quantinuum to Strengthen U.S. Quantum Photonics Supply Chain",
+     "summary": "Monarch Quantum, Inc., a U.S.-based quantum photonics company that develops and manufactures integrated photonics systems for quantum computing, quantum sensing and quantum networking, today...",
+     "datetime": 1797339600,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e3e9dbb3451ed9fc609c76dc39379eaec54b6e5417d5972fe7b58255325890b5"
+    },
+    {
+     "headline": "Quantinuum Announces Strategic Investment in Monarch Quantum to Strengthen U.S. Supply Chain for Utility-Scale Quantum Computing",
+     "summary": "Quantinuum, (NASDAQ: QNT), a leading full-stack quantum computing company, has made a $40 million strategic investment in Monarch Quantum, a leading developer and manufacturer of advanced photonics...",
+     "datetime": 1797339600,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ac51a05d2e4c7f9f5f888a4586a8731b1ddee8509345132975900254fc55ac24"
+    },
+    {
+     "headline": "Quantinuum Announces $40M Strategic Investment In Advanced Photonics Maker Monarch Quantum",
+     "summary": "Expanded collaboration is anticipated to accelerate the design and manufacture of advanced integrated photonics for Apollo, Quantinuum&#39;s fully fault-tolerant quantum computer planned for 2029,...",
+     "datetime": 1797325450,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=78e523e36665e8e995326ac4beb6d5ee69a7fa266d89a7fd909ff2621f244503"
+    },
+    {
+     "headline": "NVIDIA, IBM Advance in AI-Quantum Convergence: 2 Stocks to Buy in 2027",
+     "summary": "NVIDIA and IBM are advancing AI-quantum computing. Discover two top-ranked stocks positioned to benefit from this emerging opportunity in 2027.",
+     "datetime": 1797274800,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=5681f7540ad47788b9dde683ca162361904ee2aefcef7ebdf0785ebe654c3ad4"
+    },
+    {
+     "headline": "Forget Rigetti Computing: These 2 Quantum Stocks Offer Far Better Risk-Reward Profiles Right Now",
+     "summary": "IonQ and Quantinuum look like better buys than Rigetti.",
+     "datetime": 1797188102,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0d5409e8d8807a765cf3677f9be5b2ec8a47e15baad8e8743ef1295b5911f612"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "QNT",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 31,
+   "atm_iv_pct": 102.8,
+   "iv_chain_percentile": 29,
+   "skew_points": 17.7,
+   "put_call_ratio": 1.0,
+   "total_put_oi": 8538,
+   "total_call_oi": 8541
+  },
+  "get_options_positioning": {
+   "ticker": "QNT",
+   "spot": 54.46,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 31,
+   "max_pain_strike": 49.0,
+   "resistance_walls": [
+    {
+     "strike": 80.0,
+     "open_interest": 2185
+    },
+    {
+     "strike": 55.0,
+     "open_interest": 1490
+    },
+    {
+     "strike": 60.0,
+     "open_interest": 808
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 35.0,
+     "open_interest": 1285
+    },
+    {
+     "strike": 40.0,
+     "open_interest": 1056
+    },
+    {
+     "strike": 45.0,
+     "open_interest": 973
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 31,
+     "atm_iv_pct": 102.8
+    }
+   ],
+   "term_structure_trend": "Insufficient data",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 48.0,
+     "volume": 301,
+     "open_interest": 7,
+     "vol_oi_ratio": 43.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 35.0,
+     "volume": 503,
+     "open_interest": 1285,
+     "vol_oi_ratio": 0.4,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 48.0,
+     "volume": 109,
+     "open_interest": 493,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 6799,
+   "otm_put_oi": 8045,
+   "positioning_lean_score": -0.08,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "QNT",
+   "as_of": "2026-12-15",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.79,
+    "verdict": "leaning bullish",
+    "analysts": 14,
+    "counts": {
+     "strongBuy": 3,
+     "buy": 11,
+     "hold": 0,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 1.92 to 1.79; bearish ratings 0 to 0)"
+   },
+   "price_target": {
+    "mean": 72.31,
+    "median": 65.0,
+    "high": 155.0,
+    "low": 50.0,
+    "current_price": 54.46,
+    "dispersion_pct": 145.2,
+    "upside_vs_mean_pct": 32.8,
+    "upside_vs_median_pct": 19.4
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "QNT",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-15",
+   "sector_session_date": "2026-12-15",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": 53.84,
+     "sector_etf_change_pct": -10.13,
+     "relative_to_sector_pct": 63.97
+    },
+    "1d": {
+     "stock_change_pct": 7.23,
+     "sector_etf_change_pct": -0.1,
+     "relative_to_sector_pct": 7.33
+    },
+    "1w": {
+     "stock_change_pct": 4.81,
+     "sector_etf_change_pct": -4.09,
+     "relative_to_sector_pct": 8.9
+    },
+    "1y": {
+     "stock_change_pct": null,
+     "sector_etf_change_pct": 7.05,
+     "relative_to_sector_pct": null
+    },
+    "2w": {
+     "stock_change_pct": 38.89,
+     "sector_etf_change_pct": -7.56,
+     "relative_to_sector_pct": 46.45
+    },
+    "ytd": {
+     "stock_change_pct": -9.8,
+     "sector_etf_change_pct": 6.43,
+     "relative_to_sector_pct": -16.23
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 24.61,
+   "vix_prev_close": 23.25,
+   "vix_change": 1.36,
+   "vix_date": "2026-12-14",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.36,
+   "sp500_date": "2026-12-15"
+  },
+  "get_events": {
+   "ticker": "QNT",
+   "as_of": "2026-12-15",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 43,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-05",
+     "description": "QNT reported quarterly earnings after the close \u2014 EPS -0.29 vs -0.37 expected (beat, +21.6%)",
+     "source": "yfinance",
+     "days_ago": 40,
+     "eps_actual": -0.29,
+     "eps_estimate": -0.37,
+     "surprise": "beat",
+     "surprise_pct": 21.6,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "yfinance"
+  }
+ }
+}

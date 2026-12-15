@@ -1,0 +1,245 @@
+{
+ "schema": 1,
+ "ticker": "SHG",
+ "trading_day": "2026-12-15",
+ "captured_at": "2026-12-15T15:36:51+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -7.13,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -6.93% \u2014 unusual relative to this stock's own typical volatility (expected ~2.29%, 3.02x), but elevated in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: -12.4% \u2014 elevated relative to this stock's own typical volatility (expected ~5.13%, 2.42x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: -9.39% \u2014 typical relative to this stock's own typical volatility (expected ~7.25%, 1.29x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "SHG",
+   "price": 59.51,
+   "prev_close": 64.08,
+   "change_pct": -7.13,
+   "session_date": "2026-12-15",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 36.4,
+   "changes_pct": {
+    "1d": -6.93,
+    "1w": -12.4,
+    "2w": -9.39,
+    "1mo": -10.44,
+    "1y": 12.36,
+    "ytd": 10.4
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -6.93% \u2014 unusual relative to this stock's own typical volatility (expected ~2.29%, 3.02x), but elevated in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: -12.4% \u2014 elevated relative to this stock's own typical volatility (expected ~5.13%, 2.42x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: -9.39% \u2014 typical relative to this stock's own typical volatility (expected ~7.25%, 1.29x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   }
+  },
+  "get_news": {
+   "ticker": "SHG",
+   "headlines": [
+    {
+     "headline": "Kestra Medical Technologies, Gamehaus Holdings And Other Big Stocks Moving Lower In Tuesday\u2019s Pre-Market Session",
+     "summary": "U.S. futures rose, while Kestra Medical fell 14% after earnings; Mangoceuticals and several financial, tech and biotech stocks also declined premarket.",
+     "datetime": 1797325326,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=41f13fc16e68bb609477f31fe26737bc1a45ad1a76ef2d295bf7f7973fec8e27"
+    },
+    {
+     "headline": "Asian Equities Traded in the US as American Depositary Receipts Rise in Friday Trading",
+     "summary": "Asian equities traded in the US as American depositary receipts were tracking higher Friday morning,",
+     "datetime": 1797003567,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3d9aa04a3df668c7a7030bd5be2b0688fe0f72794b6ba6bad7a59bf7ccd02fb4"
+    },
+    {
+     "headline": "Shinhan Financial Group Co., Ltd. Announces Notice on the Record Date for the Year-End Dividend for Fiscal Year 2026",
+     "summary": "",
+     "datetime": 1796992136,
+     "source": "Fintel",
+     "url": "https://finnhub.io/api/news?id=c82b309560b81b815c5d7099c7fdf4520ed625edc5e486d0a9c5b98dd0038858"
+    },
+    {
+     "headline": "Shinhan Financial Group Co., Ltd. Announces Record Date for the Annual General Meeting of Shareholders",
+     "summary": "",
+     "datetime": 1796990938,
+     "source": "Fintel",
+     "url": "https://finnhub.io/api/news?id=b07165140b7248cc5703b4515103971ae902df813331ba18be12576fd57b7c06"
+    },
+    {
+     "headline": "ValuEngine Markets Strategy Note: What Will 23-Hour Trading Mean For Investors And Active Traders",
+     "summary": "Five major US exchanges - Nasdaq, NYSE Arca, Cboe EDGX, MEMX, 24X - officially launched a 23-hr, 5-day-a-week trading schedule, bridging the overnight gap between after-hours and pre-market.",
+     "datetime": 1796833200,
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=5fea4814df2371d4d488cb38cdfa3bfa59e5ab73bb96a9e6aec11f81cea940cb"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "SHG",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 31,
+   "atm_iv_pct": 93.7,
+   "iv_chain_percentile": 51,
+   "skew_points": -53.7,
+   "put_call_ratio": 0.0,
+   "total_put_oi": 0,
+   "total_call_oi": 1
+  },
+  "get_options_positioning": {
+   "ticker": "SHG",
+   "spot": 59.64,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 31,
+   "max_pain_strike": 60.0,
+   "resistance_walls": [
+    {
+     "strike": 80.0,
+     "open_interest": 1
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 60.0,
+     "open_interest": 0
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 31,
+     "atm_iv_pct": 93.7
+    }
+   ],
+   "term_structure_trend": "Insufficient data",
+   "unusual_activity": [],
+   "otm_call_oi": 1,
+   "otm_put_oi": 0,
+   "positioning_lean_score": 1.0,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "SHG",
+   "as_of": "2026-12-15",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.0,
+    "verdict": "leaning bullish",
+    "analysts": 1,
+    "counts": {
+     "strongBuy": 0,
+     "buy": 1,
+     "hold": 0,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 2 months (score 2.0 to 2.0)"
+   },
+   "price_target": {
+    "mean": 98.36,
+    "median": 98.36,
+    "high": 98.36,
+    "low": 98.36,
+    "current_price": 59.64,
+    "dispersion_pct": 0.0,
+    "upside_vs_mean_pct": 64.9,
+    "upside_vs_median_pct": 64.9
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "SHG",
+   "sector": "Financial Services",
+   "sector_etf": "XLF",
+   "stock_session_date": "2026-12-15",
+   "sector_session_date": "2026-12-15",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": -10.44,
+     "sector_etf_change_pct": -9.3,
+     "relative_to_sector_pct": -1.14
+    },
+    "1d": {
+     "stock_change_pct": -6.93,
+     "sector_etf_change_pct": -0.82,
+     "relative_to_sector_pct": -6.11
+    },
+    "1w": {
+     "stock_change_pct": -12.4,
+     "sector_etf_change_pct": -5.59,
+     "relative_to_sector_pct": -6.81
+    },
+    "1y": {
+     "stock_change_pct": 12.36,
+     "sector_etf_change_pct": -1.62,
+     "relative_to_sector_pct": 13.98
+    },
+    "2w": {
+     "stock_change_pct": -9.39,
+     "sector_etf_change_pct": -6.37,
+     "relative_to_sector_pct": -3.02
+    },
+    "ytd": {
+     "stock_change_pct": 10.4,
+     "sector_etf_change_pct": -1.93,
+     "relative_to_sector_pct": 12.33
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 24.61,
+   "vix_prev_close": 23.25,
+   "vix_change": 1.36,
+   "vix_date": "2026-12-14",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.34,
+   "sp500_date": "2026-12-15"
+  },
+  "get_events": {
+   "ticker": "SHG",
+   "as_of": "2026-12-15",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 43,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-03",
+     "description": "SHG Q4 2026 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 50,
+     "eps_estimate": 1634.6593
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-11-03",
+     "source": "yfinance",
+     "description": "SHG went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 42
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

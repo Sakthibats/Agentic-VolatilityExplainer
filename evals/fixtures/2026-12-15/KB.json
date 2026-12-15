@@ -1,0 +1,225 @@
+{
+ "schema": 1,
+ "ticker": "KB",
+ "trading_day": "2026-12-15",
+ "captured_at": "2026-12-15T15:36:57+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -6.25,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -6.33% \u2014 unusual relative to this stock's own typical volatility (expected ~2.23%, 2.84x), but elevated in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: -13.83% \u2014 unusual for this stock (about 2.77x its normal move for that span, expected ~4.99%)",
+   "the past 2 weeks: -11.21% \u2014 elevated for this stock (about 1.59x its normal move for that span, expected ~7.05%)",
+   "the past month: -14.12% \u2014 typical relative to this stock's own typical volatility (expected ~10.22%, 1.38x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "KB",
+   "price": 100.93,
+   "prev_close": 107.66,
+   "change_pct": -6.25,
+   "session_date": "2026-12-15",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 35.4,
+   "changes_pct": {
+    "1d": -6.33,
+    "1w": -13.83,
+    "2w": -11.21,
+    "1mo": -14.12,
+    "1y": 18.5,
+    "ytd": 16.97
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -6.33% \u2014 unusual relative to this stock's own typical volatility (expected ~2.23%, 2.84x), but elevated in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: -13.83% \u2014 unusual for this stock (about 2.77x its normal move for that span, expected ~4.99%)",
+     "the past 2 weeks: -11.21% \u2014 elevated for this stock (about 1.59x its normal move for that span, expected ~7.05%)",
+     "the past month: -14.12% \u2014 typical relative to this stock's own typical volatility (expected ~10.22%, 1.38x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   }
+  },
+  "get_news": {
+   "ticker": "KB",
+   "headlines": [
+    {
+     "headline": "Kestra Medical Technologies, Gamehaus Holdings And Other Big Stocks Moving Lower In Tuesday\u2019s Pre-Market Session",
+     "summary": "U.S. futures rose, while Kestra Medical fell 14% after earnings; Mangoceuticals and several financial, tech and biotech stocks also declined premarket.",
+     "datetime": 1797325326,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=41f13fc16e68bb609477f31fe26737bc1a45ad1a76ef2d295bf7f7973fec8e27"
+    },
+    {
+     "headline": "KB Financial Group Inc. Announces Record Date for the Annual General Meeting of Shareholders",
+     "summary": "",
+     "datetime": 1796818755,
+     "source": "Fintel",
+     "url": "https://finnhub.io/api/news?id=db13ba4975018dbe56041e7fcda74310fa350b74127da867c3ed63aba9f3b31e"
+    },
+    {
+     "headline": "KB Financial Group Inc. Announces Notice Regarding the Record Date for the Annual Cash Dividends for Fiscal Year 2026",
+     "summary": "",
+     "datetime": 1796815163,
+     "source": "Fintel",
+     "url": "https://finnhub.io/api/news?id=1abe4457044bbb335f418115d6310f501c59ca328e85a3b98e3e4ed4481a7d74"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "KB",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 31,
+   "atm_iv_pct": 59.8,
+   "iv_chain_percentile": 75,
+   "skew_points": -3.0,
+   "put_call_ratio": 1.0,
+   "total_put_oi": 1,
+   "total_call_oi": 1
+  },
+  "get_options_positioning": {
+   "ticker": "KB",
+   "spot": 100.84,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 31,
+   "max_pain_strike": 105.0,
+   "resistance_walls": [
+    {
+     "strike": 110.0,
+     "open_interest": 1
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 105.0,
+     "open_interest": 1
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 31,
+     "atm_iv_pct": 59.8
+    }
+   ],
+   "term_structure_trend": "Insufficient data",
+   "unusual_activity": [],
+   "otm_call_oi": 1,
+   "otm_put_oi": 0,
+   "positioning_lean_score": 1.0,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "KB",
+   "as_of": "2026-12-15",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.0,
+    "verdict": "leaning bullish",
+    "analysts": 1,
+    "counts": {
+     "strongBuy": 0,
+     "buy": 1,
+     "hold": 0,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 1 months (score 2.0 to 2.0)"
+   },
+   "price_target": {
+    "mean": 166.87,
+    "median": 166.87,
+    "high": 166.87,
+    "low": 166.87,
+    "current_price": 100.84,
+    "dispersion_pct": 0.0,
+    "upside_vs_mean_pct": 65.5,
+    "upside_vs_median_pct": 65.5
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "KB",
+   "sector": "Financial Services",
+   "sector_etf": "XLF",
+   "stock_session_date": "2026-12-15",
+   "sector_session_date": "2026-12-15",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": -14.12,
+     "sector_etf_change_pct": -9.3,
+     "relative_to_sector_pct": -4.82
+    },
+    "1d": {
+     "stock_change_pct": -6.33,
+     "sector_etf_change_pct": -0.82,
+     "relative_to_sector_pct": -5.51
+    },
+    "1w": {
+     "stock_change_pct": -13.83,
+     "sector_etf_change_pct": -5.59,
+     "relative_to_sector_pct": -8.24
+    },
+    "1y": {
+     "stock_change_pct": 18.5,
+     "sector_etf_change_pct": -1.62,
+     "relative_to_sector_pct": 20.12
+    },
+    "2w": {
+     "stock_change_pct": -11.21,
+     "sector_etf_change_pct": -6.37,
+     "relative_to_sector_pct": -4.84
+    },
+    "ytd": {
+     "stock_change_pct": 16.97,
+     "sector_etf_change_pct": -1.93,
+     "relative_to_sector_pct": 18.9
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 24.61,
+   "vix_prev_close": 23.25,
+   "vix_change": 1.36,
+   "vix_date": "2026-12-14",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.34,
+   "sp500_date": "2026-12-15"
+  },
+  "get_events": {
+   "ticker": "KB",
+   "as_of": "2026-12-15",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 43,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-03",
+     "description": "KB Q4 2026 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 50,
+     "eps_estimate": 2672.4667
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

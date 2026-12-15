@@ -1,0 +1,212 @@
+{
+ "schema": 1,
+ "ticker": "WF",
+ "trading_day": "2026-12-15",
+ "captured_at": "2026-12-15T15:36:44+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -7.11,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -7.14% \u2014 unusual for this stock (about 2.84x its normal move for that span, expected ~2.51%)",
+   "this week: -16.45% \u2014 unusual for this stock (about 2.93x its normal move for that span, expected ~5.62%)",
+   "the past 2 weeks: -10.95% \u2014 typical relative to this stock's own typical volatility (expected ~7.95%, 1.38x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past month: -12.21% \u2014 typical relative to this stock's own typical volatility (expected ~11.52%, 1.06x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "WF",
+   "price": 63.34,
+   "prev_close": 68.19,
+   "change_pct": -7.11,
+   "session_date": "2026-12-15",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 39.9,
+   "changes_pct": {
+    "1d": -7.14,
+    "1w": -16.45,
+    "2w": -10.95,
+    "1mo": -12.21,
+    "1y": 12.47,
+    "ytd": 6.92
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -7.14% \u2014 unusual for this stock (about 2.84x its normal move for that span, expected ~2.51%)",
+     "this week: -16.45% \u2014 unusual for this stock (about 2.93x its normal move for that span, expected ~5.62%)",
+     "the past 2 weeks: -10.95% \u2014 typical relative to this stock's own typical volatility (expected ~7.95%, 1.38x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past month: -12.21% \u2014 typical relative to this stock's own typical volatility (expected ~11.52%, 1.06x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   }
+  },
+  "get_news": {
+   "ticker": "WF",
+   "headlines": [
+    {
+     "headline": "Woori Financial Group Inc. Announces Record Date for the Annual General Meeting of Shareholders",
+     "summary": "",
+     "datetime": 1797337157,
+     "source": "Fintel",
+     "url": "https://finnhub.io/api/news?id=94f00897b21cff526b5d40dc152842c2ae4874aa0c96ee108276b7862b6567bb"
+    },
+    {
+     "headline": "Shares of U.S.-listed Korean companies are trading lower amid concerns that the ongoing Middle East conflict will continue to drive energy inflation higher.",
+     "summary": "",
+     "datetime": 1797329984,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=d95fbc9684b766efb5b6dce48c3fcc2c973bff426c72be85217d9031a6df921d"
+    },
+    {
+     "headline": "Kestra Medical Technologies, Gamehaus Holdings And Other Big Stocks Moving Lower In Tuesday\u2019s Pre-Market Session",
+     "summary": "U.S. futures rose, while Kestra Medical fell 14% after earnings; Mangoceuticals and several financial, tech and biotech stocks also declined premarket.",
+     "datetime": 1797325326,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=41f13fc16e68bb609477f31fe26737bc1a45ad1a76ef2d295bf7f7973fec8e27"
+    },
+    {
+     "headline": "Why Dave & Buster's Shares Are Trading Higher By Around 15%; Here Are 20 Stocks Moving Premarket",
+     "summary": "Dave &amp; Buster\u2019s shares jumped 14.9% after mixed fiscal Q3 results, while Sportsman\u2019s Warehouse doubled on an acquisition deal.",
+     "datetime": 1797316446,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=7eb9c4a88ac3f91e0ee477eaaf753a832390da63f848e58296a38a0d76054e3b"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "WF",
+   "expiry": null,
+   "days_to_expiry": null,
+   "atm_iv_pct": null,
+   "iv_chain_percentile": null,
+   "skew_points": null,
+   "put_call_ratio": null,
+   "total_put_oi": null,
+   "total_call_oi": null,
+   "error": "No options data available."
+  },
+  "get_options_positioning": {
+   "ticker": "WF",
+   "error": "No options data available."
+  },
+  "get_analyst_sentiment": {
+   "ticker": "WF",
+   "as_of": "2026-12-15",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.0,
+    "verdict": "leaning bullish",
+    "analysts": 1,
+    "counts": {
+     "strongBuy": 0,
+     "buy": 1,
+     "hold": 0,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 1 months (score 2.0 to 2.0)"
+   },
+   "price_target": {
+    "mean": 89.07,
+    "median": 89.07,
+    "high": 89.07,
+    "low": 89.07,
+    "current_price": 63.32,
+    "dispersion_pct": 0.0,
+    "upside_vs_mean_pct": 40.7,
+    "upside_vs_median_pct": 40.7
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "WF",
+   "sector": "Financial Services",
+   "sector_etf": "XLF",
+   "stock_session_date": "2026-12-15",
+   "sector_session_date": "2026-12-15",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": -12.21,
+     "sector_etf_change_pct": -9.3,
+     "relative_to_sector_pct": -2.91
+    },
+    "1d": {
+     "stock_change_pct": -7.14,
+     "sector_etf_change_pct": -0.81,
+     "relative_to_sector_pct": -6.33
+    },
+    "1w": {
+     "stock_change_pct": -16.45,
+     "sector_etf_change_pct": -5.58,
+     "relative_to_sector_pct": -10.87
+    },
+    "1y": {
+     "stock_change_pct": 12.47,
+     "sector_etf_change_pct": -1.61,
+     "relative_to_sector_pct": 14.08
+    },
+    "2w": {
+     "stock_change_pct": -10.95,
+     "sector_etf_change_pct": -6.36,
+     "relative_to_sector_pct": -4.59
+    },
+    "ytd": {
+     "stock_change_pct": 6.92,
+     "sector_etf_change_pct": -1.92,
+     "relative_to_sector_pct": 8.84
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 24.61,
+   "vix_prev_close": 23.25,
+   "vix_change": 1.36,
+   "vix_date": "2026-12-14",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.35,
+   "sp500_date": "2026-12-15"
+  },
+  "get_events": {
+   "ticker": "WF",
+   "as_of": "2026-12-15",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 43,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-02",
+     "description": "WF Q4 2026 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 49,
+     "eps_estimate": 805.7134
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-11-10",
+     "source": "yfinance",
+     "description": "WF went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 35
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

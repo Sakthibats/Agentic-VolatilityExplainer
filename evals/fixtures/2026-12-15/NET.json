@@ -1,0 +1,281 @@
+{
+ "schema": 1,
+ "ticker": "NET",
+ "trading_day": "2026-12-15",
+ "captured_at": "2026-12-15T15:36:25+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 7.52,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 7.21% \u2014 typical relative to this stock's own typical volatility (expected ~6.15%, 1.17x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: -11.17% \u2014 typical relative to this stock's own typical volatility (expected ~13.76%, 0.81x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past year: 64.98% \u2014 typical relative to this stock's own typical volatility (expected ~97.70%, 0.67x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "NET",
+   "price": 334.98,
+   "prev_close": 311.54,
+   "change_pct": 7.52,
+   "session_date": "2026-12-15",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 97.7,
+   "changes_pct": {
+    "1d": 7.21,
+    "1w": -11.17,
+    "2w": 0.45,
+    "1mo": 9.22,
+    "1y": 64.98,
+    "ytd": 70.39
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 7.21% \u2014 typical relative to this stock's own typical volatility (expected ~6.15%, 1.17x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: -11.17% \u2014 typical relative to this stock's own typical volatility (expected ~13.76%, 0.81x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past year: 64.98% \u2014 typical relative to this stock's own typical volatility (expected ~97.70%, 0.67x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   }
+  },
+  "get_news": {
+   "ticker": "NET",
+   "headlines": [
+    {
+     "headline": "Cloudflare Lands Massive $8.6 Billion AI Deal as Shares Jump 5%",
+     "summary": "Cloudflare's $8.6 Billion AI Deal Sends Shares Higher as Revenue Forecast Surges",
+     "datetime": 1797335272,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=374acc763686eeb773d81a948d24814042df15be3d9702f347770ac3b7fd9724"
+    },
+    {
+     "headline": "Why Is Cloudflare Stock Surging Today?",
+     "summary": "Cloudflare (NYSE:NET) shares advanced 5. 6% in premarket trading on Tuesday after the cloud computing and cybersecurity company announced a seven-year agreement worth more than $8.",
+     "datetime": 1797333064,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=f6abcc91fe1b824120805ca702d2dacfb1a6b25e988b3d50cdd3c20f0aefb5ac"
+    },
+    {
+     "headline": "NET Stock Jumps on Cloudflare's $8.6B AI Deal: Can Growth Justify 43x Sales?",
+     "summary": "Cloudflare (NET) stock jumped 4.36% in after-hours trading to $325.11 after Reuters reported on Monday, December 14, that the company signed a seven-year agreement worth more than $8.6 billion with...",
+     "datetime": 1797332826,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=774219f4e848797e0a089dc7077f5eb93be02e95f6e0945b239cbbed901493ab"
+    },
+    {
+     "headline": "Cloudflare to supply CPU infrastructure in $8.6bn deal",
+     "summary": "The deal includes $7.9bn for CPU compute infrastructure and over $750m in cloud services.",
+     "datetime": 1797330269,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=d7751caf3066a0656605197b91f5d0ab61eb673bd30341707301fc2462785623"
+    },
+    {
+     "headline": "UBS Maintains Neutral on Cloudflare, Raises Price Target to $345",
+     "summary": "UBS  analyst Roger Boyd   maintains Cloudflare (NYSE:NET) with a Neutral and raises the price target from $300 to $345.",
+     "datetime": 1797329501,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=79390e1badb61d1878b683a732bd2ee54bd95943e1d181600bc798ab5dc35209"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "NET",
+   "expiry": "2026-12-31",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 69.6,
+   "iv_chain_percentile": 9,
+   "skew_points": 7.5,
+   "put_call_ratio": 0.77,
+   "total_put_oi": 1135,
+   "total_call_oi": 1479
+  },
+  "get_options_positioning": {
+   "ticker": "NET",
+   "spot": 334.0,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 350.0,
+   "resistance_walls": [
+    {
+     "strike": 400.0,
+     "open_interest": 535
+    },
+    {
+     "strike": 370.0,
+     "open_interest": 121
+    },
+    {
+     "strike": 360.0,
+     "open_interest": 89
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 385.0,
+     "open_interest": 116
+    },
+    {
+     "strike": 350.0,
+     "open_interest": 88
+    },
+    {
+     "strike": 380.0,
+     "open_interest": 68
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 69.6
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 24,
+     "atm_iv_pct": 68.4
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 355.0,
+     "volume": 346,
+     "open_interest": 39,
+     "vol_oi_ratio": 8.9,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 1177,
+   "otm_put_oi": 636,
+   "positioning_lean_score": 0.3,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "NET",
+   "as_of": "2026-12-15",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.09,
+    "verdict": "leaning bullish",
+    "analysts": 35,
+    "counts": {
+     "strongBuy": 8,
+     "buy": 19,
+     "hold": 6,
+     "sell": 1,
+     "strongSell": 1
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 2.26 to 2.09; bearish ratings 3 to 2)"
+   },
+   "price_target": {
+    "mean": 361.53,
+    "median": 371.0,
+    "high": 500.0,
+    "low": 200.0,
+    "current_price": 334.0,
+    "dispersion_pct": 83.0,
+    "upside_vs_mean_pct": 8.2,
+    "upside_vs_median_pct": 11.1
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "NET",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-15",
+   "sector_session_date": "2026-12-15",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": 9.22,
+     "sector_etf_change_pct": -10.07,
+     "relative_to_sector_pct": 19.29
+    },
+    "1d": {
+     "stock_change_pct": 7.21,
+     "sector_etf_change_pct": -0.04,
+     "relative_to_sector_pct": 7.25
+    },
+    "1w": {
+     "stock_change_pct": -11.17,
+     "sector_etf_change_pct": -4.03,
+     "relative_to_sector_pct": -7.14
+    },
+    "1y": {
+     "stock_change_pct": 64.98,
+     "sector_etf_change_pct": 7.11,
+     "relative_to_sector_pct": 57.87
+    },
+    "2w": {
+     "stock_change_pct": 0.45,
+     "sector_etf_change_pct": -7.5,
+     "relative_to_sector_pct": 7.95
+    },
+    "ytd": {
+     "stock_change_pct": 70.39,
+     "sector_etf_change_pct": 6.5,
+     "relative_to_sector_pct": 63.89
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 24.61,
+   "vix_prev_close": 23.25,
+   "vix_change": 1.36,
+   "vix_date": "2026-12-14",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.31,
+   "sp500_date": "2026-12-15"
+  },
+  "get_events": {
+   "ticker": "NET",
+   "as_of": "2026-12-15",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 43,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-08",
+     "description": "NET Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 55,
+     "eps_estimate": 0.4352,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-05",
+     "description": "NET reported quarterly earnings after the close \u2014 EPS 0.38 vs 0.34 expected (beat, +11.8%)",
+     "source": "yfinance",
+     "days_ago": 40,
+     "eps_actual": 0.38,
+     "eps_estimate": 0.34,
+     "surprise": "beat",
+     "surprise_pct": 11.8,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

@@ -1,0 +1,294 @@
+{
+ "schema": 1,
+ "ticker": "PFE",
+ "trading_day": "2026-12-15",
+ "captured_at": "2026-12-15T15:36:18+00:00",
+ "selected_as": "move",
+ "change_pct": -4.33,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -4.38% \u2014 unusual relative to this stock's own typical volatility (expected ~1.63%, 2.68x), but elevated in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: -6.94% \u2014 elevated for this stock (about 1.9x its normal move for that span, expected ~3.65%)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "PFE",
+   "price": 26.75,
+   "prev_close": 27.96,
+   "change_pct": -4.33,
+   "session_date": "2026-12-15",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 25.9,
+   "changes_pct": {
+    "1d": -4.38,
+    "1w": -6.94,
+    "2w": -5.43,
+    "1mo": -7.46,
+    "1y": 10.35,
+    "ytd": 13.29
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -4.38% \u2014 unusual relative to this stock's own typical volatility (expected ~1.63%, 2.68x), but elevated in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: -6.94% \u2014 elevated for this stock (about 1.9x its normal move for that span, expected ~3.65%)"
+    ]
+   }
+  },
+  "get_news": {
+   "ticker": "PFE",
+   "headlines": [
+    {
+     "headline": "Pfizer Inc. Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance",
+     "summary": "",
+     "datetime": 1797341951,
+     "source": "Fintel",
+     "url": "https://finnhub.io/api/news?id=ae77bb7bf46218285f54a57c9a0f587d408c5c54e944247b0a3b30ff2b6a27b2"
+    },
+    {
+     "headline": "Pfizer\u2019s ELREXFIO Meets Primary Endpoint and Outperforms Standard of Care in Phase 3 Study",
+     "summary": "NEW YORK, December 15, 2026--Pfizer Inc. (NYSE: PFE) today announced detailed progression-free survival (PFS) and response rate results from the Phase 3 MagnetisMM-32 study evaluating ELREXFIO\u00ae...",
+     "datetime": 1797341400,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a90413c27bbe439689bde4f0ce0cfe54eee098b1581060fc554a638ecacf7ca3"
+    },
+    {
+     "headline": "Novavax Announces that Pfizer has Exercised its Second Field Option Under Matrix-M\u00ae Adjuvant License Agreement",
+     "summary": "Novavax, Inc. (Nasdaq: NVAX) today announced that Pfizer has exercised its right to designate a second field in which to develop product(s) utilizing Matrix-M\u00ae under its non-exclusive license...",
+     "datetime": 1797339600,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=5511e24bdea27a4d6362e9d765090d87a57cee6595db5351b0cb4314c7e4bc65"
+    },
+    {
+     "headline": "Pfizer\u2019s $5 Billion Patent Headache Will Get Here Before Bets on Obesity Pay Off",
+     "summary": "Pfizer forecasts a dip in revenue and adjusted earnings in 2027, signaling a transitional year ahead before its new drugs produce.",
+     "datetime": 1797338640,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=82c0ad6a5966cf3046f3e5595c40ec6970682d10cf7fb53b429740d19d15f396"
+    },
+    {
+     "headline": "Bristol-Myers Squibb Fell 13% This Month: This Wall Street Team Says 40% Gains to Follow in 2027",
+     "summary": "A failed stroke trial erased the blood thinner meant to replace Eliquis, and the stock suffered its worst day in nearly eight years. Yet one analyst still sees a rebound, and the next readouts could...",
+     "datetime": 1797336922,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ff98ee57c0c218e01a03e210b1753264d171b5960c858e145eb24e937978c6d8"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "PFE",
+   "expiry": "2026-12-31",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 27.9,
+   "iv_chain_percentile": 0,
+   "skew_points": 2.8,
+   "put_call_ratio": 0.38,
+   "total_put_oi": 2704,
+   "total_call_oi": 7070
+  },
+  "get_options_positioning": {
+   "ticker": "PFE",
+   "spot": 26.73,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 29.0,
+   "resistance_walls": [
+    {
+     "strike": 30.0,
+     "open_interest": 3163
+    },
+    {
+     "strike": 29.0,
+     "open_interest": 1603
+    },
+    {
+     "strike": 31.0,
+     "open_interest": 1415
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 28.0,
+     "open_interest": 1480
+    },
+    {
+     "strike": 27.0,
+     "open_interest": 519
+    },
+    {
+     "strike": 29.0,
+     "open_interest": 246
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 27.9
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 24,
+     "atm_iv_pct": 29.5
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 28.0,
+     "volume": 202,
+     "open_interest": 187,
+     "vol_oi_ratio": 1.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 30.0,
+     "volume": 2402,
+     "open_interest": 3163,
+     "vol_oi_ratio": 0.8,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 7049,
+   "otm_put_oi": 402,
+   "positioning_lean_score": 0.89,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "PFE",
+   "as_of": "2026-12-15",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "hold",
+    "score": 2.64,
+    "verdict": "neutral",
+    "analysts": 28,
+    "counts": {
+     "strongBuy": 2,
+     "buy": 9,
+     "hold": 15,
+     "sell": 1,
+     "strongSell": 1
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.68 to 2.64)"
+   },
+   "price_target": {
+    "mean": 30.38,
+    "median": 29.5,
+    "high": 37.0,
+    "low": 25.0,
+    "current_price": 26.73,
+    "dispersion_pct": 39.5,
+    "upside_vs_mean_pct": 13.7,
+    "upside_vs_median_pct": 10.4
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "PFE",
+   "sector": "Healthcare",
+   "sector_etf": "XLV",
+   "stock_session_date": "2026-12-15",
+   "sector_session_date": "2026-12-15",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": -7.47,
+     "sector_etf_change_pct": -6.34,
+     "relative_to_sector_pct": -1.13
+    },
+    "1d": {
+     "stock_change_pct": -4.39,
+     "sector_etf_change_pct": -0.86,
+     "relative_to_sector_pct": -3.53
+    },
+    "1w": {
+     "stock_change_pct": -6.95,
+     "sector_etf_change_pct": -4.45,
+     "relative_to_sector_pct": -2.5
+    },
+    "1y": {
+     "stock_change_pct": 10.34,
+     "sector_etf_change_pct": 16.72,
+     "relative_to_sector_pct": -6.38
+    },
+    "2w": {
+     "stock_change_pct": -5.44,
+     "sector_etf_change_pct": -2.17,
+     "relative_to_sector_pct": -3.27
+    },
+    "ytd": {
+     "stock_change_pct": 13.28,
+     "sector_etf_change_pct": 15.15,
+     "relative_to_sector_pct": -1.87
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 24.61,
+   "vix_prev_close": 23.25,
+   "vix_change": 1.36,
+   "vix_date": "2026-12-14",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.31,
+   "sp500_date": "2026-12-15"
+  },
+  "get_events": {
+   "ticker": "PFE",
+   "as_of": "2026-12-15",
+   "events": [
+    {
+     "type": "ex_dividend",
+     "date": "2027-01-22",
+     "source": "yfinance",
+     "description": "PFE goes ex-dividend \u2014 expect a mechanical price drop of roughly the dividend",
+     "days_until": 38
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 43,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-01",
+     "description": "PFE Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 48,
+     "eps_estimate": 0.6892,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-03",
+     "description": "PFE reported quarterly earnings before the open \u2014 EPS 0.87 vs 0.74 expected (beat, +17.6%)",
+     "source": "yfinance",
+     "days_ago": 42,
+     "eps_actual": 0.87,
+     "eps_estimate": 0.74,
+     "surprise": "beat",
+     "surprise_pct": 17.6,
+     "hour": "bmo"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

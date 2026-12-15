@@ -1,0 +1,278 @@
+{
+ "schema": 1,
+ "ticker": "RBRK",
+ "trading_day": "2026-12-15",
+ "captured_at": "2026-12-15T15:36:38+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 6.17,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 5.69% \u2014 typical relative to this stock's own typical volatility (expected ~7.40%, 0.77x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "this week: -12.17% \u2014 typical relative to this stock's own typical volatility (expected ~16.54%, 0.74x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "RBRK",
+   "price": 105.69,
+   "prev_close": 99.55,
+   "change_pct": 6.17,
+   "session_date": "2026-12-15",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 117.4,
+   "changes_pct": {
+    "1d": 5.69,
+    "1w": -12.17,
+    "2w": 4.32,
+    "1mo": -4.25,
+    "1y": 29.04,
+    "ytd": 39.41
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 5.69% \u2014 typical relative to this stock's own typical volatility (expected ~7.40%, 0.77x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "this week: -12.17% \u2014 typical relative to this stock's own typical volatility (expected ~16.54%, 0.74x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   }
+  },
+  "get_news": {
+   "ticker": "RBRK",
+   "headlines": [
+    {
+     "headline": "2 Cybersecurity Stocks to Buy and 1 AI Software Stock to Avoid as Chip Stocks Slide",
+     "summary": "Cybersecurity is drawing growth money as chip stocks stall. Cloudflare and Rubrik look like AI-era defenders, while Adobe faces commoditization from AI tools.",
+     "datetime": 1797267000,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=48211f6f8c169d9ee12680cf78c48415abf4a3f222d0eebf777a1ec5292ef756"
+    },
+    {
+     "headline": "JFrog shares are trading lower after TD Cowen lowered its price target on the stock from $80 to $70.",
+     "summary": "",
+     "datetime": 1797246950,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=31fe3d27d7073aefb454bec9a1b3f24c00dc46a914aa5e05f8a810f2809d86b1"
+    },
+    {
+     "headline": "3 Cybersecurity Stocks in Focus After Principal Financial Login Outage",
+     "summary": "A suspected cyberattack that has locked Principal Financial Group retirement customers out of roughly US$625b in savings is a blunt reminder that digital security is now a core part of financial...",
+     "datetime": 1797034614,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ff9858dfea554c4eff77f1b84466aecdf06f8fa2d6a41cbe48ea9b225c8522b2"
+    },
+    {
+     "headline": "What Triggered The Move In Rubrik Stock?",
+     "summary": "Rubrik stock fell 8.5% on Wednesday, December 9, a day the S&P 500 finished flat and the typical systems software stock fell much less. The day before, the company announced an update to one of its...",
+     "datetime": 1796917539,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=2c90be4bfbba7012b44e6dfa948faef52b4ab3610a7c75d0f2eb6db745c0618f"
+    },
+    {
+     "headline": "Veea  Announces The Open-Source Release Of Lobster Trap; Co. Teams Up With NativelyAI To Advance Secure Agent Deployment",
+     "summary": "",
+     "datetime": 1796915458,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=e5b80449a74fcfd8ffa9730a35087577d5a2728b59918b38381c9f45fddcbd0f"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "RBRK",
+   "expiry": "2026-12-31",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 71.9,
+   "iv_chain_percentile": 17,
+   "skew_points": 19.8,
+   "put_call_ratio": 0.95,
+   "total_put_oi": 748,
+   "total_call_oi": 788
+  },
+  "get_options_positioning": {
+   "ticker": "RBRK",
+   "spot": 105.21,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 125.0,
+   "resistance_walls": [
+    {
+     "strike": 130.0,
+     "open_interest": 259
+    },
+    {
+     "strike": 120.0,
+     "open_interest": 93
+    },
+    {
+     "strike": 150.0,
+     "open_interest": 60
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 125.0,
+     "open_interest": 419
+    },
+    {
+     "strike": 85.0,
+     "open_interest": 58
+    },
+    {
+     "strike": 95.0,
+     "open_interest": 46
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 71.9
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 24,
+     "atm_iv_pct": 74.2
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [],
+   "otm_call_oi": 657,
+   "otm_put_oi": 276,
+   "positioning_lean_score": 0.41,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "RBRK",
+   "as_of": "2026-12-15",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.9,
+    "verdict": "leaning bullish",
+    "analysts": 29,
+    "counts": {
+     "strongBuy": 4,
+     "buy": 24,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.89 to 1.9)"
+   },
+   "price_target": {
+    "mean": 125.18,
+    "median": 123.0,
+    "high": 150.0,
+    "low": 110.0,
+    "current_price": 105.21,
+    "dispersion_pct": 32.0,
+    "upside_vs_mean_pct": 19.0,
+    "upside_vs_median_pct": 16.9
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "RBRK",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-15",
+   "sector_session_date": "2026-12-15",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": -4.25,
+     "sector_etf_change_pct": -10.12,
+     "relative_to_sector_pct": 5.87
+    },
+    "1d": {
+     "stock_change_pct": 5.69,
+     "sector_etf_change_pct": -0.1,
+     "relative_to_sector_pct": 5.79
+    },
+    "1w": {
+     "stock_change_pct": -12.17,
+     "sector_etf_change_pct": -4.08,
+     "relative_to_sector_pct": -8.09
+    },
+    "1y": {
+     "stock_change_pct": 29.04,
+     "sector_etf_change_pct": 7.05,
+     "relative_to_sector_pct": 21.99
+    },
+    "2w": {
+     "stock_change_pct": 4.32,
+     "sector_etf_change_pct": -7.55,
+     "relative_to_sector_pct": 11.87
+    },
+    "ytd": {
+     "stock_change_pct": 39.41,
+     "sector_etf_change_pct": 6.44,
+     "relative_to_sector_pct": 32.97
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 24.61,
+   "vix_prev_close": 23.25,
+   "vix_change": 1.36,
+   "vix_date": "2026-12-14",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.36,
+   "sp500_date": "2026-12-15"
+  },
+  "get_events": {
+   "ticker": "RBRK",
+   "as_of": "2026-12-15",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 43,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-11",
+     "description": "RBRK quarterly earnings scheduled (after the close)",
+     "source": "yfinance",
+     "days_until": 86,
+     "eps_estimate": 0.08,
+     "hour": "amc"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-15",
+     "description": "RBRK Q4 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 90,
+     "eps_estimate": 0.0826
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-30",
+     "description": "RBRK reported Q3 2027 earnings after the close \u2014 EPS 0.27 vs 0.0838 expected (beat, +222.2%)",
+     "source": "finnhub",
+     "days_ago": 15,
+     "eps_actual": 0.27,
+     "eps_estimate": 0.0838,
+     "surprise": "beat",
+     "surprise_pct": 222.2,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

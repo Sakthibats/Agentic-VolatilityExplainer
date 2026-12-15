@@ -1,0 +1,259 @@
+{
+ "schema": 1,
+ "ticker": "JNJ",
+ "trading_day": "2026-12-15",
+ "captured_at": "2026-12-15T15:36:05+00:00",
+ "selected_as": "control",
+ "change_pct": -1.41,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "JNJ",
+   "price": 255.88,
+   "prev_close": 259.54,
+   "change_pct": -1.41,
+   "session_date": "2026-12-15",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 23.9,
+   "changes_pct": {
+    "1d": -1.46,
+    "1w": -4.52,
+    "2w": -3.79,
+    "1mo": -10.05,
+    "1y": 23.43,
+    "ytd": 25.95
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   }
+  },
+  "get_news": {
+   "ticker": "JNJ",
+   "headlines": [
+    {
+     "headline": "AbbVie\u2019s Skyrizi Is Dosed Quarterly. Oruka\u2019s Once-a-Year Data Is \u201cA New Treatment Paradigm\u201d",
+     "summary": "Key TakeawaysOruka Therapeutics shares jumped 16% after 89% of patients fully clear on ORKA-001 at Week 28 stayed clear through Week 52 with no further doses. AbbVie\u2019s Skyrizi, dosed every quarter in...",
+     "datetime": 1797337601,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=7177fc471125fdf03c0dceb766c7ffbee964ae4f30d3bdc9e717f7447406f22f"
+    },
+    {
+     "headline": "Bristol-Myers Squibb Fell 13% This Month: This Wall Street Team Says 40% Gains to Follow in 2027",
+     "summary": "A failed stroke trial erased the blood thinner meant to replace Eliquis, and the stock suffered its worst day in nearly eight years. Yet one analyst still sees a rebound, and the next readouts could...",
+     "datetime": 1797336922,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ff98ee57c0c218e01a03e210b1753264d171b5960c858e145eb24e937978c6d8"
+    },
+    {
+     "headline": "Can Johnson & Johnson Stock Jump 30%?",
+     "summary": "If you own Johnson & Johnson stock, you've had a good year. It returned about 26% with dividends, far more than the S&P 500. If you're thinking of buying now, you'd pay about 39 times the past year's...",
+     "datetime": 1797332565,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=fee494120dabb6b24e13ba69d57827dff4f5dea99bc81b8a770d6ee2d56d0814"
+    },
+    {
+     "headline": "Bristol-Myers (BMY) Takes a Nasty Hit After Trial Setback",
+     "summary": "Bristol-Myers Squibb Company (NYSE:BMY) is one of the 10 Stocks Investors Are Dumping Across Wall Street Right Now. Bristol-Myers extended its losing streak to a third consecutive day on Monday,...",
+     "datetime": 1797299996,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=611d430d3c7d6ffecf0afb18962a0e141d2253af49868445e629921420f211fb"
+    },
+    {
+     "headline": "Johnson & Johnson (JNJ) Just Raised Its Long-Term Outlook. Is It a 5-Year Buy?",
+     "summary": "Johnson & Johnson (NYSE:JNJ) ranks sixth on our list of the 10 Best Blue Chip Stocks to Buy for Next 5 Years. Five years is long enough for a good business to grow through a full economic cycle, and...",
+     "datetime": 1797297514,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=26e1dcb9e9db37e4942656af7bd07e23d645a1a1560b7515e26a53d19e5d3594"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "JNJ",
+   "expiry": "2026-12-31",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 31.2,
+   "iv_chain_percentile": 6,
+   "skew_points": -2.7,
+   "put_call_ratio": 0.43,
+   "total_put_oi": 777,
+   "total_call_oi": 1812
+  },
+  "get_options_positioning": {
+   "ticker": "JNJ",
+   "spot": 255.74,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 265.0,
+   "resistance_walls": [
+    {
+     "strike": 290.0,
+     "open_interest": 549
+    },
+    {
+     "strike": 305.0,
+     "open_interest": 214
+    },
+    {
+     "strike": 280.0,
+     "open_interest": 189
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 250.0,
+     "open_interest": 164
+    },
+    {
+     "strike": 265.0,
+     "open_interest": 122
+    },
+    {
+     "strike": 255.0,
+     "open_interest": 111
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 31.2
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 24,
+     "atm_iv_pct": 30.6
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [],
+   "otm_call_oi": 1794,
+   "otm_put_oi": 459,
+   "positioning_lean_score": 0.59,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "JNJ",
+   "as_of": "2026-12-15",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.22,
+    "verdict": "leaning bullish",
+    "analysts": 23,
+    "counts": {
+     "strongBuy": 5,
+     "buy": 11,
+     "hold": 5,
+     "sell": 1,
+     "strongSell": 1
+    },
+    "trend": "deteriorating",
+    "trend_detail": "consensus softened over 3 months (score 2.13 to 2.22; bearish ratings 1 to 2)"
+   },
+   "price_target": {
+    "mean": 286.12,
+    "median": 293.5,
+    "high": 320.0,
+    "low": 220.0,
+    "current_price": 255.75,
+    "dispersion_pct": 35.0,
+    "upside_vs_mean_pct": 11.9,
+    "upside_vs_median_pct": 14.8
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "JNJ",
+   "sector": "Healthcare",
+   "sector_etf": "XLV",
+   "stock_session_date": "2026-12-15",
+   "sector_session_date": "2026-12-15",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": -10.05,
+     "sector_etf_change_pct": -6.35,
+     "relative_to_sector_pct": -3.7
+    },
+    "1d": {
+     "stock_change_pct": -1.46,
+     "sector_etf_change_pct": -0.87,
+     "relative_to_sector_pct": -0.59
+    },
+    "1w": {
+     "stock_change_pct": -4.52,
+     "sector_etf_change_pct": -4.46,
+     "relative_to_sector_pct": -0.06
+    },
+    "1y": {
+     "stock_change_pct": 23.43,
+     "sector_etf_change_pct": 16.71,
+     "relative_to_sector_pct": 6.72
+    },
+    "2w": {
+     "stock_change_pct": -3.79,
+     "sector_etf_change_pct": -2.18,
+     "relative_to_sector_pct": -1.61
+    },
+    "ytd": {
+     "stock_change_pct": 25.95,
+     "sector_etf_change_pct": 15.13,
+     "relative_to_sector_pct": 10.82
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 24.61,
+   "vix_prev_close": 23.25,
+   "vix_change": 1.36,
+   "vix_date": "2026-12-14",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.34,
+   "sp500_date": "2026-12-15"
+  },
+  "get_events": {
+   "ticker": "JNJ",
+   "as_of": "2026-12-15",
+   "events": [
+    {
+     "type": "earnings",
+     "date": "2027-01-26",
+     "description": "JNJ Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 42,
+     "eps_estimate": 2.5197,
+     "hour": "amc"
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 43,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-11-24",
+     "source": "yfinance",
+     "description": "JNJ went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 21
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}
