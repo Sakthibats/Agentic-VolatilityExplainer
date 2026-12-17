@@ -1,0 +1,322 @@
+{
+ "schema": 1,
+ "ticker": "AMD",
+ "trading_day": "2026-12-16",
+ "captured_at": "2026-12-17T01:53:54+00:00",
+ "selected_as": "move",
+ "change_pct": 9.3,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 9.3% \u2014 elevated relative to this stock's own typical volatility (expected ~6.10%, 1.52x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past year: 118.93% \u2014 typical relative to this stock's own typical volatility (expected ~96.90%, 1.23x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "AMD",
+   "price": 454.45,
+   "prev_close": 415.79,
+   "change_pct": 9.3,
+   "session_date": "2026-12-16",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 96.9,
+   "changes_pct": {
+    "1d": 9.3,
+    "1w": 3.79,
+    "2w": -0.72,
+    "1mo": -9.88,
+    "1y": 118.93,
+    "ytd": 103.36
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 9.3% \u2014 elevated relative to this stock's own typical volatility (expected ~6.10%, 1.52x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past year: 118.93% \u2014 typical relative to this stock's own typical volatility (expected ~96.90%, 1.23x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 458.07,
+    "change_pct": 0.8,
+    "as_of": "2026-12-16 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "AMD",
+   "headlines": [
+    {
+     "headline": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
+     "summary": "On Dec. 16, 2026, Nvidia shares climbed as chipmakers rallied on renewed AI momentum, with investors now watching for upcoming earnings guidance.",
+     "datetime": 1797459413,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=090911c3afbe7a0b4fcde0be995ecb0f9115a281c0778f5adf101959bcfa6f88"
+    },
+    {
+     "headline": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
+     "summary": "Tech shares bounced back from a multi-day slump as reports of expanded chip exports to China lifted sentiment, today, Dec. 16, 2026.",
+     "datetime": 1797459336,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a1f5b0c47df4f94e2e699d2b1952de4fa451f984247c53f23982369f5c23b9db"
+    },
+    {
+     "headline": "Micron and SK Hynix Stocks Are \u201cAbsurdly Cheap\u201d Now. Time to Buy?",
+     "summary": "Key TakeawaysAs a guest on the MTS podcast noted on Monday, memory stocks are \u201cabsurdly cheap. \u201d On TIKR, Micron trades at 4.",
+     "datetime": 1797456069,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=f4312895ae911003b28abc8f047096cbc0be4058a6c2d8a339cd7a436214afda"
+    },
+    {
+     "headline": "3 AI Chip Stocks Investors Are Considering Beyond Nvidia Stock",
+     "summary": "Nvidia\u2019s regulatory storm has pushed many investors to reconsider how much risk they really want tied to one AI champion. Sudden investigations, governance questions and a share price that has...",
+     "datetime": 1797455681,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e17e81d15a83371250926bb9773b3ca445eed75989039374fd7715344863c906"
+    },
+    {
+     "headline": "Nasdaq Adds 342 Points in Tech Stock Relief Rally: Stock Market Today",
+     "summary": "Micron led tech shares higher ahead of its upcoming earnings report, while Jabil had its best day 17 years after the company's quarterly results.",
+     "datetime": 1797455512,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=60eccb0d8e9827a545693cd763a8a5d9c9b554f9c7883a812129d1bb11e93b01"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "AMD",
+   "expiry": "2026-12-31",
+   "days_to_expiry": 14,
+   "atm_iv_pct": 73.9,
+   "iv_chain_percentile": 13,
+   "skew_points": -1.5,
+   "put_call_ratio": 0.85,
+   "total_put_oi": 21396,
+   "total_call_oi": 25097
+  },
+  "get_options_positioning": {
+   "ticker": "AMD",
+   "spot": 454.45,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 14,
+   "max_pain_strike": 440.0,
+   "resistance_walls": [
+    {
+     "strike": 470.0,
+     "open_interest": 1767
+    },
+    {
+     "strike": 505.0,
+     "open_interest": 1522
+    },
+    {
+     "strike": 500.0,
+     "open_interest": 1501
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 350.0,
+     "open_interest": 1927
+    },
+    {
+     "strike": 210.0,
+     "open_interest": 1378
+    },
+    {
+     "strike": 330.0,
+     "open_interest": 1350
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 14,
+     "atm_iv_pct": 73.9
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 71.3
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 72.2
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 290.0,
+     "volume": 122,
+     "open_interest": 1,
+     "vol_oi_ratio": 122.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 445.0,
+     "volume": 535,
+     "open_interest": 130,
+     "vol_oi_ratio": 4.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 325.0,
+     "volume": 500,
+     "open_interest": 138,
+     "vol_oi_ratio": 3.6,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 490.0,
+     "volume": 705,
+     "open_interest": 250,
+     "vol_oi_ratio": 2.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 390.0,
+     "volume": 316,
+     "open_interest": 157,
+     "vol_oi_ratio": 2.0,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 21567,
+   "otm_put_oi": 19113,
+   "positioning_lean_score": 0.06,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "AMD",
+   "as_of": "2026-12-17",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.0,
+    "verdict": "leaning bullish",
+    "analysts": 54,
+    "counts": {
+     "strongBuy": 6,
+     "buy": 42,
+     "hold": 6,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 2.11 to 2.0; bearish ratings 0 to 0)"
+   },
+   "price_target": {
+    "mean": 643.13,
+    "median": 650.0,
+    "high": 1250.0,
+    "low": 500.0,
+    "current_price": 454.45,
+    "dispersion_pct": 116.6,
+    "upside_vs_mean_pct": 41.5,
+    "upside_vs_median_pct": 43.0
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "AMD",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-16",
+   "sector_session_date": "2026-12-16",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": 103.36,
+     "sector_etf_change_pct": 8.87,
+     "relative_to_sector_pct": 94.49
+    },
+    "2w": {
+     "stock_change_pct": -0.72,
+     "sector_etf_change_pct": -4.59,
+     "relative_to_sector_pct": 3.87
+    },
+    "1w": {
+     "stock_change_pct": 3.79,
+     "sector_etf_change_pct": -2.69,
+     "relative_to_sector_pct": 6.48
+    },
+    "1y": {
+     "stock_change_pct": 118.93,
+     "sector_etf_change_pct": 10.57,
+     "relative_to_sector_pct": 108.36
+    },
+    "1mo": {
+     "stock_change_pct": -9.88,
+     "sector_etf_change_pct": -4.99,
+     "relative_to_sector_pct": -4.89
+    },
+    "1d": {
+     "stock_change_pct": 9.3,
+     "sector_etf_change_pct": 2.99,
+     "relative_to_sector_pct": 6.31
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 25.4,
+   "vix_prev_close": 24.61,
+   "vix_change": 0.79,
+   "vix_date": "2026-12-15",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.17,
+   "sp500_date": "2026-12-16"
+  },
+  "get_events": {
+   "ticker": "AMD",
+   "as_of": "2026-12-17",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 41,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-01",
+     "description": "AMD Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 46,
+     "eps_estimate": 2.9756,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-03",
+     "description": "AMD reported quarterly earnings after the close \u2014 EPS 2.09 vs 1.95 expected (beat, +7.2%)",
+     "source": "yfinance",
+     "days_ago": 44,
+     "eps_actual": 2.09,
+     "eps_estimate": 1.95,
+     "surprise": "beat",
+     "surprise_pct": 7.2,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

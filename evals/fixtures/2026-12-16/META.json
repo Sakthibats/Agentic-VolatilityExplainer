@@ -1,0 +1,315 @@
+{
+ "schema": 1,
+ "ticker": "META",
+ "trading_day": "2026-12-16",
+ "captured_at": "2026-12-17T01:54:27+00:00",
+ "selected_as": "move",
+ "change_pct": 3.07,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: 3.07% \u2014 typical relative to this stock's own typical volatility (expected ~3.22%, 0.95x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "META",
+   "price": 677.91,
+   "prev_close": 657.72,
+   "change_pct": 3.07,
+   "session_date": "2026-12-16",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 51.1,
+   "changes_pct": {
+    "1d": 3.07,
+    "1w": 4.19,
+    "2w": 4.97,
+    "1mo": 8.3,
+    "1y": 5.04,
+    "ytd": 4.58
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: 3.07% \u2014 typical relative to this stock's own typical volatility (expected ~3.22%, 0.95x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 679.16,
+    "change_pct": 0.18,
+    "as_of": "2026-12-16 19:57 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "META",
+   "headlines": [
+    {
+     "headline": "Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs",
+     "summary": "Meta plans to enforce role-based monthly AI token allowances for full-time workers starting in January to control internal spending after surging usage, The Information reported.",
+     "datetime": 1797465780,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0ebdabc86e96000b911a8867eced5bfbcb76a767845289562da80307a7fc6678"
+    },
+    {
+     "headline": "Cathie Wood Just Sold $8 Million of Meta. I\u2019d Hold, but Its Spending Plan Is the Risk",
+     "summary": "Key TakeawaysCathie Wood\u2019s ARK Invest sold 11,984 Meta shares from the ARK Innovation ETF on Dec. 15.",
+     "datetime": 1797463229,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b664395af49e1154263fb426c705f7b8232cb862467c8d99bf56146eadecb4d0"
+    },
+    {
+     "headline": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
+     "summary": "J.P. Morgan named Alphabet, Amazon, and Meta Platforms as its top internet stock picks for 2027.",
+     "datetime": 1797463202,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=77e5f42567f7ae81f0e33f50f13cd2371dc407e741732652917f10cc3586359c"
+    },
+    {
+     "headline": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
+     "summary": "Just five end customers accounted for 50% of Broadcom's net revenue in fiscal 2026, up from 40% a year earlier, according to a new filing.",
+     "datetime": 1797460556,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=9d423ef3ce6873d295407d6094ca545589cd460546ba6344cca302c52b4e185d"
+    },
+    {
+     "headline": "Why Warby Parker\u2019s Lack of A-List Celebrities Is a Problem for Its AI Glasses",
+     "summary": "Store signage and social media marketing efforts have been more limited compared with rival smart glasses sellers, one Wall Street analyst says.",
+     "datetime": 1797460440,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=2d45fe47fc24bdd88ef044e479713e430e00a9b4cc471c7bbce5f782295ba581"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "META",
+   "expiry": "2026-12-31",
+   "days_to_expiry": 14,
+   "atm_iv_pct": 44.9,
+   "iv_chain_percentile": 3,
+   "skew_points": 0.7,
+   "put_call_ratio": 0.8,
+   "total_put_oi": 11837,
+   "total_call_oi": 14868
+  },
+  "get_options_positioning": {
+   "ticker": "META",
+   "spot": 677.91,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 14,
+   "max_pain_strike": 635.0,
+   "resistance_walls": [
+    {
+     "strike": 725.0,
+     "open_interest": 2034
+    },
+    {
+     "strike": 720.0,
+     "open_interest": 994
+    },
+    {
+     "strike": 700.0,
+     "open_interest": 884
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 550.0,
+     "open_interest": 869
+    },
+    {
+     "strike": 600.0,
+     "open_interest": 684
+    },
+    {
+     "strike": 450.0,
+     "open_interest": 599
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 14,
+     "atm_iv_pct": 44.9
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 44.3
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 43.7
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 655.0,
+     "volume": 167,
+     "open_interest": 40,
+     "vol_oi_ratio": 4.2,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 675.0,
+     "volume": 645,
+     "open_interest": 284,
+     "vol_oi_ratio": 2.3,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 750.0,
+     "volume": 1669,
+     "open_interest": 750,
+     "vol_oi_ratio": 2.2,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 665.0,
+     "volume": 328,
+     "open_interest": 160,
+     "vol_oi_ratio": 2.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 645.0,
+     "volume": 102,
+     "open_interest": 65,
+     "vol_oi_ratio": 1.6,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 10891,
+   "otm_put_oi": 11481,
+   "positioning_lean_score": -0.03,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "META",
+   "as_of": "2026-12-17",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.94,
+    "verdict": "leaning bullish",
+    "analysts": 63,
+    "counts": {
+     "strongBuy": 11,
+     "buy": 46,
+     "hold": 5,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 2.02 to 1.94; bearish ratings 1 to 1)"
+   },
+   "price_target": {
+    "mean": 841.31,
+    "median": 850.0,
+    "high": 1050.0,
+    "low": 685.0,
+    "current_price": 677.91,
+    "dispersion_pct": 43.4,
+    "upside_vs_mean_pct": 24.1,
+    "upside_vs_median_pct": 25.4
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "META",
+   "sector": "Communication Services",
+   "sector_etf": "XLC",
+   "stock_session_date": "2026-12-16",
+   "sector_session_date": "2026-12-16",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": 4.58,
+     "sector_etf_change_pct": -6.08,
+     "relative_to_sector_pct": 10.66
+    },
+    "2w": {
+     "stock_change_pct": 4.97,
+     "sector_etf_change_pct": -1.6,
+     "relative_to_sector_pct": 6.57
+    },
+    "1w": {
+     "stock_change_pct": 4.19,
+     "sector_etf_change_pct": -2.28,
+     "relative_to_sector_pct": 6.47
+    },
+    "1y": {
+     "stock_change_pct": 5.04,
+     "sector_etf_change_pct": -5.51,
+     "relative_to_sector_pct": 10.55
+    },
+    "1mo": {
+     "stock_change_pct": 8.3,
+     "sector_etf_change_pct": 1.85,
+     "relative_to_sector_pct": 6.45
+    },
+    "1d": {
+     "stock_change_pct": 3.07,
+     "sector_etf_change_pct": 0.73,
+     "relative_to_sector_pct": 2.34
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 25.4,
+   "vix_prev_close": 24.61,
+   "vix_change": 0.79,
+   "vix_date": "2026-12-15",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.17,
+   "sp500_date": "2026-12-16"
+  },
+  "get_events": {
+   "ticker": "META",
+   "as_of": "2026-12-17",
+   "events": [
+    {
+     "type": "earnings",
+     "date": "2027-01-26",
+     "description": "META Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 40,
+     "eps_estimate": 8.5385,
+     "hour": "amc"
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 41,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-14",
+     "source": "yfinance",
+     "description": "META went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 3
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

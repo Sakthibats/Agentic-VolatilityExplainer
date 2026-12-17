@@ -1,0 +1,303 @@
+{
+ "schema": 1,
+ "ticker": "GS",
+ "trading_day": "2026-12-16",
+ "captured_at": "2026-12-17T01:53:47+00:00",
+ "selected_as": "control",
+ "change_pct": 2.48,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "GS",
+   "price": 792.94,
+   "prev_close": 773.76,
+   "change_pct": 2.48,
+   "session_date": "2026-12-16",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 38.2,
+   "changes_pct": {
+    "1d": 2.48,
+    "1w": -2.85,
+    "2w": -6.38,
+    "1mo": -10.53,
+    "1y": -9.02,
+    "ytd": -11.49
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 796.99,
+    "change_pct": 0.51,
+    "as_of": "2026-12-16 19:54 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "GS",
+   "headlines": [
+    {
+     "headline": "Anthropic Is in Talks to Borrow $17 Billion for Nvidia Chips. That\u2019s Good News for Nvidia\u2019s Cash Flow",
+     "summary": "Key TakeawaysAnthropic is reportedly in early talks to borrow about $17 billion to buy Nvidia chips, with Goldman Sachs, Apollo and Blackstone arranging the debt. That\u2019s good news for Nvidia\u2019s cash...",
+     "datetime": 1797453930,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b4ece3c635cd40d79b01ac9e0a5d632c7b11ecceb72aa0e58fac65092bc0152b"
+    },
+    {
+     "headline": "Goldman to Top US Equity Sale Ranks",
+     "summary": "Goldman Sachs is on track to lead its peers in working on US equity capital markets offerings in 2026, as deals got bigger to fund the artificial intelligence boom. Bloomberg's Scarlet Fu reports.",
+     "datetime": 1797450714,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=246c1562359601dbfc1cebd0bbba173e718eac24ec02eb1a691b26a254729304"
+    },
+    {
+     "headline": "The Dow and Nasdaq Have Now Wiped Out All of Their 2026 Gains",
+     "summary": "Five straight losing days have erased a year of progress, and the damage is not spread evenly. A few pricey stocks, a hot inflation reading, and one China report are driving the slide, but small caps...",
+     "datetime": 1797450202,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b3b20bb89cb1afde4747997aa2f61db15777d3212ee16a74bf530bcd14c7c261"
+    },
+    {
+     "headline": "Goldman Sachs Eyes Fewer Junior Bankers: Can AI Fill the Gap?",
+     "summary": "GS may cut junior banker hiring by at least 10% as AI takes on routine work, while productivity gains could support efficiency.",
+     "datetime": 1797438540,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=1e9b2156615031aaa8db4934fc3e3c4296c60ac29f09a1b69252be1d3eb4ffab"
+    },
+    {
+     "headline": "Why Goldman Is Betting on Unloved Steel Stock Cleveland-Cliffs",
+     "summary": "When things start to get better in a commodity market, it can be the more challenged stocks that do the best.",
+     "datetime": 1797437160,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=6bd2d28ae4103b1db54a74118a6de94955a2f0e57085789e2864d21d8ecb91c5"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "GS",
+   "expiry": "2026-12-31",
+   "days_to_expiry": 14,
+   "atm_iv_pct": 40.0,
+   "iv_chain_percentile": 6,
+   "skew_points": -0.1,
+   "put_call_ratio": 0.47,
+   "total_put_oi": 2477,
+   "total_call_oi": 5319
+  },
+  "get_options_positioning": {
+   "ticker": "GS",
+   "spot": 792.94,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 14,
+   "max_pain_strike": 825.0,
+   "resistance_walls": [
+    {
+     "strike": 1270.0,
+     "open_interest": 934
+    },
+    {
+     "strike": 1230.0,
+     "open_interest": 256
+    },
+    {
+     "strike": 1220.0,
+     "open_interest": 254
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 820.0,
+     "open_interest": 223
+    },
+    {
+     "strike": 650.0,
+     "open_interest": 143
+    },
+    {
+     "strike": 740.0,
+     "open_interest": 138
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 14,
+     "atm_iv_pct": 40.0
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 39.2
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 37.7
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 1190.0,
+     "volume": 377,
+     "open_interest": 0,
+     "vol_oi_ratio": 377.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 1120.0,
+     "volume": 376,
+     "open_interest": 1,
+     "vol_oi_ratio": 376.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 1105.0,
+     "volume": 531,
+     "open_interest": 2,
+     "vol_oi_ratio": 265.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 735.0,
+     "volume": 210,
+     "open_interest": 2,
+     "vol_oi_ratio": 105.0,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 5167,
+   "otm_put_oi": 1555,
+   "positioning_lean_score": 0.54,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "GS",
+   "as_of": "2026-12-17",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "hold",
+    "score": 2.62,
+    "verdict": "neutral",
+    "analysts": 26,
+    "counts": {
+     "strongBuy": 1,
+     "buy": 9,
+     "hold": 15,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 2.8 to 2.62; bearish ratings 2 to 1)"
+   },
+   "price_target": {
+    "mean": 1013.86,
+    "median": 1000.0,
+    "high": 1250.0,
+    "low": 730.0,
+    "current_price": 792.94,
+    "dispersion_pct": 51.3,
+    "upside_vs_mean_pct": 27.9,
+    "upside_vs_median_pct": 26.1
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "GS",
+   "sector": "Financial Services",
+   "sector_etf": "XLF",
+   "stock_session_date": "2026-12-16",
+   "sector_session_date": "2026-12-16",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": -11.49,
+     "sector_etf_change_pct": -2.02,
+     "relative_to_sector_pct": -9.47
+    },
+    "2w": {
+     "stock_change_pct": -6.38,
+     "sector_etf_change_pct": -7.06,
+     "relative_to_sector_pct": 0.68
+    },
+    "1w": {
+     "stock_change_pct": -2.85,
+     "sector_etf_change_pct": -5.39,
+     "relative_to_sector_pct": 2.54
+    },
+    "1y": {
+     "stock_change_pct": -9.02,
+     "sector_etf_change_pct": -1.78,
+     "relative_to_sector_pct": -7.24
+    },
+    "1mo": {
+     "stock_change_pct": -10.53,
+     "sector_etf_change_pct": -8.61,
+     "relative_to_sector_pct": -1.92
+    },
+    "1d": {
+     "stock_change_pct": 2.48,
+     "sector_etf_change_pct": 0.68,
+     "relative_to_sector_pct": 1.8
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 25.4,
+   "vix_prev_close": 24.61,
+   "vix_change": 0.79,
+   "vix_date": "2026-12-15",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.17,
+   "sp500_date": "2026-12-16"
+  },
+  "get_events": {
+   "ticker": "GS",
+   "as_of": "2026-12-17",
+   "events": [
+    {
+     "type": "earnings",
+     "date": "2027-01-19",
+     "description": "GS quarterly earnings scheduled (before the open)",
+     "source": "yfinance",
+     "days_until": 33,
+     "eps_estimate": 15.62,
+     "hour": "bmo"
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 41,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-02",
+     "source": "yfinance",
+     "description": "GS went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 15
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "yfinance"
+  }
+ }
+}

@@ -1,0 +1,315 @@
+{
+ "schema": 1,
+ "ticker": "CBRS",
+ "trading_day": "2026-12-16",
+ "captured_at": "2026-12-17T01:54:47+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 17.11,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 17.11% \u2014 elevated relative to this stock's own typical volatility (expected ~9.20%, 1.86x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 20.36% \u2014 typical relative to this stock's own typical volatility (expected ~20.58%, 0.99x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 26.36% \u2014 typical relative to this stock's own typical volatility (expected ~42.18%, 0.63x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "CBRS",
+   "price": 127.61,
+   "prev_close": 108.97,
+   "change_pct": 17.11,
+   "session_date": "2026-12-16",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 146.1,
+   "changes_pct": {
+    "1d": 17.11,
+    "1w": 20.36,
+    "2w": 4.35,
+    "1mo": 26.36,
+    "1y": null,
+    "ytd": -58.98
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 17.11% \u2014 elevated relative to this stock's own typical volatility (expected ~9.20%, 1.86x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 20.36% \u2014 typical relative to this stock's own typical volatility (expected ~20.58%, 0.99x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 26.36% \u2014 typical relative to this stock's own typical volatility (expected ~42.18%, 0.63x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 127.36,
+    "change_pct": -0.2,
+    "as_of": "2026-12-16 19:55 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "CBRS",
+   "headlines": [
+    {
+     "headline": "3 AI Chip Stocks Investors Are Considering Beyond Nvidia Stock",
+     "summary": "Nvidia\u2019s regulatory storm has pushed many investors to reconsider how much risk they really want tied to one AI champion. Sudden investigations, governance questions and a share price that has...",
+     "datetime": 1797455681,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e17e81d15a83371250926bb9773b3ca445eed75989039374fd7715344863c906"
+    },
+    {
+     "headline": "Cerebras Is the Real Winner of OpenAI\u2019s IPO Plans. Its Backlog Rides on One Buyer",
+     "summary": "Key TakeawaysCerebras shares jumped 8% today after Susquehanna initiated coverage, on the same day OpenAI was reported to be targeting an IPO next spring. OpenAI\u2019s take-or-pay contract makes up most...",
+     "datetime": 1797452059,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=5bf6c8c14c746ade851fd5645dc22611d1fdeca31f5f276f1d11d1db8fccaca2"
+    },
+    {
+     "headline": "Cerebras Stocks Surge 12.1% After Susquehanna Starts Coverage With $150 Target",
+     "summary": "The firm rates the AI chipmaker Positive, citing demand for fast inference; core revenue guidance implies 39% sequential growth.",
+     "datetime": 1797449537,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=cd2a14dc8f0c440cf67b123733f31636f99eab0bb169f4e00964e0561cbdcc26"
+    },
+    {
+     "headline": "Why Cerebras Stock Is Soaring Today",
+     "summary": "One firm sees this AI infrastructure specialist's stock running higher. But just how high, exactly?",
+     "datetime": 1797445298,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=1ba1c04498ed93b74aee8742c78e0082205e86fa250f97e1ea6887b3c5d25f98"
+    },
+    {
+     "headline": "Cerebras Drops 44% in 3 Months: Should You Buy the Stock on the Dip?",
+     "summary": "CBRS' 44% plunge in three months offers a potential buying opportunity as surging AI inference demand, hyperscaler wins and a $26.1 billion RPO fuel growth prospects.",
+     "datetime": 1797439620,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=d28c87de51de7bc42f30f07f8415c4040b2f65e09b2626005f26f6fbaa90fc42"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "CBRS",
+   "expiry": "2026-12-31",
+   "days_to_expiry": 14,
+   "atm_iv_pct": 96.9,
+   "iv_chain_percentile": 6,
+   "skew_points": -0.5,
+   "put_call_ratio": 0.38,
+   "total_put_oi": 3174,
+   "total_call_oi": 8292
+  },
+  "get_options_positioning": {
+   "ticker": "CBRS",
+   "spot": 127.61,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 14,
+   "max_pain_strike": 110.0,
+   "resistance_walls": [
+    {
+     "strike": 110.0,
+     "open_interest": 2738
+    },
+    {
+     "strike": 135.0,
+     "open_interest": 1641
+    },
+    {
+     "strike": 120.0,
+     "open_interest": 1008
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 130.0,
+     "open_interest": 815
+    },
+    {
+     "strike": 60.0,
+     "open_interest": 328
+    },
+    {
+     "strike": 90.0,
+     "open_interest": 326
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 14,
+     "atm_iv_pct": 96.9
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 96.5
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 96.1
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 160.0,
+     "volume": 459,
+     "open_interest": 194,
+     "vol_oi_ratio": 2.4,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 140.0,
+     "volume": 351,
+     "open_interest": 151,
+     "vol_oi_ratio": 2.3,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 90.0,
+     "volume": 732,
+     "open_interest": 326,
+     "vol_oi_ratio": 2.2,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 120.0,
+     "volume": 146,
+     "open_interest": 69,
+     "vol_oi_ratio": 2.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 110.0,
+     "volume": 124,
+     "open_interest": 87,
+     "vol_oi_ratio": 1.4,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 3611,
+   "otm_put_oi": 2327,
+   "positioning_lean_score": 0.22,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "CBRS",
+   "as_of": "2026-12-17",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.86,
+    "verdict": "leaning bullish",
+    "analysts": 14,
+    "counts": {
+     "strongBuy": 3,
+     "buy": 10,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.82 to 1.86)"
+   },
+   "price_target": {
+    "mean": 197.29,
+    "median": 197.5,
+    "high": 280.0,
+    "low": 105.0,
+    "current_price": 127.61,
+    "dispersion_pct": 88.7,
+    "upside_vs_mean_pct": 54.6,
+    "upside_vs_median_pct": 54.8
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "CBRS",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-16",
+   "sector_session_date": "2026-12-16",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": -58.98,
+     "sector_etf_change_pct": 8.87,
+     "relative_to_sector_pct": -67.85
+    },
+    "2w": {
+     "stock_change_pct": 4.35,
+     "sector_etf_change_pct": -4.59,
+     "relative_to_sector_pct": 8.94
+    },
+    "1w": {
+     "stock_change_pct": 20.36,
+     "sector_etf_change_pct": -2.69,
+     "relative_to_sector_pct": 23.05
+    },
+    "1y": {
+     "stock_change_pct": null,
+     "sector_etf_change_pct": 10.57,
+     "relative_to_sector_pct": null
+    },
+    "1mo": {
+     "stock_change_pct": 26.36,
+     "sector_etf_change_pct": -4.99,
+     "relative_to_sector_pct": 31.35
+    },
+    "1d": {
+     "stock_change_pct": 17.11,
+     "sector_etf_change_pct": 2.99,
+     "relative_to_sector_pct": 14.12
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 25.4,
+   "vix_prev_close": 24.61,
+   "vix_change": 0.79,
+   "vix_date": "2026-12-15",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.17,
+   "sp500_date": "2026-12-16"
+  },
+  "get_events": {
+   "ticker": "CBRS",
+   "as_of": "2026-12-17",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 41,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-12",
+     "description": "CBRS reported quarterly earnings after the close \u2014 EPS 0.12 vs -0.14 expected (beat, +185.7%)",
+     "source": "yfinance",
+     "days_ago": 35,
+     "eps_actual": 0.12,
+     "eps_estimate": -0.14,
+     "surprise": "beat",
+     "surprise_pct": 185.7,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "yfinance"
+  }
+ }
+}

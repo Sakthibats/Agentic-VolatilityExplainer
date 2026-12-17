@@ -1,0 +1,319 @@
+{
+ "schema": 1,
+ "ticker": "DIS",
+ "trading_day": "2026-12-16",
+ "captured_at": "2026-12-17T01:54:14+00:00",
+ "selected_as": "move",
+ "change_pct": -2.68,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: -2.68% \u2014 elevated relative to this stock's own typical volatility (expected ~1.73%, 1.55x), but typical in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "DIS",
+   "price": 126.24,
+   "prev_close": 129.72,
+   "change_pct": -2.68,
+   "session_date": "2026-12-16",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 27.4,
+   "changes_pct": {
+    "1d": -2.68,
+    "1w": -5.2,
+    "2w": -3.89,
+    "1mo": 6.35,
+    "1y": 15.13,
+    "ytd": 13.73
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: -2.68% \u2014 elevated relative to this stock's own typical volatility (expected ~1.73%, 1.55x), but typical in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 125.75,
+    "change_pct": -0.39,
+    "as_of": "2026-12-16 19:50 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "DIS",
+   "headlines": [
+    {
+     "headline": "S&P 500 Top Gainers and Losers in Today's US Session",
+     "summary": "Jabil leads S&P 500 gainers, up 18.82% to $282.6, while Las Vegas Sands leads decliners, down 5.79% to $34.35, in today's US session.",
+     "datetime": 1797451570,
+     "source": "ChartMill",
+     "url": "https://finnhub.io/api/news?id=5675a96f0026d1068f0b6c3d7fc4f07ffd9c493e18a7df818cb40ade1ecf59c0"
+    },
+    {
+     "headline": "BofA Sees 50% Upside in Disney Stock With a Street-High $195 Target",
+     "summary": "Disney hit its highest price in over four years on the day BofA made its boldest call, yet the shares still slipped. The real test lies in what investors must believe about earnings, an extra week,...",
+     "datetime": 1797443023,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=fd832d0bb6a28d61e9c096a3bbd00733f144abd8d125aef36b158538bca69213"
+    },
+    {
+     "headline": "Disney's Avengers could miss one record on a $1 billion weekend",
+     "summary": "\u201cDunesday\u201d is tracking to be one of the biggest moviegoing weekend ever. One number from 2019 may still be out of reach.",
+     "datetime": 1797440580,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=1cc70c7340b8dcb0af1fd17b2ccbdc4e0377d66e0579d6d00a9fde8c3af8b740"
+    },
+    {
+     "headline": "VSNT or DIS: Which Is the Better Value Stock Right Now?",
+     "summary": "VSNT vs. DIS: Which Stock Is the Better Value Option?",
+     "datetime": 1797435603,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=68f64b3d3028263dac7ee9c9fa91e2fd119a08188b2ee94c77dc239ea79991f8"
+    },
+    {
+     "headline": "S&P 500 Gap-Down Stocks for the December 16 Session",
+     "summary": "Several S&P 500 stocks, including Accenture, Omnicom, Pfizer, Disney and Southwest, gapped lower and declined on December 16.",
+     "datetime": 1797435363,
+     "source": "ChartMill",
+     "url": "https://finnhub.io/api/news?id=0e759c86ad836dd71f60738eb5f81c429bc8da13703f000f23034c55a3380025"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "DIS",
+   "expiry": "2026-12-31",
+   "days_to_expiry": 14,
+   "atm_iv_pct": 30.6,
+   "iv_chain_percentile": 2,
+   "skew_points": 1.4,
+   "put_call_ratio": 0.92,
+   "total_put_oi": 2794,
+   "total_call_oi": 3038
+  },
+  "get_options_positioning": {
+   "ticker": "DIS",
+   "spot": 126.24,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 14,
+   "max_pain_strike": 125.0,
+   "resistance_walls": [
+    {
+     "strike": 135.0,
+     "open_interest": 933
+    },
+    {
+     "strike": 131.0,
+     "open_interest": 416
+    },
+    {
+     "strike": 140.0,
+     "open_interest": 407
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 120.0,
+     "open_interest": 560
+    },
+    {
+     "strike": 124.0,
+     "open_interest": 451
+    },
+    {
+     "strike": 119.0,
+     "open_interest": 226
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 14,
+     "atm_iv_pct": 30.6
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 31.3
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 28.0
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 121.0,
+     "volume": 460,
+     "open_interest": 0,
+     "vol_oi_ratio": 460.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 125.0,
+     "volume": 2018,
+     "open_interest": 110,
+     "vol_oi_ratio": 18.3,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 118.0,
+     "volume": 260,
+     "open_interest": 20,
+     "vol_oi_ratio": 13.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 108.0,
+     "volume": 175,
+     "open_interest": 16,
+     "vol_oi_ratio": 10.9,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 120.0,
+     "volume": 367,
+     "open_interest": 560,
+     "vol_oi_ratio": 0.7,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 2271,
+   "otm_put_oi": 2165,
+   "positioning_lean_score": 0.02,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "DIS",
+   "as_of": "2026-12-17",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.97,
+    "verdict": "leaning bullish",
+    "analysts": 33,
+    "counts": {
+     "strongBuy": 7,
+     "buy": 21,
+     "hold": 4,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.97 to 1.97)"
+   },
+   "price_target": {
+    "mean": 138.43,
+    "median": 138.0,
+    "high": 195.0,
+    "low": 86.0,
+    "current_price": 126.24,
+    "dispersion_pct": 78.7,
+    "upside_vs_mean_pct": 9.7,
+    "upside_vs_median_pct": 9.3
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "DIS",
+   "sector": "Communication Services",
+   "sector_etf": "XLC",
+   "stock_session_date": "2026-12-16",
+   "sector_session_date": "2026-12-16",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": 13.73,
+     "sector_etf_change_pct": -6.08,
+     "relative_to_sector_pct": 19.81
+    },
+    "2w": {
+     "stock_change_pct": -3.89,
+     "sector_etf_change_pct": -1.6,
+     "relative_to_sector_pct": -2.29
+    },
+    "1w": {
+     "stock_change_pct": -5.2,
+     "sector_etf_change_pct": -2.28,
+     "relative_to_sector_pct": -2.92
+    },
+    "1y": {
+     "stock_change_pct": 15.13,
+     "sector_etf_change_pct": -5.51,
+     "relative_to_sector_pct": 20.64
+    },
+    "1mo": {
+     "stock_change_pct": 6.35,
+     "sector_etf_change_pct": 1.85,
+     "relative_to_sector_pct": 4.5
+    },
+    "1d": {
+     "stock_change_pct": -2.68,
+     "sector_etf_change_pct": 0.73,
+     "relative_to_sector_pct": -3.41
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 25.4,
+   "vix_prev_close": 24.61,
+   "vix_change": 0.79,
+   "vix_date": "2026-12-15",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.17,
+   "sp500_date": "2026-12-16"
+  },
+  "get_events": {
+   "ticker": "DIS",
+   "as_of": "2026-12-17",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 41,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-01",
+     "description": "DIS Q1 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 46,
+     "eps_estimate": 2.1035
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-17",
+     "description": "DIS reported Q4 2026 earnings before the open \u2014 EPS 1.77 vs 1.6909 expected (beat, +4.7%)",
+     "source": "finnhub",
+     "days_ago": 30,
+     "eps_actual": 1.77,
+     "eps_estimate": 1.6909,
+     "surprise": "beat",
+     "surprise_pct": 4.7,
+     "hour": "bmo"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

@@ -1,0 +1,291 @@
+{
+ "schema": 1,
+ "ticker": "LVS",
+ "trading_day": "2026-12-16",
+ "captured_at": "2026-12-17T01:55:00+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -6.09,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -6.09% \u2014 unusual relative to this stock's own typical volatility (expected ~2.26%, 2.69x), but elevated in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: -7.68% \u2014 elevated for this stock (about 1.52x its normal move for that span, expected ~5.06%)",
+   "the past month: -14.01% \u2014 typical relative to this stock's own typical volatility (expected ~10.36%, 1.35x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past year: -47.57% \u2014 typical relative to this stock's own typical volatility (expected ~35.90%, 1.33x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "LVS",
+   "price": 34.24,
+   "prev_close": 36.46,
+   "change_pct": -6.09,
+   "session_date": "2026-12-16",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 35.9,
+   "changes_pct": {
+    "1d": -6.09,
+    "1w": -7.68,
+    "2w": -5.88,
+    "1mo": -14.01,
+    "1y": -47.57,
+    "ytd": -46.14
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -6.09% \u2014 unusual relative to this stock's own typical volatility (expected ~2.26%, 2.69x), but elevated in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: -7.68% \u2014 elevated for this stock (about 1.52x its normal move for that span, expected ~5.06%)",
+     "the past month: -14.01% \u2014 typical relative to this stock's own typical volatility (expected ~10.36%, 1.35x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past year: -47.57% \u2014 typical relative to this stock's own typical volatility (expected ~35.90%, 1.33x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 34.42,
+    "change_pct": 0.53,
+    "as_of": "2026-12-16 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "LVS",
+   "headlines": [
+    {
+     "headline": "S&P 500 Top Gainers and Losers in Today's US Session",
+     "summary": "Jabil leads S&P 500 gainers, up 18.82% to $282.6, while Las Vegas Sands leads decliners, down 5.79% to $34.35, in today's US session.",
+     "datetime": 1797451570,
+     "source": "ChartMill",
+     "url": "https://finnhub.io/api/news?id=5675a96f0026d1068f0b6c3d7fc4f07ffd9c493e18a7df818cb40ade1ecf59c0"
+    },
+    {
+     "headline": "Is Las Vegas Sands Stock Underperforming the Dow?",
+     "summary": "While Las Vegas Sands has lagged behind the Dow over the past year, analysts remain moderately optimistic about the stock\u2019s prospects.",
+     "datetime": 1796999794,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=cce4f50b7456146bae2c2121bbe5d892665514b601526c298356fb39473d7200"
+    },
+    {
+     "headline": "Sands China Hosts 'Hygiene Kit Build' for 13th Consecutive Year",
+     "summary": "Sands China Ltd. hosted its annual Hygiene Kit Build event at The Venetian\u00ae Macao's Cotai Expo Thursday, mobilizing over 410 team members and community partners to jointly assemble 30,000 hygiene...",
+     "datetime": 1796962080,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=9bd42d2e4fbad0fecaadbfdf3081b2d52b88ee96349bf1877e72eaef7ee68db6"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "LVS",
+   "expiry": "2026-12-31",
+   "days_to_expiry": 14,
+   "atm_iv_pct": 43.4,
+   "iv_chain_percentile": 7,
+   "skew_points": 0.3,
+   "put_call_ratio": 1.43,
+   "total_put_oi": 2062,
+   "total_call_oi": 1437
+  },
+  "get_options_positioning": {
+   "ticker": "LVS",
+   "spot": 34.24,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 14,
+   "max_pain_strike": 37.0,
+   "resistance_walls": [
+    {
+     "strike": 37.0,
+     "open_interest": 570
+    },
+    {
+     "strike": 38.0,
+     "open_interest": 305
+    },
+    {
+     "strike": 40.0,
+     "open_interest": 260
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 37.0,
+     "open_interest": 637
+    },
+    {
+     "strike": 36.0,
+     "open_interest": 600
+    },
+    {
+     "strike": 32.0,
+     "open_interest": 313
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 14,
+     "atm_iv_pct": 43.4
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 42.5
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 38.9
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 35.0,
+     "volume": 250,
+     "open_interest": 70,
+     "vol_oi_ratio": 3.6,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 34.0,
+     "volume": 325,
+     "open_interest": 158,
+     "vol_oi_ratio": 2.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 32.0,
+     "volume": 325,
+     "open_interest": 313,
+     "vol_oi_ratio": 1.0,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 1437,
+   "otm_put_oi": 548,
+   "positioning_lean_score": 0.45,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "LVS",
+   "as_of": "2026-12-17",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.19,
+    "verdict": "leaning bullish",
+    "analysts": 21,
+    "counts": {
+     "strongBuy": 3,
+     "buy": 11,
+     "hold": 7,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.19 to 2.19)"
+   },
+   "price_target": {
+    "mean": 47.59,
+    "median": 48.0,
+    "high": 60.0,
+    "low": 37.0,
+    "current_price": 34.24,
+    "dispersion_pct": 48.3,
+    "upside_vs_mean_pct": 39.0,
+    "upside_vs_median_pct": 40.2
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "LVS",
+   "sector": "Consumer Cyclical",
+   "sector_etf": "XLY",
+   "stock_session_date": "2026-12-16",
+   "sector_session_date": "2026-12-16",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": -46.14,
+     "sector_etf_change_pct": -3.65,
+     "relative_to_sector_pct": -42.49
+    },
+    "2w": {
+     "stock_change_pct": -5.88,
+     "sector_etf_change_pct": -6.62,
+     "relative_to_sector_pct": 0.74
+    },
+    "1w": {
+     "stock_change_pct": -7.68,
+     "sector_etf_change_pct": -2.9,
+     "relative_to_sector_pct": -4.78
+    },
+    "1y": {
+     "stock_change_pct": -47.57,
+     "sector_etf_change_pct": -6.14,
+     "relative_to_sector_pct": -41.43
+    },
+    "1mo": {
+     "stock_change_pct": -14.01,
+     "sector_etf_change_pct": -4.08,
+     "relative_to_sector_pct": -9.93
+    },
+    "1d": {
+     "stock_change_pct": -6.09,
+     "sector_etf_change_pct": -0.29,
+     "relative_to_sector_pct": -5.8
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 25.4,
+   "vix_prev_close": 24.61,
+   "vix_change": 0.79,
+   "vix_date": "2026-12-15",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.17,
+   "sp500_date": "2026-12-16"
+  },
+  "get_events": {
+   "ticker": "LVS",
+   "as_of": "2026-12-17",
+   "events": [
+    {
+     "type": "earnings",
+     "date": "2027-01-26",
+     "description": "LVS Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 40,
+     "eps_estimate": 0.7317,
+     "hour": "amc"
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 41,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-11-02",
+     "source": "yfinance",
+     "description": "LVS went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 45
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

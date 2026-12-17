@@ -1,0 +1,328 @@
+{
+ "schema": 1,
+ "ticker": "AVGO",
+ "trading_day": "2026-12-16",
+ "captured_at": "2026-12-17T01:54:07+00:00",
+ "selected_as": "move",
+ "change_pct": 3.07,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 3.07% \u2014 typical relative to this stock's own typical volatility (expected ~4.61%, 0.67x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "this week: 14.01% \u2014 typical relative to this stock's own typical volatility (expected ~10.31%, 1.36x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "AVGO",
+   "price": 360.68,
+   "prev_close": 349.95,
+   "change_pct": 3.07,
+   "session_date": "2026-12-16",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 73.2,
+   "changes_pct": {
+    "1d": 3.07,
+    "1w": 14.01,
+    "2w": 5.97,
+    "1mo": 8.18,
+    "1y": 6.93,
+    "ytd": 4.33
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 3.07% \u2014 typical relative to this stock's own typical volatility (expected ~4.61%, 0.67x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "this week: 14.01% \u2014 typical relative to this stock's own typical volatility (expected ~10.31%, 1.36x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 364.6,
+    "change_pct": 1.09,
+    "as_of": "2026-12-16 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "AVGO",
+   "headlines": [
+    {
+     "headline": "SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia",
+     "summary": "The plans do not involve Terafab, the advanced chip manufacturing complex that Tesla and SpaceX are developing in Texas, Reuters reported, citing sources.",
+     "datetime": 1797463483,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=1a7eaf0b3aeaa11c41b1a1ac707c28d9a9a7db90768f314f1899d3b79de6fa92"
+    },
+    {
+     "headline": "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.",
+     "summary": "A SpaceX AI chip could be ready for service by 2029, according to a published report.",
+     "datetime": 1797461400,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ac5d00981b99545fa2745672495d1a957389b183a18b375e3f0aebe8b3b70447"
+    },
+    {
+     "headline": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
+     "summary": "Just five end customers accounted for 50% of Broadcom's net revenue in fiscal 2026, up from 40% a year earlier, according to a new filing.",
+     "datetime": 1797460556,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=9d423ef3ce6873d295407d6094ca545589cd460546ba6344cca302c52b4e185d"
+    },
+    {
+     "headline": "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
+     "summary": "Investing.com -- SpaceX (NASDAQ:SPCX) is developing a custom artificial intelligence chip in partnership with Broadcom Inc (NASDAQ:AVGO), Reuters reported Wednesday, citing two people briefed on the...",
+     "datetime": 1797460391,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0bd672a8e5ba4434212e0ebeb4cc527ee842b7f400b542204a5665a2d6f3fa51"
+    },
+    {
+     "headline": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
+     "summary": "On Dec. 16, 2026, Nvidia shares climbed as chipmakers rallied on renewed AI momentum, with investors now watching for upcoming earnings guidance.",
+     "datetime": 1797459413,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=090911c3afbe7a0b4fcde0be995ecb0f9115a281c0778f5adf101959bcfa6f88"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "AVGO",
+   "expiry": "2026-12-31",
+   "days_to_expiry": 14,
+   "atm_iv_pct": 53.2,
+   "iv_chain_percentile": 1,
+   "skew_points": 1.7,
+   "put_call_ratio": 0.84,
+   "total_put_oi": 16450,
+   "total_call_oi": 19697
+  },
+  "get_options_positioning": {
+   "ticker": "AVGO",
+   "spot": 360.68,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 14,
+   "max_pain_strike": 325.0,
+   "resistance_walls": [
+    {
+     "strike": 400.0,
+     "open_interest": 1460
+    },
+    {
+     "strike": 425.0,
+     "open_interest": 1146
+    },
+    {
+     "strike": 360.0,
+     "open_interest": 1146
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 190.0,
+     "open_interest": 3034
+    },
+    {
+     "strike": 300.0,
+     "open_interest": 1374
+    },
+    {
+     "strike": 305.0,
+     "open_interest": 1362
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 14,
+     "atm_iv_pct": 53.2
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 52.6
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 52.6
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 420.0,
+     "volume": 10218,
+     "open_interest": 351,
+     "vol_oi_ratio": 29.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 385.0,
+     "volume": 10089,
+     "open_interest": 734,
+     "vol_oi_ratio": 13.7,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 375.0,
+     "volume": 167,
+     "open_interest": 42,
+     "vol_oi_ratio": 4.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 340.0,
+     "volume": 677,
+     "open_interest": 474,
+     "vol_oi_ratio": 1.4,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 330.0,
+     "volume": 286,
+     "open_interest": 250,
+     "vol_oi_ratio": 1.1,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 12532,
+   "otm_put_oi": 16145,
+   "positioning_lean_score": -0.13,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "AVGO",
+   "as_of": "2026-12-17",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.9,
+    "verdict": "leaning bullish",
+    "analysts": 50,
+    "counts": {
+     "strongBuy": 8,
+     "buy": 39,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.92 to 1.9)"
+   },
+   "price_target": {
+    "mean": 502.07,
+    "median": 490.0,
+    "high": 690.0,
+    "low": 350.0,
+    "current_price": 360.68,
+    "dispersion_pct": 67.7,
+    "upside_vs_mean_pct": 39.2,
+    "upside_vs_median_pct": 35.9
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "AVGO",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-16",
+   "sector_session_date": "2026-12-16",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": 4.33,
+     "sector_etf_change_pct": 8.87,
+     "relative_to_sector_pct": -4.54
+    },
+    "2w": {
+     "stock_change_pct": 5.97,
+     "sector_etf_change_pct": -4.59,
+     "relative_to_sector_pct": 10.56
+    },
+    "1w": {
+     "stock_change_pct": 14.01,
+     "sector_etf_change_pct": -2.69,
+     "relative_to_sector_pct": 16.7
+    },
+    "1y": {
+     "stock_change_pct": 6.93,
+     "sector_etf_change_pct": 10.57,
+     "relative_to_sector_pct": -3.64
+    },
+    "1mo": {
+     "stock_change_pct": 8.18,
+     "sector_etf_change_pct": -4.99,
+     "relative_to_sector_pct": 13.17
+    },
+    "1d": {
+     "stock_change_pct": 3.07,
+     "sector_etf_change_pct": 2.99,
+     "relative_to_sector_pct": 0.08
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 25.4,
+   "vix_prev_close": 24.61,
+   "vix_change": 0.79,
+   "vix_date": "2026-12-15",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.17,
+   "sp500_date": "2026-12-16"
+  },
+  "get_events": {
+   "ticker": "AVGO",
+   "as_of": "2026-12-17",
+   "events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-21",
+     "source": "yfinance",
+     "description": "AVGO goes ex-dividend \u2014 expect a mechanical price drop of roughly the dividend",
+     "days_until": 4
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 41,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-02",
+     "description": "AVGO Q1 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 75,
+     "eps_estimate": 4.3326
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-09",
+     "description": "AVGO reported Q4 2026 earnings after the close \u2014 EPS 3.91 vs 3.8886 expected (in line, +0.6%)",
+     "source": "finnhub",
+     "days_ago": 8,
+     "eps_actual": 3.91,
+     "eps_estimate": 3.8886,
+     "surprise": "in line",
+     "surprise_pct": 0.6,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

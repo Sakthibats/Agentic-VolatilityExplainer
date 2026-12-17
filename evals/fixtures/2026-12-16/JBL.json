@@ -1,0 +1,293 @@
+{
+ "schema": 1,
+ "ticker": "JBL",
+ "trading_day": "2026-12-16",
+ "captured_at": "2026-12-17T01:54:40+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 20.99,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 20.99% \u2014 unusual for this stock (about 5.43x its normal move for that span, expected ~3.87%)",
+   "this week: 19.66% \u2014 elevated relative to this stock's own typical volatility (expected ~8.65%, 2.27x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 12.25% \u2014 typical relative to this stock's own typical volatility (expected ~12.23%, 1.0x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past month: 16.48% \u2014 typical relative to this stock's own typical volatility (expected ~17.72%, 0.93x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past year: 30.07% \u2014 typical relative to this stock's own typical volatility (expected ~61.40%, 0.49x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "JBL",
+   "price": 287.42,
+   "prev_close": 237.56,
+   "change_pct": 20.99,
+   "session_date": "2026-12-16",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 61.4,
+   "changes_pct": {
+    "1d": 20.99,
+    "1w": 19.66,
+    "2w": 12.25,
+    "1mo": 16.48,
+    "1y": 30.07,
+    "ytd": 19.69
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 20.99% \u2014 unusual for this stock (about 5.43x its normal move for that span, expected ~3.87%)",
+     "this week: 19.66% \u2014 elevated relative to this stock's own typical volatility (expected ~8.65%, 2.27x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 12.25% \u2014 typical relative to this stock's own typical volatility (expected ~12.23%, 1.0x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past month: 16.48% \u2014 typical relative to this stock's own typical volatility (expected ~17.72%, 0.93x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past year: 30.07% \u2014 typical relative to this stock's own typical volatility (expected ~61.40%, 0.49x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 289.56,
+    "change_pct": 0.74,
+    "as_of": "2026-12-16 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "JBL",
+   "headlines": [
+    {
+     "headline": "Why GE Vernova Powered Higher Today, And Why The AI Infrastructure Market Remains in Growth Mode",
+     "summary": "The latest earnings report from Jabil contained some very positive news for AI infrastructure stocks.",
+     "datetime": 1797458279,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=5e69fa6e8a8ba42582a57ff313e1a51f00be51d3cc54e21bb4efcb8f00104214"
+    },
+    {
+     "headline": "US Equity Markets End Higher Amid Rise in Mega-Cap Semiconductor Stocks",
+     "summary": "US equity indexes ended higher Wednesday after mega-cap chipmakers rose following reports on US semi",
+     "datetime": 1797456071,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b088e87184ae26474f706809f0d3c4f99c7ba6fdf100a3d496db0041cdf1e3da"
+    },
+    {
+     "headline": "TeraWulf Soars 9% as 168 MW AI Data Center Lands \u201cWithin the Timeframes and Cost Parameters\u201d",
+     "summary": "Key TakeawaysTeraWulf shares jumped 9% after it delivered CB-4, a 168 MW AI data center running Anthropic\u2019s workloads, on budget and in under 12 months. Building on time and on cost is exactly what...",
+     "datetime": 1797455779,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=557ad23d618597c239917280b6ae4c32c5cbc939107153047c637b931a24d564"
+    },
+    {
+     "headline": "Celestica (TSX:CLS) Is Back In The Spotlight, What Has Investors Looking Closer?",
+     "summary": "Celestica (TSX:CLS) rose after Jabil and other AI hardware suppliers raised their revenue outlooks, reinforcing expectations for ongoing AI infrastructure demand that is closely linked to Celestica\u2019s...",
+     "datetime": 1797455531,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a9832b130c38df0502ae01c672cc146128ba176f536b0bee608e3d39ea8092cc"
+    },
+    {
+     "headline": "Nasdaq Adds 342 Points in Tech Stock Relief Rally: Stock Market Today",
+     "summary": "Micron led tech shares higher ahead of its upcoming earnings report, while Jabil had its best day 17 years after the company's quarterly results.",
+     "datetime": 1797455512,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=60eccb0d8e9827a545693cd763a8a5d9c9b554f9c7883a812129d1bb11e93b01"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "JBL",
+   "expiry": "2026-12-31",
+   "days_to_expiry": 14,
+   "atm_iv_pct": 52.8,
+   "iv_chain_percentile": 3,
+   "skew_points": -0.8,
+   "put_call_ratio": 1.57,
+   "total_put_oi": 140,
+   "total_call_oi": 89
+  },
+  "get_options_positioning": {
+   "ticker": "JBL",
+   "spot": 287.42,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 14,
+   "max_pain_strike": 260.0,
+   "resistance_walls": [
+    {
+     "strike": 285.0,
+     "open_interest": 22
+    },
+    {
+     "strike": 270.0,
+     "open_interest": 14
+    },
+    {
+     "strike": 300.0,
+     "open_interest": 13
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 180.0,
+     "open_interest": 51
+    },
+    {
+     "strike": 220.0,
+     "open_interest": 21
+    },
+    {
+     "strike": 190.0,
+     "open_interest": 13
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 14,
+     "atm_iv_pct": 52.8
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 51.8
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 52.0
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [],
+   "otm_call_oi": 37,
+   "otm_put_oi": 139,
+   "positioning_lean_score": -0.58,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "JBL",
+   "as_of": "2026-12-17",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.9,
+    "verdict": "leaning bullish",
+    "analysts": 10,
+    "counts": {
+     "strongBuy": 2,
+     "buy": 7,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.9 to 1.9)"
+   },
+   "price_target": {
+    "mean": 389.44,
+    "median": 380.0,
+    "high": 460.0,
+    "low": 270.0,
+    "current_price": 287.42,
+    "dispersion_pct": 48.8,
+    "upside_vs_mean_pct": 35.5,
+    "upside_vs_median_pct": 32.2
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "JBL",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-16",
+   "sector_session_date": "2026-12-16",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": 19.69,
+     "sector_etf_change_pct": 8.87,
+     "relative_to_sector_pct": 10.82
+    },
+    "2w": {
+     "stock_change_pct": 12.25,
+     "sector_etf_change_pct": -4.59,
+     "relative_to_sector_pct": 16.84
+    },
+    "1w": {
+     "stock_change_pct": 19.66,
+     "sector_etf_change_pct": -2.69,
+     "relative_to_sector_pct": 22.35
+    },
+    "1y": {
+     "stock_change_pct": 30.07,
+     "sector_etf_change_pct": 10.57,
+     "relative_to_sector_pct": 19.5
+    },
+    "1mo": {
+     "stock_change_pct": 16.48,
+     "sector_etf_change_pct": -4.99,
+     "relative_to_sector_pct": 21.47
+    },
+    "1d": {
+     "stock_change_pct": 20.99,
+     "sector_etf_change_pct": 2.99,
+     "relative_to_sector_pct": 18.0
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 25.4,
+   "vix_prev_close": 24.61,
+   "vix_change": 0.79,
+   "vix_date": "2026-12-15",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.17,
+   "sp500_date": "2026-12-16"
+  },
+  "get_events": {
+   "ticker": "JBL",
+   "as_of": "2026-12-17",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 41,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-16",
+     "description": "JBL Q2 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 89,
+     "eps_estimate": 3.8595
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-16",
+     "description": "JBL reported Q1 2027 earnings before the open \u2014 EPS 4.96 vs 4.0907 expected (beat, +21.3%)",
+     "source": "finnhub",
+     "days_ago": 1,
+     "eps_actual": 4.96,
+     "eps_estimate": 4.0907,
+     "surprise": "beat",
+     "surprise_pct": 21.3,
+     "hour": "bmo"
+    },
+    {
+     "type": "ex_dividend",
+     "date": "2026-11-16",
+     "source": "yfinance",
+     "description": "JBL went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 31
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

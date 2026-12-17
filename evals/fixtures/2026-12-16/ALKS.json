@@ -1,0 +1,310 @@
+{
+ "schema": 1,
+ "ticker": "ALKS",
+ "trading_day": "2026-12-16",
+ "captured_at": "2026-12-17T01:54:34+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 27.2,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 27.2% \u2014 unusual for this stock (about 9.15x its normal move for that span, expected ~2.97%)",
+   "this week: 30.15% \u2014 unusual for this stock (about 4.53x its normal move for that span, expected ~6.65%)",
+   "the past 2 weeks: 30.77% \u2014 unusual for this stock (about 3.27x its normal move for that span, expected ~9.40%)",
+   "the past month: 45.95% \u2014 unusual for this stock (about 3.37x its normal move for that span, expected ~13.63%)",
+   "the past year: 141.07% \u2014 unusual for this stock (about 2.99x its normal move for that span, expected ~47.20%)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "ALKS",
+   "price": 67.91,
+   "prev_close": 53.39,
+   "change_pct": 27.2,
+   "session_date": "2026-12-16",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 47.2,
+   "changes_pct": {
+    "1d": 27.2,
+    "1w": 30.15,
+    "2w": 30.77,
+    "1mo": 45.95,
+    "1y": 141.07,
+    "ytd": 140.3
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 27.2% \u2014 unusual for this stock (about 9.15x its normal move for that span, expected ~2.97%)",
+     "this week: 30.15% \u2014 unusual for this stock (about 4.53x its normal move for that span, expected ~6.65%)",
+     "the past 2 weeks: 30.77% \u2014 unusual for this stock (about 3.27x its normal move for that span, expected ~9.40%)",
+     "the past month: 45.95% \u2014 unusual for this stock (about 3.37x its normal move for that span, expected ~13.63%)",
+     "the past year: 141.07% \u2014 unusual for this stock (about 2.99x its normal move for that span, expected ~47.20%)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 67.65,
+    "change_pct": -0.38,
+    "as_of": "2026-12-16 19:58 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "ALKS",
+   "headlines": [
+    {
+     "headline": "ALKS Stock Clocks Best Day In Over 10 Years After \u2018Outstanding\u2019 Mid-Stage Sleep Disorder Trial Data",
+     "summary": "Jefferies raised its target to $95 from $90 and maintained a \u2018Buy\u2019 rating, describing the Vibrance-3 results as \u201coutstanding\u201d and \u201ca significant turning point\u201d for the drug category.",
+     "datetime": 1797457879,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=de8592191ba00757c3b39d082383aafd6ad9ec2c65f41d54bce2c2c877e806c4"
+    },
+    {
+     "headline": "Alkermes Rises And Shines On A First In Sleep-Wake Disorders",
+     "summary": "Alkermes stock gapped up Wednesday on a \"clear win\" in another sleep-wake disorder, setting the company up to lead the space.",
+     "datetime": 1797455641,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=756724c441c774f9bfcc1e7583f33ea3dcac3a0ad0aa1581ddb3bdde6388682a"
+    },
+    {
+     "headline": "Is Alkermes (ALKS) Undervalued As Alixorexton Phase 2 Data Supports A Phase 3 Trial?",
+     "summary": "Alkermes (NasdaqGS:ALKS) has drawn fresh attention after reporting Phase 2 data for its investigational sleep drug alixorexton in idiopathic hypersomnia, where the study met primary and secondary...",
+     "datetime": 1797455531,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=fb5e26272fcdfe635ecc8d1aa426e6a1a5261222afdb322b120d18c54a9d937e"
+    },
+    {
+     "headline": "Sector Update: Healthcare Stocks Advance Late Afternoon",
+     "summary": "Healthcare stocks rose late Wednesday afternoon with the NYSE Healthcare Index adding 0.1% and the S",
+     "datetime": 1797454261,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=7695a8b7eac496ddb0686ca001afd4962a7f421ed3a644264ab312e0f36c01e8"
+    },
+    {
+     "headline": "Alkermes Stock In Focus After Sleep Disorder Trial Success",
+     "summary": "Alkermes reported positive topline data from the Vibrance 3 phase 2 trial of alixorexton in idiopathic hypersomnia, with clinically meaningful gains on key sleepiness and symptom scales and a...",
+     "datetime": 1797451757,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=d4e8629da08b005d4d7846f7e2e8e75bc63fcea902a339df21ab55fa4323bff0"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "ALKS",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 29,
+   "atm_iv_pct": 59.3,
+   "iv_chain_percentile": 15,
+   "skew_points": -2.6,
+   "put_call_ratio": 0.19,
+   "total_put_oi": 612,
+   "total_call_oi": 3298
+  },
+  "get_options_positioning": {
+   "ticker": "ALKS",
+   "spot": 67.91,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 29,
+   "max_pain_strike": 43.0,
+   "resistance_walls": [
+    {
+     "strike": 55.0,
+     "open_interest": 1909
+    },
+    {
+     "strike": 60.0,
+     "open_interest": 894
+    },
+    {
+     "strike": 47.0,
+     "open_interest": 194
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 35.0,
+     "open_interest": 307
+    },
+    {
+     "strike": 42.0,
+     "open_interest": 65
+    },
+    {
+     "strike": 55.0,
+     "open_interest": 59
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 59.3
+    }
+   ],
+   "term_structure_trend": "Insufficient data",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 65.0,
+     "volume": 291,
+     "open_interest": 0,
+     "vol_oi_ratio": 291.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 70.0,
+     "volume": 121,
+     "open_interest": 0,
+     "vol_oi_ratio": 121.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 60.0,
+     "volume": 127,
+     "open_interest": 2,
+     "vol_oi_ratio": 63.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 55.0,
+     "volume": 461,
+     "open_interest": 1909,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 12,
+   "otm_put_oi": 612,
+   "positioning_lean_score": -0.96,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "ALKS",
+   "as_of": "2026-12-17",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.2,
+    "verdict": "leaning bullish",
+    "analysts": 20,
+    "counts": {
+     "strongBuy": 3,
+     "buy": 12,
+     "hold": 4,
+     "sell": 0,
+     "strongSell": 1
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.21 to 2.2)"
+   },
+   "price_target": {
+    "mean": 62.63,
+    "median": 64.0,
+    "high": 95.0,
+    "low": 43.0,
+    "current_price": 67.91,
+    "dispersion_pct": 83.0,
+    "upside_vs_mean_pct": -7.8,
+    "upside_vs_median_pct": -5.8
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "ALKS",
+   "sector": "Healthcare",
+   "sector_etf": "XLV",
+   "stock_session_date": "2026-12-16",
+   "sector_session_date": "2026-12-16",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": 140.3,
+     "sector_etf_change_pct": 14.8,
+     "relative_to_sector_pct": 125.5
+    },
+    "2w": {
+     "stock_change_pct": 30.77,
+     "sector_etf_change_pct": -4.08,
+     "relative_to_sector_pct": 34.85
+    },
+    "1w": {
+     "stock_change_pct": 30.15,
+     "sector_etf_change_pct": -4.06,
+     "relative_to_sector_pct": 34.21
+    },
+    "1y": {
+     "stock_change_pct": 141.07,
+     "sector_etf_change_pct": 14.85,
+     "relative_to_sector_pct": 126.22
+    },
+    "1mo": {
+     "stock_change_pct": 45.95,
+     "sector_etf_change_pct": -6.14,
+     "relative_to_sector_pct": 52.09
+    },
+    "1d": {
+     "stock_change_pct": 27.2,
+     "sector_etf_change_pct": 0.26,
+     "relative_to_sector_pct": 26.94
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 25.4,
+   "vix_prev_close": 24.61,
+   "vix_change": 0.79,
+   "vix_date": "2026-12-15",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.17,
+   "sp500_date": "2026-12-16"
+  },
+  "get_events": {
+   "ticker": "ALKS",
+   "as_of": "2026-12-17",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 41,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-22",
+     "description": "ALKS Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 67,
+     "eps_estimate": -0.1747,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-03",
+     "description": "ALKS reported quarterly earnings before the open \u2014 EPS 0.57 vs 0.25 expected (beat, +128.0%)",
+     "source": "yfinance",
+     "days_ago": 44,
+     "eps_actual": 0.57,
+     "eps_estimate": 0.25,
+     "surprise": "beat",
+     "surprise_pct": 128.0,
+     "hour": "bmo"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

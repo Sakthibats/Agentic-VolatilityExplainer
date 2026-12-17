@@ -1,0 +1,321 @@
+{
+ "schema": 1,
+ "ticker": "MU",
+ "trading_day": "2026-12-16",
+ "captured_at": "2026-12-17T01:54:00+00:00",
+ "selected_as": "move",
+ "change_pct": 7.87,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 7.87% \u2014 typical relative to this stock's own typical volatility (expected ~7.72%, 1.02x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 8.48% \u2014 typical relative to this stock's own typical volatility (expected ~17.26%, 0.49x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past 2 weeks: 11.44% \u2014 typical relative to this stock's own typical volatility (expected ~24.40%, 0.47x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past year: 237.98% \u2014 elevated relative to this stock's own typical volatility (expected ~122.50%, 1.94x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "MU",
+   "price": 801.79,
+   "prev_close": 743.26,
+   "change_pct": 7.87,
+   "session_date": "2026-12-16",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 122.5,
+   "changes_pct": {
+    "1d": 7.87,
+    "1w": 8.48,
+    "2w": 11.44,
+    "1mo": 11.51,
+    "1y": 237.98,
+    "ytd": 154.38
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 7.87% \u2014 typical relative to this stock's own typical volatility (expected ~7.72%, 1.02x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 8.48% \u2014 typical relative to this stock's own typical volatility (expected ~17.26%, 0.49x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past 2 weeks: 11.44% \u2014 typical relative to this stock's own typical volatility (expected ~24.40%, 0.47x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past year: 237.98% \u2014 elevated relative to this stock's own typical volatility (expected ~122.50%, 1.94x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 809.77,
+    "change_pct": 1.0,
+    "as_of": "2026-12-16 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "MU",
+   "headlines": [
+    {
+     "headline": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring.",
+     "summary": "Micron's earnings report on Thursday could be a market mover.",
+     "datetime": 1797465191,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=1a6936bb1d3ab5757ae20c8041d99d80da28d7b4df1462884806f19b7753f526"
+    },
+    {
+     "headline": "Micron Technology (MU) Lands $8.5 Billion Advanced Memory Deal",
+     "summary": "Micron Technology (NasdaqGS:MU) and Apple agreed to a US$8.5b deal to supply advanced memory for Apple's in-house 5G modems. The agreement includes the first US production of LPDDR5X DRAM dedicated...",
+     "datetime": 1797463356,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=03daaf60d9163b06295fa5193b16e4def9f50b72b8195f3a55b86f9d770189a3"
+    },
+    {
+     "headline": "Sandisk\u2019s Margins Went From 30% to 85% Gross. Micron\u2019s Are Already Past That. Can They Stay There?",
+     "summary": "Key TakeawaysSandisk\u2019s gross margin went from about 30% to 85% in a year, the swing Alger\u2019s Ankur Crawford described for memory makers. Micron has gone further, with an 87% adjusted gross margin last...",
+     "datetime": 1797462540,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=4fb3b3eafb2f2825af29da46150905613168f5507ea7d0d0d5b4d9c9ff9331f0"
+    },
+    {
+     "headline": "Omdia Still Sees DRAM Prices Up 30% in 2027 After 322% This Year. Micron\u2019s Bears Are a Year Early",
+     "summary": "Key TakeawaysOmdia sees commodity DRAM prices up 322% in 2026 and 30% in 2027, then down 12% in 2028 and 30% in 2029. Bernstein\u2019s 12-month DRAM peak fits Omdia\u2019s timeline, but Micron trades as if the...",
+     "datetime": 1797462382,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e1b9eee252482dcb4ff3a141dbb83a0d4f5b81f3202c6e1dc2ed561e3ca837b1"
+    },
+    {
+     "headline": "Micron Soars 8% in Chip Rebound Before Earnings: Strategist Says \u201cNobody Thinks Micron Is Going to Miss\u201d",
+     "summary": "Key TakeawaysMicron shares rose 8% today as chip stocks rebounded a day before Micron\u2019s fiscal first-quarter report. Analysts expect $38.",
+     "datetime": 1797459903,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=491c819f1f55023b7e0338baf4ba66cc4129fbe55adb297431b5faadecbb82bf"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "MU",
+   "expiry": "2026-12-31",
+   "days_to_expiry": 14,
+   "atm_iv_pct": 79.6,
+   "iv_chain_percentile": 15,
+   "skew_points": -1.1,
+   "put_call_ratio": 0.92,
+   "total_put_oi": 20330,
+   "total_call_oi": 22001
+  },
+  "get_options_positioning": {
+   "ticker": "MU",
+   "spot": 801.79,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 14,
+   "max_pain_strike": 720.0,
+   "resistance_walls": [
+    {
+     "strike": 1000.0,
+     "open_interest": 1221
+    },
+    {
+     "strike": 800.0,
+     "open_interest": 1081
+    },
+    {
+     "strike": 1100.0,
+     "open_interest": 1071
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 550.0,
+     "open_interest": 2212
+    },
+    {
+     "strike": 540.0,
+     "open_interest": 1074
+    },
+    {
+     "strike": 600.0,
+     "open_interest": 1043
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 14,
+     "atm_iv_pct": 79.6
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 74.3
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 73.8
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 785.0,
+     "volume": 303,
+     "open_interest": 48,
+     "vol_oi_ratio": 6.3,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 750.0,
+     "volume": 480,
+     "open_interest": 237,
+     "vol_oi_ratio": 2.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 925.0,
+     "volume": 155,
+     "open_interest": 105,
+     "vol_oi_ratio": 1.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 1240.0,
+     "volume": 121,
+     "open_interest": 89,
+     "vol_oi_ratio": 1.4,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 770.0,
+     "volume": 136,
+     "open_interest": 97,
+     "vol_oi_ratio": 1.4,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 13316,
+   "otm_put_oi": 18518,
+   "positioning_lean_score": -0.16,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "MU",
+   "as_of": "2026-12-17",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.94,
+    "verdict": "leaning bullish",
+    "analysts": 48,
+    "counts": {
+     "strongBuy": 8,
+     "buy": 35,
+     "hold": 5,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.94 to 1.94)"
+   },
+   "price_target": {
+    "mean": 1394.58,
+    "median": 1500.0,
+    "high": 3000.0,
+    "low": 361.0,
+    "current_price": 801.79,
+    "dispersion_pct": 189.2,
+    "upside_vs_mean_pct": 73.9,
+    "upside_vs_median_pct": 87.1
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "MU",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-16",
+   "sector_session_date": "2026-12-16",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": 154.38,
+     "sector_etf_change_pct": 8.87,
+     "relative_to_sector_pct": 145.51
+    },
+    "2w": {
+     "stock_change_pct": 11.44,
+     "sector_etf_change_pct": -4.59,
+     "relative_to_sector_pct": 16.03
+    },
+    "1w": {
+     "stock_change_pct": 8.48,
+     "sector_etf_change_pct": -2.69,
+     "relative_to_sector_pct": 11.17
+    },
+    "1y": {
+     "stock_change_pct": 237.98,
+     "sector_etf_change_pct": 10.57,
+     "relative_to_sector_pct": 227.41
+    },
+    "1mo": {
+     "stock_change_pct": 11.51,
+     "sector_etf_change_pct": -4.99,
+     "relative_to_sector_pct": 16.5
+    },
+    "1d": {
+     "stock_change_pct": 7.87,
+     "sector_etf_change_pct": 2.99,
+     "relative_to_sector_pct": 4.88
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 25.4,
+   "vix_prev_close": 24.61,
+   "vix_change": 0.79,
+   "vix_date": "2026-12-15",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.17,
+   "sp500_date": "2026-12-16"
+  },
+  "get_events": {
+   "ticker": "MU",
+   "as_of": "2026-12-17",
+   "events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-17",
+     "description": "MU Q1 2027 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 0,
+     "eps_estimate": 39.3884,
+     "hour": "amc"
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 41,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-16",
+     "description": "MU Q2 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 89,
+     "eps_estimate": 43.5775
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}
