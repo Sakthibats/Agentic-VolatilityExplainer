@@ -1,0 +1,295 @@
+{
+ "schema": 1,
+ "ticker": "LEN",
+ "trading_day": "2026-12-17",
+ "captured_at": "2026-12-18T00:56:05+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -5.49,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -5.49% \u2014 elevated for this stock (about 2.04x its normal move for that span, expected ~2.69%)",
+   "this week: -12.86% \u2014 elevated relative to this stock's own typical volatility (expected ~6.01%, 2.14x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: -16.26% \u2014 elevated relative to this stock's own typical volatility (expected ~8.51%, 1.91x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: -19.74% \u2014 elevated for this stock (about 1.6x its normal move for that span, expected ~12.33%)",
+   "the past year: -42.53% \u2014 typical relative to this stock's own typical volatility (expected ~42.70%, 1.0x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "LEN",
+   "price": 66.09,
+   "prev_close": 69.93,
+   "change_pct": -5.49,
+   "session_date": "2026-12-17",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 42.7,
+   "changes_pct": {
+    "1d": -5.49,
+    "1w": -12.86,
+    "2w": -16.26,
+    "1mo": -19.74,
+    "1y": -42.53,
+    "ytd": -35.16
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -5.49% \u2014 elevated for this stock (about 2.04x its normal move for that span, expected ~2.69%)",
+     "this week: -12.86% \u2014 elevated relative to this stock's own typical volatility (expected ~6.01%, 2.14x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: -16.26% \u2014 elevated relative to this stock's own typical volatility (expected ~8.51%, 1.91x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: -19.74% \u2014 elevated for this stock (about 1.6x its normal move for that span, expected ~12.33%)",
+     "the past year: -42.53% \u2014 typical relative to this stock's own typical volatility (expected ~42.70%, 1.0x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 66.25,
+    "change_pct": 0.24,
+    "as_of": "2026-12-17 19:55 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "LEN",
+   "headlines": [
+    {
+     "headline": "Lennar (LEN) Q4 2026 Earnings Call Transcript",
+     "summary": "Deliveries missed and margins compressed as the market weakened faster than planned.",
+     "datetime": 1797546530,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=98168ddd3be09cdcf75e3ff1fb4f0a253a7e2bdb15a189612eef1af993696ff7"
+    },
+    {
+     "headline": "Lennar CFO says adjustable rate mortgages dinged earnings",
+     "summary": "The Miami-based homebuilder offered more adjusted rate mortgages to help keep homes within reach of customers as interest rates continued to rise.",
+     "datetime": 1797542428,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=86d952daf4f69bb475cd9b5f1b519216372d1821b4d374f77225d56294f7c9db"
+    },
+    {
+     "headline": "Efficient Markets Announces Closing of Cashman Center Sale to Lennar Corporation",
+     "summary": "HOUSTON, December 17, 2026--Efficient Markets is pleased to announce the sale of the Cashman Center to national homebuilder Lennar Corporation (NYSE: LEN). Sold by the City of Las Vegas, this...",
+     "datetime": 1797542100,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=af8b107c8e730daa84f9d1469ecdd30e7bda9e703783bd767f03a54e29bdb58b"
+    },
+    {
+     "headline": "Sector Update: Consumer Stocks Rise Late Afternoon",
+     "summary": "Consumer stocks rose late Thursday afternoon with the State Street Consumer Staples Select Sector SP",
+     "datetime": 1797540920,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=84f0166ed31b4bf71b6e61051180e2e377fc7fc13a1362c288c9016e05f41789"
+    },
+    {
+     "headline": "Lennar earnings analysis: questions answered and next catalysts",
+     "summary": "Investing.com -- Lennar Corporation (LEN) is trading at $66.79 (-4.50%) as of Dec 17, 2026, 3:05 PM EST. That is near its 52-week low of $64.21 and far below the $124.16 high. Fiscal Q4 missed on...",
+     "datetime": 1797540534,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=963d12442a64d5f6bae90ef0c8b77b619e19d2661d57952db019e1217ad52757"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "LEN",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 21,
+   "atm_iv_pct": 52.6,
+   "iv_chain_percentile": 9,
+   "skew_points": -9.8,
+   "put_call_ratio": 0.18,
+   "total_put_oi": 87,
+   "total_call_oi": 481
+  },
+  "get_options_positioning": {
+   "ticker": "LEN",
+   "spot": 66.09,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 79.0,
+   "resistance_walls": [
+    {
+     "strike": 91.0,
+     "open_interest": 592
+    },
+    {
+     "strike": 79.0,
+     "open_interest": 90
+    },
+    {
+     "strike": 70.0,
+     "open_interest": 26
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 70.0,
+     "open_interest": 152
+    },
+    {
+     "strike": 78.0,
+     "open_interest": 105
+    },
+    {
+     "strike": 75.0,
+     "open_interest": 86
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 49.2
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 52.6
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 48.5
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 80.0,
+     "volume": 214,
+     "open_interest": 5,
+     "vol_oi_ratio": 42.8,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 886,
+   "otm_put_oi": 30,
+   "positioning_lean_score": 0.93,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "LEN",
+   "as_of": "2026-12-18",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "sell",
+    "score": 3.55,
+    "verdict": "leaning bearish",
+    "analysts": 20,
+    "counts": {
+     "strongBuy": 1,
+     "buy": 1,
+     "hold": 9,
+     "sell": 4,
+     "strongSell": 5
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 3.53 to 3.55)"
+   },
+   "price_target": {
+    "mean": 76.2,
+    "median": 73.0,
+    "high": 115.0,
+    "low": 58.0,
+    "current_price": 66.09,
+    "dispersion_pct": 74.8,
+    "upside_vs_mean_pct": 15.3,
+    "upside_vs_median_pct": 10.5
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "LEN",
+   "sector": "Consumer Cyclical",
+   "sector_etf": "XLY",
+   "stock_session_date": "2026-12-17",
+   "sector_session_date": "2026-12-17",
+   "comparison": {
+    "1w": {
+     "stock_change_pct": -12.86,
+     "sector_etf_change_pct": 0.87,
+     "relative_to_sector_pct": -13.73
+    },
+    "1d": {
+     "stock_change_pct": -5.49,
+     "sector_etf_change_pct": 1.79,
+     "relative_to_sector_pct": -7.28
+    },
+    "ytd": {
+     "stock_change_pct": -35.16,
+     "sector_etf_change_pct": -1.92,
+     "relative_to_sector_pct": -33.24
+    },
+    "1mo": {
+     "stock_change_pct": -19.74,
+     "sector_etf_change_pct": -1.49,
+     "relative_to_sector_pct": -18.25
+    },
+    "1y": {
+     "stock_change_pct": -42.53,
+     "sector_etf_change_pct": -4.61,
+     "relative_to_sector_pct": -37.92
+    },
+    "2w": {
+     "stock_change_pct": -16.26,
+     "sector_etf_change_pct": -4.48,
+     "relative_to_sector_pct": -11.78
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 23.77,
+   "vix_prev_close": 25.4,
+   "vix_change": -1.63,
+   "vix_date": "2026-12-16",
+   "vix_source": "fred",
+   "sp500_change_pct": 3.19,
+   "sp500_date": "2026-12-17"
+  },
+  "get_events": {
+   "ticker": "LEN",
+   "as_of": "2026-12-18",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 40,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-10",
+     "description": "LEN Q1 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 82,
+     "eps_estimate": 0.6978
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-16",
+     "description": "LEN reported Q4 2026 earnings after the close \u2014 EPS 0.79 vs 1.4935 expected (miss, -47.1%)",
+     "source": "finnhub",
+     "days_ago": 2,
+     "eps_actual": 0.79,
+     "eps_estimate": 1.4935,
+     "surprise": "miss",
+     "surprise_pct": -47.1,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

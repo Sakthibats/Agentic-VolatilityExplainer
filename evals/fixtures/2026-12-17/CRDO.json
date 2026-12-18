@@ -1,0 +1,315 @@
+{
+ "schema": 1,
+ "ticker": "CRDO",
+ "trading_day": "2026-12-17",
+ "captured_at": "2026-12-18T00:55:45+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 15.66,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 15.66% \u2014 elevated relative to this stock's own typical volatility (expected ~9.34%, 1.68x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 23.46% \u2014 typical relative to this stock's own typical volatility (expected ~20.88%, 1.12x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: -13.56% \u2014 typical relative to this stock's own typical volatility (expected ~42.78%, 0.32x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "CRDO",
+   "price": 107.14,
+   "prev_close": 92.63,
+   "change_pct": 15.66,
+   "session_date": "2026-12-17",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 148.2,
+   "changes_pct": {
+    "1d": 15.66,
+    "1w": 23.46,
+    "2w": -5.65,
+    "1mo": -13.56,
+    "1y": -23.66,
+    "ytd": -25.19
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 15.66% \u2014 elevated relative to this stock's own typical volatility (expected ~9.34%, 1.68x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 23.46% \u2014 typical relative to this stock's own typical volatility (expected ~20.88%, 1.12x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: -13.56% \u2014 typical relative to this stock's own typical volatility (expected ~42.78%, 0.32x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 104.0,
+    "change_pct": -2.93,
+    "as_of": "2026-12-17 19:55 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "CRDO",
+   "headlines": [
+    {
+     "headline": "Credo Stock: AECs Are Just The Beginning",
+     "summary": "",
+     "datetime": 1797493566,
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=af37e0db2a17c8cf04f6d123abc8572b5badaa92dc926d3490aa9794431e51b1"
+    },
+    {
+     "headline": "Why Credo Technology Stock Soared on Wednesday",
+     "summary": "Piper Sandler initiated coverage of the optical interconnect hardware segment.",
+     "datetime": 1797466409,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=feb80961b7f8d4078eb046e71e9d395c1fb4d42e1d449ef9dd1087f8a622fbea"
+    },
+    {
+     "headline": "27% Upside for Credo? Piper Sandler Thinks So, and Here\u2019s How",
+     "summary": "Key TakeawaysOn Dec. 15, Piper Sandler initiated coverage of Credo with an Overweight rating and a $115 price target.",
+     "datetime": 1797464215,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=c86272c7c240e4586255007aa22a5f333ec40d0f25d6496b09eadd3164d49e62"
+    },
+    {
+     "headline": "10% Upside for Astera Labs? Piper Sandler Thinks So, and Here\u2019s How",
+     "summary": "Key TakeawaysPiper Sandler initiated coverage of Astera Labs at Overweight with a $220 target, 10% above the price now. It started Credo Technology at Overweight on the same day.",
+     "datetime": 1797449822,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0a382cc04b4d6830d2046c5ed53a9b9cb0c41bfbefc2b66e16228d3c7c20e04f"
+    },
+    {
+     "headline": "Credo Soars 8% as Jabil Sees AI Revenue of $27.6 Billion, \u201cUp an Impressive 92%\u201d",
+     "summary": "Key TakeawaysCredo and Astera Labs rose after Jabil said it expects about $27. 6 billion of AI-related revenue in fiscal 2027, up 92%.",
+     "datetime": 1797435130,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a6ab95ace17f8f019ad438ac62596e05b979f0dd129de6cf3abc4b3f76c2d822"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "CRDO",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 21,
+   "atm_iv_pct": 87.1,
+   "iv_chain_percentile": 13,
+   "skew_points": 8.9,
+   "put_call_ratio": 0.78,
+   "total_put_oi": 1024,
+   "total_call_oi": 1317
+  },
+  "get_options_positioning": {
+   "ticker": "CRDO",
+   "spot": 107.14,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 90.0,
+   "resistance_walls": [
+    {
+     "strike": 150.0,
+     "open_interest": 1109
+    },
+    {
+     "strike": 90.0,
+     "open_interest": 1027
+    },
+    {
+     "strike": 100.0,
+     "open_interest": 616
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 80.0,
+     "open_interest": 470
+    },
+    {
+     "strike": 85.0,
+     "open_interest": 399
+    },
+    {
+     "strike": 95.0,
+     "open_interest": 338
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 84.2
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 87.1
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 89.0
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 130.0,
+     "volume": 270,
+     "open_interest": 139,
+     "vol_oi_ratio": 1.9,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 140.0,
+     "volume": 493,
+     "open_interest": 274,
+     "vol_oi_ratio": 1.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 115.0,
+     "volume": 151,
+     "open_interest": 84,
+     "vol_oi_ratio": 1.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 90.0,
+     "volume": 122,
+     "open_interest": 243,
+     "vol_oi_ratio": 0.5,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 3571,
+   "otm_put_oi": 2078,
+   "positioning_lean_score": 0.26,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "CRDO",
+   "as_of": "2026-12-18",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.77,
+    "verdict": "leaning bullish",
+    "analysts": 22,
+    "counts": {
+     "strongBuy": 6,
+     "buy": 15,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.8 to 1.77)"
+   },
+   "price_target": {
+    "mean": 197.01,
+    "median": 200.0,
+    "high": 310.0,
+    "low": 105.0,
+    "current_price": 107.14,
+    "dispersion_pct": 104.1,
+    "upside_vs_mean_pct": 83.9,
+    "upside_vs_median_pct": 86.7
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "CRDO",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-17",
+   "sector_session_date": "2026-12-17",
+   "comparison": {
+    "1w": {
+     "stock_change_pct": 23.46,
+     "sector_etf_change_pct": 7.32,
+     "relative_to_sector_pct": 16.14
+    },
+    "1d": {
+     "stock_change_pct": 15.66,
+     "sector_etf_change_pct": 5.71,
+     "relative_to_sector_pct": 9.95
+    },
+    "ytd": {
+     "stock_change_pct": -25.19,
+     "sector_etf_change_pct": 15.09,
+     "relative_to_sector_pct": -40.28
+    },
+    "1mo": {
+     "stock_change_pct": -13.56,
+     "sector_etf_change_pct": 1.36,
+     "relative_to_sector_pct": -14.92
+    },
+    "1y": {
+     "stock_change_pct": -23.66,
+     "sector_etf_change_pct": 16.67,
+     "relative_to_sector_pct": -40.33
+    },
+    "2w": {
+     "stock_change_pct": -5.65,
+     "sector_etf_change_pct": -0.96,
+     "relative_to_sector_pct": -4.69
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 23.77,
+   "vix_prev_close": 25.4,
+   "vix_change": -1.63,
+   "vix_date": "2026-12-16",
+   "vix_source": "fred",
+   "sp500_change_pct": 3.19,
+   "sp500_date": "2026-12-17"
+  },
+  "get_events": {
+   "ticker": "CRDO",
+   "as_of": "2026-12-18",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 40,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-02",
+     "description": "CRDO Q3 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 74,
+     "eps_estimate": 1.6429
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-01",
+     "description": "CRDO reported Q2 2027 earnings after the close \u2014 EPS 1.36 vs 1.3129 expected (beat, +3.6%)",
+     "source": "finnhub",
+     "days_ago": 17,
+     "eps_actual": 1.36,
+     "eps_estimate": 1.3129,
+     "surprise": "beat",
+     "surprise_pct": 3.6,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

@@ -1,0 +1,307 @@
+{
+ "schema": 1,
+ "ticker": "AMZN",
+ "trading_day": "2026-12-17",
+ "captured_at": "2026-12-18T00:55:38+00:00",
+ "selected_as": "move",
+ "change_pct": 3.65,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: 3.65% \u2014 elevated for this stock (about 1.53x its normal move for that span, expected ~2.39%)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "AMZN",
+   "price": 259.43,
+   "prev_close": 250.29,
+   "change_pct": 3.65,
+   "session_date": "2026-12-17",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 37.9,
+   "changes_pct": {
+    "1d": 3.65,
+    "1w": 3.82,
+    "2w": 0.25,
+    "1mo": 0.6,
+    "1y": 16.57,
+    "ytd": 14.54
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: 3.65% \u2014 elevated for this stock (about 1.53x its normal move for that span, expected ~2.39%)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 258.65,
+    "change_pct": -0.3,
+    "as_of": "2026-12-17 19:55 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "AMZN",
+   "headlines": [
+    {
+     "headline": "Amazon faces new NYC delivery curbs as lawmakers pass Mamdani-backed bill",
+     "summary": "Investing.com -- New York City lawmakers voted 41-8 on Thursday to pass the Delivery Protection Act, a Mayor Zohran Mamdani-backed measure that forces Amazon.com Inc (NASDAQ:AMZN) to relinquish...",
+     "datetime": 1797550134,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0048dd77e94ba17bc3bc036f16fe5f8abc89000a131134418c8b56dac040e0df"
+    },
+    {
+     "headline": "Amazon\u2019s Mix of Enterprise, Frontier Models and Custom Chips Is \u201cUnderappreciated by the Market,\u201d per Eric Sheridan. Time to Buy?",
+     "summary": "Key TakeawaysGoldman Sachs analyst Eric Sheridan said Amazon\u2019s mix of enterprise cloud, frontier models and Trainium chips is underappreciated by the market. Amazon trades at 26x forward earnings,...",
+     "datetime": 1797549239,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0259131881b8bd64d48ecd54c5ac514ae5aee327b9919c9a6c656f74ce501d4d"
+    },
+    {
+     "headline": "Return on Invested Capital \u201cMoves to the Forefront\u201d in 2027, per Eric Sheridan. Meta and Microsoft Have to Show It",
+     "summary": "Key TakeawaysGoldman Sachs\u2019 Eric Sheridan expects investors to judge the hyperscalers on the returns from their AI spending in 2027. Microsoft looks better placed than Meta to pass that test, since...",
+     "datetime": 1797548547,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b0c777c6b28b4845f837fa874c36db8fb06cc421bf8b69290ea6e20ddb56fe5b"
+    },
+    {
+     "headline": "FTC, DOJ tighten antitrust oversight on reverse acquihire transactions",
+     "summary": "Investing.com -- The Federal Trade Commission and the U.S. Department of Justice issued a joint policy statement on Thursday requiring companies to submit certain \"reverse acquihire\" deals for...",
+     "datetime": 1797548030,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=c60279d3fd77e92d2d386b18a82e464c727fd111be7b3b4f5ac8d44d2491f229"
+    },
+    {
+     "headline": "Consumers can expect to pay more for slower deliveries after NYC passes controversial Amazon bill: study",
+     "summary": "Amazon warned the Delivery Protection Act will result in stiffer bills and slower deliveries as the company is forced to dismantle the contractor-based distribution network that currently employs...",
+     "datetime": 1797547808,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=4de25b828226518b7ba3ab5f7498849b9ed096b67ef37175eb1fade18ac21d4b"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "AMZN",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 21,
+   "atm_iv_pct": 33.9,
+   "iv_chain_percentile": 3,
+   "skew_points": 2.8,
+   "put_call_ratio": 0.65,
+   "total_put_oi": 10044,
+   "total_call_oi": 15370
+  },
+  "get_options_positioning": {
+   "ticker": "AMZN",
+   "spot": 259.43,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 255.0,
+   "resistance_walls": [
+    {
+     "strike": 270.0,
+     "open_interest": 8259
+    },
+    {
+     "strike": 280.0,
+     "open_interest": 3777
+    },
+    {
+     "strike": 290.0,
+     "open_interest": 3062
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 200.0,
+     "open_interest": 5525
+    },
+    {
+     "strike": 235.0,
+     "open_interest": 5502
+    },
+    {
+     "strike": 225.0,
+     "open_interest": 2300
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 32.9
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 33.9
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 34.0
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 230.0,
+     "volume": 1009,
+     "open_interest": 1046,
+     "vol_oi_ratio": 1.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 265.0,
+     "volume": 1343,
+     "open_interest": 1605,
+     "vol_oi_ratio": 0.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 260.0,
+     "volume": 1388,
+     "open_interest": 1689,
+     "vol_oi_ratio": 0.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 250.0,
+     "volume": 792,
+     "open_interest": 1046,
+     "vol_oi_ratio": 0.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 275.0,
+     "volume": 1250,
+     "open_interest": 2050,
+     "vol_oi_ratio": 0.6,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 29025,
+   "otm_put_oi": 26176,
+   "positioning_lean_score": 0.05,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "AMZN",
+   "as_of": "2026-12-18",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.83,
+    "verdict": "leaning bullish",
+    "analysts": 63,
+    "counts": {
+     "strongBuy": 14,
+     "buy": 46,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "deteriorating",
+    "trend_detail": "consensus softened over 3 months (score 1.77 to 1.83; bearish ratings 0 to 0)"
+   },
+   "price_target": {
+    "mean": 327.2,
+    "median": 330.0,
+    "high": 405.0,
+    "low": 230.0,
+    "current_price": 259.43,
+    "dispersion_pct": 53.5,
+    "upside_vs_mean_pct": 26.1,
+    "upside_vs_median_pct": 27.2
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "AMZN",
+   "sector": "Consumer Cyclical",
+   "sector_etf": "XLY",
+   "stock_session_date": "2026-12-17",
+   "sector_session_date": "2026-12-17",
+   "comparison": {
+    "1w": {
+     "stock_change_pct": 3.82,
+     "sector_etf_change_pct": 0.87,
+     "relative_to_sector_pct": 2.95
+    },
+    "1d": {
+     "stock_change_pct": 3.65,
+     "sector_etf_change_pct": 1.79,
+     "relative_to_sector_pct": 1.86
+    },
+    "ytd": {
+     "stock_change_pct": 14.54,
+     "sector_etf_change_pct": -1.92,
+     "relative_to_sector_pct": 16.46
+    },
+    "1mo": {
+     "stock_change_pct": 0.6,
+     "sector_etf_change_pct": -1.49,
+     "relative_to_sector_pct": 2.09
+    },
+    "1y": {
+     "stock_change_pct": 16.57,
+     "sector_etf_change_pct": -4.61,
+     "relative_to_sector_pct": 21.18
+    },
+    "2w": {
+     "stock_change_pct": 0.25,
+     "sector_etf_change_pct": -4.48,
+     "relative_to_sector_pct": 4.73
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 23.77,
+   "vix_prev_close": 25.4,
+   "vix_change": -1.63,
+   "vix_date": "2026-12-16",
+   "vix_source": "fred",
+   "sp500_change_pct": 3.19,
+   "sp500_date": "2026-12-17"
+  },
+  "get_events": {
+   "ticker": "AMZN",
+   "as_of": "2026-12-18",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 40,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-03",
+     "description": "AMZN Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 47,
+     "eps_estimate": 2.4417,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

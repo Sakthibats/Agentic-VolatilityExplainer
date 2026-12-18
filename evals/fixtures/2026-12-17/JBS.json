@@ -1,0 +1,280 @@
+{
+ "schema": 1,
+ "ticker": "JBS",
+ "trading_day": "2026-12-17",
+ "captured_at": "2026-12-18T00:56:18+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -4.95,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: -4.95% \u2014 elevated for this stock (about 1.69x its normal move for that span, expected ~2.92%)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "JBS",
+   "price": 13.06,
+   "prev_close": 13.74,
+   "change_pct": -4.95,
+   "session_date": "2026-12-17",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 46.4,
+   "changes_pct": {
+    "1d": -4.95,
+    "1w": 3.0,
+    "2w": 3.32,
+    "1mo": 7.93,
+    "1y": -1.63,
+    "ytd": -0.52
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: -4.95% \u2014 elevated for this stock (about 1.69x its normal move for that span, expected ~2.92%)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 13.25,
+    "change_pct": 1.45,
+    "as_of": "2026-12-17 19:45 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "JBS",
+   "headlines": [
+    {
+     "headline": "Australian Regulator Approves JBS Partnership with Indonesia\u2019s Sovereign Fund",
+     "summary": "AMSTELVEEN, Netherlands, December 17, 2026--JBS N.V. (\"JBS\") (NYSE: JBS; B3: JBSS32) announced today that Australian Foreign Investment Review Board (FIRB) has approved JBS\u2019s previously announced...",
+     "datetime": 1797544380,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=aae2acf34de32114a1cb5b7d50b29c6f2b27f42bc7268b3c13ea4577259c3760"
+    },
+    {
+     "headline": "Market Chatter: Pilgrim's Pride Faces House Investigation Over $5 Million Trump Donation",
+     "summary": "Pilgrim's Pride (PPC) is facing an investigation by the House Judiciary Committee over its $5 millio",
+     "datetime": 1797523219,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3ceda27905a89004861ca5cca5de1319d353c4cb2ff78da2c0d9e029129fb316"
+    },
+    {
+     "headline": "JBS Australia Establishes A$2.4 Billion Standalone Financing Structure",
+     "summary": "AMSTELVEEN, Netherlands, December 16, 2026--JBS N.V. (\"JBS\") (NYSE: JBS; B3: JBSS32) announced today that its Australian subsidiary JBS Australia Pty Limited (\"JBS Australia\") has entered into...",
+     "datetime": 1797454860,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=9a97e630f93b45f988f175630cf2fca6d91c2f90483df4978cb4a8f954ce80ca"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "JBS",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 28,
+   "atm_iv_pct": 46.2,
+   "iv_chain_percentile": 1,
+   "skew_points": 0.8,
+   "put_call_ratio": 0.09,
+   "total_put_oi": 10698,
+   "total_call_oi": 121379
+  },
+  "get_options_positioning": {
+   "ticker": "JBS",
+   "spot": 13.06,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 28,
+   "max_pain_strike": 12.5,
+   "resistance_walls": [
+    {
+     "strike": 15.0,
+     "open_interest": 80464
+    },
+    {
+     "strike": 20.0,
+     "open_interest": 23383
+    },
+    {
+     "strike": 12.5,
+     "open_interest": 6675
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 12.5,
+     "open_interest": 7657
+    },
+    {
+     "strike": 10.0,
+     "open_interest": 2272
+    },
+    {
+     "strike": 15.0,
+     "open_interest": 629
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 46.2
+    }
+   ],
+   "term_structure_trend": "Insufficient data",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 20.0,
+     "volume": 33635,
+     "open_interest": 23383,
+     "vol_oi_ratio": 1.4,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 12.5,
+     "volume": 734,
+     "open_interest": 7657,
+     "vol_oi_ratio": 0.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 15.0,
+     "volume": 103,
+     "open_interest": 80464,
+     "vol_oi_ratio": 0.0,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 111204,
+   "otm_put_oi": 9974,
+   "positioning_lean_score": 0.84,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "JBS",
+   "as_of": "2026-12-18",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.73,
+    "verdict": "leaning bullish",
+    "analysts": 15,
+    "counts": {
+     "strongBuy": 5,
+     "buy": 9,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 1.79 to 1.73; bearish ratings 0 to 0)"
+   },
+   "price_target": {
+    "mean": 18.02,
+    "median": 17.8,
+    "high": 19.98,
+    "low": 13.7,
+    "current_price": 13.06,
+    "dispersion_pct": 34.9,
+    "upside_vs_mean_pct": 38.0,
+    "upside_vs_median_pct": 36.3
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "JBS",
+   "sector": "Consumer Defensive",
+   "sector_etf": "XLP",
+   "stock_session_date": "2026-12-17",
+   "sector_session_date": "2026-12-17",
+   "comparison": {
+    "1w": {
+     "stock_change_pct": 3.0,
+     "sector_etf_change_pct": -2.1,
+     "relative_to_sector_pct": 5.1
+    },
+    "1d": {
+     "stock_change_pct": -4.95,
+     "sector_etf_change_pct": 0.34,
+     "relative_to_sector_pct": -5.29
+    },
+    "ytd": {
+     "stock_change_pct": -0.52,
+     "sector_etf_change_pct": 15.48,
+     "relative_to_sector_pct": -16.0
+    },
+    "1mo": {
+     "stock_change_pct": 7.93,
+     "sector_etf_change_pct": -3.76,
+     "relative_to_sector_pct": 11.69
+    },
+    "1y": {
+     "stock_change_pct": -1.63,
+     "sector_etf_change_pct": 14.07,
+     "relative_to_sector_pct": -15.7
+    },
+    "2w": {
+     "stock_change_pct": 3.32,
+     "sector_etf_change_pct": -4.01,
+     "relative_to_sector_pct": 7.33
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 23.77,
+   "vix_prev_close": 25.4,
+   "vix_change": -1.63,
+   "vix_date": "2026-12-16",
+   "vix_source": "fred",
+   "sp500_change_pct": 3.19,
+   "sp500_date": "2026-12-17"
+  },
+  "get_events": {
+   "ticker": "JBS",
+   "as_of": "2026-12-18",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 40,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-01",
+     "description": "JBS quarterly earnings scheduled (before the open)",
+     "source": "yfinance",
+     "days_until": 73,
+     "eps_estimate": 1.97,
+     "hour": "bmo"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-09",
+     "description": "JBS reported quarterly earnings after the close \u2014 EPS 0.88 vs 1.02 expected (miss, -13.7%)",
+     "source": "yfinance",
+     "days_ago": 39,
+     "eps_actual": 0.88,
+     "eps_estimate": 1.02,
+     "surprise": "miss",
+     "surprise_pct": -13.7,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "yfinance"
+  }
+ }
+}

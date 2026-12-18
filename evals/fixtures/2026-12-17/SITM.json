@@ -1,0 +1,286 @@
+{
+ "schema": 1,
+ "ticker": "SITM",
+ "trading_day": "2026-12-17",
+ "captured_at": "2026-12-18T00:55:58+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 13.89,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 13.89% \u2014 elevated relative to this stock's own typical volatility (expected ~8.98%, 1.55x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 30.09% \u2014 elevated relative to this stock's own typical volatility (expected ~20.07%, 1.5x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 12.25% \u2014 typical relative to this stock's own typical volatility (expected ~28.39%, 0.43x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past month: 25.61% \u2014 typical relative to this stock's own typical volatility (expected ~41.14%, 0.62x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past year: 45.87% \u2014 typical relative to this stock's own typical volatility (expected ~142.50%, 0.32x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "SITM",
+   "price": 176.8,
+   "prev_close": 155.24,
+   "change_pct": 13.89,
+   "session_date": "2026-12-17",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 142.5,
+   "changes_pct": {
+    "1d": 13.89,
+    "1w": 30.09,
+    "2w": 12.25,
+    "1mo": 25.61,
+    "1y": 45.87,
+    "ytd": 43.37
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 13.89% \u2014 elevated relative to this stock's own typical volatility (expected ~8.98%, 1.55x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 30.09% \u2014 elevated relative to this stock's own typical volatility (expected ~20.07%, 1.5x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 12.25% \u2014 typical relative to this stock's own typical volatility (expected ~28.39%, 0.43x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past month: 25.61% \u2014 typical relative to this stock's own typical volatility (expected ~41.14%, 0.62x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past year: 45.87% \u2014 typical relative to this stock's own typical volatility (expected ~142.50%, 0.32x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 172.75,
+    "change_pct": -2.29,
+    "as_of": "2026-12-17 19:50 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "SITM",
+   "headlines": [
+    {
+     "headline": "Palantir Soars 6% in AI Rally as Karp Says Sovereign AI Copycats\u2019 Products \u201cWill Never Work\u201d",
+     "summary": "Key TakeawaysPalantir shares rose 6% today in a broad AI and chip rally that also lifted SiTime, Arm and Monolithic Power Systems. CEO Alex Karp said rivals copying Palantir\u2019s sovereign AI strategy...",
+     "datetime": 1797545085,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=fbd5f69d8473da8f550d2dfd03574f50a5ef6965af1936a8c96f0cbbad615af4"
+    },
+    {
+     "headline": "A $1.8 Billion Fund Bought These 3 Stocks Last Quarter",
+     "summary": "Key TakeawaysStyrax Capital, a firm managing $1. 77 billion, added to SiTime and bought new positions in AMD and SK hynix in the third quarter, according to its latest 13F.",
+     "datetime": 1797514071,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=01de24ae7be2891533ffa32020a97f909507ef30aabc8b27674300f7b69f1131"
+    },
+    {
+     "headline": "Microchip Technology Enters Strategic Collaboration With Automotive Camera Module Supplier Sunny Smartlead To Expand The Automotive SerDes Alliance Motion Link Ecosystem",
+     "summary": "",
+     "datetime": 1797429550,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=ca5d7f3157db66edecc50acda42d793b8eb884094916bfd6669c9323531ba9bf"
+    },
+    {
+     "headline": "Buying Opportunity In SiTime",
+     "summary": "The bull case for SiTime: revenue rose 257% to $298.7 million, with 70.7% adjusted gross margin; wafer limits and $1.01 billion net debt pose risks.",
+     "datetime": 1797329053,
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=090c9aa2ea1d299fa03ed2da5847f752a027e57c3d3003df6a453d672d9e4790"
+    },
+    {
+     "headline": "SiTime: The Earnings Are Real, But The Premium Still Has Room To Shrink",
+     "summary": "SiTime's 257.4% Q3 revenue growth contrasts with a 31.6% adjusted margin after stock compensation and a 23.1% peer premium at 24.4x FY27 EPS.",
+     "datetime": 1797317831,
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=0f4662ce462e56221787814e5b35c7493f37c469a3d42f2cbca8220e620f25ac"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "SITM",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 28,
+   "atm_iv_pct": 56.9,
+   "iv_chain_percentile": 6,
+   "skew_points": 2.7,
+   "put_call_ratio": 2.32,
+   "total_put_oi": 621,
+   "total_call_oi": 268
+  },
+  "get_options_positioning": {
+   "ticker": "SITM",
+   "spot": 176.8,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 28,
+   "max_pain_strike": 250.0,
+   "resistance_walls": [
+    {
+     "strike": 250.0,
+     "open_interest": 59
+    },
+    {
+     "strike": 166.67,
+     "open_interest": 37
+    },
+    {
+     "strike": 130.0,
+     "open_interest": 26
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 146.67,
+     "open_interest": 153
+    },
+    {
+     "strike": 130.0,
+     "open_interest": 123
+    },
+    {
+     "strike": 440.0,
+     "open_interest": 51
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 56.9
+    }
+   ],
+   "term_structure_trend": "Insufficient data",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 190.0,
+     "volume": 123,
+     "open_interest": 0,
+     "vol_oi_ratio": 123.0,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 142,
+   "otm_put_oi": 408,
+   "positioning_lean_score": -0.48,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "SITM",
+   "as_of": "2026-12-18",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.67,
+    "verdict": "leaning bullish",
+    "analysts": 12,
+    "counts": {
+     "strongBuy": 4,
+     "buy": 8,
+     "hold": 0,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 1.73 to 1.67; bearish ratings 0 to 0)"
+   },
+   "price_target": {
+    "mean": 232.97,
+    "median": 231.5,
+    "high": 300.0,
+    "low": 141.67,
+    "current_price": 176.8,
+    "dispersion_pct": 68.0,
+    "upside_vs_mean_pct": 31.8,
+    "upside_vs_median_pct": 30.9
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "SITM",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-17",
+   "sector_session_date": "2026-12-17",
+   "comparison": {
+    "1w": {
+     "stock_change_pct": 30.09,
+     "sector_etf_change_pct": 7.32,
+     "relative_to_sector_pct": 22.77
+    },
+    "1d": {
+     "stock_change_pct": 13.89,
+     "sector_etf_change_pct": 5.71,
+     "relative_to_sector_pct": 8.18
+    },
+    "ytd": {
+     "stock_change_pct": 43.37,
+     "sector_etf_change_pct": 15.09,
+     "relative_to_sector_pct": 28.28
+    },
+    "1mo": {
+     "stock_change_pct": 25.61,
+     "sector_etf_change_pct": 1.36,
+     "relative_to_sector_pct": 24.25
+    },
+    "1y": {
+     "stock_change_pct": 45.87,
+     "sector_etf_change_pct": 16.67,
+     "relative_to_sector_pct": 29.2
+    },
+    "2w": {
+     "stock_change_pct": 12.25,
+     "sector_etf_change_pct": -0.96,
+     "relative_to_sector_pct": 13.21
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 23.77,
+   "vix_prev_close": 25.4,
+   "vix_change": -1.63,
+   "vix_date": "2026-12-16",
+   "vix_source": "fred",
+   "sp500_change_pct": 3.19,
+   "sp500_date": "2026-12-17"
+  },
+  "get_events": {
+   "ticker": "SITM",
+   "as_of": "2026-12-18",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 40,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-02",
+     "description": "SITM Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 46,
+     "eps_estimate": 1.6227,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-04",
+     "description": "SITM reported quarterly earnings after the close \u2014 EPS 1.34 vs 1.19 expected (beat, +12.6%)",
+     "source": "yfinance",
+     "days_ago": 44,
+     "eps_actual": 1.34,
+     "eps_estimate": 1.19,
+     "surprise": "beat",
+     "surprise_pct": 12.6,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

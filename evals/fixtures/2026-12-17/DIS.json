@@ -1,0 +1,299 @@
+{
+ "schema": 1,
+ "ticker": "DIS",
+ "trading_day": "2026-12-17",
+ "captured_at": "2026-12-18T00:54:59+00:00",
+ "selected_as": "control",
+ "change_pct": 0.1,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "DIS",
+   "price": 126.37,
+   "prev_close": 126.24,
+   "change_pct": 0.1,
+   "session_date": "2026-12-17",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 23.0,
+   "changes_pct": {
+    "1d": 0.1,
+    "1w": -3.82,
+    "2w": -2.0,
+    "1mo": 8.9,
+    "1y": 14.97,
+    "ytd": 14.73
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 126.54,
+    "change_pct": 0.14,
+    "as_of": "2026-12-17 19:47 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "DIS",
+   "headlines": [
+    {
+     "headline": "Disney stock drops after 'Avengers: Doomsday' scores a record low on Rotten Tomatoes",
+     "summary": "The backlash sent shares tumbling, but some Wall Street analysts don\u2019t believe Marvel\u2019s latest misfire threatens Disney\u2019s broader business \u2014 or its long-term growth.",
+     "datetime": 1797544800,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=86f8b8b06c11ac8e177dab253a155516d82f432b99be00cd32fe0a2b8e81205c"
+    },
+    {
+     "headline": "Inside Disney's big bet that built the Marvel Cinematic Universe",
+     "summary": "From a bold Hollywood gamble to a global entertainment juggernaut, Yahoo Finance's Pras Subramanian breaks down the business behind Disney's (DIS) Avengers: Endgame. Subramanian explores how a big...",
+     "datetime": 1797542177,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=f78cfa83cb118d2090a2dcb4fcea394452712559e203d803d521fac5007b10e3"
+    },
+    {
+     "headline": "Disney Wins Court Approval to License Character.AI Technology",
+     "summary": "Walt Disney Company (DIS) won court approval to license the technology behind Character.AI's chatbot",
+     "datetime": 1797540424,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=61db63c98c7d626c046e8914078cba3b9f1a20caff1a748227fcd188e4781cef"
+    },
+    {
+     "headline": "\u2018Dunesday\u2019 Showdown Reveals What\u2019s at Stake for Disney and Skydance",
+     "summary": "Will Hollywood\u2019s latest double-debut weekend drive domestic box office sales past this critical threshold?",
+     "datetime": 1797536880,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=7e1976a1b15f847e40921aefa285a96c471aefb96b5ebe56863c1714b8354df1"
+    },
+    {
+     "headline": "Character.AI Wins Court Approval to Sell Business for $25M Despite Higher Bid",
+     "summary": "Character.AI won court approval to sell its chatbot app business for approximately $24.7 million, clearing a key hurdle in its bankruptcy proceedings despite a competing $40 million offer. The judge...",
+     "datetime": 1797530794,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=577018f6867f6712cae01dc197f3038192e99f3d949ffeab02cfac62807d0add"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "DIS",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 21,
+   "atm_iv_pct": 26.7,
+   "iv_chain_percentile": 3,
+   "skew_points": 2.2,
+   "put_call_ratio": 0.92,
+   "total_put_oi": 1144,
+   "total_call_oi": 1243
+  },
+  "get_options_positioning": {
+   "ticker": "DIS",
+   "spot": 126.37,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 125.0,
+   "resistance_walls": [
+    {
+     "strike": 135.0,
+     "open_interest": 933
+    },
+    {
+     "strike": 131.0,
+     "open_interest": 434
+    },
+    {
+     "strike": 140.0,
+     "open_interest": 403
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 125.0,
+     "open_interest": 1854
+    },
+    {
+     "strike": 124.0,
+     "open_interest": 620
+    },
+    {
+     "strike": 120.0,
+     "open_interest": 560
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 27.4
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 26.7
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 26.0
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 121.0,
+     "volume": 460,
+     "open_interest": 0,
+     "vol_oi_ratio": 460.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 118.0,
+     "volume": 260,
+     "open_interest": 20,
+     "vol_oi_ratio": 13.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 108.0,
+     "volume": 175,
+     "open_interest": 16,
+     "vol_oi_ratio": 10.9,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 2413,
+   "otm_put_oi": 4125,
+   "positioning_lean_score": -0.26,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "DIS",
+   "as_of": "2026-12-18",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.97,
+    "verdict": "leaning bullish",
+    "analysts": 33,
+    "counts": {
+     "strongBuy": 7,
+     "buy": 21,
+     "hold": 4,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.97 to 1.97)"
+   },
+   "price_target": {
+    "mean": 138.43,
+    "median": 138.0,
+    "high": 195.0,
+    "low": 86.0,
+    "current_price": 126.37,
+    "dispersion_pct": 78.7,
+    "upside_vs_mean_pct": 9.5,
+    "upside_vs_median_pct": 9.2
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "DIS",
+   "sector": "Communication Services",
+   "sector_etf": "XLC",
+   "stock_session_date": "2026-12-17",
+   "sector_session_date": "2026-12-17",
+   "comparison": {
+    "1w": {
+     "stock_change_pct": -3.82,
+     "sector_etf_change_pct": 1.45,
+     "relative_to_sector_pct": -5.27
+    },
+    "1d": {
+     "stock_change_pct": 0.1,
+     "sector_etf_change_pct": 2.13,
+     "relative_to_sector_pct": -2.03
+    },
+    "ytd": {
+     "stock_change_pct": 14.73,
+     "sector_etf_change_pct": -4.08,
+     "relative_to_sector_pct": 18.81
+    },
+    "1mo": {
+     "stock_change_pct": 8.9,
+     "sector_etf_change_pct": 5.57,
+     "relative_to_sector_pct": 3.33
+    },
+    "1y": {
+     "stock_change_pct": 14.97,
+     "sector_etf_change_pct": -3.56,
+     "relative_to_sector_pct": 18.53
+    },
+    "2w": {
+     "stock_change_pct": -2.0,
+     "sector_etf_change_pct": 2.29,
+     "relative_to_sector_pct": -4.29
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 23.77,
+   "vix_prev_close": 25.4,
+   "vix_change": -1.63,
+   "vix_date": "2026-12-16",
+   "vix_source": "fred",
+   "sp500_change_pct": 3.19,
+   "sp500_date": "2026-12-17"
+  },
+  "get_events": {
+   "ticker": "DIS",
+   "as_of": "2026-12-18",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 40,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-01",
+     "description": "DIS Q1 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 45,
+     "eps_estimate": 2.1035
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-17",
+     "description": "DIS reported quarterly earnings before the open \u2014 EPS 1.77 vs 1.68 expected (beat, +5.4%)",
+     "source": "yfinance",
+     "days_ago": 31,
+     "eps_actual": 1.77,
+     "eps_estimate": 1.68,
+     "surprise": "beat",
+     "surprise_pct": 5.4,
+     "hour": "bmo"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

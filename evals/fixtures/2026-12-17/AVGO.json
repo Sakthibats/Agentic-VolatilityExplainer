@@ -1,0 +1,332 @@
+{
+ "schema": 1,
+ "ticker": "AVGO",
+ "trading_day": "2026-12-17",
+ "captured_at": "2026-12-18T00:55:12+00:00",
+ "selected_as": "move",
+ "change_pct": 7.87,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 7.87% \u2014 elevated relative to this stock's own typical volatility (expected ~4.87%, 1.62x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 20.58% \u2014 elevated relative to this stock's own typical volatility (expected ~10.89%, 1.89x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 13.07% \u2014 typical relative to this stock's own typical volatility (expected ~15.40%, 0.85x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past month: 13.89% \u2014 typical relative to this stock's own typical volatility (expected ~22.31%, 0.62x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "AVGO",
+   "price": 389.05,
+   "prev_close": 360.68,
+   "change_pct": 7.87,
+   "session_date": "2026-12-17",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 77.3,
+   "changes_pct": {
+    "1d": 7.87,
+    "1w": 20.58,
+    "2w": 13.07,
+    "1mo": 13.89,
+    "1y": 14.84,
+    "ytd": 12.54
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 7.87% \u2014 elevated relative to this stock's own typical volatility (expected ~4.87%, 1.62x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 20.58% \u2014 elevated relative to this stock's own typical volatility (expected ~10.89%, 1.89x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 13.07% \u2014 typical relative to this stock's own typical volatility (expected ~15.40%, 0.85x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past month: 13.89% \u2014 typical relative to this stock's own typical volatility (expected ~22.31%, 0.62x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 383.95,
+    "change_pct": -1.31,
+    "as_of": "2026-12-17 19:55 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "AVGO",
+   "headlines": [
+    {
+     "headline": "Stock Market Today, Dec. 17: SpaceX Rises as CEO Elon Musk Denies AI Chip Report",
+     "summary": "Today, Dec. 17, 2026, Musk's denial of an in-house AI chip with Broadcom and a broader AI rally lifted shares.",
+     "datetime": 1797546643,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0c74735d4133b08a4aff0aa48eac3671aa8e01b0096150163d49f5c8766d4f25"
+    },
+    {
+     "headline": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
+     "summary": "Today, Dec. 17, 2026, Nvidia's rally gathered steam as traders bet on sustained AI-chip buying amid reports of an Anthropic deal.",
+     "datetime": 1797545214,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ba05a57b43b76e9188e356e122a45c18cb9acf0d27743ec4ae59517ea4371236"
+    },
+    {
+     "headline": "Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings",
+     "summary": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late.",
+     "datetime": 1797544399,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=95458439b594f2b39e6be3d6a52f981afb403ab366013c7f79bb7596853caed9"
+    },
+    {
+     "headline": "Joel Greenblatt Wrote \u2018The Little Book That Beats the Market.\u2019 His Firm Runs an S&P 500 ETF That Has Averaged About 13% a Year Since 2020",
+     "summary": "A famous value investor quietly reweights every stock in the S&P 500, and the fund has stayed nearly step for step with the cheapest index tracker around. Before you switch, check what the extra fee,...",
+     "datetime": 1797543205,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=d6145af55c407e087f0b0c7a37be28b2a8bf2de5eb0b535c11825f3134eaa719"
+    },
+    {
+     "headline": "If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire?",
+     "summary": "There's a lot to like here, including a lower valuation, a growing dividend, and surging revenue.",
+     "datetime": 1797542402,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e3fe9030ae4127deafb976fd6926b8e3cd6bca29f3a7295ff54961d4931596ec"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "AVGO",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 21,
+   "atm_iv_pct": 49.9,
+   "iv_chain_percentile": 3,
+   "skew_points": 4.9,
+   "put_call_ratio": 0.63,
+   "total_put_oi": 7779,
+   "total_call_oi": 12279
+  },
+  "get_options_positioning": {
+   "ticker": "AVGO",
+   "spot": 389.05,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 330.0,
+   "resistance_walls": [
+    {
+     "strike": 420.0,
+     "open_interest": 10442
+    },
+    {
+     "strike": 385.0,
+     "open_interest": 10212
+    },
+    {
+     "strike": 400.0,
+     "open_interest": 1693
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 190.0,
+     "open_interest": 3034
+    },
+    {
+     "strike": 305.0,
+     "open_interest": 1430
+    },
+    {
+     "strike": 300.0,
+     "open_interest": 1422
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 49.5
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 49.9
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 48.1
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 320.0,
+     "volume": 1151,
+     "open_interest": 544,
+     "vol_oi_ratio": 2.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 365.0,
+     "volume": 104,
+     "open_interest": 50,
+     "vol_oi_ratio": 2.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 360.0,
+     "volume": 147,
+     "open_interest": 91,
+     "vol_oi_ratio": 1.6,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 415.0,
+     "volume": 225,
+     "open_interest": 159,
+     "vol_oi_ratio": 1.4,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 380.0,
+     "volume": 1200,
+     "open_interest": 1041,
+     "vol_oi_ratio": 1.2,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 18926,
+   "otm_put_oi": 16855,
+   "positioning_lean_score": 0.06,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "AVGO",
+   "as_of": "2026-12-18",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.9,
+    "verdict": "leaning bullish",
+    "analysts": 50,
+    "counts": {
+     "strongBuy": 8,
+     "buy": 39,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.92 to 1.9)"
+   },
+   "price_target": {
+    "mean": 502.07,
+    "median": 490.0,
+    "high": 690.0,
+    "low": 350.0,
+    "current_price": 389.05,
+    "dispersion_pct": 67.7,
+    "upside_vs_mean_pct": 29.1,
+    "upside_vs_median_pct": 25.9
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "AVGO",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-17",
+   "sector_session_date": "2026-12-17",
+   "comparison": {
+    "1w": {
+     "stock_change_pct": 20.58,
+     "sector_etf_change_pct": 7.32,
+     "relative_to_sector_pct": 13.26
+    },
+    "1d": {
+     "stock_change_pct": 7.87,
+     "sector_etf_change_pct": 5.71,
+     "relative_to_sector_pct": 2.16
+    },
+    "ytd": {
+     "stock_change_pct": 12.54,
+     "sector_etf_change_pct": 15.09,
+     "relative_to_sector_pct": -2.55
+    },
+    "1mo": {
+     "stock_change_pct": 13.89,
+     "sector_etf_change_pct": 1.36,
+     "relative_to_sector_pct": 12.53
+    },
+    "1y": {
+     "stock_change_pct": 14.84,
+     "sector_etf_change_pct": 16.67,
+     "relative_to_sector_pct": -1.83
+    },
+    "2w": {
+     "stock_change_pct": 13.07,
+     "sector_etf_change_pct": -0.96,
+     "relative_to_sector_pct": 14.03
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 23.77,
+   "vix_prev_close": 25.4,
+   "vix_change": -1.63,
+   "vix_date": "2026-12-16",
+   "vix_source": "fred",
+   "sp500_change_pct": 3.19,
+   "sp500_date": "2026-12-17"
+  },
+  "get_events": {
+   "ticker": "AVGO",
+   "as_of": "2026-12-18",
+   "events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-21",
+     "source": "yfinance",
+     "description": "AVGO goes ex-dividend \u2014 expect a mechanical price drop of roughly the dividend",
+     "days_until": 3
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 40,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-02",
+     "description": "AVGO Q1 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 74,
+     "eps_estimate": 4.3326
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-09",
+     "description": "AVGO reported Q4 2026 earnings after the close \u2014 EPS 3.91 vs 3.8886 expected (in line, +0.6%)",
+     "source": "finnhub",
+     "days_ago": 9,
+     "eps_actual": 3.91,
+     "eps_estimate": 3.8886,
+     "surprise": "in line",
+     "surprise_pct": 0.6,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

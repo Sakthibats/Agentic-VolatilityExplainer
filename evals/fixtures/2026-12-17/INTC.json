@@ -1,0 +1,320 @@
+{
+ "schema": 1,
+ "ticker": "INTC",
+ "trading_day": "2026-12-17",
+ "captured_at": "2026-12-18T00:55:18+00:00",
+ "selected_as": "move",
+ "change_pct": 9.21,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 9.21% \u2014 typical relative to this stock's own typical volatility (expected ~6.41%, 1.44x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 9.97% \u2014 typical relative to this stock's own typical volatility (expected ~14.34%, 0.7x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past year: 57.04% \u2014 typical relative to this stock's own typical volatility (expected ~101.80%, 0.56x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "INTC",
+   "price": 58.59,
+   "prev_close": 53.65,
+   "change_pct": 9.21,
+   "session_date": "2026-12-17",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 101.8,
+   "changes_pct": {
+    "1d": 9.21,
+    "1w": 9.97,
+    "2w": -7.09,
+    "1mo": 6.2,
+    "1y": 57.04,
+    "ytd": 48.78
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 9.21% \u2014 typical relative to this stock's own typical volatility (expected ~6.41%, 1.44x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 9.97% \u2014 typical relative to this stock's own typical volatility (expected ~14.34%, 0.7x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past year: 57.04% \u2014 typical relative to this stock's own typical volatility (expected ~101.80%, 0.56x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 57.43,
+    "change_pct": -1.98,
+    "as_of": "2026-12-17 19:55 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "INTC",
+   "headlines": [
+    {
+     "headline": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
+     "summary": "CPU demand looks set to soar.",
+     "datetime": 1797547441,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=dee3d51a35b5b85da6c45c9536819fbfd4745c3920503b6b04ff8315fb4d0f95"
+    },
+    {
+     "headline": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
+     "summary": "Deirdre Bosa breaks down why tech stocks are moving higher as Wall Street's AI funding debate enters a new phase.  With Nvidia (NVDA) up 11% and Anthropic (ANT) at fresh highs, Deirdre Bosa argues...",
+     "datetime": 1797545364,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ea8de354cdd52c6cf49e280acaf1e549b16bd3a5654b5c99ec19232922c03c6a"
+    },
+    {
+     "headline": "Intel picks Bechtel for EPC role on $20B Arizona semiconductor fab project",
+     "summary": "The Chandler, Arizona, project is another feather in the cap for Bechtel, which adds to a portfolio that includes fabs in Ohio and New York.",
+     "datetime": 1797543245,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b36132726bfd1e0e8c63eedad9a4b0af351cc2f909701d416b851f439064a55e"
+    },
+    {
+     "headline": "Intel (INTC) Stock Could Be 33% Undervalued Despite Export Easing Talk",
+     "summary": "Intel has delivered a strong 48.8% share price gain over the past year, helped by a wave of AI related headlines and big manufacturing commitments, which raises a simple question for you as an...",
+     "datetime": 1797541785,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=6f7b4fc6fd5b3886ae031d71c388d011aa9ff5363feb29fe97621ae57b85bf75"
+    },
+    {
+     "headline": "Wells Fargo Slashes Chip Stock Targets. Wall Street Is Looking Beyond the AI Boom.",
+     "summary": "Semiconductor companies aren\u2019t getting credit for earnings that are viewed as temporary.",
+     "datetime": 1797541020,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=99440e673c57b887da13421b0d9cc5a65d7b8bed5d6f01a57b30a9e83fb67564"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "INTC",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 21,
+   "atm_iv_pct": 68.2,
+   "iv_chain_percentile": 15,
+   "skew_points": 0.8,
+   "put_call_ratio": 0.24,
+   "total_put_oi": 6507,
+   "total_call_oi": 27624
+  },
+  "get_options_positioning": {
+   "ticker": "INTC",
+   "spot": 58.59,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 55.0,
+   "resistance_walls": [
+    {
+     "strike": 75.0,
+     "open_interest": 14750
+    },
+    {
+     "strike": 80.0,
+     "open_interest": 5098
+    },
+    {
+     "strike": 70.0,
+     "open_interest": 4428
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 50.0,
+     "open_interest": 3481
+    },
+    {
+     "strike": 40.0,
+     "open_interest": 1961
+    },
+    {
+     "strike": 45.0,
+     "open_interest": 1818
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 68.0
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 68.2
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 67.8
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 57.0,
+     "volume": 519,
+     "open_interest": 211,
+     "vol_oi_ratio": 2.5,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 60.0,
+     "volume": 1471,
+     "open_interest": 650,
+     "vol_oi_ratio": 2.3,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 56.0,
+     "volume": 307,
+     "open_interest": 158,
+     "vol_oi_ratio": 1.9,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 57.0,
+     "volume": 250,
+     "open_interest": 140,
+     "vol_oi_ratio": 1.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 58.0,
+     "volume": 694,
+     "open_interest": 453,
+     "vol_oi_ratio": 1.5,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 40043,
+   "otm_put_oi": 13441,
+   "positioning_lean_score": 0.5,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "INTC",
+   "as_of": "2026-12-18",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "hold",
+    "score": 2.69,
+    "verdict": "neutral",
+    "analysts": 48,
+    "counts": {
+     "strongBuy": 2,
+     "buy": 12,
+     "hold": 33,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.73 to 2.69)"
+   },
+   "price_target": {
+    "mean": 87.52,
+    "median": 84.0,
+    "high": 160.0,
+    "low": 60.0,
+    "current_price": 58.59,
+    "dispersion_pct": 114.3,
+    "upside_vs_mean_pct": 49.4,
+    "upside_vs_median_pct": 43.4
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "INTC",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-17",
+   "sector_session_date": "2026-12-17",
+   "comparison": {
+    "1w": {
+     "stock_change_pct": 9.97,
+     "sector_etf_change_pct": 7.32,
+     "relative_to_sector_pct": 2.65
+    },
+    "1d": {
+     "stock_change_pct": 9.21,
+     "sector_etf_change_pct": 5.71,
+     "relative_to_sector_pct": 3.5
+    },
+    "ytd": {
+     "stock_change_pct": 48.78,
+     "sector_etf_change_pct": 15.09,
+     "relative_to_sector_pct": 33.69
+    },
+    "1mo": {
+     "stock_change_pct": 6.2,
+     "sector_etf_change_pct": 1.36,
+     "relative_to_sector_pct": 4.84
+    },
+    "1y": {
+     "stock_change_pct": 57.04,
+     "sector_etf_change_pct": 16.67,
+     "relative_to_sector_pct": 40.37
+    },
+    "2w": {
+     "stock_change_pct": -7.09,
+     "sector_etf_change_pct": -0.96,
+     "relative_to_sector_pct": -6.13
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 23.77,
+   "vix_prev_close": 25.4,
+   "vix_change": -1.63,
+   "vix_date": "2026-12-16",
+   "vix_source": "fred",
+   "sp500_change_pct": 3.19,
+   "sp500_date": "2026-12-17"
+  },
+  "get_events": {
+   "ticker": "INTC",
+   "as_of": "2026-12-18",
+   "events": [
+    {
+     "type": "earnings",
+     "date": "2027-01-20",
+     "description": "INTC Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 33,
+     "eps_estimate": 0.2541,
+     "hour": "amc"
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 40,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-01-28",
+     "description": "INTC quarterly earnings scheduled (after the close)",
+     "source": "yfinance",
+     "days_until": 41,
+     "eps_estimate": 0.25,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

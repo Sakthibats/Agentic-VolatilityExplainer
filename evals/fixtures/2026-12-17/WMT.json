@@ -1,0 +1,323 @@
+{
+ "schema": 1,
+ "ticker": "WMT",
+ "trading_day": "2026-12-17",
+ "captured_at": "2026-12-18T00:54:52+00:00",
+ "selected_as": "control",
+ "change_pct": 0.58,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "WMT",
+   "price": 120.12,
+   "prev_close": 119.43,
+   "change_pct": 0.58,
+   "session_date": "2026-12-17",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 19.2,
+   "changes_pct": {
+    "1d": 0.58,
+    "1w": -3.42,
+    "2w": -4.51,
+    "1mo": -5.62,
+    "1y": 4.94,
+    "ytd": 7.42
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 121.04,
+    "change_pct": 0.77,
+    "as_of": "2026-12-17 19:54 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "WMT",
+   "headlines": [
+    {
+     "headline": "Creator Advertising Rollout Might Change The Case For Investing In Walmart (WMT)",
+     "summary": "Wet Brush and Goody announced a colorful Vera Bradley collaboration, with 25 printed hair accessories and brushes rolling out exclusively at Walmart in stores and online, priced between $7.99 and...",
+     "datetime": 1797549526,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=bb4b9bd317a92552b5cbee8c8ea01d48496e8e34c89811bd69f6cf4b5a9bf64e"
+    },
+    {
+     "headline": "Perplexity CEO on new coding agent, enterprise expansions",
+     "summary": "Perplexity (PEAI.PVT) CEO Aravind Srinivas sits down with Deirdre Bosa to discuss the company's new coding agent \u2014 \"Perplexity for Engineering\" \u2014 and how its expansion into other areas has pushed the...",
+     "datetime": 1797545072,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b96fd692c84b9d4b45014cf42d66e55f6ec13111ab05f3c0b23cf2fab9bd4556"
+    },
+    {
+     "headline": "Why Walmart is throwing its weight behind \u2018pay by bank\u2019",
+     "summary": "The retail giant has partnered with Fiserv to embed account-to-account payments into its website and OnePay mobile application in a move that many see as the first step to making the alternative...",
+     "datetime": 1797541725,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=45d88326fc3798d9dfa0db18ea7ae07fb272e6ba989ed960b1c992379ed8941a"
+    },
+    {
+     "headline": "Why Toys \u201cR\u201d Us Is Suddenly Everywhere Again",
+     "summary": "Toys \"R\" Us went bankrupt, shut down 800+ stores, and vanished from American malls. Now it's opening 120 new ones. The Toys \"R\" Us comeback has less to do with toys than with who's actually running...",
+     "datetime": 1797539592,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=84d1ca60a1c1fb0d8e7c081ee1ce766e2dc67f4bd71f959af0fb025c40c247fa"
+    },
+    {
+     "headline": "ReturnPro & NRF Release Latest Data on Holiday Retail Returns",
+     "summary": "By Karen Roman ReturnPro together with the National Retail Federation said they released early findings from their \u201cState of Retail Returns 2027\u201d report, which found that around 1 in 5 holiday sales...",
+     "datetime": 1797536695,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=62ea77399957ff2b1dcb388c2c79a0a1e1d50532d06306f066e0dee1c5e71815"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "WMT",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 21,
+   "atm_iv_pct": 24.9,
+   "iv_chain_percentile": 1,
+   "skew_points": 5.7,
+   "put_call_ratio": 3.78,
+   "total_put_oi": 13217,
+   "total_call_oi": 3493
+  },
+  "get_options_positioning": {
+   "ticker": "WMT",
+   "spot": 120.12,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 125.0,
+   "resistance_walls": [
+    {
+     "strike": 129.0,
+     "open_interest": 1406
+    },
+    {
+     "strike": 135.0,
+     "open_interest": 1359
+    },
+    {
+     "strike": 133.0,
+     "open_interest": 1289
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 114.0,
+     "open_interest": 8513
+    },
+    {
+     "strike": 118.0,
+     "open_interest": 1259
+    },
+    {
+     "strike": 125.0,
+     "open_interest": 811
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 24.1
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 24.9
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 25.2
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 119.0,
+     "volume": 185,
+     "open_interest": 5,
+     "vol_oi_ratio": 37.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 118.0,
+     "volume": 103,
+     "open_interest": 6,
+     "vol_oi_ratio": 17.2,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 123.0,
+     "volume": 789,
+     "open_interest": 111,
+     "vol_oi_ratio": 7.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 135.0,
+     "volume": 298,
+     "open_interest": 144,
+     "vol_oi_ratio": 2.1,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 117.0,
+     "volume": 245,
+     "open_interest": 148,
+     "vol_oi_ratio": 1.7,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 8898,
+   "otm_put_oi": 11256,
+   "positioning_lean_score": -0.12,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "WMT",
+   "as_of": "2026-12-18",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.93,
+    "verdict": "leaning bullish",
+    "analysts": 44,
+    "counts": {
+     "strongBuy": 10,
+     "buy": 28,
+     "hold": 5,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.95 to 1.93)"
+   },
+   "price_target": {
+    "mean": 136.8,
+    "median": 140.0,
+    "high": 155.0,
+    "low": 81.0,
+    "current_price": 120.12,
+    "dispersion_pct": 54.1,
+    "upside_vs_mean_pct": 13.9,
+    "upside_vs_median_pct": 16.6
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "WMT",
+   "sector": "Consumer Defensive",
+   "sector_etf": "XLP",
+   "stock_session_date": "2026-12-17",
+   "sector_session_date": "2026-12-17",
+   "comparison": {
+    "1w": {
+     "stock_change_pct": -3.42,
+     "sector_etf_change_pct": -2.1,
+     "relative_to_sector_pct": -1.32
+    },
+    "1d": {
+     "stock_change_pct": 0.58,
+     "sector_etf_change_pct": 0.34,
+     "relative_to_sector_pct": 0.24
+    },
+    "ytd": {
+     "stock_change_pct": 7.42,
+     "sector_etf_change_pct": 15.48,
+     "relative_to_sector_pct": -8.06
+    },
+    "1mo": {
+     "stock_change_pct": -5.62,
+     "sector_etf_change_pct": -3.76,
+     "relative_to_sector_pct": -1.86
+    },
+    "1y": {
+     "stock_change_pct": 4.94,
+     "sector_etf_change_pct": 14.07,
+     "relative_to_sector_pct": -9.13
+    },
+    "2w": {
+     "stock_change_pct": -4.51,
+     "sector_etf_change_pct": -4.01,
+     "relative_to_sector_pct": -0.5
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 23.77,
+   "vix_prev_close": 25.4,
+   "vix_change": -1.63,
+   "vix_date": "2026-12-16",
+   "vix_source": "fred",
+   "sp500_change_pct": 3.19,
+   "sp500_date": "2026-12-17"
+  },
+  "get_events": {
+   "ticker": "WMT",
+   "as_of": "2026-12-18",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 40,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-18",
+     "description": "WMT Q4 2027 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 62,
+     "eps_estimate": 0.7798,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-11",
+     "source": "yfinance",
+     "description": "WMT went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 7
+    },
+    {
+     "type": "earnings",
+     "date": "2026-11-19",
+     "description": "WMT reported Q3 2027 earnings before the open \u2014 EPS 0.65 vs 0.6424 expected (beat, +1.2%)",
+     "source": "finnhub",
+     "days_ago": 29,
+     "eps_actual": 0.65,
+     "eps_estimate": 0.6424,
+     "surprise": "beat",
+     "surprise_pct": 1.2,
+     "hour": "bmo"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

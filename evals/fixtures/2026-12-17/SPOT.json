@@ -1,0 +1,268 @@
+{
+ "schema": 1,
+ "ticker": "SPOT",
+ "trading_day": "2026-12-17",
+ "captured_at": "2026-12-18T00:56:12+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -4.96,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -4.96% \u2014 unusual relative to this stock's own typical volatility (expected ~1.94%, 2.56x), but elevated in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: -8.43% \u2014 elevated for this stock (about 1.94x its normal move for that span, expected ~4.34%)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "SPOT",
+   "price": 582.15,
+   "prev_close": 612.5,
+   "change_pct": -4.96,
+   "session_date": "2026-12-17",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 30.8,
+   "changes_pct": {
+    "1d": -4.96,
+    "1w": -8.43,
+    "2w": -7.58,
+    "1mo": -3.3,
+    "1y": 0.53,
+    "ytd": 1.24
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -4.96% \u2014 unusual relative to this stock's own typical volatility (expected ~1.94%, 2.56x), but elevated in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: -8.43% \u2014 elevated for this stock (about 1.94x its normal move for that span, expected ~4.34%)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 582.21,
+    "change_pct": 0.01,
+    "as_of": "2026-12-17 18:58 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "SPOT",
+   "headlines": [
+    {
+     "headline": "Spotify gets higher UBS price target as margin outlook improves",
+     "summary": "Spotify Technology SA (NYSE:SPOT) could generate more than \u20ac4 billion in free cash flow in 2027 as subscriber growth, pricing and paid add-ons support higher revenue and margins, according to UBS,...",
+     "datetime": 1797443880,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ac28e57b71c0d6e934cfe8b0f4281abd9971170964fb6fdf35792e62049efefa"
+    },
+    {
+     "headline": "Jefferies Is the Third Firm in a Week to Put a $750 Target on Spotify. Is It Still Too Low?",
+     "summary": "Key TakeawaysJefferies raised its Spotify Technology (SPOT:NYSE) price target to $750 from $710 on Dec. 14, 22% above the stock, making it the third firm to set a $750 target in a week.",
+     "datetime": 1797439837,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=d982511159c71e448bef75769315d0af8e28abb93fe37b2ba09d2b2d4f0b68fb"
+    },
+    {
+     "headline": "Spotify Is Up 18% in 3 Months. Wolfe Research Says That\u2019s Enough",
+     "summary": "Key TakeawaysWolfe Research downgraded Spotify to Peer Perform from Outperform on Dec. 15, with no price target, after the stock rose 18% in three months.",
+     "datetime": 1797426408,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=81a3a4641f96697f8fe7b7ab97b7db7e849b575ec26268803dcdba1a72218504"
+    },
+    {
+     "headline": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+     "summary": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
+     "datetime": 1797360914,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=6c0b39746e1e97c77c33fc2700beb10b8e52f2c325de3b7338052e070acc990f"
+    },
+    {
+     "headline": "BL vs. SPOT: Which Stock Is the Better Value Option?",
+     "summary": "BL vs. SPOT: Which Stock Is the Better Value Option?",
+     "datetime": 1797349206,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=35dc70ad39da831dd2083f7f4ebed8d606fa8801d757d18e10025a38886b5623"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "SPOT",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 21,
+   "atm_iv_pct": 38.5,
+   "iv_chain_percentile": 5,
+   "skew_points": 3.8,
+   "put_call_ratio": 0.43,
+   "total_put_oi": 30,
+   "total_call_oi": 70
+  },
+  "get_options_positioning": {
+   "ticker": "SPOT",
+   "spot": 582.15,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 600.0,
+   "resistance_walls": [
+    {
+     "strike": 700.0,
+     "open_interest": 73
+    },
+    {
+     "strike": 740.0,
+     "open_interest": 72
+    },
+    {
+     "strike": 650.0,
+     "open_interest": 47
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 420.0,
+     "open_interest": 196
+    },
+    {
+     "strike": 390.0,
+     "open_interest": 60
+    },
+    {
+     "strike": 550.0,
+     "open_interest": 56
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 39.1
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 38.5
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 39.8
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [],
+   "otm_call_oi": 434,
+   "otm_put_oi": 594,
+   "positioning_lean_score": -0.16,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "SPOT",
+   "as_of": "2026-12-18",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.98,
+    "verdict": "leaning bullish",
+    "analysts": 43,
+    "counts": {
+     "strongBuy": 11,
+     "buy": 22,
+     "hold": 10,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.97 to 1.98)"
+   },
+   "price_target": {
+    "mean": 644.11,
+    "median": 647.76,
+    "high": 754.02,
+    "low": 439.91,
+    "current_price": 582.15,
+    "dispersion_pct": 48.8,
+    "upside_vs_mean_pct": 10.6,
+    "upside_vs_median_pct": 11.3
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "SPOT",
+   "sector": "Communication Services",
+   "sector_etf": "XLC",
+   "stock_session_date": "2026-12-17",
+   "sector_session_date": "2026-12-17",
+   "comparison": {
+    "1w": {
+     "stock_change_pct": -8.43,
+     "sector_etf_change_pct": 1.45,
+     "relative_to_sector_pct": -9.88
+    },
+    "1d": {
+     "stock_change_pct": -4.96,
+     "sector_etf_change_pct": 2.13,
+     "relative_to_sector_pct": -7.09
+    },
+    "ytd": {
+     "stock_change_pct": 1.24,
+     "sector_etf_change_pct": -4.08,
+     "relative_to_sector_pct": 5.32
+    },
+    "1mo": {
+     "stock_change_pct": -3.3,
+     "sector_etf_change_pct": 5.57,
+     "relative_to_sector_pct": -8.87
+    },
+    "1y": {
+     "stock_change_pct": 0.53,
+     "sector_etf_change_pct": -3.56,
+     "relative_to_sector_pct": 4.09
+    },
+    "2w": {
+     "stock_change_pct": -7.58,
+     "sector_etf_change_pct": 2.29,
+     "relative_to_sector_pct": -9.87
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 23.77,
+   "vix_prev_close": 25.4,
+   "vix_change": -1.63,
+   "vix_date": "2026-12-16",
+   "vix_source": "fred",
+   "sp500_change_pct": 3.19,
+   "sp500_date": "2026-12-17"
+  },
+  "get_events": {
+   "ticker": "SPOT",
+   "as_of": "2026-12-18",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 40,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-08",
+     "description": "SPOT Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 52,
+     "eps_estimate": 3.3305,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

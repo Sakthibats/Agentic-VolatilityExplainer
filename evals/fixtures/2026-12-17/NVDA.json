@@ -1,0 +1,329 @@
+{
+ "schema": 1,
+ "ticker": "NVDA",
+ "trading_day": "2026-12-17",
+ "captured_at": "2026-12-18T00:55:32+00:00",
+ "selected_as": "move",
+ "change_pct": 11.75,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 11.75% \u2014 typical relative to this stock's own typical volatility (expected ~9.09%, 1.29x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 9.72% \u2014 typical relative to this stock's own typical volatility (expected ~20.33%, 0.48x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "NVDA",
+   "price": 137.77,
+   "prev_close": 123.28,
+   "change_pct": 11.75,
+   "session_date": "2026-12-17",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 144.3,
+   "changes_pct": {
+    "1d": 11.75,
+    "1w": 9.72,
+    "2w": -8.5,
+    "1mo": -11.24,
+    "1y": -22.17,
+    "ytd": -26.76
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 11.75% \u2014 typical relative to this stock's own typical volatility (expected ~9.09%, 1.29x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 9.72% \u2014 typical relative to this stock's own typical volatility (expected ~20.33%, 0.48x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 135.2,
+    "change_pct": -1.87,
+    "as_of": "2026-12-17 19:55 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "NVDA",
+   "headlines": [
+    {
+     "headline": "Is Nvidia Stock a Bargain or a Falling Knife?",
+     "summary": "Nvidia's sell-off has pushed its valuation to remarkably low levels despite accelerating earnings growth.",
+     "datetime": 1797549602,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=cb7e276dd1f1a66ff0d0ea5c17ae33196ab3ff3166a7e62d4406040823f08f60"
+    },
+    {
+     "headline": "Apollo Stock And The AI Financing Wave What Comes Next",
+     "summary": "Apollo Global Management is reshaping its leadership and deal pipeline, with Scott Kleinman moving into a Vice Chair role focused on transformation and AI strategy, while the firm helps arrange...",
+     "datetime": 1797549568,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0850b7a6b0377cbd423c202a5cb6747846cb7702b92ebddf6457c8ece7be7f93"
+    },
+    {
+     "headline": "Nvidia Stock Rally Puts These 3 AI Chip Shares Back On The Radar",
+     "summary": "A violent snapback in tech and AI stocks, led by a near 4% jump in the Nasdaq and double digit gains in Nvidia after Anthropic\u2019s reported plan to buy US$17b of its chips, has pulled semiconductor...",
+     "datetime": 1797549443,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=bcc60957081ae420fcdde88bde200a2dc1afe2e7b86a6a8804f1cf82f260aadc"
+    },
+    {
+     "headline": "Raydium executive says pairing meme coins with tokenized stocks brought Wall Street to traders without brokerage accounts",
+     "summary": "Ben Ungvari says fee-sharing meme coin pairs helped push tokenized stock wallets from 400,000 to 1.9 million.",
+     "datetime": 1797549431,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=1282e72b9996138ca1d63ce771e36fe78da32056b87a1d26f2ce06408cd68db7"
+    },
+    {
+     "headline": "NVIDIA Executive Sees Robotics Training Budgets Rising as Much as 10-Fold in a Year",
+     "summary": "NVIDIA (NASDAQ:NVDA) sees near-term opportunities for artificial intelligence in autonomous vehicles, mobile robots and certain industrial tasks, but a general-purpose robot capable of handling a...",
+     "datetime": 1797549258,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=7f82a8efaf4dff54e52771218a422fc7a667087885d9bffcc58034c5b1b551f6"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "NVDA",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 21,
+   "atm_iv_pct": 55.8,
+   "iv_chain_percentile": 2,
+   "skew_points": 0.6,
+   "put_call_ratio": 0.43,
+   "total_put_oi": 46107,
+   "total_call_oi": 107326
+  },
+  "get_options_positioning": {
+   "ticker": "NVDA",
+   "spot": 137.77,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 13,
+   "max_pain_strike": 130.0,
+   "resistance_walls": [
+    {
+     "strike": 200.0,
+     "open_interest": 37420
+    },
+    {
+     "strike": 175.0,
+     "open_interest": 23430
+    },
+    {
+     "strike": 135.0,
+     "open_interest": 22335
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 125.0,
+     "open_interest": 16224
+    },
+    {
+     "strike": 100.0,
+     "open_interest": 13865
+    },
+    {
+     "strike": 120.0,
+     "open_interest": 13788
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 13,
+     "atm_iv_pct": 56.2
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 55.8
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 56.0
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 70.0,
+     "volume": 4063,
+     "open_interest": 981,
+     "vol_oi_ratio": 4.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 150.0,
+     "volume": 33790,
+     "open_interest": 18487,
+     "vol_oi_ratio": 1.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 145.0,
+     "volume": 12640,
+     "open_interest": 9419,
+     "vol_oi_ratio": 1.3,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 140.0,
+     "volume": 22723,
+     "open_interest": 17997,
+     "vol_oi_ratio": 1.3,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 130.0,
+     "volume": 5650,
+     "open_interest": 7238,
+     "vol_oi_ratio": 0.8,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 251794,
+   "otm_put_oi": 118699,
+   "positioning_lean_score": 0.36,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "NVDA",
+   "as_of": "2026-12-18",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.08,
+    "verdict": "leaning bullish",
+    "analysts": 65,
+    "counts": {
+     "strongBuy": 11,
+     "buy": 40,
+     "hold": 12,
+     "sell": 2,
+     "strongSell": 0
+    },
+    "trend": "deteriorating",
+    "trend_detail": "consensus softened over 3 months (score 1.9 to 2.08; bearish ratings 1 to 2)"
+   },
+   "price_target": {
+    "mean": 232.07,
+    "median": 230.0,
+    "high": 350.0,
+    "low": 135.0,
+    "current_price": 137.77,
+    "dispersion_pct": 92.6,
+    "upside_vs_mean_pct": 68.4,
+    "upside_vs_median_pct": 66.9
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "NVDA",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-17",
+   "sector_session_date": "2026-12-17",
+   "comparison": {
+    "1w": {
+     "stock_change_pct": 9.72,
+     "sector_etf_change_pct": 7.32,
+     "relative_to_sector_pct": 2.4
+    },
+    "1d": {
+     "stock_change_pct": 11.75,
+     "sector_etf_change_pct": 5.71,
+     "relative_to_sector_pct": 6.04
+    },
+    "ytd": {
+     "stock_change_pct": -26.76,
+     "sector_etf_change_pct": 15.09,
+     "relative_to_sector_pct": -41.85
+    },
+    "1mo": {
+     "stock_change_pct": -11.24,
+     "sector_etf_change_pct": 1.36,
+     "relative_to_sector_pct": -12.6
+    },
+    "1y": {
+     "stock_change_pct": -22.17,
+     "sector_etf_change_pct": 16.67,
+     "relative_to_sector_pct": -38.84
+    },
+    "2w": {
+     "stock_change_pct": -8.5,
+     "sector_etf_change_pct": -0.96,
+     "relative_to_sector_pct": -7.54
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 23.77,
+   "vix_prev_close": 25.4,
+   "vix_change": -1.63,
+   "vix_date": "2026-12-16",
+   "vix_source": "fred",
+   "sp500_change_pct": 3.19,
+   "sp500_date": "2026-12-17"
+  },
+  "get_events": {
+   "ticker": "NVDA",
+   "as_of": "2026-12-18",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 40,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-23",
+     "description": "NVDA Q4 2027 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 67,
+     "eps_estimate": 2.9286,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-02",
+     "source": "yfinance",
+     "description": "NVDA went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 16
+    },
+    {
+     "type": "earnings",
+     "date": "2026-11-17",
+     "description": "NVDA reported quarterly earnings after the close \u2014 EPS 2.68 vs 2.48 expected (beat, +8.1%)",
+     "source": "yfinance",
+     "days_ago": 31,
+     "eps_actual": 2.68,
+     "eps_estimate": 2.48,
+     "surprise": "beat",
+     "surprise_pct": 8.1,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}
