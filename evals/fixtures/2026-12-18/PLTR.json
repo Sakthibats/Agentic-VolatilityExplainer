@@ -1,0 +1,313 @@
+{
+ "schema": 1,
+ "ticker": "PLTR",
+ "trading_day": "2026-12-18",
+ "captured_at": "2026-12-19T00:50:41+00:00",
+ "selected_as": "move",
+ "change_pct": 4.86,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 4.86% \u2014 typical relative to this stock's own typical volatility (expected ~4.19%, 1.16x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "this week: 13.59% \u2014 typical relative to this stock's own typical volatility (expected ~9.37%, 1.45x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 14.8% \u2014 typical relative to this stock's own typical volatility (expected ~13.25%, 1.12x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past month: 30.38% \u2014 elevated relative to this stock's own typical volatility (expected ~19.20%, 1.58x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "PLTR",
+   "price": 204.26,
+   "prev_close": 194.8,
+   "change_pct": 4.86,
+   "session_date": "2026-12-18",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 66.5,
+   "changes_pct": {
+    "1d": 4.86,
+    "1w": 13.59,
+    "2w": 14.8,
+    "1mo": 30.38,
+    "1y": 15.21,
+    "ytd": 21.68
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 4.86% \u2014 typical relative to this stock's own typical volatility (expected ~4.19%, 1.16x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "this week: 13.59% \u2014 typical relative to this stock's own typical volatility (expected ~9.37%, 1.45x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 14.8% \u2014 typical relative to this stock's own typical volatility (expected ~13.25%, 1.12x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past month: 30.38% \u2014 elevated relative to this stock's own typical volatility (expected ~19.20%, 1.58x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 205.11,
+    "change_pct": 0.42,
+    "as_of": "2026-12-18 19:50 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "PLTR",
+   "headlines": [
+    {
+     "headline": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+     "summary": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
+     "datetime": 1797630118,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a224fd4108f5b020b3c89578d92c3787f96c1b7be2ac5b5b4b06f662e310509c"
+    },
+    {
+     "headline": "Palantir Stock (PLTR) Could Reach $200 and Beyond as AI Adoption Accelerates",
+     "summary": "Palantir Technologies (PLTR) stock could reach above $200 levels with faster artificial intelligence (AI) adoption, in my view. The stock has rallied tremendously in recent weeks, surging nearly 36%...",
+     "datetime": 1797629760,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=8877eecaa3dd96fe74d4072c36c0278bb009682ee432d6ddb6abdabe276c6f98"
+    },
+    {
+     "headline": "\u201cCustomers Own the Model, but Palantir Still Owns the Factory.\u201d That Keeps Its Pricing Power Intact",
+     "summary": "Key TakeawaysPalantir and Thinking Machines Lab now let AIP customers fine-tune open-weight models on their own data and own the models they train. A theCUBE Research analyst calls that ownership...",
+     "datetime": 1797624657,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=cd6a1f107340b5f6b59d6155b2322c7f4b25701834685b847a40f572fb0c93c7"
+    },
+    {
+     "headline": "18% Upside for Palantir? Mizuho Thinks So, and Here\u2019s How",
+     "summary": "Key TakeawaysPalantir Technologies (PLTR) received a price target cut from $245 to $230 from Mizuho on Dec. 16, implying approximately 18% upside.",
+     "datetime": 1797621845,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=484c06b59f8050c6aab35c69cee0aeb1bdc913dab37ed7e21eb17d80430f1c44"
+    },
+    {
+     "headline": "Anthropic vs. Palantir: Which AI Software Stock Is the Better Buy?",
+     "summary": "Anthropic's IPO drew a wave of bullish analysts, while the growth of Palantir's U.S. commercial business is accelerating.",
+     "datetime": 1797620161,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=95a3e77cccc313dd044380e046aa4d7619d302de268d56e034ec3bded4f47261"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "PLTR",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 20,
+   "atm_iv_pct": 42.9,
+   "iv_chain_percentile": 1,
+   "skew_points": 1.7,
+   "put_call_ratio": 0.26,
+   "total_put_oi": 2470,
+   "total_call_oi": 9341
+  },
+  "get_options_positioning": {
+   "ticker": "PLTR",
+   "spot": 204.26,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 12,
+   "max_pain_strike": 170.0,
+   "resistance_walls": [
+    {
+     "strike": 200.0,
+     "open_interest": 2033
+    },
+    {
+     "strike": 205.0,
+     "open_interest": 1881
+    },
+    {
+     "strike": 190.0,
+     "open_interest": 1710
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 170.0,
+     "open_interest": 1422
+    },
+    {
+     "strike": 155.0,
+     "open_interest": 1046
+    },
+    {
+     "strike": 135.0,
+     "open_interest": 1037
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 12,
+     "atm_iv_pct": 40.5
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 20,
+     "atm_iv_pct": 42.9
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 27,
+     "atm_iv_pct": 44.9
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 205.0,
+     "volume": 502,
+     "open_interest": 7,
+     "vol_oi_ratio": 71.7,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 200.0,
+     "volume": 966,
+     "open_interest": 31,
+     "vol_oi_ratio": 31.2,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 190.0,
+     "volume": 972,
+     "open_interest": 120,
+     "vol_oi_ratio": 8.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 210.0,
+     "volume": 2329,
+     "open_interest": 931,
+     "vol_oi_ratio": 2.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 225.0,
+     "volume": 474,
+     "open_interest": 208,
+     "vol_oi_ratio": 2.3,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 6192,
+   "otm_put_oi": 10276,
+   "positioning_lean_score": -0.25,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "PLTR",
+   "as_of": "2026-12-19",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.28,
+    "verdict": "leaning bullish",
+    "analysts": 36,
+    "counts": {
+     "strongBuy": 3,
+     "buy": 23,
+     "hold": 8,
+     "sell": 1,
+     "strongSell": 1
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 2.42 to 2.28; bearish ratings 2 to 2)"
+   },
+   "price_target": {
+    "mean": 222.58,
+    "median": 235.0,
+    "high": 274.0,
+    "low": 80.0,
+    "current_price": 204.26,
+    "dispersion_pct": 87.2,
+    "upside_vs_mean_pct": 9.0,
+    "upside_vs_median_pct": 15.0
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "PLTR",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-18",
+   "sector_session_date": "2026-12-18",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": 14.8,
+     "sector_etf_change_pct": 4.64,
+     "relative_to_sector_pct": 10.16
+    },
+    "ytd": {
+     "stock_change_pct": 21.68,
+     "sector_etf_change_pct": 17.03,
+     "relative_to_sector_pct": 4.65
+    },
+    "1y": {
+     "stock_change_pct": 15.21,
+     "sector_etf_change_pct": 21.34,
+     "relative_to_sector_pct": -6.13
+    },
+    "1d": {
+     "stock_change_pct": 4.86,
+     "sector_etf_change_pct": 1.69,
+     "relative_to_sector_pct": 3.17
+    },
+    "1w": {
+     "stock_change_pct": 13.59,
+     "sector_etf_change_pct": 7.82,
+     "relative_to_sector_pct": 5.77
+    },
+    "1mo": {
+     "stock_change_pct": 30.38,
+     "sector_etf_change_pct": 2.72,
+     "relative_to_sector_pct": 27.66
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 20.38,
+   "vix_prev_close": 23.77,
+   "vix_change": -3.39,
+   "vix_date": "2026-12-17",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.46,
+   "sp500_date": "2026-12-18"
+  },
+  "get_events": {
+   "ticker": "PLTR",
+   "as_of": "2026-12-19",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 39,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-01",
+     "description": "PLTR Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 44,
+     "eps_estimate": 0.5336,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

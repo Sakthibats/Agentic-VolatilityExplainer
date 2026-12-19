@@ -1,0 +1,287 @@
+{
+ "schema": 1,
+ "ticker": "JNJ",
+ "trading_day": "2026-12-18",
+ "captured_at": "2026-12-19T00:50:02+00:00",
+ "selected_as": "control",
+ "change_pct": 0.47,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "JNJ",
+   "price": 254.11,
+   "prev_close": 252.92,
+   "change_pct": 0.47,
+   "session_date": "2026-12-18",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 22.1,
+   "changes_pct": {
+    "1d": 0.47,
+    "1w": -1.69,
+    "2w": -5.29,
+    "1mo": -6.35,
+    "1y": 23.37,
+    "ytd": 25.14
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 254.47,
+    "change_pct": 0.14,
+    "as_of": "2026-12-18 19:40 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "JNJ",
+   "headlines": [
+    {
+     "headline": "Big Pharma Is Betting on AI. It Still Needs a Dose of Reality.",
+     "summary": "Eli Lilly and Johnson & Johnson are touting advances in artificial intelligence, but the technology has yet to prove it can bring better drugs to market faster.",
+     "datetime": 1797632760,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=2d59760db8c415f008b8051842a9c55b04b1b39ed60625f4c9e9620f77a93ec1"
+    },
+    {
+     "headline": "Cummins or Johnson & Johnson: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
+     "summary": "Key TakeawaysCummins and Johnson & Johnson both yield about 2%, so $10,000 in either pays about $200 a year in dividends today. Cummins\u2019 dividend took 33% of its free cash flow over the last 12...",
+     "datetime": 1797626192,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=195c80b922339a2d19ae8b08fa4c57536ddd2997c3b2a44a2043ec46ac058774"
+    },
+    {
+     "headline": "If You Sell a Small Business for $1 Million at 64, This Is Roughly What the Proceeds Can Pay You Each Month in Dividends",
+     "summary": "The deposit clears, the paychecks stop, and a $1 million sale suddenly has to cover your life. Before you chase a big yield, see why the smaller monthly check might outlast the flashy one, and what...",
+     "datetime": 1797617247,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=8f9411123f66afcf4c2f9f6e768743ce182d28f042f83751e17fcd7d6b2a134e"
+    },
+    {
+     "headline": "Nanobiotix Sinks 38% as J&J-Run Phase 3 Slips to 2028, Pushing Back \u201cA Key Validation\u201d",
+     "summary": "Key TakeawaysNanobiotix shares fell 38% after Johnson & Johnson pushed its Phase 3 head-and-neck cancer trial\u2019s primary completion to the fourth quarter of 2028. J&J licensed the drug in 2023, so it...",
+     "datetime": 1797613166,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0d49286d0ff8faf191bc5f2daab5915e3d04b32ae230f1510b4ad63e21942c6c"
+    },
+    {
+     "headline": "The Unstoppable $50,000 Dividend Income Portfolio You Can Hold Forever",
+     "summary": "Four companies, four sectors, and decades of unbroken payout growth. Each one carries a different risk to its dividend, from oil swings to patent cliffs to a utility that spends more than it earns....",
+     "datetime": 1797610627,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e8515ed8295294c3f2a21680cc9dbf0b335c87919291da1870072ac6e3c2eaf9"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "JNJ",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 20,
+   "atm_iv_pct": 24.4,
+   "iv_chain_percentile": 2,
+   "skew_points": 1.8,
+   "put_call_ratio": 0.46,
+   "total_put_oi": 627,
+   "total_call_oi": 1352
+  },
+  "get_options_positioning": {
+   "ticker": "JNJ",
+   "spot": 254.11,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 12,
+   "max_pain_strike": 265.0,
+   "resistance_walls": [
+    {
+     "strike": 290.0,
+     "open_interest": 549
+    },
+    {
+     "strike": 270.0,
+     "open_interest": 264
+    },
+    {
+     "strike": 305.0,
+     "open_interest": 214
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 250.0,
+     "open_interest": 164
+    },
+    {
+     "strike": 265.0,
+     "open_interest": 122
+    },
+    {
+     "strike": 260.0,
+     "open_interest": 115
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 12,
+     "atm_iv_pct": 23.1
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 20,
+     "atm_iv_pct": 24.4
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 27,
+     "atm_iv_pct": 25.7
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 260.0,
+     "volume": 274,
+     "open_interest": 6,
+     "vol_oi_ratio": 45.7,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 250.0,
+     "volume": 154,
+     "open_interest": 164,
+     "vol_oi_ratio": 0.9,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 1919,
+   "otm_put_oi": 355,
+   "positioning_lean_score": 0.69,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "JNJ",
+   "as_of": "2026-12-19",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.22,
+    "verdict": "leaning bullish",
+    "analysts": 23,
+    "counts": {
+     "strongBuy": 5,
+     "buy": 11,
+     "hold": 5,
+     "sell": 1,
+     "strongSell": 1
+    },
+    "trend": "deteriorating",
+    "trend_detail": "consensus softened over 3 months (score 2.13 to 2.22; bearish ratings 1 to 2)"
+   },
+   "price_target": {
+    "mean": 286.12,
+    "median": 293.5,
+    "high": 320.0,
+    "low": 220.0,
+    "current_price": 254.11,
+    "dispersion_pct": 35.0,
+    "upside_vs_mean_pct": 12.6,
+    "upside_vs_median_pct": 15.5
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "JNJ",
+   "sector": "Healthcare",
+   "sector_etf": "XLV",
+   "stock_session_date": "2026-12-18",
+   "sector_session_date": "2026-12-18",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": -5.29,
+     "sector_etf_change_pct": -3.96,
+     "relative_to_sector_pct": -1.33
+    },
+    "ytd": {
+     "stock_change_pct": 25.14,
+     "sector_etf_change_pct": 15.91,
+     "relative_to_sector_pct": 9.23
+    },
+    "1y": {
+     "stock_change_pct": 23.37,
+     "sector_etf_change_pct": 17.7,
+     "relative_to_sector_pct": 5.67
+    },
+    "1d": {
+     "stock_change_pct": 0.47,
+     "sector_etf_change_pct": 0.13,
+     "relative_to_sector_pct": 0.34
+    },
+    "1w": {
+     "stock_change_pct": -1.69,
+     "sector_etf_change_pct": -0.79,
+     "relative_to_sector_pct": -0.9
+    },
+    "1mo": {
+     "stock_change_pct": -6.35,
+     "sector_etf_change_pct": -1.73,
+     "relative_to_sector_pct": -4.62
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 20.38,
+   "vix_prev_close": 23.77,
+   "vix_change": -3.39,
+   "vix_date": "2026-12-17",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.46,
+   "sp500_date": "2026-12-18"
+  },
+  "get_events": {
+   "ticker": "JNJ",
+   "as_of": "2026-12-19",
+   "events": [
+    {
+     "type": "earnings",
+     "date": "2027-01-26",
+     "description": "JNJ Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 38,
+     "eps_estimate": 2.5197,
+     "hour": "amc"
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 39,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-11-24",
+     "source": "yfinance",
+     "description": "JNJ went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 25
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

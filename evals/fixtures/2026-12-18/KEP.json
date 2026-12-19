@@ -1,0 +1,238 @@
+{
+ "schema": 1,
+ "ticker": "KEP",
+ "trading_day": "2026-12-18",
+ "captured_at": "2026-12-19T00:51:07+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -6.07,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: -6.07% \u2014 elevated for this stock (about 1.99x its normal move for that span, expected ~3.05%)",
+   "the past year: -42.88% \u2014 typical relative to this stock's own typical volatility (expected ~48.40%, 0.89x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "KEP",
+   "price": 9.75,
+   "prev_close": 10.38,
+   "change_pct": -6.07,
+   "session_date": "2026-12-18",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 48.4,
+   "changes_pct": {
+    "1d": -6.07,
+    "1w": -2.3,
+    "2w": 0.41,
+    "1mo": 7.26,
+    "1y": -42.88,
+    "ytd": -41.48
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: -6.07% \u2014 elevated for this stock (about 1.99x its normal move for that span, expected ~3.05%)",
+     "the past year: -42.88% \u2014 typical relative to this stock's own typical volatility (expected ~48.40%, 0.89x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 9.77,
+    "change_pct": 0.21,
+    "as_of": "2026-12-18 17:28 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "KEP",
+   "headlines": [
+    {
+     "headline": "Korea Electric Power: Q3 Earnings Snapshot",
+     "summary": "NAJU-SI, Korea, Republic Of (AP) \u2014 NAJU-SI, Korea, Republic Of (AP) \u2014 Korea Electric Power Corp. (KEP) on Wednesday reported profit of $590.",
+     "datetime": 1797453081,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=7fbe13cd38019d975f81e631154bad64806d280401d62f63beeca1e0149a612e"
+    },
+    {
+     "headline": "Korea Electric Power Corporation And Its Subsidiaries Condensed consolidated interim statements of comprehensive income (loss) For each of the three-month and nine-month periods ended September 30, 2026 and 2025 (Unaudited)",
+     "summary": "",
+     "datetime": 1797343179,
+     "source": "Fintel",
+     "url": "https://finnhub.io/api/news?id=f5be7ea0984f207266237bd73efec8e835e3f84ea5cc6023c8cf2810f838a49c"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "KEP",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 27,
+   "atm_iv_pct": 98.4,
+   "iv_chain_percentile": 50,
+   "skew_points": 65.2,
+   "put_call_ratio": 1.89,
+   "total_put_oi": 17,
+   "total_call_oi": 9
+  },
+  "get_options_positioning": {
+   "ticker": "KEP",
+   "spot": 9.75,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 27,
+   "max_pain_strike": 10.0,
+   "resistance_walls": [
+    {
+     "strike": 12.5,
+     "open_interest": 8
+    },
+    {
+     "strike": 10.0,
+     "open_interest": 1
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 7.5,
+     "open_interest": 12
+    },
+    {
+     "strike": 10.0,
+     "open_interest": 5
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 27,
+     "atm_iv_pct": 98.4
+    }
+   ],
+   "term_structure_trend": "Insufficient data",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 10.0,
+     "volume": 258,
+     "open_interest": 5,
+     "vol_oi_ratio": 51.6,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 9,
+   "otm_put_oi": 12,
+   "positioning_lean_score": -0.14,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "KEP",
+   "as_of": "2026-12-19",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "hold",
+    "score": 3.0,
+    "verdict": "neutral",
+    "analysts": 1,
+    "counts": {
+     "strongBuy": 0,
+     "buy": 0,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 1 months (score 3.0 to 3.0)"
+   },
+   "price_target": {
+    "mean": 14.0,
+    "median": 14.0,
+    "high": 14.0,
+    "low": 14.0,
+    "current_price": 9.75,
+    "dispersion_pct": 0.0,
+    "upside_vs_mean_pct": 43.6,
+    "upside_vs_median_pct": 43.6
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "KEP",
+   "sector": "Utilities",
+   "sector_etf": "XLU",
+   "stock_session_date": "2026-12-18",
+   "sector_session_date": "2026-12-18",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": 0.41,
+     "sector_etf_change_pct": -3.24,
+     "relative_to_sector_pct": 3.65
+    },
+    "ytd": {
+     "stock_change_pct": -41.48,
+     "sector_etf_change_pct": 1.59,
+     "relative_to_sector_pct": -43.07
+    },
+    "1y": {
+     "stock_change_pct": -42.88,
+     "sector_etf_change_pct": 3.36,
+     "relative_to_sector_pct": -46.24
+    },
+    "1d": {
+     "stock_change_pct": -6.07,
+     "sector_etf_change_pct": 0.59,
+     "relative_to_sector_pct": -6.66
+    },
+    "1w": {
+     "stock_change_pct": -2.3,
+     "sector_etf_change_pct": 2.77,
+     "relative_to_sector_pct": -5.07
+    },
+    "1mo": {
+     "stock_change_pct": 7.26,
+     "sector_etf_change_pct": -1.33,
+     "relative_to_sector_pct": 8.59
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 20.38,
+   "vix_prev_close": 23.77,
+   "vix_change": -3.39,
+   "vix_date": "2026-12-17",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.46,
+   "sp500_date": "2026-12-18"
+  },
+  "get_events": {
+   "ticker": "KEP",
+   "as_of": "2026-12-19",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 39,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-24",
+     "description": "KEP Q4 2026 earnings scheduled (before the open)",
+     "source": "finnhub",
+     "days_until": 67,
+     "eps_estimate": -1516.3837,
+     "hour": "bmo"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

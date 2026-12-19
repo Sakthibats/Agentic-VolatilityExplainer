@@ -1,0 +1,311 @@
+{
+ "schema": 1,
+ "ticker": "GS",
+ "trading_day": "2026-12-18",
+ "captured_at": "2026-12-19T00:49:56+00:00",
+ "selected_as": "control",
+ "change_pct": 1.03,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "GS",
+   "price": 822.92,
+   "prev_close": 814.51,
+   "change_pct": 1.03,
+   "session_date": "2026-12-18",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 40.2,
+   "changes_pct": {
+    "1d": 1.03,
+    "1w": 3.83,
+    "2w": 0.42,
+    "1mo": -5.2,
+    "1y": -3.72,
+    "ytd": -8.14
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 826.74,
+    "change_pct": 0.46,
+    "as_of": "2026-12-18 19:39 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "GS",
+   "headlines": [
+    {
+     "headline": "How Is Goldman Sachs Group (GS) Using GPU Backed Loans To Fund AI Growth?",
+     "summary": "Goldman Sachs Group (NYSE:GS) is working with Apollo on a new financing structure that uses Nvidia GPUs as collateral for AI borrowers. Nvidia is involved in the risk tranching of these GPU backed...",
+     "datetime": 1797631819,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=eea3be08c2b0e9cddcf298aa73bd52f760ab366c1cd598b8937a9a34a49e5d0f"
+    },
+    {
+     "headline": "3 Airline Stocks to Buy for 2027, According to Goldman Sachs",
+     "summary": "Goldman Sachs (GS) has picked Delta Air Lines (DAL), Allegiant Travel (ALGT), and United Airlines (UAL) as its top airline stocks for 2027. The bank expects lower fuel prices and easing costs to help...",
+     "datetime": 1797625167,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3b29eae52c949e18bcdac7a6bd09fa8aef6a85863fcf2845878baa869658c909"
+    },
+    {
+     "headline": "Elon Musk Expands SpaceX Stock Giveaway for American Children",
+     "summary": "The billionaire and his space exploration company plan to distribute additional shares as more families activate eligible investment accounts.",
+     "datetime": 1797613462,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b120a2c3e57df77784011428287990dc20648c7e1297d7755b94e749c0602687"
+    },
+    {
+     "headline": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
+     "summary": "Central banks around the world are heading into 2027 with a more difficult balancing act   how to contain stubborn inflation without inflicting unnecessary damage on their economies. Robert Kaplan,...",
+     "datetime": 1797611429,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=387630343117428594f51220e0fcded6bb220ab43c31460545b2da92663635e2"
+    },
+    {
+     "headline": "Wayfair upgraded, Hasbro downgraded: Wall Street's top analyst calls",
+     "summary": "Wayfair upgraded, Hasbro downgraded: Wall Street's top analyst calls",
+     "datetime": 1797604686,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3c65adc5c9560dd641b3345819964f7eb3506a1b1df553ec2ffec4d4a725c0f2"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "GS",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 20,
+   "atm_iv_pct": 32.5,
+   "iv_chain_percentile": 8,
+   "skew_points": 0.3,
+   "put_call_ratio": 0.95,
+   "total_put_oi": 1504,
+   "total_call_oi": 1578
+  },
+  "get_options_positioning": {
+   "ticker": "GS",
+   "spot": 822.92,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 12,
+   "max_pain_strike": 820.0,
+   "resistance_walls": [
+    {
+     "strike": 1270.0,
+     "open_interest": 934
+    },
+    {
+     "strike": 1025.0,
+     "open_interest": 265
+    },
+    {
+     "strike": 1230.0,
+     "open_interest": 256
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 820.0,
+     "open_interest": 223
+    },
+    {
+     "strike": 750.0,
+     "open_interest": 153
+    },
+    {
+     "strike": 650.0,
+     "open_interest": 143
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 12,
+     "atm_iv_pct": 31.4
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 20,
+     "atm_iv_pct": 32.5
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 27,
+     "atm_iv_pct": 33.6
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 1120.0,
+     "volume": 376,
+     "open_interest": 1,
+     "vol_oi_ratio": 376.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 1105.0,
+     "volume": 531,
+     "open_interest": 2,
+     "vol_oi_ratio": 265.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 1135.0,
+     "volume": 249,
+     "open_interest": 1,
+     "vol_oi_ratio": 249.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 760.0,
+     "volume": 117,
+     "open_interest": 26,
+     "vol_oi_ratio": 4.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 775.0,
+     "volume": 171,
+     "open_interest": 43,
+     "vol_oi_ratio": 4.0,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 5727,
+   "otm_put_oi": 2151,
+   "positioning_lean_score": 0.45,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "GS",
+   "as_of": "2026-12-19",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "hold",
+    "score": 2.62,
+    "verdict": "neutral",
+    "analysts": 26,
+    "counts": {
+     "strongBuy": 1,
+     "buy": 9,
+     "hold": 15,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 2.8 to 2.62; bearish ratings 2 to 1)"
+   },
+   "price_target": {
+    "mean": 1013.86,
+    "median": 1000.0,
+    "high": 1250.0,
+    "low": 730.0,
+    "current_price": 822.92,
+    "dispersion_pct": 51.3,
+    "upside_vs_mean_pct": 23.2,
+    "upside_vs_median_pct": 21.5
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "GS",
+   "sector": "Financial Services",
+   "sector_etf": "XLF",
+   "stock_session_date": "2026-12-18",
+   "sector_session_date": "2026-12-18",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": 0.42,
+     "sector_etf_change_pct": -2.73,
+     "relative_to_sector_pct": 3.15
+    },
+    "ytd": {
+     "stock_change_pct": -8.14,
+     "sector_etf_change_pct": 1.19,
+     "relative_to_sector_pct": -9.33
+    },
+    "1y": {
+     "stock_change_pct": -3.72,
+     "sector_etf_change_pct": 2.1,
+     "relative_to_sector_pct": -5.82
+    },
+    "1d": {
+     "stock_change_pct": 1.03,
+     "sector_etf_change_pct": 1.22,
+     "relative_to_sector_pct": -0.19
+    },
+    "1w": {
+     "stock_change_pct": 3.83,
+     "sector_etf_change_pct": 1.1,
+     "relative_to_sector_pct": 2.73
+    },
+    "1mo": {
+     "stock_change_pct": -5.2,
+     "sector_etf_change_pct": -2.68,
+     "relative_to_sector_pct": -2.52
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 20.38,
+   "vix_prev_close": 23.77,
+   "vix_change": -3.39,
+   "vix_date": "2026-12-17",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.46,
+   "sp500_date": "2026-12-18"
+  },
+  "get_events": {
+   "ticker": "GS",
+   "as_of": "2026-12-19",
+   "events": [
+    {
+     "type": "earnings",
+     "date": "2027-01-19",
+     "description": "GS quarterly earnings scheduled (before the open)",
+     "source": "yfinance",
+     "days_until": 31,
+     "eps_estimate": 15.62,
+     "hour": "bmo"
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 39,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-02",
+     "source": "yfinance",
+     "description": "GS went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 17
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "yfinance"
+  }
+ }
+}

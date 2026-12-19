@@ -1,0 +1,326 @@
+{
+ "schema": 1,
+ "ticker": "COST",
+ "trading_day": "2026-12-18",
+ "captured_at": "2026-12-19T00:50:16+00:00",
+ "selected_as": "move",
+ "change_pct": 2.09,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: 2.09% \u2014 elevated relative to this stock's own typical volatility (expected ~1.26%, 1.66x), but typical in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "COST",
+   "price": 1041.02,
+   "prev_close": 1019.7,
+   "change_pct": 2.09,
+   "session_date": "2026-12-18",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 20.0,
+   "changes_pct": {
+    "1d": 2.09,
+    "1w": -0.75,
+    "2w": -5.79,
+    "1mo": -2.4,
+    "1y": 24.8,
+    "ytd": 25.99
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: 2.09% \u2014 elevated relative to this stock's own typical volatility (expected ~1.26%, 1.66x), but typical in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 1040.36,
+    "change_pct": -0.06,
+    "as_of": "2026-12-18 18:42 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "COST",
+   "headlines": [
+    {
+     "headline": "Solomon Partners' Scott Moses Revisits Grocery's Future in Second Edition of \"A 'Grocery' Christmas Carol\"",
+     "summary": "New epilogue examines the accelerating pressures on America\u2019s supermarket grocers since the Kroger-Albertsons merger was blocked Scott Moses Partner and Head of Grocery, Pharmacy & Restaurants at...",
+     "datetime": 1797618600,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=982fc16f4ad1575cfc420e2c7567b8b7b53f6029eaa8e71ab41ebf1ab40e13b5"
+    },
+    {
+     "headline": "I'm Betting Big On A Major Market Rotation: 2027 S&P 500 Sector Outlook",
+     "summary": "The 2027 S&P 500 sector outlook ranks all 11 sectors from best to worst, arguing a major market fear could create the year's biggest winner.",
+     "datetime": 1797616160,
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=6f046a6bd28bcf87d1dc6ee1b5b8b503419b5683d3af27868e1d37cccfc88581"
+    },
+    {
+     "headline": "Earnings Beat Tests The Costco Stock Case",
+     "summary": "Costco Wholesale reported fiscal Q1 2027 sales of US$74.36b and revenue of US$75.77b, with net income of US$2.51b and digital sales growth of 19.6% year over year. Strong membership economics,...",
+     "datetime": 1797613783,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=c49fd6cc968d516c5856129a498a96a0f281212ecf7aae99efc4fcfb4ecec608"
+    },
+    {
+     "headline": "Costco Just Paid Its Biggest Special Dividend Ever. History Says What the Stock Did After the Last 3.",
+     "summary": "A record cash payout might look like a peak, but this retailer's underlying growth suggests otherwise.",
+     "datetime": 1797613513,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ace96fa08a0a405896a6ac9c9e66f3ce8bbc11c1eaf0c62435a6e0191ace99bb"
+    },
+    {
+     "headline": "What Could Stall Costco Stock's Run?",
+     "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+     "datetime": 1797612472,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=9847c99f02a02c5166c8304ff631b03cc6883a58796138b936e0f88230782fd9"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "COST",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 20,
+   "atm_iv_pct": 20.7,
+   "iv_chain_percentile": 2,
+   "skew_points": 2.4,
+   "put_call_ratio": 3.81,
+   "total_put_oi": 6239,
+   "total_call_oi": 1636
+  },
+  "get_options_positioning": {
+   "ticker": "COST",
+   "spot": 1041.02,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 12,
+   "max_pain_strike": 1070.0,
+   "resistance_walls": [
+    {
+     "strike": 1310.0,
+     "open_interest": 275
+    },
+    {
+     "strike": 1280.0,
+     "open_interest": 232
+    },
+    {
+     "strike": 1210.0,
+     "open_interest": 231
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 530.0,
+     "open_interest": 3000
+    },
+    {
+     "strike": 520.0,
+     "open_interest": 1967
+    },
+    {
+     "strike": 540.0,
+     "open_interest": 1916
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 12,
+     "atm_iv_pct": 20.3
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 20,
+     "atm_iv_pct": 20.7
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 27,
+     "atm_iv_pct": 20.0
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 755.0,
+     "volume": 187,
+     "open_interest": 2,
+     "vol_oi_ratio": 93.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 820.0,
+     "volume": 342,
+     "open_interest": 6,
+     "vol_oi_ratio": 57.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 750.0,
+     "volume": 206,
+     "open_interest": 6,
+     "vol_oi_ratio": 34.3,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 1050.0,
+     "volume": 215,
+     "open_interest": 80,
+     "vol_oi_ratio": 2.7,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 1180.0,
+     "volume": 108,
+     "open_interest": 42,
+     "vol_oi_ratio": 2.6,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 2301,
+   "otm_put_oi": 14973,
+   "positioning_lean_score": -0.73,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "COST",
+   "as_of": "2026-12-19",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.37,
+    "verdict": "leaning bullish",
+    "analysts": 41,
+    "counts": {
+     "strongBuy": 5,
+     "buy": 18,
+     "hold": 16,
+     "sell": 2,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.36 to 2.37)"
+   },
+   "price_target": {
+    "mean": 1117.44,
+    "median": 1135.0,
+    "high": 1315.0,
+    "low": 770.0,
+    "current_price": 1041.02,
+    "dispersion_pct": 48.8,
+    "upside_vs_mean_pct": 7.3,
+    "upside_vs_median_pct": 9.0
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "COST",
+   "sector": "Consumer Defensive",
+   "sector_etf": "XLP",
+   "stock_session_date": "2026-12-18",
+   "sector_session_date": "2026-12-18",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": -5.79,
+     "sector_etf_change_pct": -3.76,
+     "relative_to_sector_pct": -2.03
+    },
+    "ytd": {
+     "stock_change_pct": 25.99,
+     "sector_etf_change_pct": 16.95,
+     "relative_to_sector_pct": 9.04
+    },
+    "1y": {
+     "stock_change_pct": 24.8,
+     "sector_etf_change_pct": 14.99,
+     "relative_to_sector_pct": 9.81
+    },
+    "1d": {
+     "stock_change_pct": 2.09,
+     "sector_etf_change_pct": 1.27,
+     "relative_to_sector_pct": 0.82
+    },
+    "1w": {
+     "stock_change_pct": -0.75,
+     "sector_etf_change_pct": -0.16,
+     "relative_to_sector_pct": -0.59
+    },
+    "1mo": {
+     "stock_change_pct": -2.4,
+     "sector_etf_change_pct": -2.24,
+     "relative_to_sector_pct": -0.16
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 20.38,
+   "vix_prev_close": 23.77,
+   "vix_change": -3.39,
+   "vix_date": "2026-12-17",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.46,
+   "sp500_date": "2026-12-18"
+  },
+  "get_events": {
+   "ticker": "COST",
+   "as_of": "2026-12-19",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 39,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-03",
+     "description": "COST Q2 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 74,
+     "eps_estimate": 5.0348
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-10",
+     "description": "COST reported Q1 2027 earnings after the close \u2014 EPS 4.93 vs 5.0521 expected (miss, -2.4%)",
+     "source": "finnhub",
+     "days_ago": 9,
+     "eps_actual": 4.93,
+     "eps_estimate": 5.0521,
+     "surprise": "miss",
+     "surprise_pct": -2.4,
+     "hour": "amc"
+    },
+    {
+     "type": "ex_dividend",
+     "date": "2026-11-24",
+     "source": "yfinance",
+     "description": "COST went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 25
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

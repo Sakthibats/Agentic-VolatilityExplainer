@@ -1,0 +1,326 @@
+{
+ "schema": 1,
+ "ticker": "IONQ",
+ "trading_day": "2026-12-18",
+ "captured_at": "2026-12-19T00:51:01+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 11.1,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 11.1% \u2014 typical relative to this stock's own typical volatility (expected ~7.60%, 1.46x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 26.62% \u2014 elevated relative to this stock's own typical volatility (expected ~16.99%, 1.57x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 18.49% \u2014 typical relative to this stock's own typical volatility (expected ~24.02%, 0.77x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 56.39% \u2014 elevated relative to this stock's own typical volatility (expected ~34.81%, 1.62x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "IONQ",
+   "price": 36.72,
+   "prev_close": 33.05,
+   "change_pct": 11.1,
+   "session_date": "2026-12-18",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 120.6,
+   "changes_pct": {
+    "1d": 11.1,
+    "1w": 26.62,
+    "2w": 18.49,
+    "1mo": 56.39,
+    "1y": -19.91,
+    "ytd": -21.49
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 11.1% \u2014 typical relative to this stock's own typical volatility (expected ~7.60%, 1.46x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 26.62% \u2014 elevated relative to this stock's own typical volatility (expected ~16.99%, 1.57x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 18.49% \u2014 typical relative to this stock's own typical volatility (expected ~24.02%, 0.77x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 56.39% \u2014 elevated relative to this stock's own typical volatility (expected ~34.81%, 1.62x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 36.7,
+    "change_pct": -0.05,
+    "as_of": "2026-12-18 19:50 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "IONQ",
+   "headlines": [
+    {
+     "headline": "Rigetti and Other Quantum Stocks Suddenly Rebounded After a Rough Patch",
+     "summary": "Most of the group are well below their 52-week highs, but Friday\u2019s gains were a welcome relief.",
+     "datetime": 1797634440,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b46e2e6cf52ac43069f62375d9c348cbff2fb76b924d3311992c6fd75d456d9b"
+    },
+    {
+     "headline": "Why IonQ Quantum Stock Popped Today",
+     "summary": "JPMorgan just set a July 1 deadline for achieving Post-Quantum Cryptography.",
+     "datetime": 1797629946,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=1299d122f5ff07a808a5dfc84db76461dbdf1ffcf400ec582204faf5e6ec04e2"
+    },
+    {
+     "headline": "IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech",
+     "summary": "Key TakeawaysIonQ shares jumped 9% today as Quantinuum, Rigetti and D-Wave rallied with it, though none of them had fresh news. IonQ is still down 19% in 2026, though it raised its 2026 revenue...",
+     "datetime": 1797622902,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=d9a2af3d3855befa8f1900c949739a6e796843584c78158a9bd8922e56b4c481"
+    },
+    {
+     "headline": "\u2018Next Major Investment Horizon\u2019: Kevin O\u2019Leary Sees Big Opportunity in Quantum Computing Even as Stocks Tumble",
+     "summary": "Quick Read Kevin O\u2019Leary calls quantum computing the \"next major investment horizon,\" arguing the technology could help protect financial systems and digital assets against next-generation...",
+     "datetime": 1797615004,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=34eb2aa9fa628cb545d440565d168f4b7a9dcb34db1a3cacd9b141185fd8433e"
+    },
+    {
+     "headline": "IonQ Is Down 20% in 2026 Despite Today\u2019s 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $45?",
+     "summary": "IonQ sits on a sold-out 2027 order book, billions in cash, and a $2 billion dilution hangover. Quantum rivals are surging harder, yet one stubborn gap keeps the stock from erasing its yearly loss....",
+     "datetime": 1797609015,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=8ba113bfeee39ace9a0becd5377e2f7505280983087740c51979dc389a08e27b"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "IONQ",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 20,
+   "atm_iv_pct": 81.6,
+   "iv_chain_percentile": 7,
+   "skew_points": 0.5,
+   "put_call_ratio": 0.18,
+   "total_put_oi": 2214,
+   "total_call_oi": 12149
+  },
+  "get_options_positioning": {
+   "ticker": "IONQ",
+   "spot": 36.72,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 12,
+   "max_pain_strike": 28.0,
+   "resistance_walls": [
+    {
+     "strike": 40.0,
+     "open_interest": 1172
+    },
+    {
+     "strike": 45.0,
+     "open_interest": 1017
+    },
+    {
+     "strike": 32.0,
+     "open_interest": 664
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 25.0,
+     "open_interest": 157
+    },
+    {
+     "strike": 28.0,
+     "open_interest": 154
+    },
+    {
+     "strike": 24.0,
+     "open_interest": 139
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 12,
+     "atm_iv_pct": 79.2
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 20,
+     "atm_iv_pct": 81.6
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 27,
+     "atm_iv_pct": 0.4
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 43.0,
+     "volume": 619,
+     "open_interest": 45,
+     "vol_oi_ratio": 13.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 28.0,
+     "volume": 2047,
+     "open_interest": 156,
+     "vol_oi_ratio": 13.1,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 35.0,
+     "volume": 3499,
+     "open_interest": 450,
+     "vol_oi_ratio": 7.8,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 36.0,
+     "volume": 227,
+     "open_interest": 30,
+     "vol_oi_ratio": 7.6,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 37.0,
+     "volume": 117,
+     "open_interest": 18,
+     "vol_oi_ratio": 6.5,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 3029,
+   "otm_put_oi": 1535,
+   "positioning_lean_score": 0.33,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "IONQ",
+   "as_of": "2026-12-19",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.07,
+    "verdict": "leaning bullish",
+    "analysts": 15,
+    "counts": {
+     "strongBuy": 1,
+     "buy": 12,
+     "hold": 2,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.07 to 2.07)"
+   },
+   "price_target": {
+    "mean": 53.46,
+    "median": 50.0,
+    "high": 70.0,
+    "low": 40.0,
+    "current_price": 36.72,
+    "dispersion_pct": 56.1,
+    "upside_vs_mean_pct": 45.6,
+    "upside_vs_median_pct": 36.2
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "IONQ",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-18",
+   "sector_session_date": "2026-12-18",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": 18.49,
+     "sector_etf_change_pct": 4.64,
+     "relative_to_sector_pct": 13.85
+    },
+    "ytd": {
+     "stock_change_pct": -21.49,
+     "sector_etf_change_pct": 17.03,
+     "relative_to_sector_pct": -38.52
+    },
+    "1y": {
+     "stock_change_pct": -19.91,
+     "sector_etf_change_pct": 21.34,
+     "relative_to_sector_pct": -41.25
+    },
+    "1d": {
+     "stock_change_pct": 11.1,
+     "sector_etf_change_pct": 1.69,
+     "relative_to_sector_pct": 9.41
+    },
+    "1w": {
+     "stock_change_pct": 26.62,
+     "sector_etf_change_pct": 7.82,
+     "relative_to_sector_pct": 18.8
+    },
+    "1mo": {
+     "stock_change_pct": 56.39,
+     "sector_etf_change_pct": 2.72,
+     "relative_to_sector_pct": 53.67
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 20.38,
+   "vix_prev_close": 23.77,
+   "vix_change": -3.39,
+   "vix_date": "2026-12-17",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.46,
+   "sp500_date": "2026-12-18"
+  },
+  "get_events": {
+   "ticker": "IONQ",
+   "as_of": "2026-12-19",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 39,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-23",
+     "description": "IONQ Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 66,
+     "eps_estimate": -0.4174,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-05",
+     "description": "IONQ reported quarterly earnings after the close \u2014 EPS 1.35 vs -0.77 expected (beat, +275.3%)",
+     "source": "yfinance",
+     "days_ago": 44,
+     "eps_actual": 1.35,
+     "eps_estimate": -0.77,
+     "surprise": "beat",
+     "surprise_pct": 275.3,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

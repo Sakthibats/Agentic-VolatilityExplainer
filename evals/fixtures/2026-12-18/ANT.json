@@ -1,0 +1,302 @@
+{
+ "schema": 1,
+ "ticker": "ANT",
+ "trading_day": "2026-12-18",
+ "captured_at": "2026-12-19T00:50:54+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 12.78,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 12.78% \u2014 elevated relative to this stock's own typical volatility (expected ~6.37%, 2.01x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 27.48% \u2014 elevated relative to this stock's own typical volatility (expected ~14.24%, 1.93x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 23.07% \u2014 typical relative to this stock's own typical volatility (expected ~20.14%, 1.15x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "ANT",
+   "price": 155.07,
+   "prev_close": 137.5,
+   "change_pct": 12.78,
+   "session_date": "2026-12-18",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 101.1,
+   "changes_pct": {
+    "1d": 12.78,
+    "1w": 27.48,
+    "2w": 23.07,
+    "1mo": null,
+    "1y": null,
+    "ytd": 59.59
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 12.78% \u2014 elevated relative to this stock's own typical volatility (expected ~6.37%, 2.01x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 27.48% \u2014 elevated relative to this stock's own typical volatility (expected ~14.24%, 1.93x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 23.07% \u2014 typical relative to this stock's own typical volatility (expected ~20.14%, 1.15x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 153.7,
+    "change_pct": -0.88,
+    "as_of": "2026-12-18 19:50 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "ANT",
+   "headlines": [
+    {
+     "headline": "Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts",
+     "summary": "The AI lab could see revenue soar over the next five years.",
+     "datetime": 1797637022,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b44126e9bce12cf2e6b91840c505bf45c32d1cda0e5c3bdd368b5e385e9b790a"
+    },
+    {
+     "headline": "Anthropic jumps 12%, closes above $2 trillion for first time",
+     "summary": "The frontier AI lab reached $155.07 a share as investors rushed to buy into discounted tech stocks, capping off a three-day rebound for a sector that has been hit hard by AI fears.",
+     "datetime": 1797635294,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3e690f9a581a28a93a5eb50cf8799f549bdc8cce38ac542dd6e1fb4749c75bb9"
+    },
+    {
+     "headline": "Forget Nvidia: SpaceX Has More to Lose From Anthropic\u2019s Possible $17 Billion Chip Borrowing",
+     "summary": "Key TakeawaysAnthropic (ANT) is reportedly in talks to borrow $17 billion to purchase chips from Nvidia (NVDA). SpaceX (SPCX) has more to lose because Anthropic rents computing capacity from the...",
+     "datetime": 1797634116,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=445b0f7cf5b1b0e5e0b59f799fa63603632a3b91b4114a9227e9b7cf820f530e"
+    },
+    {
+     "headline": "Anthropic Is Following SpaceX's Post-IPO Playbook. Investors Should Be Careful",
+     "summary": "SpaceX\u2019s post-IPO performance reminded us that valuation matters. But is the market now forgetting to apply that principle to the latest major IPO?",
+     "datetime": 1797632402,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=fc34a9676f4b9a17e72630b942d783b4bc785916d910f0454673702139cb0690"
+    },
+    {
+     "headline": "Purpose Investments Inc. Announces Additional December 2026 Distributions",
+     "summary": "TORONTO, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Purpose Investments Inc. (\u201cPurpose\u201d) announces December 2026 distributions for the following open-end exchange traded funds (\u201cthe Funds\u201d), which were not...",
+     "datetime": 1797632100,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0fbe5b8943c118aa54364e15b78356006730a07f71a62d9560aa63ce1d30418e"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "ANT",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 20,
+   "atm_iv_pct": 86.6,
+   "iv_chain_percentile": 1,
+   "skew_points": 2.7,
+   "put_call_ratio": 1.18,
+   "total_put_oi": 21735,
+   "total_call_oi": 18433
+  },
+  "get_options_positioning": {
+   "ticker": "ANT",
+   "spot": 155.07,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 12,
+   "max_pain_strike": 120.0,
+   "resistance_walls": [
+    {
+     "strike": 135.0,
+     "open_interest": 8221
+    },
+    {
+     "strike": 125.0,
+     "open_interest": 5500
+    },
+    {
+     "strike": 140.0,
+     "open_interest": 3931
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 100.0,
+     "open_interest": 13465
+    },
+    {
+     "strike": 115.0,
+     "open_interest": 6853
+    },
+    {
+     "strike": 75.0,
+     "open_interest": 6321
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 12,
+     "atm_iv_pct": 89.8
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 20,
+     "atm_iv_pct": 86.6
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 27,
+     "atm_iv_pct": 85.1
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 150.0,
+     "volume": 3177,
+     "open_interest": 1,
+     "vol_oi_ratio": 3177.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 73.0,
+     "volume": 394,
+     "open_interest": 1,
+     "vol_oi_ratio": 394.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 74.0,
+     "volume": 394,
+     "open_interest": 0,
+     "vol_oi_ratio": 394.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 132.0,
+     "volume": 237,
+     "open_interest": 0,
+     "vol_oi_ratio": 237.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 146.0,
+     "volume": 386,
+     "open_interest": 2,
+     "vol_oi_ratio": 193.0,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 10772,
+   "otm_put_oi": 73760,
+   "positioning_lean_score": -0.75,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "ANT",
+   "as_of": "2026-12-19",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.91,
+    "verdict": "leaning bullish",
+    "analysts": 44,
+    "counts": {
+     "strongBuy": 11,
+     "buy": 28,
+     "hold": 4,
+     "sell": 0,
+     "strongSell": 1
+    }
+   },
+   "price_target": {
+    "mean": 148.3,
+    "median": 150.0,
+    "high": 300.0,
+    "low": 90.0,
+    "current_price": 155.07,
+    "dispersion_pct": 141.6,
+    "upside_vs_mean_pct": -4.4,
+    "upside_vs_median_pct": -3.3
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "ANT",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-18",
+   "sector_session_date": "2026-12-18",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": 23.07,
+     "sector_etf_change_pct": 4.64,
+     "relative_to_sector_pct": 18.43
+    },
+    "ytd": {
+     "stock_change_pct": 59.59,
+     "sector_etf_change_pct": 17.03,
+     "relative_to_sector_pct": 42.56
+    },
+    "1y": {
+     "stock_change_pct": null,
+     "sector_etf_change_pct": 21.34,
+     "relative_to_sector_pct": null
+    },
+    "1d": {
+     "stock_change_pct": 12.78,
+     "sector_etf_change_pct": 1.69,
+     "relative_to_sector_pct": 11.09
+    },
+    "1w": {
+     "stock_change_pct": 27.48,
+     "sector_etf_change_pct": 7.82,
+     "relative_to_sector_pct": 19.66
+    },
+    "1mo": {
+     "stock_change_pct": null,
+     "sector_etf_change_pct": 2.72,
+     "relative_to_sector_pct": null
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 20.38,
+   "vix_prev_close": 23.77,
+   "vix_change": -3.39,
+   "vix_date": "2026-12-17",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.46,
+   "sp500_date": "2026-12-18"
+  },
+  "get_events": {
+   "ticker": "ANT",
+   "as_of": "2026-12-19",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 39,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "none",
+   "notes": [
+    "No earnings calendar for ANT \u2014 expected for an ETF or fund, not a data failure."
+   ]
+  }
+ }
+}

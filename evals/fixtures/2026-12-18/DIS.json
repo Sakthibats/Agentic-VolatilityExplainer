@@ -1,0 +1,319 @@
+{
+ "schema": 1,
+ "ticker": "DIS",
+ "trading_day": "2026-12-18",
+ "captured_at": "2026-12-19T00:50:22+00:00",
+ "selected_as": "move",
+ "change_pct": 2.18,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: 2.18% \u2014 elevated relative to this stock's own typical volatility (expected ~1.44%, 1.52x), but typical in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "DIS",
+   "price": 129.12,
+   "prev_close": 126.37,
+   "change_pct": 2.18,
+   "session_date": "2026-12-18",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 22.8,
+   "changes_pct": {
+    "1d": 2.18,
+    "1w": -1.2,
+    "2w": 0.07,
+    "1mo": 6.34,
+    "1y": 18.52,
+    "ytd": 17.23
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: 2.18% \u2014 elevated relative to this stock's own typical volatility (expected ~1.44%, 1.52x), but typical in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 129.55,
+    "change_pct": 0.33,
+    "as_of": "2026-12-18 19:41 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "DIS",
+   "headlines": [
+    {
+     "headline": "Disney Picks Up Character.AI Technology as Chatbot Startup Sells Assets",
+     "summary": "Walt Disney Co. (NYSE:DIS) shares rose over 2% Friday as the company won court approval to license technology behind Character.AI\u2018s chatbots used by children, with protections for the platform\u2019s...",
+     "datetime": 1797626518,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=8f3db3311ed107e91247d28cccf04c36a913ffd551b0b98bf89edda64ede062f"
+    },
+    {
+     "headline": "Popular arcade chain turns to Disney as losses mount",
+     "summary": "Dave & Buster\u2019s is cutting jobs and betting on half-price games and a Hollywood blockbuster to bring customers back.",
+     "datetime": 1797624780,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=f71cabf97d56c322ad4f5416398729fd0a07a8bd393171faf27c7952e4ceecd2"
+    },
+    {
+     "headline": "Better Entertainment Stock for 2027: Comcast vs. Walt Disney",
+     "summary": "Comcast's broadband dominance funds hefty free cash flow, while Disney leans on parks and streaming.",
+     "datetime": 1797624735,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=f8cd57ba5ae00b0f9d76050be0a0699d58f19e9557a0b266e6d1177ea371a828"
+    },
+    {
+     "headline": "Disney Just Raised Its Dividend 33% and Finally Surpassed Its Pre-Pandemic Payout",
+     "summary": "Disney's bigger checks arrive just as content spending, a massive parks buildout, and shaky reviews pile on pressure. The cash flow math and one buyback lever reveal whether income investors can...",
+     "datetime": 1797619637,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=14db5ba450888b7e956a9648d38eb3dd3dc063577bf268fbf36dfc0d9ba18600"
+    },
+    {
+     "headline": "Disney Shares Slide As Avengers: Doomsday Gets Marvel's Worst Reviews. But It's On Track To Break A Box Office Record.",
+     "summary": "The film has a 42% critics' rating despite an 84% audience score and record domestic preview earnings ahead of its wide release.",
+     "datetime": 1797613372,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=83122a982894ef6c53bd978fe13e5c953bc7c448e2f0663a4ca962b7b86d4235"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "DIS",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 20,
+   "atm_iv_pct": 25.5,
+   "iv_chain_percentile": 1,
+   "skew_points": 2.9,
+   "put_call_ratio": 0.91,
+   "total_put_oi": 1147,
+   "total_call_oi": 1254
+  },
+  "get_options_positioning": {
+   "ticker": "DIS",
+   "spot": 129.12,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 12,
+   "max_pain_strike": 125.0,
+   "resistance_walls": [
+    {
+     "strike": 135.0,
+     "open_interest": 933
+    },
+    {
+     "strike": 131.0,
+     "open_interest": 434
+    },
+    {
+     "strike": 140.0,
+     "open_interest": 403
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 125.0,
+     "open_interest": 1862
+    },
+    {
+     "strike": 120.0,
+     "open_interest": 1504
+    },
+    {
+     "strike": 124.0,
+     "open_interest": 620
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 12,
+     "atm_iv_pct": 23.9
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 20,
+     "atm_iv_pct": 25.5
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 27,
+     "atm_iv_pct": 24.3
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 121.0,
+     "volume": 460,
+     "open_interest": 0,
+     "vol_oi_ratio": 460.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 119.0,
+     "volume": 442,
+     "open_interest": 0,
+     "vol_oi_ratio": 442.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 118.0,
+     "volume": 260,
+     "open_interest": 20,
+     "vol_oi_ratio": 13.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 128.0,
+     "volume": 215,
+     "open_interest": 60,
+     "vol_oi_ratio": 3.6,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 126.0,
+     "volume": 107,
+     "open_interest": 69,
+     "vol_oi_ratio": 1.6,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 2333,
+   "otm_put_oi": 5395,
+   "positioning_lean_score": -0.4,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "DIS",
+   "as_of": "2026-12-19",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.97,
+    "verdict": "leaning bullish",
+    "analysts": 33,
+    "counts": {
+     "strongBuy": 7,
+     "buy": 21,
+     "hold": 4,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.97 to 1.97)"
+   },
+   "price_target": {
+    "mean": 138.43,
+    "median": 138.0,
+    "high": 195.0,
+    "low": 86.0,
+    "current_price": 129.12,
+    "dispersion_pct": 78.7,
+    "upside_vs_mean_pct": 7.2,
+    "upside_vs_median_pct": 6.9
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "DIS",
+   "sector": "Communication Services",
+   "sector_etf": "XLC",
+   "stock_session_date": "2026-12-18",
+   "sector_session_date": "2026-12-18",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": 0.07,
+     "sector_etf_change_pct": 5.52,
+     "relative_to_sector_pct": -5.45
+    },
+    "ytd": {
+     "stock_change_pct": 17.23,
+     "sector_etf_change_pct": -1.6,
+     "relative_to_sector_pct": 18.83
+    },
+    "1y": {
+     "stock_change_pct": 18.52,
+     "sector_etf_change_pct": -0.35,
+     "relative_to_sector_pct": 18.87
+    },
+    "1d": {
+     "stock_change_pct": 2.18,
+     "sector_etf_change_pct": 2.58,
+     "relative_to_sector_pct": -0.4
+    },
+    "1w": {
+     "stock_change_pct": -1.2,
+     "sector_etf_change_pct": 2.71,
+     "relative_to_sector_pct": -3.91
+    },
+    "1mo": {
+     "stock_change_pct": 6.34,
+     "sector_etf_change_pct": 7.97,
+     "relative_to_sector_pct": -1.63
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 20.38,
+   "vix_prev_close": 23.77,
+   "vix_change": -3.39,
+   "vix_date": "2026-12-17",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.46,
+   "sp500_date": "2026-12-18"
+  },
+  "get_events": {
+   "ticker": "DIS",
+   "as_of": "2026-12-19",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 39,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-01",
+     "description": "DIS Q1 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 44,
+     "eps_estimate": 2.1035
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-17",
+     "description": "DIS reported quarterly earnings before the open \u2014 EPS 1.77 vs 1.68 expected (beat, +5.4%)",
+     "source": "yfinance",
+     "days_ago": 32,
+     "eps_actual": 1.77,
+     "eps_estimate": 1.68,
+     "surprise": "beat",
+     "surprise_pct": 5.4,
+     "hour": "bmo"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

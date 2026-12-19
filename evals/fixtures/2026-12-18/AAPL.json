@@ -1,0 +1,314 @@
+{
+ "schema": 1,
+ "ticker": "AAPL",
+ "trading_day": "2026-12-18",
+ "captured_at": "2026-12-19T00:50:09+00:00",
+ "selected_as": "move",
+ "change_pct": 2.75,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: 2.75% \u2014 elevated relative to this stock's own typical volatility (expected ~1.45%, 1.9x), but typical in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "AAPL",
+   "price": 337.76,
+   "prev_close": 328.73,
+   "change_pct": 2.75,
+   "session_date": "2026-12-18",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 23.0,
+   "changes_pct": {
+    "1d": 2.75,
+    "1w": -0.26,
+    "2w": -2.34,
+    "1mo": -4.17,
+    "1y": 24.68,
+    "ytd": 25.06
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: 2.75% \u2014 elevated relative to this stock's own typical volatility (expected ~1.45%, 1.9x), but typical in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 338.6,
+    "change_pct": 0.25,
+    "as_of": "2026-12-18 19:49 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "AAPL",
+   "headlines": [
+    {
+     "headline": "Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027?",
+     "summary": "Apple's first foldable iPhone is finally easy to find in stores, and I think the real test is how many people holding older iPhones decide 2027 is the year to trade up.",
+     "datetime": 1797636601,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=90cc47e061e7f4a1c9ba52a6a0f9f9595b49d6c74d184cd5fe485d3be2ec4aac"
+    },
+    {
+     "headline": "Apple and 4 More Stocks Get Analyst Attention",
+     "summary": "Analysts also report on Sphere Entertainment, Lyft, Veeva Systems, and Oracle.",
+     "datetime": 1797633240,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=42df7930a308b9df19d11fdef94faa51407e1ccf7f6889fc8d83afb5725c2263"
+    },
+    {
+     "headline": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
+     "summary": "One of these three growth ETFs posted the best returns in every window we tested, yet it may not be the smartest pick for a 30-year horizon. Fees, overlap, and a hidden concentration problem change...",
+     "datetime": 1797633197,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=bc11f1720aac55145fe98eb1e4195586fba6bd9832ced766e297af04ce91fe25"
+    },
+    {
+     "headline": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
+     "summary": "Apple shares climbed as investors weighed how the memory supply deal could shape costs and margins, today, Dec. 18, 2026.",
+     "datetime": 1797632110,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=31a1f6fff51f8320559c3ea83fb2c77bf58027979106536772c0e8a6bf4d9919"
+    },
+    {
+     "headline": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
+     "summary": "Apple currently trades at a premium valuation, while Nvidia does not.",
+     "datetime": 1797629522,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=1ca0d49a7bd8ef795f5046476f622e4b41af504edea3543b31bbcd8ff67b6799"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "AAPL",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 20,
+   "atm_iv_pct": 22.0,
+   "iv_chain_percentile": 2,
+   "skew_points": 3.2,
+   "put_call_ratio": 0.83,
+   "total_put_oi": 21399,
+   "total_call_oi": 25668
+  },
+  "get_options_positioning": {
+   "ticker": "AAPL",
+   "spot": 337.76,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 12,
+   "max_pain_strike": 340.0,
+   "resistance_walls": [
+    {
+     "strike": 355.0,
+     "open_interest": 11692
+    },
+    {
+     "strike": 380.0,
+     "open_interest": 6684
+    },
+    {
+     "strike": 360.0,
+     "open_interest": 4735
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 300.0,
+     "open_interest": 14261
+    },
+    {
+     "strike": 320.0,
+     "open_interest": 5267
+    },
+    {
+     "strike": 200.0,
+     "open_interest": 4843
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 12,
+     "atm_iv_pct": 20.9
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 20,
+     "atm_iv_pct": 22.0
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 27,
+     "atm_iv_pct": 21.9
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 175.0,
+     "volume": 7200,
+     "open_interest": 0,
+     "vol_oi_ratio": 7200.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 330.0,
+     "volume": 2016,
+     "open_interest": 220,
+     "vol_oi_ratio": 9.2,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 335.0,
+     "volume": 5120,
+     "open_interest": 1267,
+     "vol_oi_ratio": 4.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 325.0,
+     "volume": 3209,
+     "open_interest": 1142,
+     "vol_oi_ratio": 2.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 345.0,
+     "volume": 3495,
+     "open_interest": 1686,
+     "vol_oi_ratio": 2.1,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 45010,
+   "otm_put_oi": 43245,
+   "positioning_lean_score": 0.02,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "AAPL",
+   "as_of": "2026-12-19",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.48,
+    "verdict": "leaning bullish",
+    "analysts": 44,
+    "counts": {
+     "strongBuy": 6,
+     "buy": 20,
+     "hold": 12,
+     "sell": 3,
+     "strongSell": 3
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.5 to 2.48)"
+   },
+   "price_target": {
+    "mean": 350.33,
+    "median": 360.0,
+    "high": 425.0,
+    "low": 250.0,
+    "current_price": 337.76,
+    "dispersion_pct": 50.0,
+    "upside_vs_mean_pct": 3.7,
+    "upside_vs_median_pct": 6.6
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "AAPL",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-18",
+   "sector_session_date": "2026-12-18",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": -2.34,
+     "sector_etf_change_pct": 4.64,
+     "relative_to_sector_pct": -6.98
+    },
+    "ytd": {
+     "stock_change_pct": 25.06,
+     "sector_etf_change_pct": 17.03,
+     "relative_to_sector_pct": 8.03
+    },
+    "1y": {
+     "stock_change_pct": 24.68,
+     "sector_etf_change_pct": 21.34,
+     "relative_to_sector_pct": 3.34
+    },
+    "1d": {
+     "stock_change_pct": 2.75,
+     "sector_etf_change_pct": 1.69,
+     "relative_to_sector_pct": 1.06
+    },
+    "1w": {
+     "stock_change_pct": -0.26,
+     "sector_etf_change_pct": 7.82,
+     "relative_to_sector_pct": -8.08
+    },
+    "1mo": {
+     "stock_change_pct": -4.17,
+     "sector_etf_change_pct": 2.72,
+     "relative_to_sector_pct": -6.89
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 20.38,
+   "vix_prev_close": 23.77,
+   "vix_change": -3.39,
+   "vix_date": "2026-12-17",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.46,
+   "sp500_date": "2026-12-18"
+  },
+  "get_events": {
+   "ticker": "AAPL",
+   "as_of": "2026-12-19",
+   "events": [
+    {
+     "type": "earnings",
+     "date": "2027-01-27",
+     "description": "AAPL Q1 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 39,
+     "eps_estimate": 2.9602
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 39,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-11-12",
+     "source": "yfinance",
+     "description": "AAPL went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 37
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

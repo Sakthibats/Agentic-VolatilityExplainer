@@ -1,0 +1,322 @@
+{
+ "schema": 1,
+ "ticker": "NKE",
+ "trading_day": "2026-12-18",
+ "captured_at": "2026-12-19T00:50:35+00:00",
+ "selected_as": "move",
+ "change_pct": -6.65,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: -6.65% \u2014 elevated for this stock (about 2.26x its normal move for that span, expected ~2.94%)",
+   "this week: -7.06% \u2014 typical relative to this stock's own typical volatility (expected ~6.58%, 1.07x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past year: -49.82% \u2014 typical relative to this stock's own typical volatility (expected ~46.70%, 1.07x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "NKE",
+   "price": 31.75,
+   "prev_close": 34.01,
+   "change_pct": -6.65,
+   "session_date": "2026-12-18",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 46.7,
+   "changes_pct": {
+    "1d": -6.65,
+    "1w": -7.06,
+    "2w": -8.61,
+    "1mo": -11.56,
+    "1y": -49.82,
+    "ytd": -47.91
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: -6.65% \u2014 elevated for this stock (about 2.26x its normal move for that span, expected ~2.94%)",
+     "this week: -7.06% \u2014 typical relative to this stock's own typical volatility (expected ~6.58%, 1.07x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past year: -49.82% \u2014 typical relative to this stock's own typical volatility (expected ~46.70%, 1.07x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 31.84,
+    "change_pct": 0.28,
+    "as_of": "2026-12-18 19:50 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "NKE",
+   "headlines": [
+    {
+     "headline": "Nike Stock Is Back at 2013 Prices in Its Worst Year in at Least 2 Decades. It Still Isn\u2019t Cheap",
+     "summary": "Key TakeawaysNike stock is down 50% in 2026, its worst calendar year in at least two decades and its fifth losing year in a row, and it trades at prices last seen in 2013. Analysts expect fiscal 2027...",
+     "datetime": 1797638913,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=52d1ca6738c52e6687eb420912ae2dc7526b62031c06da96072e5b36bab0d5c4"
+    },
+    {
+     "headline": "Nike (NKE) Stock Price Slides As Q2 Results Expose Margin Strain",
+     "summary": "NIKE just dropped its Q2 2027 scorecard and the market did not like it. The stock fell 6.6% today to US$31.78, extending a tough month that already saw a double digit slide. Yet the headline story is...",
+     "datetime": 1797635864,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e9584bd2641f0494db22f6e1a5e653ad7eafb584d860b22181140148aa74f262"
+    },
+    {
+     "headline": "This Iconic Dow Stock Just Slid Again After an 11% Sales Drop -- Pushing Its Yield Past 5%. Is Its Dividend Safe for 2027?",
+     "summary": "Another rough quarter sent this legendary footwear brand sliding -- lifting its dividend yield above 5%. Here is what the latest numbers mean for its 2027 payout.",
+     "datetime": 1797633481,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=f9ab93da0972fd2f97707d271dfb6fe1879ae1c84fb2583ecb6fb669efc24fca"
+    },
+    {
+     "headline": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue?",
+     "summary": "Wall Street extended its powerful rebound despite weakness in semiconductor stocks, but elevated interest rates and questions about AI spending could test the market's momentum heading into 2027.",
+     "datetime": 1797633181,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=500c252bab81d4769133e80c5e131d022b5ba95c4b7fcf95a0309a4cc25fd000"
+    },
+    {
+     "headline": "As Rivals Capture $5 Billion in Market Share, Nike Institutes Hiring Freeze and More Cost Cuts for Remainder of Fiscal Year",
+     "summary": "CFO Dave Denton told employees about the move at an all-hands meeting on Thursday.",
+     "datetime": 1797631867,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=04a3c64379ea7d72ffec20ea050366f76d644cb28d6381de76853a0dcfab2201"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "NKE",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 20,
+   "atm_iv_pct": 35.6,
+   "iv_chain_percentile": 2,
+   "skew_points": 0.7,
+   "put_call_ratio": 0.86,
+   "total_put_oi": 1961,
+   "total_call_oi": 2282
+  },
+  "get_options_positioning": {
+   "ticker": "NKE",
+   "spot": 31.75,
+   "horizon_days": "12-30",
+   "primary_expiry": "2026-12-31",
+   "primary_days_to_expiry": 12,
+   "max_pain_strike": 34.0,
+   "resistance_walls": [
+    {
+     "strike": 40.0,
+     "open_interest": 1314
+    },
+    {
+     "strike": 34.0,
+     "open_interest": 884
+    },
+    {
+     "strike": 38.0,
+     "open_interest": 497
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 33.0,
+     "open_interest": 1256
+    },
+    {
+     "strike": 34.0,
+     "open_interest": 1198
+    },
+    {
+     "strike": 31.0,
+     "open_interest": 929
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2026-12-31",
+     "days_to_expiry": 12,
+     "atm_iv_pct": 35.2
+    },
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 20,
+     "atm_iv_pct": 35.6
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 27,
+     "atm_iv_pct": 34.6
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 32.0,
+     "volume": 1157,
+     "open_interest": 38,
+     "vol_oi_ratio": 30.4,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 32.0,
+     "volume": 4811,
+     "open_interest": 251,
+     "vol_oi_ratio": 19.2,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 33.0,
+     "volume": 1105,
+     "open_interest": 98,
+     "vol_oi_ratio": 11.3,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 35.0,
+     "volume": 1506,
+     "open_interest": 257,
+     "vol_oi_ratio": 5.9,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 28.0,
+     "volume": 179,
+     "open_interest": 45,
+     "vol_oi_ratio": 4.0,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 5597,
+   "otm_put_oi": 1887,
+   "positioning_lean_score": 0.5,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "NKE",
+   "as_of": "2026-12-19",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "hold",
+    "score": 3.0,
+    "verdict": "neutral",
+    "analysts": 44,
+    "counts": {
+     "strongBuy": 2,
+     "buy": 8,
+     "hold": 25,
+     "sell": 6,
+     "strongSell": 3
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.95 to 3.0)"
+   },
+   "price_target": {
+    "mean": 36.11,
+    "median": 34.4,
+    "high": 60.0,
+    "low": 19.0,
+    "current_price": 31.75,
+    "dispersion_pct": 113.5,
+    "upside_vs_mean_pct": 13.7,
+    "upside_vs_median_pct": 8.3
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "NKE",
+   "sector": "Consumer Cyclical",
+   "sector_etf": "XLY",
+   "stock_session_date": "2026-12-18",
+   "sector_session_date": "2026-12-18",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": -8.61,
+     "sector_etf_change_pct": -1.9,
+     "relative_to_sector_pct": -6.71
+    },
+    "ytd": {
+     "stock_change_pct": -47.91,
+     "sector_etf_change_pct": 0.04,
+     "relative_to_sector_pct": -47.95
+    },
+    "1y": {
+     "stock_change_pct": -49.82,
+     "sector_etf_change_pct": -1.56,
+     "relative_to_sector_pct": -48.26
+    },
+    "1d": {
+     "stock_change_pct": -6.65,
+     "sector_etf_change_pct": 2.0,
+     "relative_to_sector_pct": -8.65
+    },
+    "1w": {
+     "stock_change_pct": -7.06,
+     "sector_etf_change_pct": 2.08,
+     "relative_to_sector_pct": -9.14
+    },
+    "1mo": {
+     "stock_change_pct": -11.56,
+     "sector_etf_change_pct": -1.28,
+     "relative_to_sector_pct": -10.28
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 20.38,
+   "vix_prev_close": 23.77,
+   "vix_change": -3.39,
+   "vix_date": "2026-12-17",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.46,
+   "sp500_date": "2026-12-18"
+  },
+  "get_events": {
+   "ticker": "NKE",
+   "as_of": "2026-12-19",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 39,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-17",
+     "description": "NKE reported quarterly earnings after the close \u2014 EPS 0.37 vs 0.37 expected (in line, +0.0%)",
+     "source": "yfinance",
+     "days_ago": 2,
+     "eps_actual": 0.37,
+     "eps_estimate": 0.37,
+     "surprise": "in line",
+     "surprise_pct": 0.0,
+     "hour": "amc"
+    },
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-01",
+     "source": "yfinance",
+     "description": "NKE went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 18
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "yfinance"
+  }
+ }
+}

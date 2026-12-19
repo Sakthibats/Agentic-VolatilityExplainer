@@ -1,0 +1,307 @@
+{
+ "schema": 1,
+ "ticker": "QNT",
+ "trading_day": "2026-12-18",
+ "captured_at": "2026-12-19T00:50:48+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 16.24,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 16.24% \u2014 elevated relative to this stock's own typical volatility (expected ~8.06%, 2.02x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 33.74% \u2014 elevated relative to this stock's own typical volatility (expected ~18.02%, 1.87x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 31.41% \u2014 typical relative to this stock's own typical volatility (expected ~25.48%, 1.23x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 111.63% \u2014 unusual for this stock (about 3.02x its normal move for that span, expected ~36.92%)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "QNT",
+   "price": 67.7,
+   "prev_close": 58.24,
+   "change_pct": 16.24,
+   "session_date": "2026-12-18",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 127.9,
+   "changes_pct": {
+    "1d": 16.24,
+    "1w": 33.74,
+    "2w": 31.41,
+    "1mo": 111.63,
+    "1y": null,
+    "ytd": 12.12
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 16.24% \u2014 elevated relative to this stock's own typical volatility (expected ~8.06%, 2.02x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 33.74% \u2014 elevated relative to this stock's own typical volatility (expected ~18.02%, 1.87x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 31.41% \u2014 typical relative to this stock's own typical volatility (expected ~25.48%, 1.23x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 111.63% \u2014 unusual for this stock (about 3.02x its normal move for that span, expected ~36.92%)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 67.7,
+    "change_pct": 0.0,
+    "as_of": "2026-12-18 19:48 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "QNT",
+   "headlines": [
+    {
+     "headline": "Why Quantinuum Stock Popped on Friday",
+     "summary": "JPMorgan just set a July 1 deadline for achieving Post-Quantum Cryptography.",
+     "datetime": 1797638477,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=8c078153f60efdf6770c5e687aec114e338d9f738adfdd121d784777a68815e8"
+    },
+    {
+     "headline": "Rigetti and Other Quantum Stocks Suddenly Rebounded After a Rough Patch",
+     "summary": "Most of the group are well below their 52-week highs, but Friday\u2019s gains were a welcome relief.",
+     "datetime": 1797634440,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b46e2e6cf52ac43069f62375d9c348cbff2fb76b924d3311992c6fd75d456d9b"
+    },
+    {
+     "headline": "IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech",
+     "summary": "Key TakeawaysIonQ shares jumped 9% today as Quantinuum, Rigetti and D-Wave rallied with it, though none of them had fresh news. IonQ is still down 19% in 2026, though it raised its 2026 revenue...",
+     "datetime": 1797622902,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=d9a2af3d3855befa8f1900c949739a6e796843584c78158a9bd8922e56b4c481"
+    },
+    {
+     "headline": "Quantum Stocks\u2019 Sharp Rebound Looks Narrow and Speculative",
+     "summary": "Quantum computing stocks rallied 35.7% in a month, but weak profitability and a 40% six-month drop suggest a high-beta bounce, not a durable recovery.",
+     "datetime": 1797599161,
+     "source": "ChartMill",
+     "url": "https://finnhub.io/api/news?id=865ae57e7917b8c3c616dd1a805028590e766337cfe1d2e289128cadd735939e"
+    },
+    {
+     "headline": "BlackBerry Posts Upbeat Q3 Results, Joins Prelude Therapeutics, Carmax And Other Big Stocks Moving Higher On Friday",
+     "summary": "U.S. stocks rose Friday; BlackBerry jumped 15% after beating Q3 estimates and raising FY27 guidance, while Gamehaus and others gained.",
+     "datetime": 1797591822,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=c71983cf2f6998888eb639557a983424a190e0846e3d934c631dda5b850d72a4"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "QNT",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 27,
+   "atm_iv_pct": 97.2,
+   "iv_chain_percentile": 21,
+   "skew_points": -2.1,
+   "put_call_ratio": 1.01,
+   "total_put_oi": 8548,
+   "total_call_oi": 8473
+  },
+  "get_options_positioning": {
+   "ticker": "QNT",
+   "spot": 67.7,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 27,
+   "max_pain_strike": 49.0,
+   "resistance_walls": [
+    {
+     "strike": 80.0,
+     "open_interest": 2185
+    },
+    {
+     "strike": 55.0,
+     "open_interest": 1490
+    },
+    {
+     "strike": 60.0,
+     "open_interest": 808
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 35.0,
+     "open_interest": 1285
+    },
+    {
+     "strike": 40.0,
+     "open_interest": 1056
+    },
+    {
+     "strike": 45.0,
+     "open_interest": 973
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 27,
+     "atm_iv_pct": 97.2
+    }
+   ],
+   "term_structure_trend": "Insufficient data",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 44.0,
+     "volume": 506,
+     "open_interest": 23,
+     "vol_oi_ratio": 22.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 65.0,
+     "volume": 168,
+     "open_interest": 11,
+     "vol_oi_ratio": 15.3,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 100.0,
+     "volume": 1490,
+     "open_interest": 174,
+     "vol_oi_ratio": 8.6,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 60.0,
+     "volume": 734,
+     "open_interest": 110,
+     "vol_oi_ratio": 6.7,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 65.0,
+     "volume": 687,
+     "open_interest": 332,
+     "vol_oi_ratio": 2.1,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 4096,
+   "otm_put_oi": 8540,
+   "positioning_lean_score": -0.35,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "QNT",
+   "as_of": "2026-12-19",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.79,
+    "verdict": "leaning bullish",
+    "analysts": 14,
+    "counts": {
+     "strongBuy": 3,
+     "buy": 11,
+     "hold": 0,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 1.92 to 1.79; bearish ratings 0 to 0)"
+   },
+   "price_target": {
+    "mean": 72.31,
+    "median": 65.0,
+    "high": 155.0,
+    "low": 50.0,
+    "current_price": 67.7,
+    "dispersion_pct": 145.2,
+    "upside_vs_mean_pct": 6.8,
+    "upside_vs_median_pct": -4.0
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "QNT",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-18",
+   "sector_session_date": "2026-12-18",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": 31.41,
+     "sector_etf_change_pct": 4.64,
+     "relative_to_sector_pct": 26.77
+    },
+    "ytd": {
+     "stock_change_pct": 12.12,
+     "sector_etf_change_pct": 17.03,
+     "relative_to_sector_pct": -4.91
+    },
+    "1y": {
+     "stock_change_pct": null,
+     "sector_etf_change_pct": 21.34,
+     "relative_to_sector_pct": null
+    },
+    "1d": {
+     "stock_change_pct": 16.24,
+     "sector_etf_change_pct": 1.69,
+     "relative_to_sector_pct": 14.55
+    },
+    "1w": {
+     "stock_change_pct": 33.74,
+     "sector_etf_change_pct": 7.82,
+     "relative_to_sector_pct": 25.92
+    },
+    "1mo": {
+     "stock_change_pct": 111.63,
+     "sector_etf_change_pct": 2.72,
+     "relative_to_sector_pct": 108.91
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 20.38,
+   "vix_prev_close": 23.77,
+   "vix_change": -3.39,
+   "vix_date": "2026-12-17",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.46,
+   "sp500_date": "2026-12-18"
+  },
+  "get_events": {
+   "ticker": "QNT",
+   "as_of": "2026-12-19",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 39,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-05",
+     "description": "QNT reported quarterly earnings after the close \u2014 EPS -0.29 vs -0.37 expected (beat, +21.6%)",
+     "source": "yfinance",
+     "days_ago": 44,
+     "eps_actual": -0.29,
+     "eps_estimate": -0.37,
+     "surprise": "beat",
+     "surprise_pct": 21.6,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "yfinance"
+  }
+ }
+}

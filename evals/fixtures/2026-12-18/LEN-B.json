@@ -1,0 +1,170 @@
+{
+ "schema": 1,
+ "ticker": "LEN-B",
+ "trading_day": "2026-12-18",
+ "captured_at": "2026-12-19T00:51:14+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -4.77,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -4.77% \u2014 elevated for this stock (about 1.74x its normal move for that span, expected ~2.75%)",
+   "this week: -15.95% \u2014 unusual for this stock (about 2.6x its normal move for that span, expected ~6.14%)",
+   "the past 2 weeks: -20.26% \u2014 elevated relative to this stock's own typical volatility (expected ~8.69%, 2.33x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: -23.31% \u2014 elevated relative to this stock's own typical volatility (expected ~12.59%, 1.85x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past year: -40.55% \u2014 typical relative to this stock's own typical volatility (expected ~43.60%, 0.93x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "LEN-B",
+   "price": 61.7,
+   "prev_close": 64.79,
+   "change_pct": -4.77,
+   "session_date": "2026-12-18",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 43.6,
+   "changes_pct": {
+    "1d": -4.77,
+    "1w": -15.95,
+    "2w": -20.26,
+    "1mo": -23.31,
+    "1y": -40.55,
+    "ytd": -33.96
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -4.77% \u2014 elevated for this stock (about 1.74x its normal move for that span, expected ~2.75%)",
+     "this week: -15.95% \u2014 unusual for this stock (about 2.6x its normal move for that span, expected ~6.14%)",
+     "the past 2 weeks: -20.26% \u2014 elevated relative to this stock's own typical volatility (expected ~8.69%, 2.33x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: -23.31% \u2014 elevated relative to this stock's own typical volatility (expected ~12.59%, 1.85x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past year: -40.55% \u2014 typical relative to this stock's own typical volatility (expected ~43.60%, 0.93x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 62.93,
+    "change_pct": 1.99,
+    "as_of": "2026-12-18 16:44 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "LEN-B",
+   "headlines": []
+  },
+  "get_options_data": {
+   "ticker": "LEN-B",
+   "expiry": null,
+   "days_to_expiry": null,
+   "atm_iv_pct": null,
+   "iv_chain_percentile": null,
+   "skew_points": null,
+   "put_call_ratio": null,
+   "total_put_oi": null,
+   "total_call_oi": null,
+   "error": "No options data available."
+  },
+  "get_options_positioning": {
+   "ticker": "LEN-B",
+   "error": "No options data available."
+  },
+  "get_analyst_sentiment": {
+   "ticker": "LEN-B",
+   "as_of": "2026-12-19",
+   "analyst_coverage": "none",
+   "notes": [
+    "No analyst coverage for LEN-B \u2014 expected for an ETF or fund, not a data failure."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "LEN-B",
+   "sector": "Consumer Cyclical",
+   "sector_etf": "XLY",
+   "stock_session_date": "2026-12-18",
+   "sector_session_date": "2026-12-18",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": -20.26,
+     "sector_etf_change_pct": -1.9,
+     "relative_to_sector_pct": -18.36
+    },
+    "ytd": {
+     "stock_change_pct": -33.96,
+     "sector_etf_change_pct": 0.04,
+     "relative_to_sector_pct": -34.0
+    },
+    "1y": {
+     "stock_change_pct": -40.55,
+     "sector_etf_change_pct": -1.56,
+     "relative_to_sector_pct": -38.99
+    },
+    "1d": {
+     "stock_change_pct": -4.77,
+     "sector_etf_change_pct": 2.0,
+     "relative_to_sector_pct": -6.77
+    },
+    "1w": {
+     "stock_change_pct": -15.95,
+     "sector_etf_change_pct": 2.08,
+     "relative_to_sector_pct": -18.03
+    },
+    "1mo": {
+     "stock_change_pct": -23.31,
+     "sector_etf_change_pct": -1.28,
+     "relative_to_sector_pct": -22.03
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 20.38,
+   "vix_prev_close": 23.77,
+   "vix_change": -3.39,
+   "vix_date": "2026-12-17",
+   "vix_source": "fred",
+   "sp500_change_pct": 1.46,
+   "sp500_date": "2026-12-18"
+  },
+  "get_events": {
+   "ticker": "LEN-B",
+   "as_of": "2026-12-19",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 39,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-10",
+     "description": "LEN-B Q1 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 81,
+     "eps_estimate": 0.6978
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-16",
+     "description": "LEN-B reported Q4 2026 earnings after the close \u2014 EPS 0.79 vs 1.4935 expected (miss, -47.1%)",
+     "source": "finnhub",
+     "days_ago": 3,
+     "eps_actual": 0.79,
+     "eps_estimate": 1.4935,
+     "surprise": "miss",
+     "surprise_pct": -47.1,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}
