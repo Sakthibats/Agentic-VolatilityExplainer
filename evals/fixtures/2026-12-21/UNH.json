@@ -1,0 +1,283 @@
+{
+ "schema": 1,
+ "ticker": "UNH",
+ "trading_day": "2026-12-21",
+ "captured_at": "2026-12-22T02:49:44+00:00",
+ "selected_as": "control",
+ "change_pct": 0.42,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "UNH",
+   "price": 348.73,
+   "prev_close": 347.28,
+   "change_pct": 0.42,
+   "session_date": "2026-12-21",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 24.4,
+   "changes_pct": {
+    "1d": 0.42,
+    "1w": 2.62,
+    "2w": -2.75,
+    "1mo": 6.2,
+    "1y": 9.07,
+    "ytd": 6.4
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 348.25,
+    "change_pct": -0.14,
+    "as_of": "2026-12-21 19:58 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "UNH",
+   "headlines": [
+    {
+     "headline": "Social Security Cuts Could Lift UnitedHealth Stock And Other Senior Care Plays",
+     "summary": "Social Security\u2019s earlier projected insolvency date has turned a long running policy debate into a live money question for retirees and anyone planning to fund retirement through the market. Changes...",
+     "datetime": 1797894925,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=c133d5344ebc0b7bde94a4ee62abe59dd7500c35535d571a3c9ff4964d14cf7e"
+    },
+    {
+     "headline": "UnitedHealth Group Announces Earnings Release Date",
+     "summary": "December 21, 2026--UnitedHealth Group (NYSE: UNH) will release its fourth quarter and full year 2026 financial results on Friday, January 15, 2027, before the market opens, and will host a...",
+     "datetime": 1797887100,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=96054e05123e1353a139dbd92ec8ddfdf0514358a885115e75c66dc95456cdc7"
+    },
+    {
+     "headline": "Best Blue-Chip Dividend Stocks to Buy for 2027 and Beyond",
+     "summary": "Wall Street's top-rated blue-chip dividend stocks are well positioned to generate income and deliver outperformance.",
+     "datetime": 1797883122,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=de0f465f224271bf15e70cb42a2a78f0b36ea38007ef0d67f01197c593f9316c"
+    },
+    {
+     "headline": "Nike's 5% Yield Is Tempting\u2014But Patience Has a Price",
+     "summary": "Nike shares fell after weak fiscal Q2 2027 results, with revenue and EPS missing estimates and Greater China sales down 29%. Its dividend offers support, but earnings coverage and consumer preference...",
+     "datetime": 1797870600,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a4ce42727f3b412705eafb11e4024d2e6fc0bdd7d0b649e66f7c63dd7f5fb32c"
+    },
+    {
+     "headline": "UnitedHealth hit with $2M fine for overcharging MA patients",
+     "summary": "The CMS attributes the extra charges to \u2018defects\u2019 in the healthcare company\u2019s monitoring processes. UnitedHealth can appeal the decision.",
+     "datetime": 1797868308,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=230ddae631b993522d7b993ee2faabc9a26906653b4ea493e4b73a744d6fae33"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "UNH",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 17,
+   "atm_iv_pct": 28.8,
+   "iv_chain_percentile": 1,
+   "skew_points": 0.9,
+   "put_call_ratio": 1.59,
+   "total_put_oi": 3442,
+   "total_call_oi": 2167
+  },
+  "get_options_positioning": {
+   "ticker": "UNH",
+   "spot": 348.73,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 17,
+   "max_pain_strike": 365.0,
+   "resistance_walls": [
+    {
+     "strike": 365.0,
+     "open_interest": 266
+    },
+    {
+     "strike": 380.0,
+     "open_interest": 207
+    },
+    {
+     "strike": 390.0,
+     "open_interest": 188
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 365.0,
+     "open_interest": 1195
+    },
+    {
+     "strike": 325.0,
+     "open_interest": 522
+    },
+    {
+     "strike": 335.0,
+     "open_interest": 411
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 17,
+     "atm_iv_pct": 28.8
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 24,
+     "atm_iv_pct": 33.1
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 370.0,
+     "volume": 184,
+     "open_interest": 159,
+     "vol_oi_ratio": 1.2,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 1764,
+   "otm_put_oi": 1951,
+   "positioning_lean_score": -0.05,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "UNH",
+   "as_of": "2026-12-22",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.93,
+    "verdict": "leaning bullish",
+    "analysts": 27,
+    "counts": {
+     "strongBuy": 6,
+     "buy": 17,
+     "hold": 4,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.88 to 1.93)"
+   },
+   "price_target": {
+    "mean": 464.69,
+    "median": 491.0,
+    "high": 531.0,
+    "low": 354.03,
+    "current_price": 348.73,
+    "dispersion_pct": 38.1,
+    "upside_vs_mean_pct": 33.3,
+    "upside_vs_median_pct": 40.8
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "UNH",
+   "sector": "Healthcare",
+   "sector_etf": "XLV",
+   "stock_session_date": "2026-12-21",
+   "sector_session_date": "2026-12-21",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": 6.4,
+     "sector_etf_change_pct": 16.39,
+     "relative_to_sector_pct": -9.99
+    },
+    "1w": {
+     "stock_change_pct": 2.62,
+     "sector_etf_change_pct": 0.21,
+     "relative_to_sector_pct": 2.41
+    },
+    "1mo": {
+     "stock_change_pct": 6.2,
+     "sector_etf_change_pct": 0.74,
+     "relative_to_sector_pct": 5.46
+    },
+    "2w": {
+     "stock_change_pct": -2.75,
+     "sector_etf_change_pct": -3.54,
+     "relative_to_sector_pct": 0.79
+    },
+    "1y": {
+     "stock_change_pct": 9.07,
+     "sector_etf_change_pct": 18.1,
+     "relative_to_sector_pct": -9.03
+    },
+    "1d": {
+     "stock_change_pct": 0.42,
+     "sector_etf_change_pct": 0.41,
+     "relative_to_sector_pct": 0.01
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.39,
+   "vix_prev_close": 20.38,
+   "vix_change": -2.99,
+   "vix_date": "2026-12-18",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.66,
+   "sp500_date": "2026-12-21"
+  },
+  "get_events": {
+   "ticker": "UNH",
+   "as_of": "2026-12-22",
+   "events": [
+    {
+     "type": "earnings",
+     "date": "2027-01-15",
+     "description": "UNH quarterly earnings scheduled (before the open)",
+     "source": "yfinance",
+     "days_until": 24,
+     "eps_estimate": 2.39,
+     "hour": "bmo"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-01-25",
+     "description": "UNH Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 34,
+     "eps_estimate": 2.4207,
+     "hour": "amc"
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 36,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-07",
+     "source": "yfinance",
+     "description": "UNH went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 15
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

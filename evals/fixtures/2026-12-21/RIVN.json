@@ -1,0 +1,310 @@
+{
+ "schema": 1,
+ "ticker": "RIVN",
+ "trading_day": "2026-12-21",
+ "captured_at": "2026-12-22T02:50:04+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 10.26,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 10.26% \u2014 elevated relative to this stock's own typical volatility (expected ~4.50%, 2.28x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 16.28% \u2014 elevated relative to this stock's own typical volatility (expected ~10.06%, 1.62x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 17.06% \u2014 typical relative to this stock's own typical volatility (expected ~14.22%, 1.2x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 22.76% \u2014 typical relative to this stock's own typical volatility (expected ~20.61%, 1.1x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past year: -31.66% \u2014 typical relative to this stock's own typical volatility (expected ~71.40%, 0.44x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "RIVN",
+   "price": 13.86,
+   "prev_close": 12.57,
+   "change_pct": 10.26,
+   "session_date": "2026-12-21",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 71.4,
+   "changes_pct": {
+    "1d": 10.26,
+    "1w": 16.28,
+    "2w": 17.06,
+    "1mo": 22.76,
+    "1y": -31.66,
+    "ytd": -28.59
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 10.26% \u2014 elevated relative to this stock's own typical volatility (expected ~4.50%, 2.28x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 16.28% \u2014 elevated relative to this stock's own typical volatility (expected ~10.06%, 1.62x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 17.06% \u2014 typical relative to this stock's own typical volatility (expected ~14.22%, 1.2x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 22.76% \u2014 typical relative to this stock's own typical volatility (expected ~20.61%, 1.1x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past year: -31.66% \u2014 typical relative to this stock's own typical volatility (expected ~71.40%, 0.44x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 13.8,
+    "change_pct": -0.43,
+    "as_of": "2026-12-21 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "RIVN",
+   "headlines": [
+    {
+     "headline": "Stock Market Today, Dec. 21: Rivian Jumps Amid Autonomy and Santa Claus Rally Optimism",
+     "summary": "On Dec. 21, 2026, Rivian shares surged as investors bet on robotaxi plans and watch for R2 ramp confirmation.",
+     "datetime": 1797894319,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=cafb22acce755b34b994def0082f3e990672d9fd5a8b9992393d71d504cd8741"
+    },
+    {
+     "headline": "Rivian Is Up 8% Today, Extending a Month-Long Rebound, but Still Down 31% This Year. What Will It Take to Get RIVN Stock Back to $17?",
+     "summary": "Rivian's comeback has momentum, a self-driving push, and a hit earnings report behind it. But one-off gains flattered the quarter, and the real test arrives soon. Can the R2 turn a rally into a...",
+     "datetime": 1797875691,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=fbf3f5ad0746e6433c7699d7867989378f150db955524c5233671dabdfad744b"
+    },
+    {
+     "headline": "Tesla Is Back Near $400 After a 14% Run. Is the Rally Real?",
+     "summary": "Merger talks with SpaceX collapsed and the stock dropped, yet buyers stormed back within two weeks. With $20 billion in capex looming and one analyst downgrading, can Tesla's comeback survive its own...",
+     "datetime": 1797875239,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=fc306ce4f1a234ef82a212b36d4b0d6872483e8cdec205ab4fe2b7480e43778a"
+    },
+    {
+     "headline": "\u2018Tesla Is a Granny Shot,\u2019 Says Tom Lee. TSLA Is Up 14% in a Week as Elon Musk Says Used Tesla Prices Are \u2018Rising Fast\u2019",
+     "summary": "Tom Lee is doubling down on Tesla while Musk points to a surprising used-car trend. Bulls see robots and robotaxis, bears see a shrinking lineup and a sky-high valuation. Who has the stronger case?",
+     "datetime": 1797868519,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3e9ff51cf40df7ef49820db8c39ded0c2340d4963ed01a620931e76039f0c08c"
+    },
+    {
+     "headline": "Rivian Will Outperform Lucid in 2027, and Its Homegrown AI Chip Is the Big Reason Why",
+     "summary": "Both EV makers are betting on robotaxis, but only one owns the chip that makes its cars drive themselves.",
+     "datetime": 1797865502,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a8aeaba2a0fe40d0a1f1ff87a721079110329933e7d7721030f97692bba23136"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "RIVN",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 17,
+   "atm_iv_pct": 59.3,
+   "iv_chain_percentile": 2,
+   "skew_points": -1.8,
+   "put_call_ratio": 0.21,
+   "total_put_oi": 2505,
+   "total_call_oi": 12058
+  },
+  "get_options_positioning": {
+   "ticker": "RIVN",
+   "spot": 13.86,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 17,
+   "max_pain_strike": 11.5,
+   "resistance_walls": [
+    {
+     "strike": 12.0,
+     "open_interest": 2500
+    },
+    {
+     "strike": 13.0,
+     "open_interest": 2418
+    },
+    {
+     "strike": 15.0,
+     "open_interest": 2269
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 11.5,
+     "open_interest": 771
+    },
+    {
+     "strike": 12.0,
+     "open_interest": 351
+    },
+    {
+     "strike": 12.5,
+     "open_interest": 309
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 17,
+     "atm_iv_pct": 59.3
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 24,
+     "atm_iv_pct": 58.9
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 13.5,
+     "volume": 454,
+     "open_interest": 11,
+     "vol_oi_ratio": 41.3,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 15.5,
+     "volume": 697,
+     "open_interest": 95,
+     "vol_oi_ratio": 7.3,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 15.0,
+     "volume": 11529,
+     "open_interest": 2269,
+     "vol_oi_ratio": 5.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 13.0,
+     "volume": 153,
+     "open_interest": 32,
+     "vol_oi_ratio": 4.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 16.0,
+     "volume": 1123,
+     "open_interest": 281,
+     "vol_oi_ratio": 4.0,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 3499,
+   "otm_put_oi": 2174,
+   "positioning_lean_score": 0.23,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "RIVN",
+   "as_of": "2026-12-22",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.5,
+    "verdict": "leaning bullish",
+    "analysts": 26,
+    "counts": {
+     "strongBuy": 4,
+     "buy": 11,
+     "hold": 7,
+     "sell": 2,
+     "strongSell": 2
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 2.58 to 2.5; bearish ratings 5 to 4)"
+   },
+   "price_target": {
+    "mean": 17.79,
+    "median": 17.5,
+    "high": 25.0,
+    "low": 10.0,
+    "current_price": 13.86,
+    "dispersion_pct": 84.3,
+    "upside_vs_mean_pct": 28.4,
+    "upside_vs_median_pct": 26.3
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "RIVN",
+   "sector": "Consumer Cyclical",
+   "sector_etf": "XLY",
+   "stock_session_date": "2026-12-21",
+   "sector_session_date": "2026-12-21",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": -28.59,
+     "sector_etf_change_pct": 0.16,
+     "relative_to_sector_pct": -28.75
+    },
+    "1w": {
+     "stock_change_pct": 16.28,
+     "sector_etf_change_pct": 2.06,
+     "relative_to_sector_pct": 14.22
+    },
+    "1mo": {
+     "stock_change_pct": 22.76,
+     "sector_etf_change_pct": 1.67,
+     "relative_to_sector_pct": 21.09
+    },
+    "2w": {
+     "stock_change_pct": 17.06,
+     "sector_etf_change_pct": 0.41,
+     "relative_to_sector_pct": 16.65
+    },
+    "1y": {
+     "stock_change_pct": -31.66,
+     "sector_etf_change_pct": -2.91,
+     "relative_to_sector_pct": -28.75
+    },
+    "1d": {
+     "stock_change_pct": 10.26,
+     "sector_etf_change_pct": 0.12,
+     "relative_to_sector_pct": 10.14
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.39,
+   "vix_prev_close": 20.38,
+   "vix_change": -2.99,
+   "vix_date": "2026-12-18",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.66,
+   "sp500_date": "2026-12-21"
+  },
+  "get_events": {
+   "ticker": "RIVN",
+   "as_of": "2026-12-22",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 36,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-10",
+     "description": "RIVN Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 50,
+     "eps_estimate": -0.5425,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

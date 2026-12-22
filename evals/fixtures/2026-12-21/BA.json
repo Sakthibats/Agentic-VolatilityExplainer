@@ -1,0 +1,296 @@
+{
+ "schema": 1,
+ "ticker": "BA",
+ "trading_day": "2026-12-21",
+ "captured_at": "2026-12-22T02:49:51+00:00",
+ "selected_as": "move",
+ "change_pct": 3.1,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: 3.1% \u2014 typical relative to this stock's own typical volatility (expected ~2.28%, 1.36x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "this week: 6.62% \u2014 typical relative to this stock's own typical volatility (expected ~5.10%, 1.3x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "BA",
+   "price": 161.18,
+   "prev_close": 156.34,
+   "change_pct": 3.1,
+   "session_date": "2026-12-21",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 36.2,
+   "changes_pct": {
+    "1d": 3.1,
+    "1w": 6.62,
+    "2w": -2.31,
+    "1mo": 0.42,
+    "1y": -22.61,
+    "ytd": -29.24
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: 3.1% \u2014 typical relative to this stock's own typical volatility (expected ~2.28%, 1.36x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "this week: 6.62% \u2014 typical relative to this stock's own typical volatility (expected ~5.10%, 1.3x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 161.0,
+    "change_pct": -0.11,
+    "as_of": "2026-12-21 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "BA",
+   "headlines": [
+    {
+     "headline": "Boeing says GE engine fix is critical for 777X approval as testing hits 75%",
+     "summary": "Investing.com -- Boeing Co (NYSE:BA) said Monday that resolving a durability issue with GE Aerospace\u2019s (NYSE:GE) GE9X engine will be critical to securing regulatory approval and initiating deliveries...",
+     "datetime": 1797879165,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=96a6f85a58d830db3baa19812f3dac5592ef82a29f26d9c9f6c9001e65514dbb"
+    },
+    {
+     "headline": "Nike's 5% Yield Is Tempting\u2014But Patience Has a Price",
+     "summary": "Nike shares fell after weak fiscal Q2 2027 results, with revenue and EPS missing estimates and Greater China sales down 29%. Its dividend offers support, but earnings coverage and consumer preference...",
+     "datetime": 1797870600,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a4ce42727f3b412705eafb11e4024d2e6fc0bdd7d0b649e66f7c63dd7f5fb32c"
+    },
+    {
+     "headline": "BAE Systems to support business growth through new Broomfield, Colorado facility",
+     "summary": "BAE Systems (LON: BA) announced today that it has purchased a 144,000 square-foot office facility in Broomfield, Colorado. Located on approximately eight acres, the building will enhance the...",
+     "datetime": 1797868800,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b4d3d2499b9893031ec4a88d55d3d4037705115c4195ef364b46ea71d70fbc11"
+    },
+    {
+     "headline": "AI-Powered Autonomous Defense System Market Forecast to Grow from $16.48 Billion (2026) to $34.02 Billion by 2030, Profiling Boeing, Northrop Grumman, Palantir & 22 Other Key Players",
+     "summary": "Unmanned multi-domain warfare, sensor fusion and counter-drone interception drive adoption, with North America the largest region in 2025 and Asia-Pacific forecast to grow fastest.Dublin, Dec. 21,...",
+     "datetime": 1797865260,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=bb6ff5aec2e8daad0da6927d75a4ae16315924e7d253d0a7648fae4fcdc99c50"
+    },
+    {
+     "headline": "Can Apache Helicopter Remanufacturing Support Boeing's Growth?",
+     "summary": "BA's latest Apache order extends modernization work through 2031, supporting its defense business as the Army upgrades its helicopter fleet.",
+     "datetime": 1797863520,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3aeed8da0fa6aa675ff878ea093eff4ae4ebe2d6209536ed0fb6b8b8dd053680"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "BA",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 17,
+   "atm_iv_pct": 31.3,
+   "iv_chain_percentile": 1,
+   "skew_points": 1.0,
+   "put_call_ratio": 0.58,
+   "total_put_oi": 3083,
+   "total_call_oi": 5287
+  },
+  "get_options_positioning": {
+   "ticker": "BA",
+   "spot": 161.18,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 17,
+   "max_pain_strike": 155.0,
+   "resistance_walls": [
+    {
+     "strike": 170.0,
+     "open_interest": 2099
+    },
+    {
+     "strike": 160.0,
+     "open_interest": 543
+    },
+    {
+     "strike": 165.0,
+     "open_interest": 387
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 150.0,
+     "open_interest": 883
+    },
+    {
+     "strike": 155.0,
+     "open_interest": 430
+    },
+    {
+     "strike": 140.0,
+     "open_interest": 306
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 17,
+     "atm_iv_pct": 31.3
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 24,
+     "atm_iv_pct": 32.2
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 115.0,
+     "volume": 172,
+     "open_interest": 86,
+     "vol_oi_ratio": 2.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 150.0,
+     "volume": 230,
+     "open_interest": 172,
+     "vol_oi_ratio": 1.3,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 195.0,
+     "volume": 102,
+     "open_interest": 116,
+     "vol_oi_ratio": 0.9,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 200.0,
+     "volume": 217,
+     "open_interest": 309,
+     "vol_oi_ratio": 0.7,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 4069,
+   "otm_put_oi": 2757,
+   "positioning_lean_score": 0.19,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "BA",
+   "as_of": "2026-12-22",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.97,
+    "verdict": "leaning bullish",
+    "analysts": 29,
+    "counts": {
+     "strongBuy": 5,
+     "buy": 20,
+     "hold": 4,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.93 to 1.97)"
+   },
+   "price_target": {
+    "mean": 230.11,
+    "median": 232.5,
+    "high": 305.0,
+    "low": 153.0,
+    "current_price": 161.18,
+    "dispersion_pct": 66.1,
+    "upside_vs_mean_pct": 42.8,
+    "upside_vs_median_pct": 44.2
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "BA",
+   "sector": "Industrials",
+   "sector_etf": "XLI",
+   "stock_session_date": "2026-12-21",
+   "sector_session_date": "2026-12-21",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": -29.24,
+     "sector_etf_change_pct": 6.74,
+     "relative_to_sector_pct": -35.98
+    },
+    "1w": {
+     "stock_change_pct": 6.62,
+     "sector_etf_change_pct": 3.18,
+     "relative_to_sector_pct": 3.44
+    },
+    "1mo": {
+     "stock_change_pct": 0.42,
+     "sector_etf_change_pct": 3.68,
+     "relative_to_sector_pct": -3.26
+    },
+    "2w": {
+     "stock_change_pct": -2.31,
+     "sector_etf_change_pct": 0.23,
+     "relative_to_sector_pct": -2.54
+    },
+    "1y": {
+     "stock_change_pct": -22.61,
+     "sector_etf_change_pct": 9.5,
+     "relative_to_sector_pct": -32.11
+    },
+    "1d": {
+     "stock_change_pct": 3.1,
+     "sector_etf_change_pct": 0.79,
+     "relative_to_sector_pct": 2.31
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.39,
+   "vix_prev_close": 20.38,
+   "vix_change": -2.99,
+   "vix_date": "2026-12-18",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.66,
+   "sp500_date": "2026-12-21"
+  },
+  "get_events": {
+   "ticker": "BA",
+   "as_of": "2026-12-22",
+   "events": [
+    {
+     "type": "earnings",
+     "date": "2027-01-25",
+     "description": "BA Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 34,
+     "eps_estimate": -0.8553,
+     "hour": "amc"
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 36,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

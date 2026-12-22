@@ -1,0 +1,267 @@
+{
+ "schema": 1,
+ "ticker": "ALAB",
+ "trading_day": "2026-12-21",
+ "captured_at": "2026-12-22T02:50:17+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -6.7,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -6.7% \u2014 typical relative to this stock's own typical volatility (expected ~8.86%, 0.76x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "this week: 21.78% \u2014 typical relative to this stock's own typical volatility (expected ~19.80%, 1.1x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 20.3% \u2014 typical relative to this stock's own typical volatility (expected ~28.01%, 0.72x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past year: 53.89% \u2014 typical relative to this stock's own typical volatility (expected ~140.60%, 0.38x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "ALAB",
+   "price": 224.49,
+   "prev_close": 240.62,
+   "change_pct": -6.7,
+   "session_date": "2026-12-21",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 140.6,
+   "changes_pct": {
+    "1d": -6.7,
+    "1w": 21.78,
+    "2w": 20.3,
+    "1mo": 6.09,
+    "1y": 53.89,
+    "ytd": 25.02
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -6.7% \u2014 typical relative to this stock's own typical volatility (expected ~8.86%, 0.76x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "this week: 21.78% \u2014 typical relative to this stock's own typical volatility (expected ~19.80%, 1.1x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 20.3% \u2014 typical relative to this stock's own typical volatility (expected ~28.01%, 0.72x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past year: 53.89% \u2014 typical relative to this stock's own typical volatility (expected ~140.60%, 0.38x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 221.17,
+    "change_pct": -1.48,
+    "as_of": "2026-12-21 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "ALAB",
+   "headlines": [
+    {
+     "headline": "JPMorgan Names Top 7 Semiconductor Stocks for 2027",
+     "summary": "Broadcom Leads JPMorgan's 2027 Chip Picks as Custom AI Processors Gain Ground",
+     "datetime": 1797870254,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=fdd8fbd25046be09f2e2fa601df49f2976d74e13eb800afde0c41a1716e9b018"
+    },
+    {
+     "headline": "Astera: 3 Key Takeaways for Long-Term Investors",
+     "summary": "Scorpio's switch revenue crossing $1 billion annualized shows the AI fabric business is scaling beyond chip sales, a shift long-term holders will want to weigh.",
+     "datetime": 1797712201,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=17f8ac5f0e1590471922a0fd24ff1ac2695c091538e6e9d5d8886fcf320c1fd7"
+    },
+    {
+     "headline": "A $1.2 Billion Fund Bought These 3 Stocks Last Quarter",
+     "summary": "Key TakeawaysA $1. 2 billion fund added to its Intel stake and opened new positions in Astera Labs and Sandisk in the third quarter.",
+     "datetime": 1797678504,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=07ba8d2401f9ddd168269b18e5d49303aaadbfe091556ecde9812ef4eeffe2e9"
+    },
+    {
+     "headline": "Astera Labs: The Market Is Missing Something Big",
+     "summary": "The bull case for Astera Labs (ALAB) stock: Q3 revenue growth accelerated to 154%, and silicon content per accelerator could double across generations.",
+     "datetime": 1797665731,
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=c4e179b192379d785f38915273093022a029cc5efa3c4a3f9a60fe47494546c4"
+    },
+    {
+     "headline": "Jim Cramer: AWS Alone \u201cCould Be Doing More Than a Trillion Dollars\u201d a Year. Retail Is Becoming Amazon\u2019s Sideshow",
+     "summary": "Key TakeawaysJim Cramer said on Mad Money that AWS alone could top $1 trillion in yearly sales. Amazon CEO Andy Jassy set that goal first.",
+     "datetime": 1797617939,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=07e4f1e53f2232c1bb770cfd602f1de6bd1942ba68308c5a3e511359c1eaa5a1"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "ALAB",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 17,
+   "atm_iv_pct": 81.7,
+   "iv_chain_percentile": 6,
+   "skew_points": 5.8,
+   "put_call_ratio": 1.07,
+   "total_put_oi": 1799,
+   "total_call_oi": 1682
+  },
+  "get_options_positioning": {
+   "ticker": "ALAB",
+   "spot": 224.49,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 17,
+   "max_pain_strike": 205.0,
+   "resistance_walls": [
+    {
+     "strike": 205.0,
+     "open_interest": 411
+    },
+    {
+     "strike": 210.0,
+     "open_interest": 314
+    },
+    {
+     "strike": 200.0,
+     "open_interest": 223
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 190.0,
+     "open_interest": 412
+    },
+    {
+     "strike": 210.0,
+     "open_interest": 286
+    },
+    {
+     "strike": 205.0,
+     "open_interest": 249
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 17,
+     "atm_iv_pct": 81.7
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 24,
+     "atm_iv_pct": 81.5
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [],
+   "otm_call_oi": 589,
+   "otm_put_oi": 1698,
+   "positioning_lean_score": -0.48,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "ALAB",
+   "as_of": "2026-12-22",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.0,
+    "verdict": "leaning bullish",
+    "analysts": 28,
+    "counts": {
+     "strongBuy": 7,
+     "buy": 14,
+     "hold": 7,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.0 to 2.0)"
+   },
+   "price_target": {
+    "mean": 326.3,
+    "median": 313.0,
+    "high": 465.0,
+    "low": 200.0,
+    "current_price": 224.49,
+    "dispersion_pct": 81.2,
+    "upside_vs_mean_pct": 45.4,
+    "upside_vs_median_pct": 39.4
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "ALAB",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-21",
+   "sector_session_date": "2026-12-21",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": 25.02,
+     "sector_etf_change_pct": 17.43,
+     "relative_to_sector_pct": 7.59
+    },
+    "1w": {
+     "stock_change_pct": 21.78,
+     "sector_etf_change_pct": 10.22,
+     "relative_to_sector_pct": 11.56
+    },
+    "1mo": {
+     "stock_change_pct": 6.09,
+     "sector_etf_change_pct": 5.08,
+     "relative_to_sector_pct": 1.01
+    },
+    "2w": {
+     "stock_change_pct": 20.3,
+     "sector_etf_change_pct": 7.39,
+     "relative_to_sector_pct": 12.91
+    },
+    "1y": {
+     "stock_change_pct": 53.89,
+     "sector_etf_change_pct": 19.9,
+     "relative_to_sector_pct": 33.99
+    },
+    "1d": {
+     "stock_change_pct": -6.7,
+     "sector_etf_change_pct": 0.34,
+     "relative_to_sector_pct": -7.04
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.39,
+   "vix_prev_close": 20.38,
+   "vix_change": -2.99,
+   "vix_date": "2026-12-18",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.66,
+   "sp500_date": "2026-12-21"
+  },
+  "get_events": {
+   "ticker": "ALAB",
+   "as_of": "2026-12-22",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 36,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-08",
+     "description": "ALAB Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 48,
+     "eps_estimate": 1.6799,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

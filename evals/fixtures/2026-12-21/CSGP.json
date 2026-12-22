@@ -1,0 +1,295 @@
+{
+ "schema": 1,
+ "ticker": "CSGP",
+ "trading_day": "2026-12-21",
+ "captured_at": "2026-12-22T02:50:11+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 8.77,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 8.77% \u2014 elevated relative to this stock's own typical volatility (expected ~3.89%, 2.26x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 6.39% \u2014 typical relative to this stock's own typical volatility (expected ~8.69%, 0.74x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past month: 15.44% \u2014 typical relative to this stock's own typical volatility (expected ~17.81%, 0.87x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past year: -48.94% \u2014 typical relative to this stock's own typical volatility (expected ~61.70%, 0.79x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "CSGP",
+   "price": 33.13,
+   "prev_close": 30.46,
+   "change_pct": 8.77,
+   "session_date": "2026-12-21",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 61.7,
+   "changes_pct": {
+    "1d": 8.77,
+    "1w": 6.39,
+    "2w": -0.33,
+    "1mo": 15.44,
+    "1y": -48.94,
+    "ytd": -49.57
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 8.77% \u2014 elevated relative to this stock's own typical volatility (expected ~3.89%, 2.26x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 6.39% \u2014 typical relative to this stock's own typical volatility (expected ~8.69%, 0.74x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past month: 15.44% \u2014 typical relative to this stock's own typical volatility (expected ~17.81%, 0.87x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past year: -48.94% \u2014 typical relative to this stock's own typical volatility (expected ~61.70%, 0.79x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 33.25,
+    "change_pct": 0.36,
+    "as_of": "2026-12-21 17:16 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "CSGP",
+   "headlines": [
+    {
+     "headline": "U.S. Multifamily Sector Poised for Continued Recovery in 2027",
+     "summary": "ARLINGTON, Va., December 21, 2026--The U.S. multifamily sector is poised for continued recovery in 2027 after making meaningful progress toward rebalancing in 2026, according to Apartments.com, an...",
+     "datetime": 1797861600,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=afcb831a2f2965278d4e6d539d2ffb26d4c9d3a54e114fb4dc20c41684161e2d"
+    },
+    {
+     "headline": "Nashville, Cincinnati Among CoStar\u2019s List of Top-Performing Retail Markets in 2026",
+     "summary": "ARLINGTON, Va., December 18, 2026--Nashville and Cincinnati were listed among the best-performing retail markets in 2026, according to data from CoStar, the leading global provider of online real...",
+     "datetime": 1797602400,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=2ec1be45a0924c300c6a5139eb19a5515cde2726b2cdcf07ab946393d27a5244"
+    },
+    {
+     "headline": "CoStar Group (NASDAQ:CSGP) Offers Affordable Growth at a Reasonable Valuation",
+     "summary": "CoStar Group (CSGP) screens as affordable growth with strong revenue and EPS forecasts, reasonable valuation, and solid balance sheet health.",
+     "datetime": 1797505244,
+     "source": "ChartMill",
+     "url": "https://finnhub.io/api/news?id=0840ed883bb2a2d3b28ef9a779d013ad735ac4ae28622a3e9321c538ff904533"
+    },
+    {
+     "headline": "Homes.com Report: Home Prices Edge Lower as Sales Remain Weak Despite Expanding Inventory",
+     "summary": "ARLINGTON, Va., December 16, 2026--Homes.com, a CoStar Group (NASDAQ: CSGP) leading online residential marketplace, released its November 2026 housing market analysis today. The national median sale...",
+     "datetime": 1797456300,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3cf5df070d818c59ee9bebbb3ab3d1354b617285641080f77f399052fda23350"
+    },
+    {
+     "headline": "CoStar Group (CSGP) Stock Looks Overvalued Even With Growth Hopes",
+     "summary": "CoStar Group has seen its share price slide sharply in recent years, which puts the focus squarely on whether the current valuation is still in step with what the business earns. With the stock under...",
+     "datetime": 1797376765,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=71edacdfaaecaaf01c5808ce41adf29dfb767cdaed0449be091eda4b30673c25"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "CSGP",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 24,
+   "atm_iv_pct": 50.7,
+   "iv_chain_percentile": 13,
+   "skew_points": -0.7,
+   "put_call_ratio": 1.11,
+   "total_put_oi": 19234,
+   "total_call_oi": 17396
+  },
+  "get_options_positioning": {
+   "ticker": "CSGP",
+   "spot": 33.13,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 24,
+   "max_pain_strike": 31.0,
+   "resistance_walls": [
+    {
+     "strike": 55.0,
+     "open_interest": 5714
+    },
+    {
+     "strike": 75.0,
+     "open_interest": 3734
+    },
+    {
+     "strike": 70.0,
+     "open_interest": 2240
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 31.0,
+     "open_interest": 7549
+    },
+    {
+     "strike": 24.0,
+     "open_interest": 7507
+    },
+    {
+     "strike": 30.0,
+     "open_interest": 2137
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 24,
+     "atm_iv_pct": 50.7
+    }
+   ],
+   "term_structure_trend": "Insufficient data",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 40.0,
+     "volume": 131,
+     "open_interest": 33,
+     "vol_oi_ratio": 4.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 34.0,
+     "volume": 110,
+     "open_interest": 202,
+     "vol_oi_ratio": 0.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 35.0,
+     "volume": 313,
+     "open_interest": 1598,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 31.0,
+     "volume": 122,
+     "open_interest": 7549,
+     "vol_oi_ratio": 0.0,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 16476,
+   "otm_put_oi": 18671,
+   "positioning_lean_score": -0.06,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "CSGP",
+   "as_of": "2026-12-22",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.32,
+    "verdict": "leaning bullish",
+    "analysts": 22,
+    "counts": {
+     "strongBuy": 4,
+     "buy": 8,
+     "hold": 9,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.33 to 2.32)"
+   },
+   "price_target": {
+    "mean": 35.67,
+    "median": 34.0,
+    "high": 50.0,
+    "low": 26.0,
+    "current_price": 33.13,
+    "dispersion_pct": 67.3,
+    "upside_vs_mean_pct": 7.7,
+    "upside_vs_median_pct": 2.6
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "CSGP",
+   "sector": "Real Estate",
+   "sector_etf": "XLRE",
+   "stock_session_date": "2026-12-21",
+   "sector_session_date": "2026-12-21",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": -49.57,
+     "sector_etf_change_pct": 12.52,
+     "relative_to_sector_pct": -62.09
+    },
+    "1w": {
+     "stock_change_pct": 6.39,
+     "sector_etf_change_pct": 1.9,
+     "relative_to_sector_pct": 4.49
+    },
+    "1mo": {
+     "stock_change_pct": 15.44,
+     "sector_etf_change_pct": 3.47,
+     "relative_to_sector_pct": 11.97
+    },
+    "2w": {
+     "stock_change_pct": -0.33,
+     "sector_etf_change_pct": 0.4,
+     "relative_to_sector_pct": -0.73
+    },
+    "1y": {
+     "stock_change_pct": -48.94,
+     "sector_etf_change_pct": 13.47,
+     "relative_to_sector_pct": -62.41
+    },
+    "1d": {
+     "stock_change_pct": 8.77,
+     "sector_etf_change_pct": 0.15,
+     "relative_to_sector_pct": 8.62
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.39,
+   "vix_prev_close": 20.38,
+   "vix_change": -2.99,
+   "vix_date": "2026-12-18",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.66,
+   "sp500_date": "2026-12-21"
+  },
+  "get_events": {
+   "ticker": "CSGP",
+   "as_of": "2026-12-22",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 36,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-22",
+     "description": "CSGP Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 62,
+     "eps_estimate": 0.4894,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

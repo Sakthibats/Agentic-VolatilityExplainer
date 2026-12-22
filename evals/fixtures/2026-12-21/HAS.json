@@ -1,0 +1,285 @@
+{
+ "schema": 1,
+ "ticker": "HAS",
+ "trading_day": "2026-12-21",
+ "captured_at": "2026-12-22T02:50:24+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -6.5,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -6.5% \u2014 unusual relative to this stock's own typical volatility (expected ~2.31%, 2.82x), but elevated in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: -10.75% \u2014 elevated for this stock (about 2.09x its normal move for that span, expected ~5.16%)",
+   "the past year: 31.78% \u2014 typical relative to this stock's own typical volatility (expected ~36.60%, 0.87x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "HAS",
+   "price": 105.07,
+   "prev_close": 112.37,
+   "change_pct": -6.5,
+   "session_date": "2026-12-21",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 36.6,
+   "changes_pct": {
+    "1d": -6.5,
+    "1w": -10.75,
+    "2w": -7.87,
+    "1mo": -8.4,
+    "1y": 31.78,
+    "ytd": 30.29
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -6.5% \u2014 unusual relative to this stock's own typical volatility (expected ~2.31%, 2.82x), but elevated in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: -10.75% \u2014 elevated for this stock (about 2.09x its normal move for that span, expected ~5.16%)",
+     "the past year: 31.78% \u2014 typical relative to this stock's own typical volatility (expected ~36.60%, 0.87x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 104.54,
+    "change_pct": -0.5,
+    "as_of": "2026-12-21 17:00 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "HAS",
+   "headlines": [
+    {
+     "headline": "Toy Prices Jumped 8.7% And Hasbro Rose 37%",
+     "summary": "Toy prices rose 8.7% in the 12 months to November 2026, the most since February 1981, after falling every year from 1997 to 2020. Toys are only 0.29% of the household bill, so the rise barely dents a...",
+     "datetime": 1797875419,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a3c993ab4f61cc9ef56fdcbd8796e91c8945f64cd1c051bef95ad68c8bfbb643"
+    },
+    {
+     "headline": "Best Growth Stocks to Buy for December 21st",
+     "summary": "SPT, BLCO and HAS made it to the Zacks Rank #1 (Strong Buy) growth stocks list on December 21, 2026.",
+     "datetime": 1797854760,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=096cd78ec42461a24fc9223a69cd14704c9d61f497220d529ba2cfa269dbe112"
+    },
+    {
+     "headline": "Our Top 10 High-Growth Dividend Stocks - December 2026",
+     "summary": "The final list of ten Dividend Growth Stocks is chosen based on sector diversity, high-growth quality scores, and positive momentum.",
+     "datetime": 1797668700,
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=33abf4ed53339cbb276db7288f2dead0bceb38e67c58fe89cc6cc7d5cd972c6b"
+    },
+    {
+     "headline": "Hasbro's 'Magic: The Gathering' Momentum Slowing, Seaport Says in Downgrade",
+     "summary": "Hasbro's (HAS) revenue growth could lose steam amid slowing momentum in its \"Magic: The Gathering\" t",
+     "datetime": 1797626081,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0a74b1f7c1dfe2c7dc1be558554f6c4d09303a721f7a855642a69660237123c9"
+    },
+    {
+     "headline": "These IBD 50 Stocks Look To Capitalize on Holiday Spending",
+     "summary": "Stocks have swung up and down all week amid lingering worries over interest rates, inflation and the AI infrastructure buildout. But despite broader economic uncertainty, holiday shopping seems to be...",
+     "datetime": 1797615627,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=44492f7e52dd33a72af41de916311d6ffa861fe9a87a6116458f06e57e12b9a7"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "HAS",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 24,
+   "atm_iv_pct": 36.0,
+   "iv_chain_percentile": 9,
+   "skew_points": 3.8,
+   "put_call_ratio": 0.83,
+   "total_put_oi": 4858,
+   "total_call_oi": 5848
+  },
+  "get_options_positioning": {
+   "ticker": "HAS",
+   "spot": 105.07,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 24,
+   "max_pain_strike": 105.0,
+   "resistance_walls": [
+    {
+     "strike": 105.0,
+     "open_interest": 1616
+    },
+    {
+     "strike": 130.0,
+     "open_interest": 1243
+    },
+    {
+     "strike": 115.0,
+     "open_interest": 860
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 95.0,
+     "open_interest": 1077
+    },
+    {
+     "strike": 97.5,
+     "open_interest": 1013
+    },
+    {
+     "strike": 110.0,
+     "open_interest": 977
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 24,
+     "atm_iv_pct": 36.0
+    }
+   ],
+   "term_structure_trend": "Insufficient data",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 120.0,
+     "volume": 372,
+     "open_interest": 687,
+     "vol_oi_ratio": 0.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 115.0,
+     "volume": 161,
+     "open_interest": 860,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 3538,
+   "otm_put_oi": 2710,
+   "positioning_lean_score": 0.13,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "HAS",
+   "as_of": "2026-12-22",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.21,
+    "verdict": "leaning bullish",
+    "analysts": 14,
+    "counts": {
+     "strongBuy": 2,
+     "buy": 9,
+     "hold": 2,
+     "sell": 0,
+     "strongSell": 1
+    },
+    "trend": "deteriorating",
+    "trend_detail": "consensus softened over 3 months (score 1.93 to 2.21; bearish ratings 0 to 1)"
+   },
+   "price_target": {
+    "mean": 128.33,
+    "median": 132.0,
+    "high": 147.0,
+    "low": 106.0,
+    "current_price": 105.07,
+    "dispersion_pct": 31.9,
+    "upside_vs_mean_pct": 22.1,
+    "upside_vs_median_pct": 25.6
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "HAS",
+   "sector": "Consumer Cyclical",
+   "sector_etf": "XLY",
+   "stock_session_date": "2026-12-21",
+   "sector_session_date": "2026-12-21",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": 30.29,
+     "sector_etf_change_pct": 0.16,
+     "relative_to_sector_pct": 30.13
+    },
+    "1w": {
+     "stock_change_pct": -10.75,
+     "sector_etf_change_pct": 2.06,
+     "relative_to_sector_pct": -12.81
+    },
+    "1mo": {
+     "stock_change_pct": -8.4,
+     "sector_etf_change_pct": 1.67,
+     "relative_to_sector_pct": -10.07
+    },
+    "2w": {
+     "stock_change_pct": -7.87,
+     "sector_etf_change_pct": 0.41,
+     "relative_to_sector_pct": -8.28
+    },
+    "1y": {
+     "stock_change_pct": 31.78,
+     "sector_etf_change_pct": -2.91,
+     "relative_to_sector_pct": 34.69
+    },
+    "1d": {
+     "stock_change_pct": -6.5,
+     "sector_etf_change_pct": 0.12,
+     "relative_to_sector_pct": -6.62
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.39,
+   "vix_prev_close": 20.38,
+   "vix_change": -2.99,
+   "vix_date": "2026-12-18",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.66,
+   "sp500_date": "2026-12-21"
+  },
+  "get_events": {
+   "ticker": "HAS",
+   "as_of": "2026-12-22",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 36,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-08",
+     "description": "HAS Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 48,
+     "eps_estimate": 1.4842,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-11-18",
+     "source": "yfinance",
+     "description": "HAS went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 34
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

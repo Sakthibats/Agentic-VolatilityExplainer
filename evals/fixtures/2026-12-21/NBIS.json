@@ -1,0 +1,316 @@
+{
+ "schema": 1,
+ "ticker": "NBIS",
+ "trading_day": "2026-12-21",
+ "captured_at": "2026-12-22T02:50:30+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -6.4,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -6.4% \u2014 typical relative to this stock's own typical volatility (expected ~8.67%, 0.74x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "this week: 17.74% \u2014 typical relative to this stock's own typical volatility (expected ~19.40%, 0.91x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "NBIS",
+   "price": 99.37,
+   "prev_close": 106.17,
+   "change_pct": -6.4,
+   "session_date": "2026-12-21",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 137.7,
+   "changes_pct": {
+    "1d": -6.4,
+    "1w": 17.74,
+    "2w": 6.04,
+    "1mo": 2.53,
+    "1y": 27.25,
+    "ytd": 10.47
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -6.4% \u2014 typical relative to this stock's own typical volatility (expected ~8.67%, 0.74x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "this week: 17.74% \u2014 typical relative to this stock's own typical volatility (expected ~19.40%, 0.91x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 99.44,
+    "change_pct": 0.07,
+    "as_of": "2026-12-21 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "NBIS",
+   "headlines": [
+    {
+     "headline": "Opinion: \u201cRates Are Not the Wall. Time Is the Wall.\u201d Amazon and Meta Need Their AI to Pay Off Sooner",
+     "summary": "Key TakeawaysJPMorgan Asset Management\u2019s Oksana Aronov said the real limit on AI spending is how fast the payoff arrives, after the Fed raised rates for the second time this year on Dec. 9.",
+     "datetime": 1797888974,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=1448e4336de7e04807bcade1daaae0769de638c3052d425ee3763537f09f3a9a"
+    },
+    {
+     "headline": "Cantor Fitzgerald downgrades four AI infrastructure stocks: what to monitor",
+     "summary": "Investing.com -- On Monday, Dec 21, 2026, Cantor Fitzgerald downgraded four AI-infrastructure names in one morning. The cause was financing and execution risk at each company, not a market-wide AI...",
+     "datetime": 1797888060,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=1fbe5c082f0b06c8050ea045bc3ae043b920546e4ab12b03aaf2788cbd529b81"
+    },
+    {
+     "headline": "Nebius Sinks 6% on Cantor Downgrade Over Capacity Delays: Analyst Calls 2027 \u201cA Stock-Picking Year\u201d",
+     "summary": "Key TakeawaysNebius fell 6% after Cantor Fitzgerald cut it to Neutral from Overweight, with a $125 price target, down from $182. Cantor expects capacity delays to push fourth-quarter revenue below...",
+     "datetime": 1797883213,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e323dd7ebbe1a5fa1a665cfa10e1e3f6bd97a45f4357d44ee7f6c2f8be40f8b6"
+    },
+    {
+     "headline": "Cantor Fitzgerald Downgrades Nebius Stock as a $325 Million One-Off Flattered Q3",
+     "summary": "Nebius shares fell 5.3%. Strip out a one-time fee and Q3 revenue grew 13% from Q2, not 68%.",
+     "datetime": 1797881151,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=761476fc4a95ac1822fce0b7ba764610eadf49593defed505e8faf7b087a5318"
+    },
+    {
+     "headline": "Cantor Fitzgerald Sends Warning on Nebius Stock",
+     "summary": "Cantor Fitzgerald Turns Cautious on Nebius Stock Ahead of a More Selective 2027",
+     "datetime": 1797875580,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=7a41389f526baf0f4b2ec9ecf0b41ead1559128a41dee4f1e5c5aec31d6e5e4a"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "NBIS",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 17,
+   "atm_iv_pct": 89.4,
+   "iv_chain_percentile": 2,
+   "skew_points": 0.6,
+   "put_call_ratio": 0.6,
+   "total_put_oi": 4264,
+   "total_call_oi": 7140
+  },
+  "get_options_positioning": {
+   "ticker": "NBIS",
+   "spot": 99.37,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 17,
+   "max_pain_strike": 95.0,
+   "resistance_walls": [
+    {
+     "strike": 105.0,
+     "open_interest": 1654
+    },
+    {
+     "strike": 150.0,
+     "open_interest": 1317
+    },
+    {
+     "strike": 110.0,
+     "open_interest": 885
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 90.0,
+     "open_interest": 1090
+    },
+    {
+     "strike": 85.0,
+     "open_interest": 461
+    },
+    {
+     "strike": 75.0,
+     "open_interest": 444
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 17,
+     "atm_iv_pct": 89.4
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 24,
+     "atm_iv_pct": 91.2
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 135.0,
+     "volume": 1842,
+     "open_interest": 160,
+     "vol_oi_ratio": 11.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 100.0,
+     "volume": 207,
+     "open_interest": 224,
+     "vol_oi_ratio": 0.9,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 100.0,
+     "volume": 140,
+     "open_interest": 149,
+     "vol_oi_ratio": 0.9,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 150.0,
+     "volume": 1028,
+     "open_interest": 1317,
+     "vol_oi_ratio": 0.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 80.0,
+     "volume": 202,
+     "open_interest": 248,
+     "vol_oi_ratio": 0.8,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 6647,
+   "otm_put_oi": 3778,
+   "positioning_lean_score": 0.28,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "NBIS",
+   "as_of": "2026-12-22",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.21,
+    "verdict": "leaning bullish",
+    "analysts": 24,
+    "counts": {
+     "strongBuy": 4,
+     "buy": 12,
+     "hold": 7,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 2.38 to 2.21; bearish ratings 2 to 1)"
+   },
+   "price_target": {
+    "mean": 218.27,
+    "median": 219.0,
+    "high": 380.0,
+    "low": 84.0,
+    "current_price": 99.37,
+    "dispersion_pct": 135.6,
+    "upside_vs_mean_pct": 119.7,
+    "upside_vs_median_pct": 120.4
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "NBIS",
+   "sector": "Communication Services",
+   "sector_etf": "XLC",
+   "stock_session_date": "2026-12-21",
+   "sector_session_date": "2026-12-21",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": 10.47,
+     "sector_etf_change_pct": -0.21,
+     "relative_to_sector_pct": 10.68
+    },
+    "1w": {
+     "stock_change_pct": 17.74,
+     "sector_etf_change_pct": 6.21,
+     "relative_to_sector_pct": 11.53
+    },
+    "1mo": {
+     "stock_change_pct": 2.53,
+     "sector_etf_change_pct": 12.5,
+     "relative_to_sector_pct": -9.97
+    },
+    "2w": {
+     "stock_change_pct": 6.04,
+     "sector_etf_change_pct": 5.18,
+     "relative_to_sector_pct": 0.86
+    },
+    "1y": {
+     "stock_change_pct": 27.25,
+     "sector_etf_change_pct": 0.49,
+     "relative_to_sector_pct": 26.76
+    },
+    "1d": {
+     "stock_change_pct": -6.4,
+     "sector_etf_change_pct": 1.42,
+     "relative_to_sector_pct": -7.82
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.39,
+   "vix_prev_close": 20.38,
+   "vix_change": -2.99,
+   "vix_date": "2026-12-18",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.66,
+   "sp500_date": "2026-12-21"
+  },
+  "get_events": {
+   "ticker": "NBIS",
+   "as_of": "2026-12-22",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 36,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-10",
+     "description": "NBIS Q4 2026 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 50,
+     "eps_estimate": -0.8041
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-12",
+     "description": "NBIS reported quarterly earnings before the open \u2014 EPS -0.13 vs -1.24 expected (beat, +89.5%)",
+     "source": "yfinance",
+     "days_ago": 40,
+     "eps_actual": -0.13,
+     "eps_estimate": -1.24,
+     "surprise": "beat",
+     "surprise_pct": 89.5,
+     "hour": "bmo"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}
