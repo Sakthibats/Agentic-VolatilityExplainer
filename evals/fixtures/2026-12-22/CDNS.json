@@ -1,0 +1,279 @@
+{
+ "schema": 1,
+ "ticker": "CDNS",
+ "trading_day": "2026-12-22",
+ "captured_at": "2026-12-23T01:36:07+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -13.86,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -13.86% \u2014 unusual for this stock (about 4.42x its normal move for that span, expected ~3.14%)",
+   "this week: -8.12% \u2014 typical relative to this stock's own typical volatility (expected ~7.01%, 1.16x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past 2 weeks: -9.54% \u2014 typical relative to this stock's own typical volatility (expected ~9.92%, 0.96x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "CDNS",
+   "price": 277.71,
+   "prev_close": 322.41,
+   "change_pct": -13.86,
+   "session_date": "2026-12-22",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 49.8,
+   "changes_pct": {
+    "1d": -13.86,
+    "1w": -8.12,
+    "2w": -9.54,
+    "1mo": -1.37,
+    "1y": -11.81,
+    "ytd": -10.53
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -13.86% \u2014 unusual for this stock (about 4.42x its normal move for that span, expected ~3.14%)",
+     "this week: -8.12% \u2014 typical relative to this stock's own typical volatility (expected ~7.01%, 1.16x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past 2 weeks: -9.54% \u2014 typical relative to this stock's own typical volatility (expected ~9.92%, 0.96x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 279.15,
+    "change_pct": 0.52,
+    "as_of": "2026-12-22 19:57 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "CDNS",
+   "headlines": [
+    {
+     "headline": "Nebius Sinks 7% as Chip Export Curbs Overshadow $778 Million Israel Deal: \u201cCritical Milestone\u201d",
+     "summary": "Key TakeawaysNebius fell 7% today as AI stocks sold off on new China chip export curbs. The drop overshadowed its six-year, $778 million AI compute deal with Israel\u2019s government.",
+     "datetime": 1797960911,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=873b135c6423142f5d831ef619b6b383661f0eca42d6b50ef7030a93e2a9697d"
+    },
+    {
+     "headline": "CleanSpark Sinks 7% as KBW Cuts Target on Quantum Fears: \u201cCryptographic Uncertainty Keeps Us Sidelined\u201d",
+     "summary": "Key TakeawaysCleanSpark fell 7% after Keefe, Bruyette & Woods cut its price target to $7. 50 from $9.",
+     "datetime": 1797955947,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=911d20352855c10ce2353eff01924a5eb01a5b23f2d6c99a8089afa6e3d51a62"
+    },
+    {
+     "headline": "Top Wide-Moat Stocks to Invest in for Sustainable Growth",
+     "summary": "TER, EL, DIS and CDNS use strong moats to fend off rivals and deliver consistent returns amid market shifts.",
+     "datetime": 1797944640,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ac52bef093030e88f4877bc6bf9e0bdbc3040412036540b04c16ee9f2c114dbb"
+    },
+    {
+     "headline": "Cadence's Margin Pressure: Can AI Revenue Offset Rising Investments?",
+     "summary": "CDNS sees agentic AI monetization and improving Hexagon D&E profitability supporting future margin expansion despite ongoing investments.",
+     "datetime": 1797940800,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=990b64a143e91f01f4e4ab62e05f9a9fe0607cda07ac6d037b005839176c769d"
+    },
+    {
+     "headline": "Cadence: AI Isn't Hurting Demand, But The Price Already Reflects It",
+     "summary": "Cadence's approximately 18% growth, excluding Hexagon D&E, contrasts with Q3's adjusted margin falling to 44.1% and AI's long-term seat-based licensing risk.",
+     "datetime": 1797927758,
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=2d3043382936c5ab907847168493cc1f242f5959a27832203aa6e666523448f7"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "CDNS",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 50.5,
+   "iv_chain_percentile": 10,
+   "skew_points": -0.6,
+   "put_call_ratio": 0.22,
+   "total_put_oi": 21,
+   "total_call_oi": 96
+  },
+  "get_options_positioning": {
+   "ticker": "CDNS",
+   "spot": 277.71,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 280.0,
+   "resistance_walls": [
+    {
+     "strike": 355.0,
+     "open_interest": 29
+    },
+    {
+     "strike": 350.0,
+     "open_interest": 17
+    },
+    {
+     "strike": 360.0,
+     "open_interest": 17
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 310.0,
+     "open_interest": 4
+    },
+    {
+     "strike": 280.0,
+     "open_interest": 3
+    },
+    {
+     "strike": 375.0,
+     "open_interest": 2
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 50.5
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 23,
+     "atm_iv_pct": 48.8
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 30,
+     "atm_iv_pct": 50.1
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 295.0,
+     "volume": 113,
+     "open_interest": 1,
+     "vol_oi_ratio": 113.0,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 81,
+   "otm_put_oi": 4,
+   "positioning_lean_score": 0.91,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "CDNS",
+   "as_of": "2026-12-23",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.92,
+    "verdict": "leaning bullish",
+    "analysts": 25,
+    "counts": {
+     "strongBuy": 4,
+     "buy": 19,
+     "hold": 2,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.88 to 1.92)"
+   },
+   "price_target": {
+    "mean": 409.28,
+    "median": 420.0,
+    "high": 470.0,
+    "low": 300.0,
+    "current_price": 277.71,
+    "dispersion_pct": 41.5,
+    "upside_vs_mean_pct": 47.4,
+    "upside_vs_median_pct": 51.2
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "CDNS",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-22",
+   "sector_session_date": "2026-12-22",
+   "comparison": {
+    "1d": {
+     "stock_change_pct": -13.86,
+     "sector_etf_change_pct": -2.28,
+     "relative_to_sector_pct": -11.58
+    },
+    "1w": {
+     "stock_change_pct": -8.12,
+     "sector_etf_change_pct": 8.55,
+     "relative_to_sector_pct": -16.67
+    },
+    "1mo": {
+     "stock_change_pct": -1.37,
+     "sector_etf_change_pct": 10.72,
+     "relative_to_sector_pct": -12.09
+    },
+    "ytd": {
+     "stock_change_pct": -10.53,
+     "sector_etf_change_pct": 14.75,
+     "relative_to_sector_pct": -25.28
+    },
+    "2w": {
+     "stock_change_pct": -9.54,
+     "sector_etf_change_pct": 3.41,
+     "relative_to_sector_pct": -12.95
+    },
+    "1y": {
+     "stock_change_pct": -11.81,
+     "sector_etf_change_pct": 14.69,
+     "relative_to_sector_pct": -26.5
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.0,
+   "vix_prev_close": 17.39,
+   "vix_change": -0.39,
+   "vix_date": "2026-12-21",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.42,
+   "sp500_date": "2026-12-22"
+  },
+  "get_events": {
+   "ticker": "CDNS",
+   "as_of": "2026-12-23",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 35,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-15",
+     "description": "CDNS Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 54,
+     "eps_estimate": 2.2767,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

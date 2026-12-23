@@ -1,0 +1,383 @@
+{
+ "schema": 1,
+ "ticker": "MU",
+ "trading_day": "2026-12-22",
+ "captured_at": "2026-12-23T01:35:35+00:00",
+ "selected_as": "move",
+ "change_pct": -3.26,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -3.26% \u2014 typical relative to this stock's own typical volatility (expected ~7.36%, 0.44x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past 2 weeks: 16.35% \u2014 typical relative to this stock's own typical volatility (expected ~23.27%, 0.7x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 30.18% \u2014 typical relative to this stock's own typical volatility (expected ~33.72%, 0.9x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past year: 191.36% \u2014 elevated relative to this stock's own typical volatility (expected ~116.80%, 1.64x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "MU",
+   "price": 773.91,
+   "prev_close": 800,
+   "change_pct": -3.26,
+   "session_date": "2026-12-22",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 116.8,
+   "changes_pct": {
+    "1d": -3.26,
+    "1w": 4.12,
+    "2w": 16.35,
+    "1mo": 30.18,
+    "1y": 191.36,
+    "ytd": 145.54
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -3.26% \u2014 typical relative to this stock's own typical volatility (expected ~7.36%, 0.44x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past 2 weeks: 16.35% \u2014 typical relative to this stock's own typical volatility (expected ~23.27%, 0.7x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 30.18% \u2014 typical relative to this stock's own typical volatility (expected ~33.72%, 0.9x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past year: 191.36% \u2014 elevated relative to this stock's own typical volatility (expected ~116.80%, 1.64x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 781.33,
+    "change_pct": 0.96,
+    "as_of": "2026-12-22 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "MU",
+   "headlines": [
+    {
+     "headline": "Why Apple Remains Matt Maley\u2019s Favorite Big Tech Stock",
+     "summary": "Miller Tabak chief market strategist Matt Maley sees room for a deeper market pullback, even as he identifies stocks he would buy.",
+     "datetime": 1797978090,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=53706c199f15d7422ba88063bfd20fe4d802995bd91205bf08770db4b05b0fe5"
+    },
+    {
+     "headline": "Wall Street weighs the fallout from new AI chip restrictions",
+     "summary": "Yahoo Finance's Julie Hyman and Brooke DiPalma take investors through the closing bell, breaking down the market fallout from the House's passage of the Export Controls Modernization Act and what...",
+     "datetime": 1797974374,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=13c52e91fdbe9cce942b0c444d555a0d0cb23125fff2121901c4f5f4dc399931"
+    },
+    {
+     "headline": "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today",
+     "summary": "We were never going to jingle all the way into 2027 on an extended Santa Claus rally. Perhaps today's price action is a refreshing pause.",
+     "datetime": 1797973859,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=6acfdab75868073ada33f8cd3d4a27f729db9cc041b4df419196d49a99893d3c"
+    },
+    {
+     "headline": "SanDisk Stock (SNDK) Looks Too Cheap Despite NAND Fears",
+     "summary": "I think SanDisk (SNDK) stock looks too cheap, trading near 3.25x forward earnings, in the midst of fears of a downturn in NAND memory prices. As distributors rushed to clear inventory, some of the...",
+     "datetime": 1797972780,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=52ea487d20f9e0d7798687c1bbeea67e01aeca4992a7fc12e3a419933e23b18e"
+    },
+    {
+     "headline": "Three 401(k) Rollover Choices That Are Hard To Undo",
+     "summary": "If you have left your job or plan to soon, the largest pile of money you own may sit in your old employer's retirement plan. Moving it into an IRA, an individual retirement account you control, is...",
+     "datetime": 1797972004,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b32811db0da58900be4e765197f56b5b70b1521030837747c77182b6d01f0db5"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "MU",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 56.4,
+   "iv_chain_percentile": 4,
+   "skew_points": -0.1,
+   "put_call_ratio": 0.86,
+   "total_put_oi": 23174,
+   "total_call_oi": 27086
+  },
+  "get_options_positioning": {
+   "ticker": "MU",
+   "spot": 773.91,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 730.0,
+   "resistance_walls": [
+    {
+     "strike": 1000.0,
+     "open_interest": 2633
+    },
+    {
+     "strike": 950.0,
+     "open_interest": 1630
+    },
+    {
+     "strike": 590.0,
+     "open_interest": 1010
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 440.0,
+     "open_interest": 2157
+    },
+    {
+     "strike": 680.0,
+     "open_interest": 2146
+    },
+    {
+     "strike": 720.0,
+     "open_interest": 1121
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 56.4
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 23,
+     "atm_iv_pct": 57.6
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 30,
+     "atm_iv_pct": 55.7
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 1020.0,
+     "volume": 200,
+     "open_interest": 4,
+     "vol_oi_ratio": 50.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 840.0,
+     "volume": 2322,
+     "open_interest": 215,
+     "vol_oi_ratio": 10.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 770.0,
+     "volume": 214,
+     "open_interest": 101,
+     "vol_oi_ratio": 2.1,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 745.0,
+     "volume": 239,
+     "open_interest": 127,
+     "vol_oi_ratio": 1.9,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 1060.0,
+     "volume": 260,
+     "open_interest": 149,
+     "vol_oi_ratio": 1.7,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 20122,
+   "otm_put_oi": 19938,
+   "positioning_lean_score": 0.0,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "MU",
+   "as_of": "2026-12-23",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-12-09",
+     "days_ago": 14,
+     "firm": "RBC Capital",
+     "action": "maintained",
+     "from_grade": "Outperform",
+     "to_grade": "Outperform",
+     "price_target_from": 1500.0,
+     "price_target_to": 1000.0,
+     "is_rating_change": false,
+     "description": "RBC Capital maintained its Outperform rating on MU and cut its price target from $1500.0 to $1000.0"
+    },
+    {
+     "date": "2026-12-08",
+     "days_ago": 15,
+     "firm": "Stifel",
+     "action": "maintained",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 1500.0,
+     "price_target_to": 1000.0,
+     "is_rating_change": false,
+     "description": "Stifel maintained its Buy rating on MU and cut its price target from $1500.0 to $1000.0"
+    },
+    {
+     "date": "2026-12-07",
+     "days_ago": 16,
+     "firm": "Mizuho",
+     "action": "maintained",
+     "from_grade": "Outperform",
+     "to_grade": "Outperform",
+     "price_target_from": 1400.0,
+     "price_target_to": 1100.0,
+     "is_rating_change": false,
+     "description": "Mizuho maintained its Outperform rating on MU and cut its price target from $1400.0 to $1100.0"
+    },
+    {
+     "date": "2026-12-07",
+     "days_ago": 16,
+     "firm": "Bernstein",
+     "action": "downgrade",
+     "from_grade": "Outperform",
+     "to_grade": "Market Perform",
+     "price_target_from": 1300.0,
+     "price_target_to": 760.0,
+     "is_rating_change": true,
+     "description": "Bernstein downgraded MU from Outperform to Market Perform and cut its price target from $1300.0 to $760.0"
+    },
+    {
+     "date": "2026-12-03",
+     "days_ago": 20,
+     "firm": "Goldman Sachs",
+     "action": "upgrade",
+     "from_grade": "Neutral",
+     "to_grade": "Buy",
+     "price_target_from": 1250.0,
+     "price_target_to": 1100.0,
+     "is_rating_change": true,
+     "description": "Goldman Sachs upgraded MU from Neutral to Buy and cut its price target from $1250.0 to $1100.0"
+    }
+   ],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.98,
+    "verdict": "leaning bullish",
+    "analysts": 48,
+    "counts": {
+     "strongBuy": 9,
+     "buy": 33,
+     "hold": 5,
+     "sell": 0,
+     "strongSell": 1
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.94 to 1.98)"
+   },
+   "price_target": {
+    "mean": 1298.69,
+    "median": 1200.0,
+    "high": 3000.0,
+    "low": 361.0,
+    "current_price": 773.91,
+    "dispersion_pct": 203.2,
+    "upside_vs_mean_pct": 67.8,
+    "upside_vs_median_pct": 55.1
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "MU",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-22",
+   "sector_session_date": "2026-12-22",
+   "comparison": {
+    "1d": {
+     "stock_change_pct": -3.26,
+     "sector_etf_change_pct": -2.28,
+     "relative_to_sector_pct": -0.98
+    },
+    "1w": {
+     "stock_change_pct": 4.12,
+     "sector_etf_change_pct": 8.55,
+     "relative_to_sector_pct": -4.43
+    },
+    "1mo": {
+     "stock_change_pct": 30.18,
+     "sector_etf_change_pct": 10.72,
+     "relative_to_sector_pct": 19.46
+    },
+    "ytd": {
+     "stock_change_pct": 145.54,
+     "sector_etf_change_pct": 14.75,
+     "relative_to_sector_pct": 130.79
+    },
+    "2w": {
+     "stock_change_pct": 16.35,
+     "sector_etf_change_pct": 3.41,
+     "relative_to_sector_pct": 12.94
+    },
+    "1y": {
+     "stock_change_pct": 191.36,
+     "sector_etf_change_pct": 14.69,
+     "relative_to_sector_pct": 176.67
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.0,
+   "vix_prev_close": 17.39,
+   "vix_change": -0.39,
+   "vix_date": "2026-12-21",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.42,
+   "sp500_date": "2026-12-22"
+  },
+  "get_events": {
+   "ticker": "MU",
+   "as_of": "2026-12-23",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 35,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-16",
+     "description": "MU Q2 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 83,
+     "eps_estimate": 44.8094
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-17",
+     "description": "MU reported Q1 2027 earnings after the close \u2014 EPS 39.93 vs 39.4917 expected (beat, +1.1%)",
+     "source": "finnhub",
+     "days_ago": 6,
+     "eps_actual": 39.93,
+     "eps_estimate": 39.4917,
+     "surprise": "beat",
+     "surprise_pct": 1.1,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

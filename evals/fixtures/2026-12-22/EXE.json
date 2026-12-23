@@ -1,0 +1,315 @@
+{
+ "schema": 1,
+ "ticker": "EXE",
+ "trading_day": "2026-12-22",
+ "captured_at": "2026-12-23T01:36:01+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 4.96,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 4.96% \u2014 unusual relative to this stock's own typical volatility (expected ~1.93%, 2.57x), but elevated in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 6.48% \u2014 elevated for this stock (about 1.5x its normal move for that span, expected ~4.31%)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "EXE",
+   "price": 85.89,
+   "prev_close": 81.83,
+   "change_pct": 4.96,
+   "session_date": "2026-12-22",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 30.6,
+   "changes_pct": {
+    "1d": 4.96,
+    "1w": 6.48,
+    "2w": 2.47,
+    "1mo": 5.68,
+    "1y": -19.1,
+    "ytd": -19.86
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 4.96% \u2014 unusual relative to this stock's own typical volatility (expected ~1.93%, 2.57x), but elevated in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 6.48% \u2014 elevated for this stock (about 1.5x its normal move for that span, expected ~4.31%)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 87.6,
+    "change_pct": 1.99,
+    "as_of": "2026-12-22 16:26 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "EXE",
+   "headlines": [
+    {
+     "headline": "EQT: There Are Better Options After The Merger With Range Resources (Rating Downgrade)",
+     "summary": "EQT's Range merger would create over 9 Bcf/d of production, while projected 2027 free cash flow implies a 7.5% yield amid gas-price risk.",
+     "datetime": 1797969762,
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=6adf3f69d99a7935a72ef239e52a6cb620aa7da577919ee8431867134ab0e824"
+    },
+    {
+     "headline": "Expand Energy (EXE) Stock May Be A Bargain As Board LNG News Lands",
+     "summary": "Expand Energy has had a mixed ride, with a share price that is well up over five years yet down sharply this year, which naturally raises the question of whether the current valuation still lines up...",
+     "datetime": 1797682155,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3d9dacc63675a87243bab5a281eb27122ec22c8d6fe6dcd9c9d344d1aa42b497"
+    },
+    {
+     "headline": "10 Energy Stocks Hedge Funds Are Buying Hand Over Fist Before 2027",
+     "summary": "Energy has been the best-performing sector this year, surging by almost 24% since the beginning of 2026. This compares to almost flat gains delivered by the wider market this year. This is due to the...",
+     "datetime": 1797468275,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=aeda899b19f42b8d210ce82a8e424c01f3f75f2365e6d9fe7dae70f8dab80a4b"
+    },
+    {
+     "headline": "Expand Energy Corporation Names William Lin to Board of Directors",
+     "summary": "Global energy and LNG leader brings over 30 years of experience across the natural gas value chainSPRING, Texas, Dec. 16, 2026 (GLOBE NEWSWIRE) -- Expand Energy Corporation (NASDAQ: EXE) (\u201cExpand...",
+     "datetime": 1797455400,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=29f9a8799b05d044498ee06a6eea31ae13528b357b8dfc7c35fbc460fc0c85c6"
+    },
+    {
+     "headline": "Truist Securities Maintains Buy on Expand Energy, Lowers Price Target to $117",
+     "summary": "Truist Securities  analyst Gabe Daoud   maintains Expand Energy (NASDAQ:EXE) with a Buy and lowers the price target from $122 to $117.",
+     "datetime": 1797425525,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=5d3c709d5c32ed16e3dbf2ae55fd5d45328a5e33dcc52361c6b25fbb158f4b6d"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "EXE",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 35.1,
+   "iv_chain_percentile": 13,
+   "skew_points": 0.7,
+   "put_call_ratio": 2.38,
+   "total_put_oi": 221,
+   "total_call_oi": 93
+  },
+  "get_options_positioning": {
+   "ticker": "EXE",
+   "spot": 85.89,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 82.0,
+   "resistance_walls": [
+    {
+     "strike": 90.0,
+     "open_interest": 30
+    },
+    {
+     "strike": 81.0,
+     "open_interest": 19
+    },
+    {
+     "strike": 95.0,
+     "open_interest": 14
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 78.0,
+     "open_interest": 96
+    },
+    {
+     "strike": 80.0,
+     "open_interest": 75
+    },
+    {
+     "strike": 73.0,
+     "open_interest": 21
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 35.1
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 23,
+     "atm_iv_pct": 34.7
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 30,
+     "atm_iv_pct": 35.6
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 83.0,
+     "volume": 151,
+     "open_interest": 0,
+     "vol_oi_ratio": 151.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 78.0,
+     "volume": 109,
+     "open_interest": 96,
+     "vol_oi_ratio": 1.1,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 58,
+   "otm_put_oi": 219,
+   "positioning_lean_score": -0.58,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "EXE",
+   "as_of": "2026-12-23",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-12-01",
+     "days_ago": 22,
+     "firm": "Evercore ISI Group",
+     "action": "initiated coverage",
+     "from_grade": null,
+     "to_grade": "In-Line",
+     "price_target_from": null,
+     "price_target_to": 103.0,
+     "is_rating_change": false,
+     "description": "Evercore ISI Group initiated coverage of EXE at In-Line with a $103.0 price target"
+    },
+    {
+     "date": "2026-11-30",
+     "days_ago": 23,
+     "firm": "Raymond James",
+     "action": "maintained",
+     "from_grade": "Strong Buy",
+     "to_grade": "Strong Buy",
+     "price_target_from": 141.0,
+     "price_target_to": 138.0,
+     "is_rating_change": false,
+     "description": "Raymond James maintained its Strong Buy rating on EXE and cut its price target from $141.0 to $138.0"
+    }
+   ],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.03,
+    "verdict": "leaning bullish",
+    "analysts": 30,
+    "counts": {
+     "strongBuy": 6,
+     "buy": 17,
+     "hold": 7,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.0 to 2.03)"
+   },
+   "price_target": {
+    "mean": 115.13,
+    "median": 112.0,
+    "high": 153.0,
+    "low": 92.0,
+    "current_price": 85.89,
+    "dispersion_pct": 53.0,
+    "upside_vs_mean_pct": 34.0,
+    "upside_vs_median_pct": 30.4
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "EXE",
+   "sector": "Energy",
+   "sector_etf": "XLE",
+   "stock_session_date": "2026-12-22",
+   "sector_session_date": "2026-12-22",
+   "comparison": {
+    "1d": {
+     "stock_change_pct": 4.96,
+     "sector_etf_change_pct": 1.49,
+     "relative_to_sector_pct": 3.47
+    },
+    "1w": {
+     "stock_change_pct": 6.48,
+     "sector_etf_change_pct": 8.6,
+     "relative_to_sector_pct": -2.12
+    },
+    "1mo": {
+     "stock_change_pct": 5.68,
+     "sector_etf_change_pct": 2.23,
+     "relative_to_sector_pct": 3.45
+    },
+    "ytd": {
+     "stock_change_pct": -19.86,
+     "sector_etf_change_pct": 38.19,
+     "relative_to_sector_pct": -58.05
+    },
+    "2w": {
+     "stock_change_pct": 2.47,
+     "sector_etf_change_pct": -1.28,
+     "relative_to_sector_pct": 3.75
+    },
+    "1y": {
+     "stock_change_pct": -19.1,
+     "sector_etf_change_pct": 44.17,
+     "relative_to_sector_pct": -63.27
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.0,
+   "vix_prev_close": 17.39,
+   "vix_change": -0.39,
+   "vix_date": "2026-12-21",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.42,
+   "sp500_date": "2026-12-22"
+  },
+  "get_events": {
+   "ticker": "EXE",
+   "as_of": "2026-12-23",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 35,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-15",
+     "description": "EXE Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 54,
+     "eps_estimate": 1.9807,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-11-12",
+     "source": "yfinance",
+     "description": "EXE went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 41
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

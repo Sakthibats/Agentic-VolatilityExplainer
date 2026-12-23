@@ -1,0 +1,324 @@
+{
+ "schema": 1,
+ "ticker": "SNPS",
+ "trading_day": "2026-12-22",
+ "captured_at": "2026-12-23T01:36:20+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -10.68,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -10.68% \u2014 unusual for this stock (about 2.81x its normal move for that span, expected ~3.80%)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "SNPS",
+   "price": 422.1,
+   "prev_close": 472.57,
+   "change_pct": -10.68,
+   "session_date": "2026-12-22",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 60.3,
+   "changes_pct": {
+    "1d": -10.68,
+    "1w": -5.62,
+    "2w": 0.55,
+    "1mo": 6.55,
+    "1y": -8.98,
+    "ytd": -12.14
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -10.68% \u2014 unusual for this stock (about 2.81x its normal move for that span, expected ~3.80%)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 423.57,
+    "change_pct": 0.35,
+    "as_of": "2026-12-22 19:21 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "SNPS",
+   "headlines": [
+    {
+     "headline": "Former Ansys and Synopsys Chief Technologist Dr. Dipankar Choudhury Joins BlueChips",
+     "summary": "BlueChips appoints Dr. Dipankar Choudhury to its advisory board to guide commercial strategy and technical integration of BlueChips\u00ae Zero Trust Numerics architecture into engineering workflows.NEW...",
+     "datetime": 1797961020,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=aa2b81e99f9253384b75976345a2ac2b117e7d0c7779bd5d1ac333718d777a70"
+    },
+    {
+     "headline": "Nebius Sinks 7% as Chip Export Curbs Overshadow $778 Million Israel Deal: \u201cCritical Milestone\u201d",
+     "summary": "Key TakeawaysNebius fell 7% today as AI stocks sold off on new China chip export curbs. The drop overshadowed its six-year, $778 million AI compute deal with Israel\u2019s government.",
+     "datetime": 1797960911,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=873b135c6423142f5d831ef619b6b383661f0eca42d6b50ef7030a93e2a9697d"
+    },
+    {
+     "headline": "CleanSpark Sinks 7% as KBW Cuts Target on Quantum Fears: \u201cCryptographic Uncertainty Keeps Us Sidelined\u201d",
+     "summary": "Key TakeawaysCleanSpark fell 7% after Keefe, Bruyette & Woods cut its price target to $7. 50 from $9.",
+     "datetime": 1797955947,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=911d20352855c10ce2353eff01924a5eb01a5b23f2d6c99a8089afa6e3d51a62"
+    },
+    {
+     "headline": "Cadence's Margin Pressure: Can AI Revenue Offset Rising Investments?",
+     "summary": "CDNS sees agentic AI monetization and improving Hexagon D&E profitability supporting future margin expansion despite ongoing investments.",
+     "datetime": 1797940800,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=990b64a143e91f01f4e4ab62e05f9a9fe0607cda07ac6d037b005839176c769d"
+    },
+    {
+     "headline": "Meta Stock and 2 AI Infrastructure Leaders Backed by Data Center Spending",
+     "summary": "AI is no longer a distant theme for UK policy papers, it is starting to reshape tax debates, labour markets and how global tech heavyweights are judged. That mix of opportunity and policy risk can...",
+     "datetime": 1797930582,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=6f8771043f9caa4371c0ba7b3b0f732bb43da64cbd859a7a461f6da31fac610f"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "SNPS",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 49.3,
+   "iv_chain_percentile": 3,
+   "skew_points": 3.5,
+   "put_call_ratio": 1.0,
+   "total_put_oi": 744,
+   "total_call_oi": 744
+  },
+  "get_options_positioning": {
+   "ticker": "SNPS",
+   "spot": 422.1,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 430.0,
+   "resistance_walls": [
+    {
+     "strike": 530.0,
+     "open_interest": 116
+    },
+    {
+     "strike": 430.0,
+     "open_interest": 106
+    },
+    {
+     "strike": 440.0,
+     "open_interest": 86
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 385.0,
+     "open_interest": 265
+    },
+    {
+     "strike": 390.0,
+     "open_interest": 96
+    },
+    {
+     "strike": 395.0,
+     "open_interest": 94
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 49.3
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 23,
+     "atm_iv_pct": 47.9
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 30,
+     "atm_iv_pct": 49.2
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [],
+   "otm_call_oi": 604,
+   "otm_put_oi": 593,
+   "positioning_lean_score": 0.01,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "SNPS",
+   "as_of": "2026-12-23",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-12-09",
+     "days_ago": 14,
+     "firm": "Rosenblatt",
+     "action": "maintained",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 620.0,
+     "price_target_to": 640.0,
+     "is_rating_change": false,
+     "description": "Rosenblatt maintained its Buy rating on SNPS and raised its price target from $620.0 to $640.0"
+    },
+    {
+     "date": "2026-12-09",
+     "days_ago": 14,
+     "firm": "Needham",
+     "action": "reiterated",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 620.0,
+     "price_target_to": 620.0,
+     "is_rating_change": false,
+     "description": "Needham reiterated its Buy rating on SNPS with a $620.0 price target"
+    },
+    {
+     "date": "2026-12-08",
+     "days_ago": 15,
+     "firm": "Rosenblatt",
+     "action": "maintained",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 620.0,
+     "price_target_to": 620.0,
+     "is_rating_change": false,
+     "description": "Rosenblatt maintained its Buy rating on SNPS with a $620.0 price target"
+    },
+    {
+     "date": "2026-12-07",
+     "days_ago": 16,
+     "firm": "Baird",
+     "action": "maintained",
+     "from_grade": "Outperform",
+     "to_grade": "Outperform",
+     "price_target_from": 560.0,
+     "price_target_to": 650.0,
+     "is_rating_change": false,
+     "description": "Baird maintained its Outperform rating on SNPS and raised its price target from $560.0 to $650.0"
+    }
+   ],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.92,
+    "verdict": "leaning bullish",
+    "analysts": 26,
+    "counts": {
+     "strongBuy": 4,
+     "buy": 20,
+     "hold": 2,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.92 to 1.92)"
+   },
+   "price_target": {
+    "mean": 595.07,
+    "median": 600.0,
+    "high": 700.0,
+    "low": 475.0,
+    "current_price": 422.1,
+    "dispersion_pct": 37.8,
+    "upside_vs_mean_pct": 41.0,
+    "upside_vs_median_pct": 42.1
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "SNPS",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-22",
+   "sector_session_date": "2026-12-22",
+   "comparison": {
+    "1d": {
+     "stock_change_pct": -10.68,
+     "sector_etf_change_pct": -2.28,
+     "relative_to_sector_pct": -8.4
+    },
+    "1w": {
+     "stock_change_pct": -5.62,
+     "sector_etf_change_pct": 8.55,
+     "relative_to_sector_pct": -14.17
+    },
+    "1mo": {
+     "stock_change_pct": 6.55,
+     "sector_etf_change_pct": 10.72,
+     "relative_to_sector_pct": -4.17
+    },
+    "ytd": {
+     "stock_change_pct": -12.14,
+     "sector_etf_change_pct": 14.75,
+     "relative_to_sector_pct": -26.89
+    },
+    "2w": {
+     "stock_change_pct": 0.55,
+     "sector_etf_change_pct": 3.41,
+     "relative_to_sector_pct": -2.86
+    },
+    "1y": {
+     "stock_change_pct": -8.98,
+     "sector_etf_change_pct": 14.69,
+     "relative_to_sector_pct": -23.67
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.0,
+   "vix_prev_close": 17.39,
+   "vix_change": -0.39,
+   "vix_date": "2026-12-21",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.42,
+   "sp500_date": "2026-12-22"
+  },
+  "get_events": {
+   "ticker": "SNPS",
+   "as_of": "2026-12-23",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 35,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-23",
+     "description": "SNPS Q1 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 62,
+     "eps_estimate": 5.3829
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-08",
+     "description": "SNPS reported Q4 2026 earnings after the close \u2014 EPS 4.42 vs 4.2087 expected (beat, +5.0%)",
+     "source": "finnhub",
+     "days_ago": 15,
+     "eps_actual": 4.42,
+     "eps_estimate": 4.2087,
+     "surprise": "beat",
+     "surprise_pct": 5.0,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

@@ -1,0 +1,310 @@
+{
+ "schema": 1,
+ "ticker": "AAPL",
+ "trading_day": "2026-12-22",
+ "captured_at": "2026-12-23T01:35:08+00:00",
+ "selected_as": "control",
+ "change_pct": -0.14,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "AAPL",
+   "price": 341.54,
+   "prev_close": 342.01,
+   "change_pct": -0.14,
+   "session_date": "2026-12-22",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 22.6,
+   "changes_pct": {
+    "1d": -0.14,
+    "1w": 4.23,
+    "2w": -3.53,
+    "1mo": -0.3,
+    "1y": 25.23,
+    "ytd": 26.46
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 341.01,
+    "change_pct": -0.16,
+    "as_of": "2026-12-22 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "AAPL",
+   "headlines": [
+    {
+     "headline": "Is Apple (AAPL) Fully Valued As AI Devices And Services Lift Sentiment?",
+     "summary": "Apple (AAPL) is back in the spotlight after a strong 2026, with investors zeroing in on how its AI infused hardware launches, services push and disciplined spending tie into today\u2019s premium share...",
+     "datetime": 1797984792,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=1403b9e30054d8faab0f5a5f8f6ec2d31f8bb0c98826f1a1864301e02f7fd466"
+    },
+    {
+     "headline": "5 Most Valuable Companies in the World Right Now",
+     "summary": "Technology\u2019s rise, fueled by artificial intelligence, digital services and demand for more computing power, has dominated stock market performance over the past decade, leading to a reshuffling among...",
+     "datetime": 1797981390,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=10d8eff31d3c2ff3600c7b811e2b7cd64ddef8f831551d6f0b3319a6d36c8fc4"
+    },
+    {
+     "headline": "Why Apple Remains Matt Maley\u2019s Favorite Big Tech Stock",
+     "summary": "Miller Tabak chief market strategist Matt Maley sees room for a deeper market pullback, even as he identifies stocks he would buy.",
+     "datetime": 1797978090,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=53706c199f15d7422ba88063bfd20fe4d802995bd91205bf08770db4b05b0fe5"
+    },
+    {
+     "headline": "The Firm Behind American Funds Runs a $38 Billion Dividend ETF. It Has Beaten the S&P 500 Since Its 2022 Launch.",
+     "summary": "Capital Group, the firm behind American Funds, runs a $38 billion dividend ETF that has beaten the S&P 500 since 2022. See how CGDV works, what it costs and its risks.",
+     "datetime": 1797975201,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e7242445879b085075309dc3ae7f64af5d523378bdeed9362a676d18f9101448"
+    },
+    {
+     "headline": "Is 65 Too Late For A Roth Conversion?",
+     "summary": "You've stopped working, or will soon, and most of your savings sit in a traditional IRA or workplace plan that has never been taxed. All of it will be taxed when it comes out, by you or by your...",
+     "datetime": 1797972004,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=cd6d6b533bbc136d1a9b9e86b1d74dd48922ce48a8c11526006da94ce14d1aab"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "AAPL",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 21.6,
+   "iv_chain_percentile": 2,
+   "skew_points": 3.6,
+   "put_call_ratio": 0.73,
+   "total_put_oi": 24828,
+   "total_call_oi": 33795
+  },
+  "get_options_positioning": {
+   "ticker": "AAPL",
+   "spot": 341.54,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 330.0,
+   "resistance_walls": [
+    {
+     "strike": 370.0,
+     "open_interest": 5219
+    },
+    {
+     "strike": 350.0,
+     "open_interest": 3885
+    },
+    {
+     "strike": 360.0,
+     "open_interest": 3085
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 180.0,
+     "open_interest": 5243
+    },
+    {
+     "strike": 330.0,
+     "open_interest": 2598
+    },
+    {
+     "strike": 300.0,
+     "open_interest": 2480
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 21.6
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 23,
+     "atm_iv_pct": 22.4
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 30,
+     "atm_iv_pct": 22.5
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 175.0,
+     "volume": 1949,
+     "open_interest": 5,
+     "vol_oi_ratio": 389.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 310.0,
+     "volume": 644,
+     "open_interest": 121,
+     "vol_oi_ratio": 5.3,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 190.0,
+     "volume": 160,
+     "open_interest": 77,
+     "vol_oi_ratio": 2.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 335.0,
+     "volume": 365,
+     "open_interest": 379,
+     "vol_oi_ratio": 1.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 360.0,
+     "volume": 1260,
+     "open_interest": 3085,
+     "vol_oi_ratio": 0.4,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 22517,
+   "otm_put_oi": 20560,
+   "positioning_lean_score": 0.05,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "AAPL",
+   "as_of": "2026-12-23",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.48,
+    "verdict": "leaning bullish",
+    "analysts": 44,
+    "counts": {
+     "strongBuy": 6,
+     "buy": 20,
+     "hold": 12,
+     "sell": 3,
+     "strongSell": 3
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.5 to 2.48)"
+   },
+   "price_target": {
+    "mean": 350.33,
+    "median": 360.0,
+    "high": 425.0,
+    "low": 250.0,
+    "current_price": 341.54,
+    "dispersion_pct": 50.0,
+    "upside_vs_mean_pct": 2.6,
+    "upside_vs_median_pct": 5.4
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "AAPL",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-22",
+   "sector_session_date": "2026-12-22",
+   "comparison": {
+    "1d": {
+     "stock_change_pct": -0.14,
+     "sector_etf_change_pct": -2.28,
+     "relative_to_sector_pct": 2.14
+    },
+    "1w": {
+     "stock_change_pct": 4.23,
+     "sector_etf_change_pct": 8.55,
+     "relative_to_sector_pct": -4.32
+    },
+    "1mo": {
+     "stock_change_pct": -0.3,
+     "sector_etf_change_pct": 10.72,
+     "relative_to_sector_pct": -11.02
+    },
+    "ytd": {
+     "stock_change_pct": 26.46,
+     "sector_etf_change_pct": 14.75,
+     "relative_to_sector_pct": 11.71
+    },
+    "2w": {
+     "stock_change_pct": -3.53,
+     "sector_etf_change_pct": 3.41,
+     "relative_to_sector_pct": -6.94
+    },
+    "1y": {
+     "stock_change_pct": 25.23,
+     "sector_etf_change_pct": 14.69,
+     "relative_to_sector_pct": 10.54
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.0,
+   "vix_prev_close": 17.39,
+   "vix_change": -0.39,
+   "vix_date": "2026-12-21",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.42,
+   "sp500_date": "2026-12-22"
+  },
+  "get_events": {
+   "ticker": "AAPL",
+   "as_of": "2026-12-23",
+   "events": [
+    {
+     "type": "earnings",
+     "date": "2027-01-27",
+     "description": "AAPL Q1 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 35,
+     "eps_estimate": 2.9602
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 35,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-11-12",
+     "source": "yfinance",
+     "description": "AAPL went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 41
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

@@ -1,0 +1,313 @@
+{
+ "schema": 1,
+ "ticker": "MSTR",
+ "trading_day": "2026-12-22",
+ "captured_at": "2026-12-23T01:35:48+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 6.09,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 6.09% \u2014 typical relative to this stock's own typical volatility (expected ~6.67%, 0.91x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "this week: 8.37% \u2014 typical relative to this stock's own typical volatility (expected ~14.92%, 0.56x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past month: -20.94% \u2014 typical relative to this stock's own typical volatility (expected ~30.57%, 0.68x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past year: -62.68% \u2014 typical relative to this stock's own typical volatility (expected ~105.90%, 0.59x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "MSTR",
+   "price": 61.51,
+   "prev_close": 57.98,
+   "change_pct": 6.09,
+   "session_date": "2026-12-22",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 105.9,
+   "changes_pct": {
+    "1d": 6.09,
+    "1w": 8.37,
+    "2w": -4.49,
+    "1mo": -20.94,
+    "1y": -62.68,
+    "ytd": -60.86
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 6.09% \u2014 typical relative to this stock's own typical volatility (expected ~6.67%, 0.91x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "this week: 8.37% \u2014 typical relative to this stock's own typical volatility (expected ~14.92%, 0.56x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past month: -20.94% \u2014 typical relative to this stock's own typical volatility (expected ~30.57%, 0.68x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past year: -62.68% \u2014 typical relative to this stock's own typical volatility (expected ~105.90%, 0.59x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 62.66,
+    "change_pct": 1.87,
+    "as_of": "2026-12-22 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "MSTR",
+   "headlines": [
+    {
+     "headline": "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research",
+     "summary": "Investing.com -- Crypto-linked equities and digital asset treasury stocks climbed in after-hours trading Tuesday as Bitcoin rallied nearly 9% back over $49,000. The rebound followed the publication...",
+     "datetime": 1797980662,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=1c328c6ee8d62fbe098aef1c294c0bfa46e28fe4eafb5926d27452f608151420"
+    },
+    {
+     "headline": "Roundhill Announces Reverse Split of MSTW ETF",
+     "summary": "Dec. 22, 2026 /PRNewswire/ -- Roundhill Investments has announced it will execute a reverse split of the issued and outstanding shares of the Roundhill MSTR WeeklyPay\u2122 ETF (Cboe BZX: MSTW) (the...",
+     "datetime": 1797976560,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=919c156e9bc275577d86e7718f4c7ac4e8ae956d6fb6c3eef5ad3f331c90229e"
+    },
+    {
+     "headline": "Coinbase is down 58% this year and it's not even the worst crypto stock",
+     "summary": "The largest U.S. crypto stocks lost almost half their value this year while the broader market rose. Here\u2019s what went wrong.",
+     "datetime": 1797973200,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=c839860e1c205c8b270a5f233d3c8a7d52550acd930becde83ba4b3ca76e6de1"
+    },
+    {
+     "headline": "Satoshi's untouched $50B fortune could take 270 years to crack: Saylor",
+     "summary": "Strategy\u2019s Michael Saylor says the coins Bitcoin\u2019s creator left behind are a bounty no one can collect.",
+     "datetime": 1797964800,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b43a4a51008866d86eafc24189520c5a7e8fad7a245c7baaff32427eca6c633e"
+    },
+    {
+     "headline": "Tom Lee Reiterates That Bitmine Is Done Buying Ethereum",
+     "summary": "Tom Lee, Chair of Bitmine Immersion Technology (NYSE: $BMNR), has reiterated that his company is done buying Ethere...",
+     "datetime": 1797953760,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0cd5eaf22b2edfe8cc4148229a549bbd14469422c26b78e1f5a63f64cb26626f"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "MSTR",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 95.3,
+   "iv_chain_percentile": 3,
+   "skew_points": 1.2,
+   "put_call_ratio": 2.12,
+   "total_put_oi": 36474,
+   "total_call_oi": 17191
+  },
+  "get_options_positioning": {
+   "ticker": "MSTR",
+   "spot": 61.51,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 65.0,
+   "resistance_walls": [
+    {
+     "strike": 65.0,
+     "open_interest": 5863
+    },
+    {
+     "strike": 60.0,
+     "open_interest": 1448
+    },
+    {
+     "strike": 110.0,
+     "open_interest": 1226
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 40.0,
+     "open_interest": 8166
+    },
+    {
+     "strike": 45.0,
+     "open_interest": 6530
+    },
+    {
+     "strike": 35.0,
+     "open_interest": 4554
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 95.3
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 23,
+     "atm_iv_pct": 96.7
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 30,
+     "atm_iv_pct": 94.4
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 25.0,
+     "volume": 570,
+     "open_interest": 371,
+     "vol_oi_ratio": 1.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 55.0,
+     "volume": 2033,
+     "open_interest": 1930,
+     "vol_oi_ratio": 1.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 70.0,
+     "volume": 683,
+     "open_interest": 706,
+     "vol_oi_ratio": 1.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 50.0,
+     "volume": 1500,
+     "open_interest": 1997,
+     "vol_oi_ratio": 0.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 60.0,
+     "volume": 362,
+     "open_interest": 1448,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 15037,
+   "otm_put_oi": 28961,
+   "positioning_lean_score": -0.32,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "MSTR",
+   "as_of": "2026-12-23",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.94,
+    "verdict": "leaning bullish",
+    "analysts": 16,
+    "counts": {
+     "strongBuy": 2,
+     "buy": 13,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.94 to 1.94)"
+   },
+   "price_target": {
+    "mean": 204.67,
+    "median": 180.0,
+    "high": 435.0,
+    "low": 75.0,
+    "current_price": 61.51,
+    "dispersion_pct": 175.9,
+    "upside_vs_mean_pct": 232.7,
+    "upside_vs_median_pct": 192.6
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "MSTR",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-22",
+   "sector_session_date": "2026-12-22",
+   "comparison": {
+    "1d": {
+     "stock_change_pct": 6.09,
+     "sector_etf_change_pct": -2.28,
+     "relative_to_sector_pct": 8.37
+    },
+    "1w": {
+     "stock_change_pct": 8.37,
+     "sector_etf_change_pct": 8.55,
+     "relative_to_sector_pct": -0.18
+    },
+    "1mo": {
+     "stock_change_pct": -20.94,
+     "sector_etf_change_pct": 10.72,
+     "relative_to_sector_pct": -31.66
+    },
+    "ytd": {
+     "stock_change_pct": -60.86,
+     "sector_etf_change_pct": 14.75,
+     "relative_to_sector_pct": -75.61
+    },
+    "2w": {
+     "stock_change_pct": -4.49,
+     "sector_etf_change_pct": 3.41,
+     "relative_to_sector_pct": -7.9
+    },
+    "1y": {
+     "stock_change_pct": -62.68,
+     "sector_etf_change_pct": 14.69,
+     "relative_to_sector_pct": -77.37
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.0,
+   "vix_prev_close": 17.39,
+   "vix_change": -0.39,
+   "vix_date": "2026-12-21",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.42,
+   "sp500_date": "2026-12-22"
+  },
+  "get_events": {
+   "ticker": "MSTR",
+   "as_of": "2026-12-23",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 35,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-03",
+     "description": "MSTR Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 42,
+     "eps_estimate": 4.0504,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "schema": 1,
+ "ticker": "WMT",
+ "trading_day": "2026-12-22",
+ "captured_at": "2026-12-23T01:35:15+00:00",
+ "selected_as": "control",
+ "change_pct": 1.05,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "WMT",
+   "price": 122.94,
+   "prev_close": 121.66,
+   "change_pct": 1.05,
+   "session_date": "2026-12-22",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 18.8,
+   "changes_pct": {
+    "1d": 1.05,
+    "1w": 2.14,
+    "2w": -2.47,
+    "1mo": -3.72,
+    "1y": 8.4,
+    "ytd": 9.94
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 122.75,
+    "change_pct": -0.15,
+    "as_of": "2026-12-22 19:28 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "WMT",
+   "headlines": [
+    {
+     "headline": "Pfizer\u2019s Six Percent Dividend Pays Investors To Wait",
+     "summary": "Miller Tabak chief market strategist Matt Maley sees room for a deeper market pullback, even as he identifies stocks he would buy.",
+     "datetime": 1797978090,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=de84a89bf67e61904b399afb193ca9d84aa6b5a33c593bd6a03aed57aa1f6aea"
+    },
+    {
+     "headline": "Costco shares big expansion plans as competition heats up",
+     "summary": "The warehouse club giant has no intention of slowing down.",
+     "datetime": 1797970380,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=fc27e0d31281ce06f88f30258fdd5598b22f58d3051b6ee4222f1ce317dc33cd"
+    },
+    {
+     "headline": "AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022, Mastercard Data Shows",
+     "summary": "U.S. holiday retail spending expanded by roughly 5% to 5.7% in 2026 as digital shopping surged and tech demand offset stubborn price pressures.",
+     "datetime": 1797960976,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=597cc7fcdcfc86145585e55aa5f540ec64cadafc97368df3947f4776fd7d054e"
+    },
+    {
+     "headline": "Retirees Who Put $1,000 in Walmart 20 Years Ago Have Watched It Multiply. Here\u2019s How Much",
+     "summary": "Walmart rewarded patient shareholders for two decades, but its recent run owes less to groceries than to a bet on digital profits. At today's price, can the next 20 years deliver anything close?",
+     "datetime": 1797952669,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=976c02f45bda4c8a67a0ee3a098685ff9552248f5a04fb5b7172ff216d586037"
+    },
+    {
+     "headline": "What Procter & Gamble Stock's AI Marketing Push Means For Shareholders",
+     "summary": "Procter & Gamble recently reported steady organic sales growth, ongoing use of AI driven marketing tools like Brand OS, and continued dividend increases, reinforcing its focus on brand strength,...",
+     "datetime": 1797948676,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=65afb9e7f3bc0f590b37d698fc65210d701eec9802a49598b786e70558a0005f"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "WMT",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 25.5,
+   "iv_chain_percentile": 2,
+   "skew_points": 2.1,
+   "put_call_ratio": 3.09,
+   "total_put_oi": 13396,
+   "total_call_oi": 4337
+  },
+  "get_options_positioning": {
+   "ticker": "WMT",
+   "spot": 122.94,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 125.0,
+   "resistance_walls": [
+    {
+     "strike": 136.0,
+     "open_interest": 720
+    },
+    {
+     "strike": 125.0,
+     "open_interest": 459
+    },
+    {
+     "strike": 131.0,
+     "open_interest": 327
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 117.0,
+     "open_interest": 6935
+    },
+    {
+     "strike": 118.0,
+     "open_interest": 4322
+    },
+    {
+     "strike": 120.0,
+     "open_interest": 350
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 25.5
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 23,
+     "atm_iv_pct": 23.4
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 30,
+     "atm_iv_pct": 24.8
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 113.0,
+     "volume": 118,
+     "open_interest": 8,
+     "vol_oi_ratio": 14.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 130.0,
+     "volume": 108,
+     "open_interest": 135,
+     "vol_oi_ratio": 0.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 125.0,
+     "volume": 145,
+     "open_interest": 459,
+     "vol_oi_ratio": 0.3,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 3885,
+   "otm_put_oi": 12424,
+   "positioning_lean_score": -0.52,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "WMT",
+   "as_of": "2026-12-23",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-11-23",
+     "days_ago": 30,
+     "firm": "Guggenheim",
+     "action": "maintained",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 130.0,
+     "price_target_to": 140.0,
+     "is_rating_change": false,
+     "description": "Guggenheim maintained its Buy rating on WMT and raised its price target from $130.0 to $140.0"
+    }
+   ],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.93,
+    "verdict": "leaning bullish",
+    "analysts": 44,
+    "counts": {
+     "strongBuy": 10,
+     "buy": 28,
+     "hold": 5,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.95 to 1.93)"
+   },
+   "price_target": {
+    "mean": 136.8,
+    "median": 140.0,
+    "high": 155.0,
+    "low": 81.0,
+    "current_price": 122.94,
+    "dispersion_pct": 54.1,
+    "upside_vs_mean_pct": 11.3,
+    "upside_vs_median_pct": 13.9
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "WMT",
+   "sector": "Consumer Defensive",
+   "sector_etf": "XLP",
+   "stock_session_date": "2026-12-22",
+   "sector_session_date": "2026-12-22",
+   "comparison": {
+    "1d": {
+     "stock_change_pct": 1.05,
+     "sector_etf_change_pct": 0.8,
+     "relative_to_sector_pct": 0.25
+    },
+    "1w": {
+     "stock_change_pct": 2.14,
+     "sector_etf_change_pct": 1.08,
+     "relative_to_sector_pct": 1.06
+    },
+    "1mo": {
+     "stock_change_pct": -3.72,
+     "sector_etf_change_pct": -1.78,
+     "relative_to_sector_pct": -1.94
+    },
+    "ytd": {
+     "stock_change_pct": 9.94,
+     "sector_etf_change_pct": 16.57,
+     "relative_to_sector_pct": -6.63
+    },
+    "2w": {
+     "stock_change_pct": -2.47,
+     "sector_etf_change_pct": -3.41,
+     "relative_to_sector_pct": 0.94
+    },
+    "1y": {
+     "stock_change_pct": 8.4,
+     "sector_etf_change_pct": 15.88,
+     "relative_to_sector_pct": -7.48
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.0,
+   "vix_prev_close": 17.39,
+   "vix_change": -0.39,
+   "vix_date": "2026-12-21",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.42,
+   "sp500_date": "2026-12-22"
+  },
+  "get_events": {
+   "ticker": "WMT",
+   "as_of": "2026-12-23",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 35,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-18",
+     "description": "WMT Q4 2027 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 57,
+     "eps_estimate": 0.7844,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-11",
+     "source": "yfinance",
+     "description": "WMT went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 12
+    },
+    {
+     "type": "earnings",
+     "date": "2026-11-19",
+     "description": "WMT reported quarterly earnings before the open \u2014 EPS 0.65 vs 0.64 expected (beat, +1.6%)",
+     "source": "yfinance",
+     "days_ago": 34,
+     "eps_actual": 0.65,
+     "eps_estimate": 0.64,
+     "surprise": "beat",
+     "surprise_pct": 1.6,
+     "hour": "bmo"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

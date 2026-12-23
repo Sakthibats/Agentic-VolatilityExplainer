@@ -1,0 +1,256 @@
+{
+ "schema": 1,
+ "ticker": "BEKE",
+ "trading_day": "2026-12-22",
+ "captured_at": "2026-12-23T01:35:54+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 5.44,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 5.44% \u2014 unusual relative to this stock's own typical volatility (expected ~1.54%, 3.52x), but elevated in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "BEKE",
+   "price": 19,
+   "prev_close": 18.02,
+   "change_pct": 5.44,
+   "session_date": "2026-12-22",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 24.5,
+   "changes_pct": {
+    "1d": 5.44,
+    "1w": 2.26,
+    "2w": 0.53,
+    "1mo": 6.26,
+    "1y": 20.95,
+    "ytd": 20.5
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 5.44% \u2014 unusual relative to this stock's own typical volatility (expected ~1.54%, 3.52x), but elevated in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 18.92,
+    "change_pct": -0.42,
+    "as_of": "2026-12-22 19:51 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "BEKE",
+   "headlines": [
+    {
+     "headline": "Asian Equities Traded in the US as American Depositary Receipts Fall in Tuesday Trading",
+     "summary": "Asian equities traded in the US as American depositary receipts were falling on Tuesday morning, dow",
+     "datetime": 1797954351,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=2cac09169ac7f7de38d386787a9f38f9a6ea8d50120d06a639568c7903d884d1"
+    },
+    {
+     "headline": "Best Growth Stocks to Buy for December 16th",
+     "summary": "OSCR, BEKE and BLCO made it to the Zacks Rank #1 (Strong Buy) growth stocks list on December 16th, 2026.",
+     "datetime": 1797414600,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=4b050d59eef378083c63758066b9cb0cc6e00e66f3099d24cda3a139740d1cab"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "BEKE",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 46.6,
+   "iv_chain_percentile": 14,
+   "skew_points": -20.1,
+   "put_call_ratio": 0.04,
+   "total_put_oi": 2,
+   "total_call_oi": 51
+  },
+  "get_options_positioning": {
+   "ticker": "BEKE",
+   "spot": 19.0,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 18.0,
+   "resistance_walls": [
+    {
+     "strike": 20.0,
+     "open_interest": 50
+    },
+    {
+     "strike": 19.0,
+     "open_interest": 1
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 18.0,
+     "open_interest": 2
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 46.6
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 23,
+     "atm_iv_pct": 42.5
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 30,
+     "atm_iv_pct": 53.2
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [],
+   "otm_call_oi": 50,
+   "otm_put_oi": 2,
+   "positioning_lean_score": 0.92,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "BEKE",
+   "as_of": "2026-12-23",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-12-02",
+     "days_ago": 21,
+     "firm": "JP Morgan",
+     "action": "maintained",
+     "from_grade": "Overweight",
+     "to_grade": "Overweight",
+     "price_target_from": 25.0,
+     "price_target_to": 26.0,
+     "is_rating_change": false,
+     "description": "JP Morgan maintained its Overweight rating on BEKE and raised its price target from $25.0 to $26.0"
+    }
+   ],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.71,
+    "verdict": "leaning bullish",
+    "analysts": 21,
+    "counts": {
+     "strongBuy": 7,
+     "buy": 13,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.73 to 1.71)"
+   },
+   "price_target": {
+    "mean": 24.72,
+    "median": 25.01,
+    "high": 27.59,
+    "low": 18.9,
+    "current_price": 19.0,
+    "dispersion_pct": 35.2,
+    "upside_vs_mean_pct": 30.1,
+    "upside_vs_median_pct": 31.6
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "BEKE",
+   "sector": "Real Estate",
+   "sector_etf": "XLRE",
+   "stock_session_date": "2026-12-22",
+   "sector_session_date": "2026-12-22",
+   "comparison": {
+    "1d": {
+     "stock_change_pct": 5.44,
+     "sector_etf_change_pct": 0.68,
+     "relative_to_sector_pct": 4.76
+    },
+    "1w": {
+     "stock_change_pct": 2.26,
+     "sector_etf_change_pct": 2.67,
+     "relative_to_sector_pct": -0.41
+    },
+    "1mo": {
+     "stock_change_pct": 6.26,
+     "sector_etf_change_pct": 5.21,
+     "relative_to_sector_pct": 1.05
+    },
+    "ytd": {
+     "stock_change_pct": 20.5,
+     "sector_etf_change_pct": 13.29,
+     "relative_to_sector_pct": 7.21
+    },
+    "2w": {
+     "stock_change_pct": 0.53,
+     "sector_etf_change_pct": 1.36,
+     "relative_to_sector_pct": -0.83
+    },
+    "1y": {
+     "stock_change_pct": 20.95,
+     "sector_etf_change_pct": 14.67,
+     "relative_to_sector_pct": 6.28
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.0,
+   "vix_prev_close": 17.39,
+   "vix_change": -0.39,
+   "vix_date": "2026-12-21",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.42,
+   "sp500_date": "2026-12-22"
+  },
+  "get_events": {
+   "ticker": "BEKE",
+   "as_of": "2026-12-23",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 35,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-15",
+     "description": "BEKE Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 82,
+     "eps_estimate": 0.5743,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-16",
+     "description": "BEKE reported quarterly earnings before the open \u2014 EPS 2.35 vs 1.71 expected (beat, +37.4%)",
+     "source": "yfinance",
+     "days_ago": 37,
+     "eps_actual": 2.35,
+     "eps_estimate": 1.71,
+     "surprise": "beat",
+     "surprise_pct": 37.4,
+     "hour": "bmo"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

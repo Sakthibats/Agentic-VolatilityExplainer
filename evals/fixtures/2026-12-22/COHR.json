@@ -1,0 +1,278 @@
+{
+ "schema": 1,
+ "ticker": "COHR",
+ "trading_day": "2026-12-22",
+ "captured_at": "2026-12-23T01:36:14+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -12.62,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -12.62% \u2014 elevated relative to this stock's own typical volatility (expected ~6.90%, 1.83x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 32.8% \u2014 typical relative to this stock's own typical volatility (expected ~31.64%, 1.04x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past year: 33.79% \u2014 typical relative to this stock's own typical volatility (expected ~109.60%, 0.31x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "COHR",
+   "price": 248.63,
+   "prev_close": 284.54,
+   "change_pct": -12.62,
+   "session_date": "2026-12-22",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 109.6,
+   "changes_pct": {
+    "1d": -12.62,
+    "1w": -1.02,
+    "2w": 7.87,
+    "1mo": 32.8,
+    "1y": 33.79,
+    "ytd": 27.94
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -12.62% \u2014 elevated relative to this stock's own typical volatility (expected ~6.90%, 1.83x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 32.8% \u2014 typical relative to this stock's own typical volatility (expected ~31.64%, 1.04x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past year: 33.79% \u2014 typical relative to this stock's own typical volatility (expected ~109.60%, 0.31x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 250.49,
+    "change_pct": 0.75,
+    "as_of": "2026-12-22 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "COHR",
+   "headlines": [
+    {
+     "headline": "Coherent Stock Is Down 12.6% Has The Bull Case Changed?",
+     "summary": "Coherent reported first quarter fiscal 2027 revenue of US$2,370.3m, with Datacenter & Communications contributing 82% of sales and strong demand from AI infrastructure customers supporting the...",
+     "datetime": 1797984817,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=afb5e96995bba4e36165c90d1ded0a487354b6de4442376a690da1e1f149d3e0"
+    },
+    {
+     "headline": "Bank of America flips bullish on a fallen tech stock for 2027",
+     "summary": "Coherent\u2019s record revenue and nearly full order book changed the outlook.",
+     "datetime": 1797980820,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=78f163cee70cb820b0a9aba6301582f23cefc093b70f578269fcd052302deea8"
+    },
+    {
+     "headline": "Coherent Sinks 13%, Astera Labs Down 7% as House Unanimously Passes Chip Export Curbs",
+     "summary": "Key TakeawaysCoherent fell 13% today after the House voted 331-0 to send chip-export curbs to President Trump, and Astera Labs and Applied Optoelectronics fell with it. The bill covers the most...",
+     "datetime": 1797966689,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e2d52f96aa4a4c2853236f70d81dea99170635d2ffd12dab97995a754bc577a2"
+    },
+    {
+     "headline": "CFO Stefan Murry Sold About $147,000 of Applied Optoelectronics Stock This Month. Today It\u2019s Sinking 10% as China Chip Curbs Hit Optical Stocks",
+     "summary": "A modest insider sale now looks awkward as new export legislation jolts the AI optics trade. With plants in China and rivals still sitting on big gains, one optical name faces a test the others may...",
+     "datetime": 1797965607,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=08e71cbc6aa9c2b570cb95bc87611a63147f291a8dc5da7c483ad7c7ba179b09"
+    },
+    {
+     "headline": "AXT Is Down 76% From Its May High, Even Though Demand Is \u201cOutpacing Supply.\u201d Time to Buy?",
+     "summary": "Key TakeawaysAXT stock is down 76% from its May 26 high as AI optical stocks such as Applied Optoelectronics, Lumentum and Coherent sold off. AXT\u2019s business went the other way, with third-quarter...",
+     "datetime": 1797960982,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=7768761f0c6d7f626418d56eb7c5684f4762a691524ec7d3709e317805a8ac29"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "COHR",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 72.8,
+   "iv_chain_percentile": 4,
+   "skew_points": 2.2,
+   "put_call_ratio": 0.84,
+   "total_put_oi": 1013,
+   "total_call_oi": 1209
+  },
+  "get_options_positioning": {
+   "ticker": "COHR",
+   "spot": 248.63,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 240.0,
+   "resistance_walls": [
+    {
+     "strike": 300.0,
+     "open_interest": 136
+    },
+    {
+     "strike": 310.0,
+     "open_interest": 98
+    },
+    {
+     "strike": 270.0,
+     "open_interest": 77
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 240.0,
+     "open_interest": 181
+    },
+    {
+     "strike": 210.0,
+     "open_interest": 134
+    },
+    {
+     "strike": 220.0,
+     "open_interest": 106
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 72.8
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 23,
+     "atm_iv_pct": 75.3
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 30,
+     "atm_iv_pct": 73.4
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 275.0,
+     "volume": 104,
+     "open_interest": 53,
+     "vol_oi_ratio": 2.0,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 977,
+   "otm_put_oi": 889,
+   "positioning_lean_score": 0.05,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "COHR",
+   "as_of": "2026-12-23",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.96,
+    "verdict": "leaning bullish",
+    "analysts": 28,
+    "counts": {
+     "strongBuy": 5,
+     "buy": 19,
+     "hold": 4,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 2.04 to 1.96; bearish ratings 0 to 0)"
+   },
+   "price_target": {
+    "mean": 368.96,
+    "median": 350.0,
+    "high": 524.96,
+    "low": 228.0,
+    "current_price": 248.63,
+    "dispersion_pct": 80.5,
+    "upside_vs_mean_pct": 48.4,
+    "upside_vs_median_pct": 40.8
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "COHR",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-22",
+   "sector_session_date": "2026-12-22",
+   "comparison": {
+    "1d": {
+     "stock_change_pct": -12.62,
+     "sector_etf_change_pct": -2.28,
+     "relative_to_sector_pct": -10.34
+    },
+    "1w": {
+     "stock_change_pct": -1.02,
+     "sector_etf_change_pct": 8.55,
+     "relative_to_sector_pct": -9.57
+    },
+    "1mo": {
+     "stock_change_pct": 32.8,
+     "sector_etf_change_pct": 10.72,
+     "relative_to_sector_pct": 22.08
+    },
+    "ytd": {
+     "stock_change_pct": 27.94,
+     "sector_etf_change_pct": 14.75,
+     "relative_to_sector_pct": 13.19
+    },
+    "2w": {
+     "stock_change_pct": 7.87,
+     "sector_etf_change_pct": 3.41,
+     "relative_to_sector_pct": 4.46
+    },
+    "1y": {
+     "stock_change_pct": 33.79,
+     "sector_etf_change_pct": 14.69,
+     "relative_to_sector_pct": 19.1
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.0,
+   "vix_prev_close": 17.39,
+   "vix_change": -0.39,
+   "vix_date": "2026-12-21",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.42,
+   "sp500_date": "2026-12-22"
+  },
+  "get_events": {
+   "ticker": "COHR",
+   "as_of": "2026-12-23",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 35,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-02",
+     "description": "COHR Q2 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 41,
+     "eps_estimate": 2.4547
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}
