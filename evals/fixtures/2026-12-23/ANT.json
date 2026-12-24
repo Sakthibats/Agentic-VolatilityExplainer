@@ -1,0 +1,304 @@
+{
+ "schema": 1,
+ "ticker": "ANT",
+ "trading_day": "2026-12-23",
+ "captured_at": "2026-12-24T01:42:32+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 10.92,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 10.92% \u2014 elevated relative to this stock's own typical volatility (expected ~6.38%, 1.71x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 16.37% \u2014 typical relative to this stock's own typical volatility (expected ~14.27%, 1.15x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 29.07% \u2014 typical relative to this stock's own typical volatility (expected ~20.18%, 1.44x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 74.48% \u2014 unusual for this stock (about 2.55x its normal move for that span, expected ~29.24%)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "ANT",
+   "price": 152.91,
+   "prev_close": 137.85,
+   "change_pct": 10.92,
+   "session_date": "2026-12-23",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 101.3,
+   "changes_pct": {
+    "1d": 10.92,
+    "1w": 16.37,
+    "2w": 29.07,
+    "1mo": 74.48,
+    "1y": null,
+    "ytd": 57.36
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 10.92% \u2014 elevated relative to this stock's own typical volatility (expected ~6.38%, 1.71x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 16.37% \u2014 typical relative to this stock's own typical volatility (expected ~14.27%, 1.15x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 29.07% \u2014 typical relative to this stock's own typical volatility (expected ~20.18%, 1.44x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 74.48% \u2014 unusual for this stock (about 2.55x its normal move for that span, expected ~29.24%)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 153.43,
+    "change_pct": 0.34,
+    "as_of": "2026-12-23 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "ANT",
+   "headlines": [
+    {
+     "headline": "Altimeter\u2019s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says \u2018Too Cheap To Ignore\u2019",
+     "summary": "Altimeter Capital has jumped back into Nvidia and CoreWeave, arguing that recent market turmoil has pushed their valuations into bargain territory, founder Brad Gerstner told CNBC in an interview.",
+     "datetime": 1798070599,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=1b575b6c0664781fa2f2a96ecde28ae6cfbec7da587a3811ad5500546f7ae0ae"
+    },
+    {
+     "headline": "Two-thirds of crypto ETFs earn less than it costs to run them",
+     "summary": "Most crypto ETFs were never big enough to survive a bad year.",
+     "datetime": 1798070400,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3b3d70855a1b0c713a8c23232debb04e724738f435166cce3780e3366cd1d590"
+    },
+    {
+     "headline": "Why Anthropic Stock Surged Today",
+     "summary": "Anthropic's gains today have pushed the company's market capitalization above $2 trillion again.",
+     "datetime": 1798065121,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=4d2d32b2b9ee85c401c05f4f598d26c61a9e70deec520716a96e1d658bbb0454"
+    },
+    {
+     "headline": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
+     "summary": "Dan Ives was among the analysts backing Anthropic as the shares gained ground in the session, today, Dec. 23, 2026.",
+     "datetime": 1798064800,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=677bda5a15b03d5cb0154ef71cba7b47d987be99e41b6d678654eb9344c13509"
+    },
+    {
+     "headline": "These 9 Words From Anthropic Just Made Zcash Fly 18% in 1 Hour. Should You Buy It Right Now?",
+     "summary": "While cybersecurity concerns have weighed heavily on the coin's price as of late, it just got a big shout-out from Anthropic.",
+     "datetime": 1798063861,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=baf305e2519589fae13f05d848e299b2219623247d1200ebb3854cfc9ddb01a5"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "ANT",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 72.3,
+   "iv_chain_percentile": 1,
+   "skew_points": -0.1,
+   "put_call_ratio": 1.62,
+   "total_put_oi": 52073,
+   "total_call_oi": 32095
+  },
+  "get_options_positioning": {
+   "ticker": "ANT",
+   "spot": 152.91,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 135.0,
+   "resistance_walls": [
+    {
+     "strike": 160.0,
+     "open_interest": 3701
+    },
+    {
+     "strike": 77.0,
+     "open_interest": 1819
+    },
+    {
+     "strike": 150.0,
+     "open_interest": 1734
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 115.0,
+     "open_interest": 3339
+    },
+    {
+     "strike": 98.0,
+     "open_interest": 3083
+    },
+    {
+     "strike": 120.0,
+     "open_interest": 3058
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 72.3
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 72.4
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 71.0
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 72.0,
+     "volume": 390,
+     "open_interest": 1,
+     "vol_oi_ratio": 390.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 69.0,
+     "volume": 376,
+     "open_interest": 2,
+     "vol_oi_ratio": 188.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 170.0,
+     "volume": 166,
+     "open_interest": 1,
+     "vol_oi_ratio": 166.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 71.0,
+     "volume": 378,
+     "open_interest": 3,
+     "vol_oi_ratio": 126.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 155.0,
+     "volume": 1392,
+     "open_interest": 79,
+     "vol_oi_ratio": 17.6,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 10652,
+   "otm_put_oi": 50439,
+   "positioning_lean_score": -0.65,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "ANT",
+   "as_of": "2026-12-24",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.91,
+    "verdict": "leaning bullish",
+    "analysts": 47,
+    "counts": {
+     "strongBuy": 11,
+     "buy": 31,
+     "hold": 4,
+     "sell": 0,
+     "strongSell": 1
+    }
+   },
+   "price_target": {
+    "mean": 149.08,
+    "median": 150.0,
+    "high": 300.0,
+    "low": 90.0,
+    "current_price": 152.91,
+    "dispersion_pct": 140.9,
+    "upside_vs_mean_pct": -2.5,
+    "upside_vs_median_pct": -1.9
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "ANT",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-23",
+   "sector_session_date": "2026-12-23",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": 29.07,
+     "sector_etf_change_pct": 3.85,
+     "relative_to_sector_pct": 25.22
+    },
+    "1w": {
+     "stock_change_pct": 16.37,
+     "sector_etf_change_pct": 6.72,
+     "relative_to_sector_pct": 9.65
+    },
+    "1mo": {
+     "stock_change_pct": 74.48,
+     "sector_etf_change_pct": 2.88,
+     "relative_to_sector_pct": 71.6
+    },
+    "1d": {
+     "stock_change_pct": 10.92,
+     "sector_etf_change_pct": 1.26,
+     "relative_to_sector_pct": 9.66
+    },
+    "1y": {
+     "stock_change_pct": null,
+     "sector_etf_change_pct": 15.5,
+     "relative_to_sector_pct": null
+    },
+    "ytd": {
+     "stock_change_pct": 57.36,
+     "sector_etf_change_pct": 16.19,
+     "relative_to_sector_pct": 41.17
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.35,
+   "vix_prev_close": 17.0,
+   "vix_change": 0.35,
+   "vix_date": "2026-12-22",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.82,
+   "sp500_date": "2026-12-23"
+  },
+  "get_events": {
+   "ticker": "ANT",
+   "as_of": "2026-12-24",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 34,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "none",
+   "notes": [
+    "No earnings calendar for ANT \u2014 expected for an ETF or fund, not a data failure."
+   ]
+  }
+ }
+}

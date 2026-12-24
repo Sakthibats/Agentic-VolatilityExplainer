@@ -1,0 +1,327 @@
+{
+ "schema": 1,
+ "ticker": "CRWV",
+ "trading_day": "2026-12-23",
+ "captured_at": "2026-12-24T01:42:39+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 6.64,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 6.64% \u2014 typical relative to this stock's own typical volatility (expected ~7.21%, 0.92x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "this week: 18.19% \u2014 typical relative to this stock's own typical volatility (expected ~16.13%, 1.13x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 18.75% \u2014 typical relative to this stock's own typical volatility (expected ~22.81%, 0.82x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 15.33% \u2014 typical relative to this stock's own typical volatility (expected ~33.05%, 0.46x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past year: -34.29% \u2014 typical relative to this stock's own typical volatility (expected ~114.50%, 0.3x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "CRWV",
+   "price": 55.74,
+   "prev_close": 52.27,
+   "change_pct": 6.64,
+   "session_date": "2026-12-23",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 114.5,
+   "changes_pct": {
+    "1d": 6.64,
+    "1w": 18.19,
+    "2w": 18.75,
+    "1mo": 15.33,
+    "1y": -34.29,
+    "ytd": -29.73
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 6.64% \u2014 typical relative to this stock's own typical volatility (expected ~7.21%, 0.92x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "this week: 18.19% \u2014 typical relative to this stock's own typical volatility (expected ~16.13%, 1.13x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 18.75% \u2014 typical relative to this stock's own typical volatility (expected ~22.81%, 0.82x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 15.33% \u2014 typical relative to this stock's own typical volatility (expected ~33.05%, 0.46x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past year: -34.29% \u2014 typical relative to this stock's own typical volatility (expected ~114.50%, 0.3x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 55.33,
+    "change_pct": -0.74,
+    "as_of": "2026-12-23 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "CRWV",
+   "headlines": [
+    {
+     "headline": "Altimeter\u2019s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says \u2018Too Cheap To Ignore\u2019",
+     "summary": "Altimeter Capital has jumped back into Nvidia and CoreWeave, arguing that recent market turmoil has pushed their valuations into bargain territory, founder Brad Gerstner told CNBC in an interview.",
+     "datetime": 1798070599,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=1b575b6c0664781fa2f2a96ecde28ae6cfbec7da587a3811ad5500546f7ae0ae"
+    },
+    {
+     "headline": "Applied Digital Soars 8% as Gerstner Buys Back Into CoreWeave: \u201cToo Cheap to Ignore\u201d",
+     "summary": "Key TakeawaysApplied Digital shares jumped 8% today after Altimeter Capital\u2019s Brad Gerstner said he\u2019s buying Nvidia again, along with the AI cloud that rents Applied Digital\u2019s Polaris Forge 1 campus....",
+     "datetime": 1798064059,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=c5d42abd893778f460e6c2603fcddd7a151d41250dacfddec6580744751bb3e8"
+    },
+    {
+     "headline": "Nvidia's $70 Billion AI Investment Spree Faces a New Test",
+     "summary": "The chipmaker could rein in spending in 2027.",
+     "datetime": 1798060629,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=baad69f4697d4d9394a3c5ee504317386e65a22985d718daebc425ca7fa85e48"
+    },
+    {
+     "headline": "CoreWeave Soars 7% as Altimeter\u2019s Brad Gerstner Buys Back In: \u201cToo Cheap to Ignore\u201d",
+     "summary": "Key TakeawaysCoreWeave rose 7% after Altimeter Capital\u2019s Brad Gerstner said he\u2019s buying it and Nvidia again because the selloff made both \u201ctoo cheap to ignore. \u201dApplied Digital, which leases...",
+     "datetime": 1798056571,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=c6024a3df670f26f84bd40813f844ba47de582cfb7702c670367a0248ca15d0a"
+    },
+    {
+     "headline": "Nebius Stock (NBIS) Is a Buy for the Billions It May Never Have to Borrow",
+     "summary": "Nebius (NBIS) may not need to borrow as much as investors fear to fund its ambitious expansion. Since reaching a record closing price of nearly $287 on June 18, NBIS has lost about 65% of its value,...",
+     "datetime": 1798056420,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e22ceb93e59ae65223e98369ac11ab70a9f01eb5f87289c80571641e55dd1277"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "CRWV",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 78.0,
+   "iv_chain_percentile": 10,
+   "skew_points": -1.3,
+   "put_call_ratio": 0.5,
+   "total_put_oi": 5485,
+   "total_call_oi": 10924
+  },
+  "get_options_positioning": {
+   "ticker": "CRWV",
+   "spot": 55.74,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 48.0,
+   "resistance_walls": [
+    {
+     "strike": 60.0,
+     "open_interest": 1965
+    },
+    {
+     "strike": 63.0,
+     "open_interest": 1141
+    },
+    {
+     "strike": 51.0,
+     "open_interest": 1106
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 38.0,
+     "open_interest": 565
+    },
+    {
+     "strike": 40.0,
+     "open_interest": 541
+    },
+    {
+     "strike": 25.0,
+     "open_interest": 494
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 78.0
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 82.0
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 81.2
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 48.0,
+     "volume": 7756,
+     "open_interest": 141,
+     "vol_oi_ratio": 55.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 50.0,
+     "volume": 7442,
+     "open_interest": 169,
+     "vol_oi_ratio": 44.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 54.0,
+     "volume": 771,
+     "open_interest": 31,
+     "vol_oi_ratio": 24.9,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 59.0,
+     "volume": 460,
+     "open_interest": 66,
+     "vol_oi_ratio": 7.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 47.0,
+     "volume": 424,
+     "open_interest": 86,
+     "vol_oi_ratio": 4.9,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 6163,
+   "otm_put_oi": 5206,
+   "positioning_lean_score": 0.08,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "CRWV",
+   "as_of": "2026-12-24",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.16,
+    "verdict": "leaning bullish",
+    "analysts": 43,
+    "counts": {
+     "strongBuy": 8,
+     "buy": 24,
+     "hold": 8,
+     "sell": 2,
+     "strongSell": 1
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.17 to 2.16)"
+   },
+   "price_target": {
+    "mean": 105.68,
+    "median": 104.0,
+    "high": 268.0,
+    "low": 39.0,
+    "current_price": 55.74,
+    "dispersion_pct": 216.7,
+    "upside_vs_mean_pct": 89.6,
+    "upside_vs_median_pct": 86.6
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "CRWV",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-23",
+   "sector_session_date": "2026-12-23",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": 18.75,
+     "sector_etf_change_pct": 3.85,
+     "relative_to_sector_pct": 14.9
+    },
+    "1w": {
+     "stock_change_pct": 18.19,
+     "sector_etf_change_pct": 6.72,
+     "relative_to_sector_pct": 11.47
+    },
+    "1mo": {
+     "stock_change_pct": 15.33,
+     "sector_etf_change_pct": 2.88,
+     "relative_to_sector_pct": 12.45
+    },
+    "1d": {
+     "stock_change_pct": 6.64,
+     "sector_etf_change_pct": 1.26,
+     "relative_to_sector_pct": 5.38
+    },
+    "1y": {
+     "stock_change_pct": -34.29,
+     "sector_etf_change_pct": 15.5,
+     "relative_to_sector_pct": -49.79
+    },
+    "ytd": {
+     "stock_change_pct": -29.73,
+     "sector_etf_change_pct": 16.19,
+     "relative_to_sector_pct": -45.92
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.35,
+   "vix_prev_close": 17.0,
+   "vix_change": 0.35,
+   "vix_date": "2026-12-22",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.82,
+   "sp500_date": "2026-12-23"
+  },
+  "get_events": {
+   "ticker": "CRWV",
+   "as_of": "2026-12-24",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 34,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-26",
+     "description": "CRWV Q4 2026 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 64,
+     "eps_estimate": -0.5766
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-10",
+     "description": "CRWV reported quarterly earnings after the close \u2014 EPS -1.27 vs -1.55 expected (beat, +18.1%)",
+     "source": "yfinance",
+     "days_ago": 44,
+     "eps_actual": -1.27,
+     "eps_estimate": -1.55,
+     "surprise": "beat",
+     "surprise_pct": 18.1,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

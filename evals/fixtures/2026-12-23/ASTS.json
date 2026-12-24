@@ -1,0 +1,324 @@
+{
+ "schema": 1,
+ "ticker": "ASTS",
+ "trading_day": "2026-12-23",
+ "captured_at": "2026-12-24T01:42:52+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -5.18,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -5.18% \u2014 typical relative to this stock's own typical volatility (expected ~7.10%, 0.73x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "this week: 24.07% \u2014 elevated relative to this stock's own typical volatility (expected ~15.87%, 1.52x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past year: -66.98% \u2014 typical relative to this stock's own typical volatility (expected ~112.70%, 0.59x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "ASTS",
+   "price": 28.56,
+   "prev_close": 30.12,
+   "change_pct": -5.18,
+   "session_date": "2026-12-23",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 112.7,
+   "changes_pct": {
+    "1d": -5.18,
+    "1w": 24.07,
+    "2w": 6.09,
+    "1mo": 11.26,
+    "1y": -66.98,
+    "ytd": -65.78
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -5.18% \u2014 typical relative to this stock's own typical volatility (expected ~7.10%, 0.73x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "this week: 24.07% \u2014 elevated relative to this stock's own typical volatility (expected ~15.87%, 1.52x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past year: -66.98% \u2014 typical relative to this stock's own typical volatility (expected ~112.70%, 0.59x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 28.49,
+    "change_pct": -0.26,
+    "as_of": "2026-12-23 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "ASTS",
+   "headlines": [
+    {
+     "headline": "The Space Economy Is Expanding. This Small Company Could Have a Big Opportunity",
+     "summary": "Rocket Lab posted record backlog and surging revenue, yet its next big rocket just slipped again. Bulls and bears both have a case, and one launch could decide which side wins. Here is how our...",
+     "datetime": 1798030034,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=9f85571d9dfaf9733e450284102a49cc4c73c1af94117f3cb693547cfda44f31"
+    },
+    {
+     "headline": "Not SpaceX. Not Rocket Lab. The Space Stock I'd Buy With $1,000 Right Now.",
+     "summary": "BlackSky is a stealth value stock in space -- and it's due to turn profitable in under two years.",
+     "datetime": 1798019403,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=8757b5bc84a8068b9ea5fbb60d401f626d486b2b291cec03dbb5e32a40a6834f"
+    },
+    {
+     "headline": "RKLB, ASTS, LUNR, PL Slide Overnight As Tech Selloff Hits Space Stocks \u2014 Rocket Lab Takes Step Toward \u2018Gas Stations\u2019 In Space",
+     "summary": "The nine-month LOXSAT experiment could pave the way for an orbital refueling station by 2030.",
+     "datetime": 1798010409,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=4fe5cf1524b7e7338f25655bd72dc6945242eb0849d46b97dd728feeb99d7131"
+    },
+    {
+     "headline": "Stock Market Today, Dec. 22: SpaceX Falls as Tech Stocks Sell Off Amid Starship's Historic Return",
+     "summary": "On Dec. 22, 2026, shares of the space giant slipped alongside a broader tech sell-off as it completed a landmark Starship mission.",
+     "datetime": 1797981434,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=8a2d84dbc1926460757ca2f603fe5dad11424ea797a088a92df7efda5091e466"
+    },
+    {
+     "headline": "Is AST SpaceMobile Stock A Buy At $33?",
+     "summary": "If you own AST SpaceMobile, Monday finally brought good news. A joint venture formed by AT&T, Verizon Communications and T-Mobile US named AST its first satellite partner, and the stock jumped about...",
+     "datetime": 1797971405,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e1eac839bc3535397e3579bd61f3dbf0174fd87769308623b3fb92db9ab24dcb"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "ASTS",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 82.9,
+   "iv_chain_percentile": 8,
+   "skew_points": 1.2,
+   "put_call_ratio": 1.11,
+   "total_put_oi": 4697,
+   "total_call_oi": 4243
+  },
+  "get_options_positioning": {
+   "ticker": "ASTS",
+   "spot": 28.56,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 25.0,
+   "resistance_walls": [
+    {
+     "strike": 30.0,
+     "open_interest": 534
+    },
+    {
+     "strike": 26.0,
+     "open_interest": 448
+    },
+    {
+     "strike": 27.0,
+     "open_interest": 360
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 25.0,
+     "open_interest": 896
+    },
+    {
+     "strike": 20.0,
+     "open_interest": 483
+    },
+    {
+     "strike": 21.0,
+     "open_interest": 470
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 82.9
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 88.1
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 87.8
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 17.0,
+     "volume": 865,
+     "open_interest": 69,
+     "vol_oi_ratio": 12.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 31.0,
+     "volume": 139,
+     "open_interest": 23,
+     "vol_oi_ratio": 6.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 38.0,
+     "volume": 153,
+     "open_interest": 35,
+     "vol_oi_ratio": 4.4,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 40.0,
+     "volume": 617,
+     "open_interest": 160,
+     "vol_oi_ratio": 3.9,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 35.0,
+     "volume": 278,
+     "open_interest": 143,
+     "vol_oi_ratio": 1.9,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 2036,
+   "otm_put_oi": 4209,
+   "positioning_lean_score": -0.35,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "ASTS",
+   "as_of": "2026-12-24",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "hold",
+    "score": 2.64,
+    "verdict": "neutral",
+    "analysts": 14,
+    "counts": {
+     "strongBuy": 1,
+     "buy": 4,
+     "hold": 8,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 2.79 to 2.64; bearish ratings 2 to 1)"
+   },
+   "price_target": {
+    "mean": 53.32,
+    "median": 44.0,
+    "high": 108.0,
+    "low": 25.0,
+    "current_price": 28.56,
+    "dispersion_pct": 155.7,
+    "upside_vs_mean_pct": 86.7,
+    "upside_vs_median_pct": 54.1
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "ASTS",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-23",
+   "sector_session_date": "2026-12-23",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": 6.09,
+     "sector_etf_change_pct": 3.85,
+     "relative_to_sector_pct": 2.24
+    },
+    "1w": {
+     "stock_change_pct": 24.07,
+     "sector_etf_change_pct": 6.72,
+     "relative_to_sector_pct": 17.35
+    },
+    "1mo": {
+     "stock_change_pct": 11.26,
+     "sector_etf_change_pct": 2.88,
+     "relative_to_sector_pct": 8.38
+    },
+    "1d": {
+     "stock_change_pct": -5.18,
+     "sector_etf_change_pct": 1.26,
+     "relative_to_sector_pct": -6.44
+    },
+    "1y": {
+     "stock_change_pct": -66.98,
+     "sector_etf_change_pct": 15.5,
+     "relative_to_sector_pct": -82.48
+    },
+    "ytd": {
+     "stock_change_pct": -65.78,
+     "sector_etf_change_pct": 16.19,
+     "relative_to_sector_pct": -81.97
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.35,
+   "vix_prev_close": 17.0,
+   "vix_change": 0.35,
+   "vix_date": "2026-12-22",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.82,
+   "sp500_date": "2026-12-23"
+  },
+  "get_events": {
+   "ticker": "ASTS",
+   "as_of": "2026-12-24",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 34,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-01",
+     "description": "ASTS Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 67,
+     "eps_estimate": -0.3835,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-09",
+     "description": "ASTS reported quarterly earnings after the close \u2014 EPS -0.44 vs -0.45 expected (beat, +2.2%)",
+     "source": "yfinance",
+     "days_ago": 45,
+     "eps_actual": -0.44,
+     "eps_estimate": -0.45,
+     "surprise": "beat",
+     "surprise_pct": 2.2,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

@@ -1,0 +1,310 @@
+{
+ "schema": 1,
+ "ticker": "SMCI",
+ "trading_day": "2026-12-23",
+ "captured_at": "2026-12-24T01:42:45+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 5.47,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 5.47% \u2014 typical relative to this stock's own typical volatility (expected ~5.20%, 1.05x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "this week: 18.92% \u2014 elevated relative to this stock's own typical volatility (expected ~11.63%, 1.63x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 14.79% \u2014 typical relative to this stock's own typical volatility (expected ~16.45%, 0.9x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "SMCI",
+   "price": 27.4,
+   "prev_close": 25.98,
+   "change_pct": 5.47,
+   "session_date": "2026-12-23",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 82.6,
+   "changes_pct": {
+    "1d": 5.47,
+    "1w": 18.92,
+    "2w": 14.79,
+    "1mo": 11.7,
+    "1y": -11.81,
+    "ytd": -11.5
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 5.47% \u2014 typical relative to this stock's own typical volatility (expected ~5.20%, 1.05x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "this week: 18.92% \u2014 elevated relative to this stock's own typical volatility (expected ~11.63%, 1.63x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 14.79% \u2014 typical relative to this stock's own typical volatility (expected ~16.45%, 0.9x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 27.22,
+    "change_pct": -0.66,
+    "as_of": "2026-12-23 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "SMCI",
+   "headlines": [
+    {
+     "headline": "Supermicro (SMCI) Stock Trades Below Fair Value As AI Doubts Linger",
+     "summary": "Super Micro Computer has delivered very large share price gains over the past five years, which puts fresh focus on a simple question for you as an investor. Is the current valuation of Super Micro...",
+     "datetime": 1798063770,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=46454318113739ce08f7ea3ede0c938a19c168eaba4962bd41191108606ec639"
+    },
+    {
+     "headline": "Musk Said Colossus 2 Would Double \u201cWithin ~30 Days.\u201d The Deadline Is Jan. 5, and Power Is the Catch",
+     "summary": "Key TakeawaysElon Musk said on Dec. 6 that SpaceX\u2019s Colossus 2 would roughly double from 1,246 MW within about 30 days, so the deadline is Jan.",
+     "datetime": 1798062618,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=7195362bb3eb613d8ea2118a5040d6f7dbefc372700034f1d715e865a13aefcb"
+    },
+    {
+     "headline": "What Does HPE Stock's Record Sales Growth Really Show?",
+     "summary": "One large technology company just sold about 50% more in a quarter than it did in the same quarter a year earlier. That company is Hewlett Packard Enterprise, and its sales growth in the quarter to...",
+     "datetime": 1798061553,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=f4c147ad09aba31dee2acfa44e40b99c66146779c5e1a1b71808dab104915028"
+    },
+    {
+     "headline": "Super Micro Rises 4% as Trump Warns Chip Export Bill Risks \u201cA Serious Trade War\u201d",
+     "summary": "Key TakeawaysSuper Micro shares rose 4% today after President Trump warned that the chip export bill Congress just passed would likely cause a trade war with China. Super Micro gained more than Dell...",
+     "datetime": 1798056924,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=f71215958395c1d09455fcaca81664f94f73ada8ffd107cacef254a3e75aa6f0"
+    },
+    {
+     "headline": "Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?",
+     "summary": "Super Micro looks absurdly cheap on paper, yet Wall Street mostly shrugs. Thin margins, one dominant customer, and lingering governance questions may explain why, and the next earnings report could...",
+     "datetime": 1798055833,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=7b1d36e90f56aac4d40bf2100c6f99977eb057c2fe967b5fc93fac639508b16b"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "SMCI",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 60.9,
+   "iv_chain_percentile": 2,
+   "skew_points": 3.8,
+   "put_call_ratio": 1.06,
+   "total_put_oi": 6100,
+   "total_call_oi": 5766
+  },
+  "get_options_positioning": {
+   "ticker": "SMCI",
+   "spot": 27.4,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 25.0,
+   "resistance_walls": [
+    {
+     "strike": 25.0,
+     "open_interest": 1116
+    },
+    {
+     "strike": 30.0,
+     "open_interest": 642
+    },
+    {
+     "strike": 27.0,
+     "open_interest": 580
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 19.0,
+     "open_interest": 1429
+    },
+    {
+     "strike": 18.0,
+     "open_interest": 1022
+    },
+    {
+     "strike": 25.0,
+     "open_interest": 651
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 60.9
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 66.1
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 66.5
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 32.0,
+     "volume": 317,
+     "open_interest": 52,
+     "vol_oi_ratio": 6.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 27.0,
+     "volume": 418,
+     "open_interest": 75,
+     "vol_oi_ratio": 5.6,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 30.0,
+     "volume": 1394,
+     "open_interest": 642,
+     "vol_oi_ratio": 2.2,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 26.0,
+     "volume": 244,
+     "open_interest": 130,
+     "vol_oi_ratio": 1.9,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 31.0,
+     "volume": 299,
+     "open_interest": 199,
+     "vol_oi_ratio": 1.5,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 2032,
+   "otm_put_oi": 5330,
+   "positioning_lean_score": -0.45,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "SMCI",
+   "as_of": "2026-12-24",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "hold",
+    "score": 2.89,
+    "verdict": "neutral",
+    "analysts": 18,
+    "counts": {
+     "strongBuy": 2,
+     "buy": 2,
+     "hold": 11,
+     "sell": 2,
+     "strongSell": 1
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.84 to 2.89)"
+   },
+   "price_target": {
+    "mean": 43.07,
+    "median": 45.0,
+    "high": 65.0,
+    "low": 18.0,
+    "current_price": 27.4,
+    "dispersion_pct": 109.1,
+    "upside_vs_mean_pct": 57.2,
+    "upside_vs_median_pct": 64.2
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "SMCI",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-23",
+   "sector_session_date": "2026-12-23",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": 14.79,
+     "sector_etf_change_pct": 3.85,
+     "relative_to_sector_pct": 10.94
+    },
+    "1w": {
+     "stock_change_pct": 18.92,
+     "sector_etf_change_pct": 6.72,
+     "relative_to_sector_pct": 12.2
+    },
+    "1mo": {
+     "stock_change_pct": 11.7,
+     "sector_etf_change_pct": 2.88,
+     "relative_to_sector_pct": 8.82
+    },
+    "1d": {
+     "stock_change_pct": 5.47,
+     "sector_etf_change_pct": 1.26,
+     "relative_to_sector_pct": 4.21
+    },
+    "1y": {
+     "stock_change_pct": -11.81,
+     "sector_etf_change_pct": 15.5,
+     "relative_to_sector_pct": -27.31
+    },
+    "ytd": {
+     "stock_change_pct": -11.5,
+     "sector_etf_change_pct": 16.19,
+     "relative_to_sector_pct": -27.69
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.35,
+   "vix_prev_close": 17.0,
+   "vix_change": 0.35,
+   "vix_date": "2026-12-22",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.82,
+   "sp500_date": "2026-12-23"
+  },
+  "get_events": {
+   "ticker": "SMCI",
+   "as_of": "2026-12-24",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 34,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-01",
+     "description": "SMCI Q2 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 39,
+     "eps_estimate": 1.7819
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

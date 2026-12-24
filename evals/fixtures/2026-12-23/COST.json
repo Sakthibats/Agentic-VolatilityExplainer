@@ -1,0 +1,314 @@
+{
+ "schema": 1,
+ "ticker": "COST",
+ "trading_day": "2026-12-23",
+ "captured_at": "2026-12-24T01:42:13+00:00",
+ "selected_as": "control",
+ "change_pct": -0.11,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "COST",
+   "price": 1046.57,
+   "prev_close": 1047.7,
+   "change_pct": -0.11,
+   "session_date": "2026-12-23",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 21.0,
+   "changes_pct": {
+    "1d": -0.11,
+    "1w": 3.26,
+    "2w": -3.21,
+    "1mo": -2.0,
+    "1y": 27.33,
+    "ytd": 26.66
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 1046.69,
+    "change_pct": 0.01,
+    "as_of": "2026-12-23 17:52 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "COST",
+   "headlines": [
+    {
+     "headline": "Costco is bringing lower prices to popular items in 2027",
+     "summary": "The latest update has Costco members watching what happens in the months ahead.",
+     "datetime": 1798049820,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=93fbc549191767fb11e8fa207dcc8af5bcca6e2e2c3799774386caae5d08f5e2"
+    },
+    {
+     "headline": "Sam's Club quietly drops a discount many members counted on",
+     "summary": "The cheap way in went away in October, and the pricier tier got hit even harder.",
+     "datetime": 1798047128,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=bb0a2bbdb5486883cb6ea0373b104f82e7e8f38bd32838a3be806a793d5d5801"
+    },
+    {
+     "headline": "COST Sees 90% Global Renewal Rate as Member Loyalty Holds Firm",
+     "summary": "Costco's 90% global renewal rate underscores member loyalty, but can growing executive memberships and steady sales justify its premium valuation?",
+     "datetime": 1798037460,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=6f6355a0a02937d5c6f2ba6002e47aff266f5f1f9a566e2d25ae42e90b49703b"
+    },
+    {
+     "headline": "Charlie Munger Said Somebody \u2018Wanted a $30,000 Bribe\u2019 Over Costco\u2019s First China Store and the CEO Wouldn\u2019t Discuss Going There for \u2018About 30 Years\u2019",
+     "summary": "Charlie Munger said Costco refused a $30,000 bribe, delaying its China expansion for nearly 30 years.",
+     "datetime": 1798031917,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=8ed219209603b569ab404bcea90db8f19be7d17e2cc2ad62a21d4476377581d6"
+    },
+    {
+     "headline": "Why Did Home Depot Go Quiet On This Issue?",
+     "summary": "If you own Home Depot, you are paying about 23 times its earnings over the past year, a little more than the roughly 21 times for the S&P 500. At that price, you want to know what you are buying. In...",
+     "datetime": 1798029043,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=14732703461a19e9d8653209ddbd7d7bd7cba8bbdbd140db5b0eabc24b2d216d"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "COST",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 21.1,
+   "iv_chain_percentile": 2,
+   "skew_points": 1.0,
+   "put_call_ratio": 1.61,
+   "total_put_oi": 5858,
+   "total_call_oi": 3639
+  },
+  "get_options_positioning": {
+   "ticker": "COST",
+   "spot": 1046.57,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 1050.0,
+   "resistance_walls": [
+    {
+     "strike": 1310.0,
+     "open_interest": 360
+    },
+    {
+     "strike": 1290.0,
+     "open_interest": 306
+    },
+    {
+     "strike": 1260.0,
+     "open_interest": 301
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 770.0,
+     "open_interest": 2295
+    },
+    {
+     "strike": 800.0,
+     "open_interest": 934
+    },
+    {
+     "strike": 820.0,
+     "open_interest": 309
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 21.1
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 19.5
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 20.6
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 785.0,
+     "volume": 446,
+     "open_interest": 0,
+     "vol_oi_ratio": 446.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 795.0,
+     "volume": 316,
+     "open_interest": 0,
+     "vol_oi_ratio": 316.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 750.0,
+     "volume": 169,
+     "open_interest": 2,
+     "vol_oi_ratio": 84.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 1230.0,
+     "volume": 140,
+     "open_interest": 209,
+     "vol_oi_ratio": 0.7,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 3347,
+   "otm_put_oi": 5523,
+   "positioning_lean_score": -0.25,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "COST",
+   "as_of": "2026-12-24",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.39,
+    "verdict": "leaning bullish",
+    "analysts": 41,
+    "counts": {
+     "strongBuy": 5,
+     "buy": 18,
+     "hold": 16,
+     "sell": 1,
+     "strongSell": 1
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.36 to 2.39)"
+   },
+   "price_target": {
+    "mean": 1119.47,
+    "median": 1142.5,
+    "high": 1315.0,
+    "low": 770.0,
+    "current_price": 1046.57,
+    "dispersion_pct": 48.7,
+    "upside_vs_mean_pct": 7.0,
+    "upside_vs_median_pct": 9.2
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "COST",
+   "sector": "Consumer Defensive",
+   "sector_etf": "XLP",
+   "stock_session_date": "2026-12-23",
+   "sector_session_date": "2026-12-23",
+   "comparison": {
+    "2w": {
+     "stock_change_pct": -3.21,
+     "sector_etf_change_pct": -2.33,
+     "relative_to_sector_pct": -0.88
+    },
+    "1w": {
+     "stock_change_pct": 3.26,
+     "sector_etf_change_pct": 1.76,
+     "relative_to_sector_pct": 1.5
+    },
+    "1mo": {
+     "stock_change_pct": -2.0,
+     "sector_etf_change_pct": -1.24,
+     "relative_to_sector_pct": -0.76
+    },
+    "1d": {
+     "stock_change_pct": -0.11,
+     "sector_etf_change_pct": 0.47,
+     "relative_to_sector_pct": -0.58
+    },
+    "1y": {
+     "stock_change_pct": 27.33,
+     "sector_etf_change_pct": 16.82,
+     "relative_to_sector_pct": 10.51
+    },
+    "ytd": {
+     "stock_change_pct": 26.66,
+     "sector_etf_change_pct": 17.11,
+     "relative_to_sector_pct": 9.55
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 17.35,
+   "vix_prev_close": 17.0,
+   "vix_change": 0.35,
+   "vix_date": "2026-12-22",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.82,
+   "sp500_date": "2026-12-23"
+  },
+  "get_events": {
+   "ticker": "COST",
+   "as_of": "2026-12-24",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 34,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-04",
+     "description": "COST Q2 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 70,
+     "eps_estimate": 4.965
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-10",
+     "description": "COST reported Q1 2027 earnings after the close \u2014 EPS 4.93 vs 5.0521 expected (miss, -2.4%)",
+     "source": "finnhub",
+     "days_ago": 14,
+     "eps_actual": 4.93,
+     "eps_estimate": 5.0521,
+     "surprise": "miss",
+     "surprise_pct": -2.4,
+     "hour": "amc"
+    },
+    {
+     "type": "ex_dividend",
+     "date": "2026-11-24",
+     "source": "yfinance",
+     "description": "COST went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 30
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}
