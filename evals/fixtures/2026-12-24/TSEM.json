@@ -1,0 +1,256 @@
+{
+ "schema": 1,
+ "ticker": "TSEM",
+ "trading_day": "2026-12-24",
+ "captured_at": "2026-12-25T01:34:11+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -3.71,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: -3.71% \u2014 typical relative to this stock's own typical volatility (expected ~6.22%, 0.6x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "this week: -11.72% \u2014 typical relative to this stock's own typical volatility (expected ~13.92%, 0.84x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past 2 weeks: 9.58% \u2014 typical relative to this stock's own typical volatility (expected ~19.68%, 0.49x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "TSEM",
+   "price": 133.07,
+   "prev_close": 138.2,
+   "change_pct": -3.71,
+   "session_date": "2026-12-24",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 98.8,
+   "changes_pct": {
+    "1d": -3.71,
+    "1w": -11.72,
+    "2w": 9.58,
+    "1mo": 7.78,
+    "1y": 9.89,
+    "ytd": 9.31
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: -3.71% \u2014 typical relative to this stock's own typical volatility (expected ~6.22%, 0.6x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "this week: -11.72% \u2014 typical relative to this stock's own typical volatility (expected ~13.92%, 0.84x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past 2 weeks: 9.58% \u2014 typical relative to this stock's own typical volatility (expected ~19.68%, 0.49x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 132.64,
+    "change_pct": -0.33,
+    "as_of": "2026-12-24 16:04 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "TSEM",
+   "headlines": [
+    {
+     "headline": "3 Chip Stocks With Lower China Revenue Exposure After New US Export Rules",
+     "summary": "Washington just fired a warning shot at Nvidia and its peers, and the Export Controls Modernization Act is already reshaping how investors think about semiconductor manufacturers and equipment...",
+     "datetime": 1797991767,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a203366dfa507491ac9884007b80f8abef453b851dab7a02631c8c451100ba04"
+    },
+    {
+     "headline": "GlobalFoundries Is Up 13% in 2026 but Has Lost More Than Half Its Value Since May. Time to Buy?",
+     "summary": "Key TakeawaysGlobalFoundries stock is up 13% in 2026, but it\u2019s still more than half below its May high after AI worries hit chip stocks and analysts cut their targets following its third-quarter...",
+     "datetime": 1797882663,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=7ceca2e3a298a5c62fc7ea5ac7cbf95e157438d6d346eb5c0e42436194867789"
+    },
+    {
+     "headline": "Tower Semiconductor (TSEM) Stock Fair Value Edges Lower As Analysts Turn More Cautious",
+     "summary": "Tower Semiconductor has seen its fair value estimate trimmed from $267.31 to $261.90, a small reset that has caught the attention of many investors tracking the stock. Recent analyst commentary has...",
+     "datetime": 1797560045,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=9d4a1f97e733ac0e41f5ce08d5962626b68765c654694e16e2a596953cc253c1"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "TSEM",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 14,
+   "atm_iv_pct": 61.4,
+   "iv_chain_percentile": 7,
+   "skew_points": -10.8,
+   "put_call_ratio": 0.48,
+   "total_put_oi": 63,
+   "total_call_oi": 132
+  },
+  "get_options_positioning": {
+   "ticker": "TSEM",
+   "spot": 133.07,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 14,
+   "max_pain_strike": 130.0,
+   "resistance_walls": [
+    {
+     "strike": 155.0,
+     "open_interest": 40
+    },
+    {
+     "strike": 200.0,
+     "open_interest": 16
+    },
+    {
+     "strike": 150.0,
+     "open_interest": 15
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 115.0,
+     "open_interest": 12
+    },
+    {
+     "strike": 150.0,
+     "open_interest": 12
+    },
+    {
+     "strike": 105.0,
+     "open_interest": 10
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 14,
+     "atm_iv_pct": 61.4
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 65.3
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 64.7
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [],
+   "otm_call_oi": 112,
+   "otm_put_oi": 43,
+   "positioning_lean_score": 0.45,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "TSEM",
+   "as_of": "2026-12-25",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.0,
+    "verdict": "leaning bullish",
+    "analysts": 9,
+    "counts": {
+     "strongBuy": 1,
+     "buy": 7,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.0 to 2.0)"
+   },
+   "price_target": {
+    "mean": 262.2,
+    "median": 254.5,
+    "high": 335.0,
+    "low": 190.0,
+    "current_price": 133.07,
+    "dispersion_pct": 55.3,
+    "upside_vs_mean_pct": 97.0,
+    "upside_vs_median_pct": 91.3
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "TSEM",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-24",
+   "sector_session_date": "2026-12-24",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": 7.78,
+     "sector_etf_change_pct": 6.83,
+     "relative_to_sector_pct": 0.95
+    },
+    "1y": {
+     "stock_change_pct": 9.89,
+     "sector_etf_change_pct": 15.4,
+     "relative_to_sector_pct": -5.51
+    },
+    "1d": {
+     "stock_change_pct": -3.71,
+     "sector_etf_change_pct": 0.45,
+     "relative_to_sector_pct": -4.16
+    },
+    "1w": {
+     "stock_change_pct": -11.72,
+     "sector_etf_change_pct": 1.41,
+     "relative_to_sector_pct": -13.13
+    },
+    "ytd": {
+     "stock_change_pct": 9.31,
+     "sector_etf_change_pct": 16.72,
+     "relative_to_sector_pct": -7.41
+    },
+    "2w": {
+     "stock_change_pct": 9.58,
+     "sector_etf_change_pct": 8.83,
+     "relative_to_sector_pct": 0.75
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.68,
+   "vix_prev_close": 17.35,
+   "vix_change": -1.67,
+   "vix_date": "2026-12-23",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.71,
+   "sp500_date": "2026-12-24"
+  },
+  "get_events": {
+   "ticker": "TSEM",
+   "as_of": "2026-12-25",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 33,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-09",
+     "description": "TSEM Q4 2026 earnings scheduled (before the open)",
+     "source": "finnhub",
+     "days_until": 46,
+     "eps_estimate": 1.3989,
+     "hour": "bmo"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

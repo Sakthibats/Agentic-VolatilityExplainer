@@ -1,0 +1,264 @@
+{
+ "schema": 1,
+ "ticker": "BEP",
+ "trading_day": "2026-12-24",
+ "captured_at": "2026-12-25T01:34:17+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -3.59,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: -3.59% \u2014 elevated for this stock (about 1.75x its normal move for that span, expected ~2.05%)",
+   "the past month: 15.73% \u2014 elevated for this stock (about 1.67x its normal move for that span, expected ~9.41%)",
+   "the past year: 33.16% \u2014 typical relative to this stock's own typical volatility (expected ~32.60%, 1.02x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "BEP",
+   "price": 34.61,
+   "prev_close": 35.9,
+   "change_pct": -3.59,
+   "session_date": "2026-12-24",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 32.6,
+   "changes_pct": {
+    "1d": -3.59,
+    "1w": -0.35,
+    "2w": 3.5,
+    "1mo": 15.73,
+    "1y": 33.16,
+    "ytd": 29.83
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: -3.59% \u2014 elevated for this stock (about 1.75x its normal move for that span, expected ~2.05%)",
+     "the past month: 15.73% \u2014 elevated for this stock (about 1.67x its normal move for that span, expected ~9.41%)",
+     "the past year: 33.16% \u2014 typical relative to this stock's own typical volatility (expected ~32.60%, 1.02x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 34.61,
+    "change_pct": 0.0,
+    "as_of": "2026-12-24 16:20 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "BEP",
+   "headlines": [
+    {
+     "headline": "Should You Ignore the AI Power Hype? Why Brookfield Renewable May Be the Better Way to Play It.",
+     "summary": "AI's rabid demand for power is real, and this high-yield clean-energy option could be the best way to capitalize on it.",
+     "datetime": 1798055402,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3838871d49bde760e3a6c68b1ae446c5260a3f610cb0e4543188f04bb3aef810"
+    },
+    {
+     "headline": "My 3 Favorite Utility Stocks to Buy for 2027",
+     "summary": "There are different ways to play the utility space as the new year approaches; here are three that I think are long-term winners.",
+     "datetime": 1797980702,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e1e47770b93d2c237afb4b9e5f03bc78416731ec83fdc2e56296a1538da984c9"
+    },
+    {
+     "headline": "ArcLight and North Carolina Investment Authority Acquire 65% Interest in $3.4 Billion U.S. Hydroelectric Portfolio",
+     "summary": "The North Carolina Investment Authority (\"NCIA\") through a vehicle managed by ArcLight Capital Partners (together with its affiliates, \"ArcLight\"), and together with Brookfield, today announced that...",
+     "datetime": 1797976800,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b648930ee40929896280a731a6970dfa60d3c224e2a065c1db0cc812406609bb"
+    },
+    {
+     "headline": "Cameco Keeps Sliding: Why National Bank Still Sees 34% Upside After Cutting Its Target",
+     "summary": "Key TakeawaysNational Bank Financial cut its Cameco target to C$130 from C$178 but kept its Outperform rating. That still sits 34% above the stock price.",
+     "datetime": 1797948429,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=779a2e375b0a05c890d3a2a239c832df36c7b1756444e6dfbf2b41da03e228f0"
+    },
+    {
+     "headline": "Brookfield Renewable Completes Corporate Simplification, Creating Single Entity",
+     "summary": "BROOKFIELD, NEWS, December 22, 2026 \u2014 Leads & Copy \u2014 Brookfield Renewable today announced the completion of its corporate simplification, creating Brookfield Renewable Partners Inc. (\u201cBEP.TO Inc.\u201d)....",
+     "datetime": 1797940806,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=8540167c21f2db33d075fd41cf6db548e7465e7cbd277bd10ab4a9a0d6cc744d"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "BEP",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 21,
+   "atm_iv_pct": 43.0,
+   "iv_chain_percentile": 8,
+   "skew_points": -33.7,
+   "put_call_ratio": 0.14,
+   "total_put_oi": 22,
+   "total_call_oi": 162
+  },
+  "get_options_positioning": {
+   "ticker": "BEP",
+   "spot": 34.61,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 21,
+   "max_pain_strike": 30.0,
+   "resistance_walls": [
+    {
+     "strike": 35.0,
+     "open_interest": 117
+    },
+    {
+     "strike": 30.0,
+     "open_interest": 39
+    },
+    {
+     "strike": 40.0,
+     "open_interest": 6
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 35.0,
+     "open_interest": 20
+    },
+    {
+     "strike": 30.0,
+     "open_interest": 2
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 43.0
+    }
+   ],
+   "term_structure_trend": "Insufficient data",
+   "unusual_activity": [],
+   "otm_call_oi": 123,
+   "otm_put_oi": 2,
+   "positioning_lean_score": 0.97,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "BEP",
+   "as_of": "2026-12-25",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.17,
+    "verdict": "leaning bullish",
+    "analysts": 18,
+    "counts": {
+     "strongBuy": 6,
+     "buy": 6,
+     "hold": 4,
+     "sell": 1,
+     "strongSell": 1
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 2.38 to 2.17; bearish ratings 2 to 2)"
+   },
+   "price_target": {
+    "mean": 35.76,
+    "median": 36.0,
+    "high": 49.0,
+    "low": 20.0,
+    "current_price": 34.61,
+    "dispersion_pct": 81.1,
+    "upside_vs_mean_pct": 3.3,
+    "upside_vs_median_pct": 4.0
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "BEP",
+   "sector": "Utilities",
+   "sector_etf": "XLU",
+   "stock_session_date": "2026-12-24",
+   "sector_session_date": "2026-12-24",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": 15.73,
+     "sector_etf_change_pct": 1.49,
+     "relative_to_sector_pct": 14.24
+    },
+    "1y": {
+     "stock_change_pct": 33.16,
+     "sector_etf_change_pct": 5.51,
+     "relative_to_sector_pct": 27.65
+    },
+    "1d": {
+     "stock_change_pct": -3.59,
+     "sector_etf_change_pct": 0.78,
+     "relative_to_sector_pct": -4.37
+    },
+    "1w": {
+     "stock_change_pct": -0.35,
+     "sector_etf_change_pct": 3.11,
+     "relative_to_sector_pct": -3.46
+    },
+    "ytd": {
+     "stock_change_pct": 29.83,
+     "sector_etf_change_pct": 4.14,
+     "relative_to_sector_pct": 25.69
+    },
+    "2w": {
+     "stock_change_pct": 3.5,
+     "sector_etf_change_pct": 2.73,
+     "relative_to_sector_pct": 0.77
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.68,
+   "vix_prev_close": 17.35,
+   "vix_change": -1.67,
+   "vix_date": "2026-12-23",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.71,
+   "sp500_date": "2026-12-24"
+  },
+  "get_events": {
+   "ticker": "BEP",
+   "as_of": "2026-12-25",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 33,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-01-28",
+     "description": "BEP Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 34,
+     "eps_estimate": -0.1818,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-08",
+     "source": "yfinance",
+     "description": "BEP went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 17
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

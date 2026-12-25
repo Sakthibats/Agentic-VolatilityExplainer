@@ -1,0 +1,287 @@
+{
+ "schema": 1,
+ "ticker": "SMTC",
+ "trading_day": "2026-12-24",
+ "captured_at": "2026-12-25T01:34:04+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -3.75,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -3.75% \u2014 typical relative to this stock's own typical volatility (expected ~4.51%, 0.83x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "this week: -9.31% \u2014 typical relative to this stock's own typical volatility (expected ~10.09%, 0.92x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past 2 weeks: 12.81% \u2014 typical relative to this stock's own typical volatility (expected ~14.26%, 0.9x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past month: 29.67% \u2014 typical relative to this stock's own typical volatility (expected ~20.67%, 1.44x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past year: 47.69% \u2014 typical relative to this stock's own typical volatility (expected ~71.60%, 0.67x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "SMTC",
+   "price": 112.11,
+   "prev_close": 116.48,
+   "change_pct": -3.75,
+   "session_date": "2026-12-24",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 71.6,
+   "changes_pct": {
+    "1d": -3.75,
+    "1w": -9.31,
+    "2w": 12.81,
+    "1mo": 29.67,
+    "1y": 47.69,
+    "ytd": 48.96
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -3.75% \u2014 typical relative to this stock's own typical volatility (expected ~4.51%, 0.83x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "this week: -9.31% \u2014 typical relative to this stock's own typical volatility (expected ~10.09%, 0.92x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past 2 weeks: 12.81% \u2014 typical relative to this stock's own typical volatility (expected ~14.26%, 0.9x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past month: 29.67% \u2014 typical relative to this stock's own typical volatility (expected ~20.67%, 1.44x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past year: 47.69% \u2014 typical relative to this stock's own typical volatility (expected ~71.60%, 0.67x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 111.01,
+    "change_pct": -0.98,
+    "as_of": "2026-12-24 15:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "SMTC",
+   "headlines": [
+    {
+     "headline": "Why Is Semtech (SMTC) In Focus After The New AI Chip Export Bill?",
+     "summary": "Semtech (NasdaqGS:SMTC) faces potential disruption to its AI chip sales as a new U.S. export-control bill targets semiconductor exports to Asia-Pacific. The Senate-approved legislation, passed ahead...",
+     "datetime": 1798132101,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=15e267a4279b5349a050d02882074201e13a7ee6f2690d83702041618245f2e0"
+    },
+    {
+     "headline": "Semtech (SMTC) CES Showcase Puts Its Valuation Question Back In Focus",
+     "summary": "Semtech (SMTC) has been in focus after showcasing its connectivity portfolio for edge AI, smart home and cargo tracking at CES 2027 in Las Vegas, giving investors fresh product context. Semtech\u2019s...",
+     "datetime": 1798128408,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=2175d36cfe8267eb316066a707f2a1eb7c2f3288e234e3f02623a029981cab35"
+    },
+    {
+     "headline": "Analog Devices (ADI) Up 8.9% Since Last Earnings Report: Can It Continue?",
+     "summary": "Analog Devices (ADI) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+     "datetime": 1798126203,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0eb60161a9382496cccfa6f36a584759551dbc432f0696f8af7479ee4c0f89bb"
+    },
+    {
+     "headline": "Could You Have Seen Monolithic Power Stock's Run Coming?",
+     "summary": "Shares of Monolithic Power Systems returned about 52% between December 19, 2025 and December 22, 2026, against about 8% for the S&P 500. The company sells chips and modules that manage power in data...",
+     "datetime": 1798039804,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=2eb473b85e126d826889b571ff6fd1b9b9c5abce85c9e9d92e1143fe3560c30d"
+    },
+    {
+     "headline": "Semtech (SMTC) Up 35.6% Since Last Earnings Report: Can It Continue?",
+     "summary": "Semtech (SMTC) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+     "datetime": 1798039803,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ea7b16a201d8d203f0ffad885084f4f17e939af9da792f10b6edca77122773db"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "SMTC",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 14,
+   "atm_iv_pct": 72.9,
+   "iv_chain_percentile": 9,
+   "skew_points": -10.6,
+   "put_call_ratio": 2.98,
+   "total_put_oi": 173,
+   "total_call_oi": 58
+  },
+  "get_options_positioning": {
+   "ticker": "SMTC",
+   "spot": 112.11,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 14,
+   "max_pain_strike": 115.0,
+   "resistance_walls": [
+    {
+     "strike": 130.0,
+     "open_interest": 13
+    },
+    {
+     "strike": 125.0,
+     "open_interest": 11
+    },
+    {
+     "strike": 105.0,
+     "open_interest": 9
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 105.0,
+     "open_interest": 39
+    },
+    {
+     "strike": 75.0,
+     "open_interest": 38
+    },
+    {
+     "strike": 70.0,
+     "open_interest": 38
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 14,
+     "atm_iv_pct": 72.9
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 75.3
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 73.9
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [],
+   "otm_call_oi": 43,
+   "otm_put_oi": 139,
+   "positioning_lean_score": -0.53,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "SMTC",
+   "as_of": "2026-12-25",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.94,
+    "verdict": "leaning bullish",
+    "analysts": 18,
+    "counts": {
+     "strongBuy": 2,
+     "buy": 15,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 2.0 to 1.94; bearish ratings 0 to 0)"
+   },
+   "price_target": {
+    "mean": 187.82,
+    "median": 185.0,
+    "high": 300.0,
+    "low": 120.0,
+    "current_price": 112.11,
+    "dispersion_pct": 95.8,
+    "upside_vs_mean_pct": 67.5,
+    "upside_vs_median_pct": 65.0
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "SMTC",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-24",
+   "sector_session_date": "2026-12-24",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": 29.67,
+     "sector_etf_change_pct": 6.83,
+     "relative_to_sector_pct": 22.84
+    },
+    "1y": {
+     "stock_change_pct": 47.69,
+     "sector_etf_change_pct": 15.4,
+     "relative_to_sector_pct": 32.29
+    },
+    "1d": {
+     "stock_change_pct": -3.75,
+     "sector_etf_change_pct": 0.45,
+     "relative_to_sector_pct": -4.2
+    },
+    "1w": {
+     "stock_change_pct": -9.31,
+     "sector_etf_change_pct": 1.41,
+     "relative_to_sector_pct": -10.72
+    },
+    "ytd": {
+     "stock_change_pct": 48.96,
+     "sector_etf_change_pct": 16.72,
+     "relative_to_sector_pct": 32.24
+    },
+    "2w": {
+     "stock_change_pct": 12.81,
+     "sector_etf_change_pct": 8.83,
+     "relative_to_sector_pct": 3.98
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.68,
+   "vix_prev_close": 17.35,
+   "vix_change": -1.67,
+   "vix_date": "2026-12-23",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.71,
+   "sp500_date": "2026-12-24"
+  },
+  "get_events": {
+   "ticker": "SMTC",
+   "as_of": "2026-12-25",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 33,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-15",
+     "description": "SMTC Q4 2027 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 80,
+     "eps_estimate": 1.3598,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-23",
+     "description": "SMTC reported quarterly earnings after the close \u2014 EPS 1.17 vs 1.13 expected (beat, +3.5%)",
+     "source": "yfinance",
+     "days_ago": 32,
+     "eps_actual": 1.17,
+     "eps_estimate": 1.13,
+     "surprise": "beat",
+     "surprise_pct": 3.5,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

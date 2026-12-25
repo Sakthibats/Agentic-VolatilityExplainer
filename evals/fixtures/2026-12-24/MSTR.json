@@ -1,0 +1,313 @@
+{
+ "schema": 1,
+ "ticker": "MSTR",
+ "trading_day": "2026-12-24",
+ "captured_at": "2026-12-25T01:33:51+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 7.31,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 7.31% \u2014 typical relative to this stock's own typical volatility (expected ~6.31%, 1.16x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 12.07% \u2014 typical relative to this stock's own typical volatility (expected ~14.11%, 0.86x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: -15.02% \u2014 typical relative to this stock's own typical volatility (expected ~28.93%, 0.52x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past year: -58.26% \u2014 typical relative to this stock's own typical volatility (expected ~100.20%, 0.58x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "MSTR",
+   "price": 65.9,
+   "prev_close": 61.41,
+   "change_pct": 7.31,
+   "session_date": "2026-12-24",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 100.2,
+   "changes_pct": {
+    "1d": 7.31,
+    "1w": 12.07,
+    "2w": 2.44,
+    "1mo": -15.02,
+    "1y": -58.26,
+    "ytd": -58.07
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 7.31% \u2014 typical relative to this stock's own typical volatility (expected ~6.31%, 1.16x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 12.07% \u2014 typical relative to this stock's own typical volatility (expected ~14.11%, 0.86x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: -15.02% \u2014 typical relative to this stock's own typical volatility (expected ~28.93%, 0.52x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past year: -58.26% \u2014 typical relative to this stock's own typical volatility (expected ~100.20%, 0.58x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 64.98,
+    "change_pct": -1.4,
+    "as_of": "2026-12-24 16:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "MSTR",
+   "headlines": [
+    {
+     "headline": "Every $1,000 Bitcoin Move Now Shifts Strategy's Holdings by $855 Million",
+     "summary": "Strategy gained 5.60% Thursday as bitcoin rebounded above $49,000 before the holiday.",
+     "datetime": 1798139851,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b455ec0ba9a45ca86a81ac301f1443bc128a6e94c8a0d32a7f607d5b564863ff"
+    },
+    {
+     "headline": "Strategy Soars 8% as Bitcoin Rebound Lifts Crypto Stocks",
+     "summary": "Key TakeawaysStrategy shares jumped 8% after bitcoin rose 3. 5% overnight and lifted crypto stocks, with no company news behind the move.",
+     "datetime": 1798131074,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=c93e75b59fa6b87df20fc477e47a55160bf4dfc433ff6287ebd405bd51b23cb8"
+    },
+    {
+     "headline": "Michael Saylor\u2019s Strategy Kept Buying Bitcoin This Week. Today the Stock Is Rising 7% and Is Up 23% in a Week",
+     "summary": "Strategy's stock is outrunning Bitcoin itself, and quantum fears and thin holiday trading are only part of the story. The real question is what the company's debt-fueled buying machine means for...",
+     "datetime": 1798131026,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=35120c962bd1c4109ba39fcf1d4db6a5b208000c8d33fe40726e4ca1b1d3f1f2"
+    },
+    {
+     "headline": "Buying Strategy While Bitcoin Bleeds Is Either Genius or Madness\u2014Either Way, I\u2019m In",
+     "summary": "Shares are down nearly 60% and critics are shouting \"death spiral,\" yet one investor keeps adding to Strategy Inc. while bitcoin slides. The case rests on three receipts, a dilution risk he sizes...",
+     "datetime": 1798127828,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=285db376436d3e6d6c42b04da047a2345ebf9a7ff1dcf92df89c27607fea5a79"
+    },
+    {
+     "headline": "Bitcoin rally lifts Coinbase, Strategy and Robinhood shares",
+     "summary": "Investing.com -- Bitcoin rose on Thursday, lifting shares of cryptocurrency-linked companies as digital asset prices strengthened and investor sentiment toward the sector improved.",
+     "datetime": 1798121645,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=274686669b75614dac6633e8ff2302bea60ecf23e99c98e8664cd5315809f811"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "MSTR",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 14,
+   "atm_iv_pct": 83.7,
+   "iv_chain_percentile": 7,
+   "skew_points": 0.8,
+   "put_call_ratio": 2.17,
+   "total_put_oi": 37723,
+   "total_call_oi": 17361
+  },
+  "get_options_positioning": {
+   "ticker": "MSTR",
+   "spot": 65.9,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 14,
+   "max_pain_strike": 65.0,
+   "resistance_walls": [
+    {
+     "strike": 65.0,
+     "open_interest": 5863
+    },
+    {
+     "strike": 60.0,
+     "open_interest": 1448
+    },
+    {
+     "strike": 110.0,
+     "open_interest": 1226
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 40.0,
+     "open_interest": 8166
+    },
+    {
+     "strike": 45.0,
+     "open_interest": 7199
+    },
+    {
+     "strike": 35.0,
+     "open_interest": 5034
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 14,
+     "atm_iv_pct": 83.7
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 86.6
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 85.8
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 70.0,
+     "volume": 1231,
+     "open_interest": 706,
+     "vol_oi_ratio": 1.7,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 80.0,
+     "volume": 1233,
+     "open_interest": 970,
+     "vol_oi_ratio": 1.3,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 85.0,
+     "volume": 661,
+     "open_interest": 890,
+     "vol_oi_ratio": 0.7,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 55.0,
+     "volume": 877,
+     "open_interest": 1930,
+     "vol_oi_ratio": 0.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 50.0,
+     "volume": 866,
+     "open_interest": 1997,
+     "vol_oi_ratio": 0.4,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 9344,
+   "otm_put_oi": 31959,
+   "positioning_lean_score": -0.55,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "MSTR",
+   "as_of": "2026-12-25",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.94,
+    "verdict": "leaning bullish",
+    "analysts": 16,
+    "counts": {
+     "strongBuy": 2,
+     "buy": 13,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.94 to 1.94)"
+   },
+   "price_target": {
+    "mean": 204.67,
+    "median": 180.0,
+    "high": 435.0,
+    "low": 75.0,
+    "current_price": 65.9,
+    "dispersion_pct": 175.9,
+    "upside_vs_mean_pct": 210.6,
+    "upside_vs_median_pct": 173.1
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "MSTR",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-24",
+   "sector_session_date": "2026-12-24",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": -15.02,
+     "sector_etf_change_pct": 6.83,
+     "relative_to_sector_pct": -21.85
+    },
+    "1y": {
+     "stock_change_pct": -58.26,
+     "sector_etf_change_pct": 15.4,
+     "relative_to_sector_pct": -73.66
+    },
+    "1d": {
+     "stock_change_pct": 7.31,
+     "sector_etf_change_pct": 0.45,
+     "relative_to_sector_pct": 6.86
+    },
+    "1w": {
+     "stock_change_pct": 12.07,
+     "sector_etf_change_pct": 1.41,
+     "relative_to_sector_pct": 10.66
+    },
+    "ytd": {
+     "stock_change_pct": -58.07,
+     "sector_etf_change_pct": 16.72,
+     "relative_to_sector_pct": -74.79
+    },
+    "2w": {
+     "stock_change_pct": 2.44,
+     "sector_etf_change_pct": 8.83,
+     "relative_to_sector_pct": -6.39
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.68,
+   "vix_prev_close": 17.35,
+   "vix_change": -1.67,
+   "vix_date": "2026-12-23",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.71,
+   "sp500_date": "2026-12-24"
+  },
+  "get_events": {
+   "ticker": "MSTR",
+   "as_of": "2026-12-25",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 33,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-03",
+     "description": "MSTR Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 40,
+     "eps_estimate": 4.0504,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

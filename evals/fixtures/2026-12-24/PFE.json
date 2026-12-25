@@ -1,0 +1,294 @@
+{
+ "schema": 1,
+ "ticker": "PFE",
+ "trading_day": "2026-12-24",
+ "captured_at": "2026-12-25T01:33:31+00:00",
+ "selected_as": "control",
+ "change_pct": 0.98,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "PFE",
+   "price": 26.71,
+   "prev_close": 26.45,
+   "change_pct": 0.98,
+   "session_date": "2026-12-24",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 27.5,
+   "changes_pct": {
+    "1d": 0.98,
+    "1w": 2.69,
+    "2w": -4.78,
+    "1mo": -6.15,
+    "1y": 14.54,
+    "ytd": 13.18
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 26.71,
+    "change_pct": 0.01,
+    "as_of": "2026-12-24 16:49 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "PFE",
+   "headlines": [
+    {
+     "headline": "A $300,000 Portfolio in Pfizer, Plains All American and Kraft Heinz Pays $19,730 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+     "summary": "Key TakeawaysA hypothetical $300,000 portfolio split evenly across Pfizer, Plains All American and Kraft Heinz pays about $19,700 a year in dividends at today\u2019s prices, or about $1,640 a month....",
+     "datetime": 1798151813,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=429468de776821b639722e5d32742ce928e6c28e47db98ab95da0768887298c5"
+    },
+    {
+     "headline": "Does Invesco's SPHD ETF Really Protect A Stock Portfolio?",
+     "summary": "This week the Invesco S&P 500 High Dividend Low Volatility ETF (SPHD) went its own way again. Over the past five trading days it rose about 3%, while the S&P 500 fund, which holds the 500 largest US...",
+     "datetime": 1798131324,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0d89a4b8ce083c2c2effc57075cbdd3df22f60d04cc97369da295411596f1509"
+    },
+    {
+     "headline": "5 \u201cForever Income\u201d Dividend Stocks Yielding Over 4% That Keep Paying Retirees Every Quarter",
+     "summary": "Telecom, tobacco, pipelines, pharma and insurance all promise a quarterly check, but only some of them back it with real cash. One payout leans on cost cuts landing before a patent cliff hits. Which...",
+     "datetime": 1798120849,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=289efa7fb44efe185d8558279ba57bc186784f4152133fd1c6070eae432dab60"
+    },
+    {
+     "headline": "5 Dividend Stocks Yielding Over 5% That Roth IRA Investors Can Count On Next Year",
+     "summary": "The same five high-yield stocks can leave you with very different paychecks depending on which account holds them. One tax quirk quietly drains thousands every year, and one of these picks carries a...",
+     "datetime": 1798117250,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=cada543bbd1b426220a5c5870ea78d0076dee3ea8adbc507f59656832db604b2"
+    },
+    {
+     "headline": "Viking Therapeutics: The Pill Is The Real Wild Card",
+     "summary": "Viking Therapeutics is a Hold, as its oral VK2735 may outperform Wegovy's pill, but Phase II tolerability issues and trial results are not expected before 2028.",
+     "datetime": 1798106068,
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=3d33fa99a65f2b8a3641de79e81a2c2a240c945921163ef83bcc7d829c7d8dc2"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "PFE",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 14,
+   "atm_iv_pct": 19.3,
+   "iv_chain_percentile": 0,
+   "skew_points": 3.3,
+   "put_call_ratio": 0.42,
+   "total_put_oi": 1636,
+   "total_call_oi": 3891
+  },
+  "get_options_positioning": {
+   "ticker": "PFE",
+   "spot": 26.71,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 14,
+   "max_pain_strike": 27.0,
+   "resistance_walls": [
+    {
+     "strike": 30.0,
+     "open_interest": 1091
+    },
+    {
+     "strike": 28.0,
+     "open_interest": 761
+    },
+    {
+     "strike": 27.0,
+     "open_interest": 631
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 28.0,
+     "open_interest": 426
+    },
+    {
+     "strike": 25.0,
+     "open_interest": 342
+    },
+    {
+     "strike": 27.0,
+     "open_interest": 253
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 14,
+     "atm_iv_pct": 19.3
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 19.0
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 23.9
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 28.0,
+     "volume": 894,
+     "open_interest": 761,
+     "vol_oi_ratio": 1.2,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 27.0,
+     "volume": 333,
+     "open_interest": 631,
+     "vol_oi_ratio": 0.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 30.0,
+     "volume": 254,
+     "open_interest": 1091,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 3549,
+   "otm_put_oi": 722,
+   "positioning_lean_score": 0.66,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "PFE",
+   "as_of": "2026-12-25",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "hold",
+    "score": 2.64,
+    "verdict": "neutral",
+    "analysts": 28,
+    "counts": {
+     "strongBuy": 2,
+     "buy": 9,
+     "hold": 15,
+     "sell": 1,
+     "strongSell": 1
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.68 to 2.64)"
+   },
+   "price_target": {
+    "mean": 29.68,
+    "median": 29.5,
+    "high": 37.0,
+    "low": 23.0,
+    "current_price": 26.71,
+    "dispersion_pct": 47.2,
+    "upside_vs_mean_pct": 11.1,
+    "upside_vs_median_pct": 10.4
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "PFE",
+   "sector": "Healthcare",
+   "sector_etf": "XLV",
+   "stock_session_date": "2026-12-24",
+   "sector_session_date": "2026-12-24",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": -6.15,
+     "sector_etf_change_pct": -1.36,
+     "relative_to_sector_pct": -4.79
+    },
+    "1y": {
+     "stock_change_pct": 14.54,
+     "sector_etf_change_pct": 19.02,
+     "relative_to_sector_pct": -4.48
+    },
+    "1d": {
+     "stock_change_pct": 0.98,
+     "sector_etf_change_pct": 0.96,
+     "relative_to_sector_pct": 0.02
+    },
+    "1w": {
+     "stock_change_pct": 2.69,
+     "sector_etf_change_pct": 2.48,
+     "relative_to_sector_pct": 0.21
+    },
+    "ytd": {
+     "stock_change_pct": 13.18,
+     "sector_etf_change_pct": 18.62,
+     "relative_to_sector_pct": -5.44
+    },
+    "2w": {
+     "stock_change_pct": -4.78,
+     "sector_etf_change_pct": 1.43,
+     "relative_to_sector_pct": -6.21
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.68,
+   "vix_prev_close": 17.35,
+   "vix_change": -1.67,
+   "vix_date": "2026-12-23",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.71,
+   "sp500_date": "2026-12-24"
+  },
+  "get_events": {
+   "ticker": "PFE",
+   "as_of": "2026-12-25",
+   "events": [
+    {
+     "type": "ex_dividend",
+     "date": "2027-01-22",
+     "source": "yfinance",
+     "description": "PFE goes ex-dividend \u2014 expect a mechanical price drop of roughly the dividend",
+     "days_until": 28
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 33,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-01",
+     "description": "PFE Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 38,
+     "eps_estimate": 0.6757,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

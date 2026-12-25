@@ -1,0 +1,166 @@
+{
+ "schema": 1,
+ "ticker": "MAAS",
+ "trading_day": "2026-12-24",
+ "captured_at": "2026-12-25T01:33:44+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 18.94,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 18.94% \u2014 elevated relative to this stock's own typical volatility (expected ~8.22%, 2.3x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 17.73% \u2014 typical relative to this stock's own typical volatility (expected ~18.38%, 0.96x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 56.77% \u2014 elevated relative to this stock's own typical volatility (expected ~26.00%, 2.18x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 139.41% \u2014 unusual for this stock (about 3.7x its normal move for that span, expected ~37.67%)",
+   "the past year: 374.61% \u2014 unusual for this stock (about 2.87x its normal move for that span, expected ~130.50%)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "MAAS",
+   "price": 24.3,
+   "prev_close": 20.43,
+   "change_pct": 18.94,
+   "session_date": "2026-12-24",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 130.5,
+   "changes_pct": {
+    "1d": 18.94,
+    "1w": 17.73,
+    "2w": 56.77,
+    "1mo": 139.41,
+    "1y": 374.61,
+    "ytd": 317.17
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 18.94% \u2014 elevated relative to this stock's own typical volatility (expected ~8.22%, 2.3x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 17.73% \u2014 typical relative to this stock's own typical volatility (expected ~18.38%, 0.96x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 56.77% \u2014 elevated relative to this stock's own typical volatility (expected ~26.00%, 2.18x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 139.41% \u2014 unusual for this stock (about 3.7x its normal move for that span, expected ~37.67%)",
+     "the past year: 374.61% \u2014 unusual for this stock (about 2.87x its normal move for that span, expected ~130.50%)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 24.01,
+    "change_pct": -1.19,
+    "as_of": "2026-12-24 15:36 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "MAAS",
+   "headlines": [
+    {
+     "headline": "Hepsiburada, Everli Global And Other Big Stocks Moving Lower In Monday\u2019s Pre-Market Session",
+     "summary": "U.S. futures rose, while HEPS plunged 54% after announcing Nasdaq delisting. ZJYL, GSHR and other stocks also fell in premarket trading.",
+     "datetime": 1797843725,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=01e27e9ab8ec1171ce71b66fc436c28b2723bb8e4ce7385da1a24d237e2e03a8"
+    },
+    {
+     "headline": "Why Red Cat Shares Are Trading Higher By 6%; Here Are 20 Stocks Moving Premarket",
+     "summary": "Red Cat rose 6% after its Steyr Motors takeover offer met the 50% threshold, while several stocks posted sharp premarket gains and losses.",
+     "datetime": 1797834393,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=68da8407ee2faa04866a63fced5720e6c846b8d6c076df3702624c2f10691cf1"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "MAAS",
+   "expiry": null,
+   "days_to_expiry": null,
+   "atm_iv_pct": null,
+   "iv_chain_percentile": null,
+   "skew_points": null,
+   "put_call_ratio": null,
+   "total_put_oi": null,
+   "total_call_oi": null,
+   "error": "No options data available."
+  },
+  "get_options_positioning": {
+   "ticker": "MAAS",
+   "error": "No options data available."
+  },
+  "get_analyst_sentiment": {
+   "ticker": "MAAS",
+   "as_of": "2026-12-25",
+   "analyst_coverage": "none",
+   "notes": [
+    "No analyst coverage for MAAS \u2014 expected for an ETF or fund, not a data failure."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "MAAS",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-24",
+   "sector_session_date": "2026-12-24",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": 139.41,
+     "sector_etf_change_pct": 6.83,
+     "relative_to_sector_pct": 132.58
+    },
+    "1y": {
+     "stock_change_pct": 374.61,
+     "sector_etf_change_pct": 15.4,
+     "relative_to_sector_pct": 359.21
+    },
+    "1d": {
+     "stock_change_pct": 18.94,
+     "sector_etf_change_pct": 0.45,
+     "relative_to_sector_pct": 18.49
+    },
+    "1w": {
+     "stock_change_pct": 17.73,
+     "sector_etf_change_pct": 1.41,
+     "relative_to_sector_pct": 16.32
+    },
+    "ytd": {
+     "stock_change_pct": 317.17,
+     "sector_etf_change_pct": 16.72,
+     "relative_to_sector_pct": 300.45
+    },
+    "2w": {
+     "stock_change_pct": 56.77,
+     "sector_etf_change_pct": 8.83,
+     "relative_to_sector_pct": 47.94
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.68,
+   "vix_prev_close": 17.35,
+   "vix_change": -1.67,
+   "vix_date": "2026-12-23",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.71,
+   "sp500_date": "2026-12-24"
+  },
+  "get_events": {
+   "ticker": "MAAS",
+   "as_of": "2026-12-25",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 33,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "none",
+   "notes": [
+    "No earnings calendar for MAAS \u2014 expected for an ETF or fund, not a data failure."
+   ]
+  }
+ }
+}

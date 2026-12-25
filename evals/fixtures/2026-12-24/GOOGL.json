@@ -1,0 +1,311 @@
+{
+ "schema": 1,
+ "ticker": "GOOGL",
+ "trading_day": "2026-12-24",
+ "captured_at": "2026-12-25T01:33:38+00:00",
+ "selected_as": "control",
+ "change_pct": 1.21,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "GOOGL",
+   "price": 292.91,
+   "prev_close": 289.42,
+   "change_pct": 1.21,
+   "session_date": "2026-12-24",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 41.7,
+   "changes_pct": {
+    "1d": 1.21,
+    "1w": 4.64,
+    "2w": 7.7,
+    "1mo": 5.05,
+    "1y": -6.57,
+    "ytd": -6.8
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 291.73,
+    "change_pct": -0.4,
+    "as_of": "2026-12-24 16:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "GOOGL",
+   "headlines": [
+    {
+     "headline": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+     "summary": "Anthropic's remarkable run on Wall Street continued Thursday, with shares reaching fresh highs as investors weighed the company's rapid rise and extraordinary valuation.",
+     "datetime": 1798150122,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=2e8dbf2e7a51a77c5f1cebbb3ec3a669f4b019f1fd22c26b27d41a885677742e"
+    },
+    {
+     "headline": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.",
+     "summary": "Are you putting too many eggs in the tech stock basket without realizing it?",
+     "datetime": 1798149422,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=9a0369e67f4c2019f8f0f4a46c72dce5725a7761a505f333c21d65d4e4babeb3"
+    },
+    {
+     "headline": "Alphabet Inc. (GOOG) Exceeds Market Returns: Some Facts to Consider",
+     "summary": "Alphabet Inc. (GOOG) closed at $289.2 in the latest trading session, marking a +1.3% move from the prior day.",
+     "datetime": 1798148705,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=51c9e5021e6814fe196a3492e0366f66c2980e7048b881db7d37cc1fe5872708"
+    },
+    {
+     "headline": "Alphabet (GOOGL) Outpaces Stock Market Gains: What You Should Know",
+     "summary": "Alphabet (GOOGL) closed at $292.91 in the latest trading session, marking a +1.21% move from the prior day.",
+     "datetime": 1798148705,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=61dbc8729453fac592ba3a2bf536a6dbbee81254ed8eb1768e81f4ef8d0da0bf"
+    },
+    {
+     "headline": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+     "summary": "All the leading players work with this powerhouse tech stock.",
+     "datetime": 1798147202,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ede991bfa043123e367fac4a43b58db673102f16199e2333946b161ea8b75f65"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "GOOGL",
+   "expiry": "2027-01-08",
+   "days_to_expiry": 14,
+   "atm_iv_pct": 28.8,
+   "iv_chain_percentile": 2,
+   "skew_points": -0.0,
+   "put_call_ratio": 0.43,
+   "total_put_oi": 8584,
+   "total_call_oi": 20123
+  },
+  "get_options_positioning": {
+   "ticker": "GOOGL",
+   "spot": 292.91,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-08",
+   "primary_days_to_expiry": 14,
+   "max_pain_strike": 280.0,
+   "resistance_walls": [
+    {
+     "strike": 280.0,
+     "open_interest": 2840
+    },
+    {
+     "strike": 290.0,
+     "open_interest": 2307
+    },
+    {
+     "strike": 300.0,
+     "open_interest": 1729
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 250.0,
+     "open_interest": 978
+    },
+    {
+     "strike": 270.0,
+     "open_interest": 840
+    },
+    {
+     "strike": 265.0,
+     "open_interest": 769
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-08",
+     "days_to_expiry": 14,
+     "atm_iv_pct": 28.8
+    },
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 29.9
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 30.7
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 295.0,
+     "volume": 719,
+     "open_interest": 786,
+     "vol_oi_ratio": 0.9,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 375.0,
+     "volume": 300,
+     "open_interest": 329,
+     "vol_oi_ratio": 0.9,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 270.0,
+     "volume": 712,
+     "open_interest": 840,
+     "vol_oi_ratio": 0.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 425.0,
+     "volume": 114,
+     "open_interest": 168,
+     "vol_oi_ratio": 0.7,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 275.0,
+     "volume": 384,
+     "open_interest": 741,
+     "vol_oi_ratio": 0.5,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 12742,
+   "otm_put_oi": 8026,
+   "positioning_lean_score": 0.23,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "GOOGL",
+   "as_of": "2026-12-25",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.93,
+    "verdict": "leaning bullish",
+    "analysts": 61,
+    "counts": {
+     "strongBuy": 11,
+     "buy": 43,
+     "hold": 7,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "deteriorating",
+    "trend_detail": "consensus softened over 3 months (score 1.87 to 1.93; bearish ratings 0 to 0)"
+   },
+   "price_target": {
+    "mean": 391.76,
+    "median": 388.5,
+    "high": 500.0,
+    "low": 300.0,
+    "current_price": 292.91,
+    "dispersion_pct": 51.1,
+    "upside_vs_mean_pct": 33.7,
+    "upside_vs_median_pct": 32.6
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "GOOGL",
+   "sector": "Communication Services",
+   "sector_etf": "XLC",
+   "stock_session_date": "2026-12-24",
+   "sector_session_date": "2026-12-24",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": 5.05,
+     "sector_etf_change_pct": 13.37,
+     "relative_to_sector_pct": -8.32
+    },
+    "1y": {
+     "stock_change_pct": -6.57,
+     "sector_etf_change_pct": 1.79,
+     "relative_to_sector_pct": -8.36
+    },
+    "1d": {
+     "stock_change_pct": 1.21,
+     "sector_etf_change_pct": 1.21,
+     "relative_to_sector_pct": 0.0
+    },
+    "1w": {
+     "stock_change_pct": 4.64,
+     "sector_etf_change_pct": 6.56,
+     "relative_to_sector_pct": -1.92
+    },
+    "ytd": {
+     "stock_change_pct": -6.8,
+     "sector_etf_change_pct": 2.22,
+     "relative_to_sector_pct": -9.02
+    },
+    "2w": {
+     "stock_change_pct": 7.7,
+     "sector_etf_change_pct": 8.11,
+     "relative_to_sector_pct": -0.41
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.68,
+   "vix_prev_close": 17.35,
+   "vix_change": -1.67,
+   "vix_date": "2026-12-23",
+   "vix_source": "fred",
+   "sp500_change_pct": 0.71,
+   "sp500_date": "2026-12-24"
+  },
+  "get_events": {
+   "ticker": "GOOGL",
+   "as_of": "2026-12-25",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 33,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-02",
+     "description": "GOOGL Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 39,
+     "eps_estimate": 3.2349,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-07",
+     "source": "yfinance",
+     "description": "GOOGL went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 18
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}
