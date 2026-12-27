@@ -4,7 +4,7 @@
 > this into). It is written to be enough on its own to reason about goals, tradeoffs, and where to
 > change things. Deeper references: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) ·
 > [docs/ROADMAP.md](docs/ROADMAP.md) (next steps and known debt).
-> Last reviewed: 2026-11-30.
+> Last reviewed: 2026-12-27.
 
 ## 1. What this is
 
@@ -42,7 +42,7 @@ multi-ticker comparison, anything resembling trading advice or signals.
 | Migration | Streamlit monolith → FastAPI + Next.js. Phases 0–3 ✅. **Phase 4 (metering / rate limiting) is next and not started** |
 | Backend | FastAPI, fully async, `/v1` REST + SSE, Docker → Google Cloud Run |
 | Frontend | Next.js 16 static export → Cloudflare Pages |
-| Quality gates | 406 offline pytest tests + 26 `live` tests (20 upstream data contracts, weekly; 6 LLM-vendor checks that skip without keys). ruff, eslint (blocking), tsc all clean. Heuristic quality flags on every explanation (`[quality]` log line) |
+| Quality gates | 437 offline pytest tests + 26 `live` tests (20 upstream data contracts, weekly; 6 LLM-vendor checks that skip without keys). ruff, eslint (blocking), tsc all clean. Heuristic quality flags on every explanation (`[quality]` log line) |
 | Models | Users pick the vendor per run with a model picker in the query bar: OpenAI (`OPENAI_MODEL`, default `gpt-6-luna`; the picker's default) or Claude (`ANTHROPIC_MODEL`, Haiku 5.5). Requests without `provider` use `LLM_PROVIDER` (default `anthropic`). Both run the same loop behind `llm/`; the eval harness compares models on recorded data (`evals/`, results in the README) |
 | Biggest gaps | The eval scores answers automatically but has **no labelled catalysts or judge yet**, so it can't measure whether the model found the true cause · no rate limiting and CORS `*` (deferred: traffic is low; the run log now records each request's `origin` for when it's needed) |
 
@@ -74,7 +74,7 @@ api/service.py    vendor check → scope gate → final-answer cache (no-questio
        └─ tools/*.py              sync fetchers, each with a yfinance fallback
             └─ clients/           finnhub · fred · redis_cache (in-process memo + Redis)
 marketdata/snapshots.py           chart history + sidebar stats
-analytics/supabase_logger.py      optional usage log incl. quality_flags (schema changes: docs/sql/)
+analytics/supabase_logger.py      optional usage log incl. quality_flags, country (schema changes: docs/sql/)
 ```
 
 SSE order: `investigation_started` → `step`* → `overview`? (code-built "what happened") →
@@ -126,7 +126,8 @@ backend/volatility_explainer/     Python package (hatchling; pytest pythonpath =
 │                                 errors) · _http.py (their shared pooled httpx client) ·
 │                                 redis_cache.py (in-process memo + Redis, per-tool TTLs)
 ├── marketdata/snapshots.py       chart history + sidebar stats behind /v1/tickers/{t}/* (5-min memo)
-└── analytics/supabase_logger.py  optional usage log: bounded queue, background worker
+└── analytics/                    supabase_logger.py: optional usage log (bounded queue, background worker) ·
+                                  geo.py: visitor country from the IP, local DB-IP database (the IP is never kept)
 
 frontend/                         Next.js 16 App Router, static export (output: "export")
 ├── app/layout.tsx                header, providers (theme, feedback, investigation), GA4, default SEO metadata
@@ -157,13 +158,15 @@ tests/                            mirrors the backend; offline by default (`pyte
 ├── api/test_api.py               routes, SSE order, client disconnect still finishes the run
 ├── conftest.py                   empties every per-process cache before each test
 ├── test_significance.py          the move/vol model: bands, verdicts, the overview paragraph
-├── test_observability.py         log format, config, and no API key in the logs even at DEBUG
+├── test_observability.py         log format, config, no API key in the logs even at DEBUG, secret redaction
 ├── marketdata/test_snapshots.py  chart history: real closes, or no points; snapshot memo
 ├── query/test_parsing.py         guardrail + resolver, incl. "no network call" assertions
 ├── tools/                        one test file per tool + test_live_contracts.py (20 live tests)
 │                                 + test_live_contract_guards (its outage-skip rule, offline)
 ├── clients/                      test_redis_cache · test_api_keys (keys never in URLs or errors)
-├── analytics/                    test_supabase_logger (queued payload, quality_flags semantics)
+├── analytics/                    test_supabase_logger (queued payload, quality_flags semantics, worker:
+│                                 local fallback, replay, no query text or session ID in its logs) ·
+│                                 test_geo (which address counts, lookup, build-time download)
 ├── llm/                          pricing + selection · test_openai_provider (scripted fake Responses
 │                                 stream through the real loop) · test_provider_clients (timeouts,
 │                                 one client per provider, each vendor's out-of-credits error) ·
@@ -208,7 +211,9 @@ root                              pyproject.toml (deps, ruff, pytest config) · 
   error message, so an API key must never sit in a URL or an exception string. Finnhub takes its key
   in the `X-Finnhub-Token` header; FRED only accepts a query param, so `clients/fred.py` strips
   `api_key` from errors before re-raising. httpx also logs every request URL at INFO, so
-  `observability.configure_logging` holds it (and httpcore, urllib3) at WARNING. Pinned by
+  `observability.configure_logging` holds it (and httpcore, urllib3) at WARNING. Behind those, as
+  a safety net, the log handler replaces every configured secret (each `SecretStr` setting; the
+  password inside `REDIS_URL`) with `[REDACTED]` in every line, tracebacks included. Pinned by
   `tests/clients/test_api_keys.py` and `tests/test_observability.py`.
 - **Vendor-neutral loop.** `agent/orchestrator.py` never imports a vendor SDK; everything vendor-specific
   (message shapes, cache markers, streaming events, usage) lives in `llm/<vendor>_provider.py`. A new

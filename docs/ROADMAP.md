@@ -52,6 +52,7 @@ From a grep-based scan plus targeted reading, not a full audit. Paths are relati
 | 🟡 Low | CORS is `allow_origins=["*"]` in `api/app.py` | Phase 4: the frontend origin only |
 | 🟡 Low | `SUPABASE_KEY` is expected to be the `service_role` key. Safe only because `analytics/supabase_logger.py` runs server-side; client-side, it would bypass Row Level Security | A warning comment next to the setting in `config.py` |
 | 🟡 Low | Raw query text is logged to Supabase. Free text could contain personal data | A retention policy (TTL on `query_log`) or drop the raw `query` column |
+| 🟠 Medium | GA4 (`frontend/components/analytics.tsx`) sets cookies (`_ga`, up to two years) on first load with no consent. EU/UK rules generally require opt-in consent for analytics cookies. Disclosed in PRIVACY.md, not consented. The app's own data needs no consent: the anonymous ID is in memory only, and the country is looked up server-side | Preferred: replace GA4 with Cloudflare Web Analytics (free, no cookies, no banner, shows countries; one toggle on the Pages project), then delete `analytics.tsx` and the GA section of PRIVACY.md. Alternatives: Consent Mode with storage denied by default (cookieless pings, a legal grey area), or a consent banner that loads GA4 only after "accept" |
 
 ### Correctness and code quality
 

@@ -18,15 +18,24 @@ import logging
 import os
 import sys
 import uuid
+from collections.abc import Iterable
 from typing import IO
+from urllib.parse import unquote, urlsplit
 
 _run_id: contextvars.ContextVar[str | None] = contextvars.ContextVar("run_id", default=None)
 
 # Loggers that would leak or flood at INFO. httpx logs every request's full URL, and FRED
-# only accepts its API key as a query parameter (AGENTS.md: keys stay out of logs).
-_QUIET_LOGGERS = ("httpx", "httpcore", "urllib3", "hpack", "yfinance", "peewee")
+# only accepts its API key as a query parameter (AGENTS.md: keys stay out of logs). httpx2 and
+# httpcore2 are the fork the OpenAI SDK (and Starlette's test client) sends through.
+_QUIET_LOGGERS = (
+    "httpx", "httpcore", "httpx2", "httpcore2", "urllib3", "hpack", "yfinance", "peewee",
+)
 
 _HANDLER_MARK = "_volx_handler"
+
+# Shorter values are not redacted: a short string would also blank out ordinary words.
+_MIN_SECRET_LENGTH = 8
+REDACTED = "[REDACTED]"
 
 
 def bind_run_id() -> str:
@@ -69,6 +78,54 @@ class TextFormatter(logging.Formatter):
         return f"{text}  {json.dumps(fields, default=str)}" if fields else text
 
 
+def configured_secrets() -> list[str]:
+    """Every secret this process holds, as the exact text that must never reach a log line:
+    each SecretStr setting, or for a URL setting the password inside it (REDIS_URL)."""
+    try:
+        from pydantic import SecretStr
+
+        from volatility_explainer.config import get_settings
+
+        settings = get_settings()
+    except Exception:  # unreadable settings must not stop logging
+        return []
+    secrets: set[str] = set()
+    for name, value in settings:
+        if not isinstance(value, SecretStr):
+            continue
+        secret = value.get_secret_value()
+        if name.endswith("_url"):
+            password = urlsplit(secret).password or ""
+            secrets.update({password, unquote(password)})
+        else:
+            secrets.add(secret)
+    # A JSON line escapes quotes and backslashes, so match that spelling too.
+    secrets.update([json.dumps(s)[1:-1] for s in secrets])
+    # Longest first, so a secret that contains another is replaced whole.
+    return sorted((s for s in secrets if len(s) >= _MIN_SECRET_LENGTH), key=len, reverse=True)
+
+
+class _RedactingFormatter(logging.Formatter):
+    """The last step before a line is written: any configured secret becomes [REDACTED].
+
+    Belt and braces. Each client already keeps its key out of URLs and errors (AGENTS.md:
+    keys stay out of logs); this catches the one a future log line or SDK update lets through,
+    in the message and in a traceback alike.
+    """
+
+    def __init__(self, inner: logging.Formatter, secrets: Iterable[str]) -> None:
+        super().__init__()
+        self._inner = inner
+        self._secrets = tuple(secrets)
+
+    def format(self, record: logging.LogRecord) -> str:
+        text = self._inner.format(record)
+        for secret in self._secrets:
+            if secret in text:
+                text = text.replace(secret, REDACTED)
+        return text
+
+
 class _StdoutHandler(logging.StreamHandler):
     """Writes to whatever sys.stdout is when a record is emitted, not when the handler was
     built, so contextlib.redirect_stdout and pytest's output capture still see the lines."""
@@ -101,7 +158,8 @@ def configure_logging(
         root.removeHandler(handler)
 
     handler = logging.StreamHandler(stream) if stream is not None else _StdoutHandler()
-    handler.setFormatter(JsonFormatter() if json_format else TextFormatter("%(message)s"))
+    inner = JsonFormatter() if json_format else TextFormatter("%(message)s")
+    handler.setFormatter(_RedactingFormatter(inner, configured_secrets()))
     setattr(handler, _HANDLER_MARK, True)
     root.addHandler(handler)
     root.setLevel((level or os.environ.get("LOG_LEVEL") or "INFO").upper())

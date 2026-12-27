@@ -29,6 +29,8 @@ dependencies = [
     "lxml>=5.0,<7",
     "supabase>=2.0,<3",
     "redis>=5.0,<9",
+    # Reads the visitor-country database (analytics/geo.py): a local lookup, no third party.
+    "maxminddb>=2.5,<4",
 ]
 
 [project.optional-dependencies]

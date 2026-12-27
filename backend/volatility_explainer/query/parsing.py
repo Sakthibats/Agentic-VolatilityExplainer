@@ -208,7 +208,9 @@ def _resolve_ticker(term: str, search_query: str | None = None, *, require_name_
 
         hits = yf.Search(query, max_results=10).quotes
     except Exception as exc:  # no answer: not cached, so the next ask retries
-        _logger.warning(f"[resolve] yfinance search {query!r} FAILED — {type(exc).__name__}: {exc}")
+        # The error type only: the search text can be most of the user's query (PRIVACY.md),
+        # and an HTTP error's message repeats it in the request URL (?q=...).
+        _logger.warning(f"[resolve] yfinance search FAILED — {type(exc).__name__}")
         return None
 
     result = None

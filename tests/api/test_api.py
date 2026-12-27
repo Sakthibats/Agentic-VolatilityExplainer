@@ -228,6 +228,39 @@ def test_analyze_orchestrator_failure_becomes_error_event():
     assert "try again" in events[-1][1]["message"]
 
 
+def test_the_stream_still_ends_with_an_error_event_if_the_service_raises():
+    # service.analyze is built never to raise; if it ever does, the reader must still get
+    # a terminal event (the query bar unlocks) and no exception text.
+    async def broken(*args, **kwargs):
+        raise RuntimeError("internal detail: upstream https://api.example/x?key=abc")
+
+    with patch.object(service, "analyze", side_effect=broken):
+        r = client.post("/v1/analyze", json={"query": "why did AAPL drop?"})
+
+    events = _parse_sse(r.text)
+    assert [name for name, _ in events] == ["error"]
+    assert "internal detail" not in events[0][1]["message"]
+    assert "try again" in events[0][1]["message"]
+
+
+def test_a_failing_scope_gate_is_an_error_result_not_a_500(caplog):
+    def broken_gate(query):
+        raise AttributeError("yfinance changed shape")
+
+    p1, p2, p3, p4 = _patched()
+    with p1, p2, p3, p4, patch.object(service, "evaluate_query", side_effect=broken_gate), \
+            caplog.at_level("INFO"):
+        plain = client.post("/v1/analyze?stream=false", json={"query": "why did AAPL drop?"})
+        streamed = _parse_sse(client.post("/v1/analyze", json={"query": "why did AAPL drop?"}).text)
+
+    assert plain.status_code == 200
+    assert plain.json()["status"] == "error"
+    assert "try again" in plain.json()["error_message"]
+    assert "yfinance" not in plain.json()["error_message"]
+    assert [name for name, _ in streamed] == ["error"]
+    assert _run_events(caplog)[0]["error"] == "AttributeError"
+
+
 def test_analyze_empty_query_rejected():
     r = client.post("/v1/analyze", json={"query": ""})
     assert r.status_code == 422
@@ -420,6 +453,28 @@ def test_a_live_run_logs_one_event_with_cost_origin_and_no_query_text(caplog):
     assert event["tools_cached"] == ["get_price_data"]
     assert event["answer_repairs"] == ["ranks_rewritten"]
     assert "why did AAPL drop" not in json.dumps(event)  # never the user's text (PRIVACY.md)
+
+
+def test_the_visitors_country_is_recorded_and_their_ip_address_is_not(caplog, monkeypatch):
+    from volatility_explainer.analytics import geo
+
+    monkeypatch.setattr(geo, "_reader", lambda: SimpleNamespace(
+        get=lambda ip: {"country": {"iso_code": "SG"}} if ip == "103.6.151.4" else None
+    ))
+    rows: list[dict] = []
+    p1, p2, _, p4 = _patched()
+    with p1, p2, p4, patch.object(service, "log_query_background", lambda **kw: rows.append(kw)), \
+            caplog.at_level("DEBUG"):
+        client.post(
+            "/v1/analyze?stream=false", json={"query": "why did AAPL drop?"},
+            # A forged entry first; Cloud Run appends the real address last.
+            headers={"x-forwarded-for": "8.8.8.8, 103.6.151.4"},
+        )
+
+    assert _run_events(caplog)[0]["country"] == "SG"
+    assert rows[0]["country"] == "SG"
+    assert "103.6.151.4" not in caplog.text and "8.8.8.8" not in caplog.text
+    assert "103.6.151.4" not in json.dumps(rows, default=str)
 
 
 def test_an_answer_from_the_final_answer_cache_is_not_counted_as_spend(caplog):

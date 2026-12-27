@@ -122,6 +122,12 @@ def _append_fallback(payload: dict) -> None:
         _logger.exception("[analytics] Also failed to write local fallback log")
 
 
+def _describe(payload: dict) -> str:
+    """The row, as it may appear in a log line: never the query text or the session ID
+    (PRIVACY.md). Those reach Supabase only, and the local fallback file keeps the full row."""
+    return f"ticker={payload.get('ticker')} status={payload.get('status')}"
+
+
 def _insert(client: Any, payload: dict, *, attempts: int = _MAX_ATTEMPTS) -> bool:
     for attempt in range(1, attempts + 1):
         try:
@@ -130,9 +136,9 @@ def _insert(client: Any, payload: dict, *, attempts: int = _MAX_ATTEMPTS) -> boo
         except Exception:
             if attempt == attempts:
                 _logger.exception(
-                    "[analytics] Supabase write failed after %d attempt(s), payload=%r",
+                    "[analytics] Supabase write failed after %d attempt(s), %s",
                     attempts,
-                    payload,
+                    _describe(payload),
                 )
             else:
                 time.sleep(_RETRY_DELAY_SECONDS * attempt)
@@ -152,22 +158,27 @@ def _replay_fallback(client: Any) -> None:
         _rewrite_fallback(still_failed)
 
 
+def _process(payload: dict) -> None:
+    """Write one queued row: replay earlier failures first, keep this one locally if it fails."""
+    creds = _creds()
+    if creds is None:
+        return  # analytics not configured — intentional no-op, no fallback
+    client = _get_client(*creds)
+    if client is None:
+        _append_fallback(payload)
+        return
+    _replay_fallback(client)
+    if not _insert(client, payload):
+        _append_fallback(payload)
+
+
 def _worker_loop() -> None:
     while True:
         payload = _queue.get()
         try:
-            creds = _creds()
-            if creds is None:
-                continue  # analytics not configured — intentional no-op, no fallback
-            client = _get_client(*creds)
-            if client is None:
-                _append_fallback(payload)
-                continue
-            _replay_fallback(client)
-            if not _insert(client, payload):
-                _append_fallback(payload)
+            _process(payload)
         except Exception:
-            _logger.exception("[analytics] Worker failed on payload=%r", payload)
+            _logger.exception("[analytics] Worker failed on %s", _describe(payload))
         finally:
             _queue.task_done()
 
@@ -214,6 +225,7 @@ def log_query_background(
     elapsed_ms: float,
     llm_provider: str | None = None,
     llm_model: str | None = None,
+    country: str | None = None,
 ) -> None:
     """Log one investigation run via the background worker so a slow/unavailable
     Supabase never adds latency to the user-facing analysis.
@@ -245,6 +257,9 @@ def log_query_background(
         # docs/sql/query_log_llm_model.sql, run before deploying.
         "llm_provider": llm_provider,
         "llm_model": llm_model,
+        # The visitor's country code (analytics/geo.py), never the IP address. Needs the column
+        # from docs/sql/query_log_country.sql, run before deploying.
+        "country": country,
     }
 
     _ensure_worker()
