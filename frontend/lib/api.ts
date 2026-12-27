@@ -100,35 +100,65 @@ export interface AnalyzeCallbacks {
   onError?: (message: string) => void;
 }
 
+/* The anonymous ID sent with each run: one per page load, held in memory only. Nothing is
+ * stored on the device, so a reload or a new tab starts a new one (PRIVACY.md). Navigating
+ * between pages keeps it: this module lives as long as the page. */
+let pageSessionId: string | null = null;
+
 function sessionId(): string {
-  const key = "volx_session_id";
-  let id = localStorage.getItem(key);
-  if (!id) {
-    id = crypto.randomUUID();
-    localStorage.setItem(key, id);
+  if (!pageSessionId) {
+    pageSessionId = crypto.randomUUID();
+    // Versions before 2026-12 kept the ID in localStorage across visits; drop that copy.
+    try {
+      localStorage.removeItem("volx_session_id");
+    } catch {
+      // storage blocked (private mode, settings): there is nothing to remove
+    }
   }
-  return id;
+  return pageSessionId;
 }
 
-/* POST /v1/analyze streams SSE; EventSource can't POST, so parse the fetch body stream. */
+/* What a reader sees when the request itself fails, in place of the browser's own text
+ * ("TypeError: Failed to fetch", "Load failed") or a bare status code. */
+export const UNREACHABLE_MESSAGE =
+  "Couldn't reach the server. Check your connection and try again.";
+const DROPPED_MESSAGE =
+  "The connection closed before the investigation finished. Please try again.";
+
+export function requestFailedMessage(status: number): string {
+  if (status === 422) return "That question couldn't be read. Keep it under 500 characters and try again.";
+  if (status === 429) return "Too many requests right now. Please wait a moment and try again.";
+  if (status >= 500) return "The server is having trouble right now. Please try again in a minute.";
+  return `The request failed (${status}). Please try again.`;
+}
+
+/* POST /v1/analyze streams SSE; EventSource can't POST, so parse the fetch body stream.
+ * Never throws: every failure ends in exactly one onError call, unless the caller aborted. */
 export async function analyzeStream(
   query: string,
   provider: LlmProvider,
   cb: AnalyzeCallbacks,
   signal?: AbortSignal,
 ): Promise<void> {
-  const res = await fetch(`${API_BASE}/v1/analyze`, {
-    method: "POST",
-    headers: {
-      "content-type": "application/json",
-      "x-session-id": sessionId(),
-    },
-    // A backend older than the model picker ignores `provider` and uses its default.
-    body: JSON.stringify({ query, provider }),
-    signal,
-  });
+  let res: Response;
+  try {
+    res = await fetch(`${API_BASE}/v1/analyze`, {
+      method: "POST",
+      headers: {
+        "content-type": "application/json",
+        "x-session-id": sessionId(),
+      },
+      // A backend older than the model picker ignores `provider` and uses its default.
+      body: JSON.stringify({ query, provider }),
+      signal,
+    });
+  } catch {
+    // Offline, DNS, CORS, or a cold start that timed out: the browser says only "TypeError".
+    if (!signal?.aborted) cb.onError?.(UNREACHABLE_MESSAGE);
+    return;
+  }
   if (!res.ok || !res.body) {
-    cb.onError?.(`Request failed (${res.status})`);
+    cb.onError?.(requestFailedMessage(res.status));
     return;
   }
 
@@ -139,7 +169,12 @@ export async function analyzeStream(
   let terminated = false;
 
   const dispatch = (name: string, data: string) => {
-    const payload = JSON.parse(data);
+    let payload;
+    try {
+      payload = JSON.parse(data);
+    } catch {
+      return; // a garbled event is skipped; a lost terminal one is reported below
+    }
     if (name === "result" || name === "guardrail" || name === "error") terminated = true;
     if (name === "investigation_started") cb.onStarted?.(payload.ticker, payload.session_id);
     else if (name === "step") cb.onStep?.(payload.label);
@@ -151,7 +186,14 @@ export async function analyzeStream(
   };
 
   for (;;) {
-    const { done, value } = await reader.read();
+    let chunk: ReadableStreamReadResult<Uint8Array>;
+    try {
+      chunk = await reader.read();
+    } catch {
+      // The network dropped mid-run (or the caller aborted, which needs no message).
+      break;
+    }
+    const { done, value } = chunk;
     if (done) break;
     buffer += decoder.decode(value, { stream: true });
     let idx;
@@ -166,11 +208,11 @@ export async function analyzeStream(
     }
   }
 
-  // The stream can close cleanly with no terminal event — a backend restart (uvicorn
-  // --reload) or crash mid-run. Without this the caller never leaves its running state
-  // and the query bar stays locked.
+  // The stream can close with no terminal event: a backend restart (uvicorn --reload), a
+  // crash or a dropped connection mid-run. Without this the caller never leaves its running
+  // state and the query bar stays locked.
   if (!terminated && !signal?.aborted) {
-    cb.onError?.("The connection closed before the investigation finished. Please try again.");
+    cb.onError?.(DROPPED_MESSAGE);
   }
 }
 

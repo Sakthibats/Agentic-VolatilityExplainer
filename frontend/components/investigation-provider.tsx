@@ -110,8 +110,10 @@ export function InvestigationProvider({ children }: { children: React.ReactNode 
         },
         controller.signal,
       ).catch((err) => {
+        // analyzeStream reports its own failures; this is only a throw from a callback.
         if (controller.signal.aborted) return;
-        setMessage(String(err));
+        console.error(err);
+        setMessage("Something went wrong. Please try again.");
         setPhase("error");
       });
     },
