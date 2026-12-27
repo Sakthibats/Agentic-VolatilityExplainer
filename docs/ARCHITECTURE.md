@@ -85,6 +85,29 @@ the whole flow.
 
 ---
 
+## Failure modes and controls
+
+An LLM explaining market moves can fail in a few predictable ways. Each one is handled in code, not
+left to the prompt, and each control is pinned by tests.
+
+| Risk | Control | Where |
+|---|---|---|
+| The model calls a 1% move a "crash", or plays down an 18% drop | Significance is computed **in code** against the stock's own √time-scaled realized vol, plus an absolute floor. The model reads the verdict and can't override it. The user's wording is not treated as evidence | [`significance.py`](../backend/volatility_explainer/significance.py), framing rule in [`agent/prompts.py`](../backend/volatility_explainer/agent/prompts.py) |
+| Invented sources or links | Headlines are numbered by the server. The model may only cite `[n]`, and the server turns each number into a real URL or removes it. A link can't come from the model | [`agent/answer.py`](../backend/volatility_explainer/agent/answer.py) |
+| Free-form or unparseable output | The only ways to end a run are the `submit_analysis` or `flag_out_of_scope` tool calls, so the answer always has a schema. If the model writes prose instead, the run returns `incomplete`; the prose is never parsed | [`agent/tool_schemas.py`](../backend/volatility_explainer/agent/tool_schemas.py) |
+| Runaway loops and spend | At most 7 turns, a 15 s timeout per tool, a small model on each vendor, layered caching and prompt caching | [`agent/orchestrator.py`](../backend/volatility_explainer/agent/orchestrator.py) |
+| Off-topic use or advice-seeking | A scope guardrail runs before any LLM call, and the model has its own out-of-scope exit. The product describes past price action only; it never gives signals or recommendations | [`query/parsing.py`](../backend/volatility_explainer/query/parsing.py) |
+| A data source fails | Every tool falls back to yfinance. Redis, Supabase, Finnhub and FRED are all optional, and `service.analyze()` never raises | [`tools/`](../backend/volatility_explainer/tools/) |
+| An upstream API silently changes shape | Live contract tests run weekly and on PRs that touch data code. A failed scheduled run opens an issue | [`tests/tools/test_live_contracts.py`](../tests/tools/test_live_contracts.py) |
+| A weak or misleading write-up | Plain-code checks score every explanation for known failure modes, including overstating the move, analyst consensus offered as a cause, uncited catalysts and invalid citations. The flags are logged per run and never alter the answer. Real bad write-ups are pinned as regression tests | [`agent/quality.py`](../backend/volatility_explainer/agent/quality.py), [`tests/agent/test_quality.py`](../tests/agent/test_quality.py) |
+| A loop change breaks agent behaviour | Scripted fake Anthropic and OpenAI streams drive the whole loop in tests: tool choice, timeouts, turn limits, terminal tools, prose endings and citations. An API test checks that a client disconnect doesn't cancel the run | [`tests/agent/test_orchestrator.py`](../tests/agent/test_orchestrator.py), [`tests/api/test_api.py`](../tests/api/test_api.py) |
+
+**Not covered yet:** whether the model named the *true* cause
+([why](EVALUATION.md#the-main-limitation-no-causal-ground-truth)), and rate limiting and a
+locked-down CORS policy ([Phase 4](ROADMAP.md#phase-4--metering-and-rate-limiting-next-not-started)).
+
+---
+
 ## The `/v1` API
 
 | Endpoint | Notes |
@@ -94,6 +117,13 @@ the whole flow.
 | `GET /v1/tickers/{ticker}/history?period=` | `1W` / `1M` / `6M` / `YTD` / `1Y` |
 | `GET /v1/tickers/{ticker}/stats` | quick stats + analyst targets for the sidebar |
 | `GET /v1/health` | `{"status": "ok", "version": ...}` |
+
+To stream an investigation without the frontend:
+
+```bash
+curl -N -X POST localhost:8080/v1/analyze -H 'content-type: application/json' \
+     -d '{"query": "why is TSLA down", "provider": "openai"}'
+```
 
 SSE events (payload models in [`api/schemas.py`](../backend/volatility_explainer/api/schemas.py)):
 
@@ -120,7 +150,7 @@ client disconnects, only the SSE generator is cancelled; the run finishes and la
 
 ## Caching
 
-Four layers, each with its own job. Everything except the process memo and prompt caching is a
+Five layers, each with its own job. Everything except the process memo and prompt caching is a
 no-op without `REDIS_URL`.
 
 1. **Per-tool cache** ([`clients/redis_cache.py`](../backend/volatility_explainer/clients/redis_cache.py)).
@@ -261,6 +291,9 @@ Settings load through pydantic-settings from `.env` at the repo root, regardless
 | `VOLX_SAVE_RUNS=runs.jsonl` | no | Appends every finished run (raw and resolved explanation, tool data, quality flags) to that file, for `scripts/quality_report.py`. Local use |
 | `NEXT_PUBLIC_API_URL` (frontend) | build time | Defaults to `http://localhost:8080` |
 | `NEXT_PUBLIC_GA_ID` (frontend) | no | Falls back to the checked-in GA4 ID |
+
+A `REDIS_URL` shared with a deployed instance shares its cache too, so a local code change may not
+show for a ticker until its cached data expires (see [Caching](#caching)).
 
 ---
 
