@@ -254,6 +254,7 @@ Settings load through pydantic-settings from `.env` at the repo root, regardless
 | `FRED_API_KEY` | no | Macro falls back to yfinance `^VIX` / `^GSPC` |
 | `REDIS_URL` | no | Redis tool cache and final-answer cache become no-ops (process memo remains) |
 | `SUPABASE_URL` / `SUPABASE_KEY` | no | Usage logging becomes a no-op. Service-role key: server-side only |
+| `GEOIP_DB_PATH` | no | The visitor-country database (`analytics/geo.py`). The Docker image sets it to the copy downloaded at build time; unset (local runs), no country is recorded |
 | `LOG_FORMAT` | no | `json` or `text`. Defaults to JSON on Cloud Run (detected by `K_SERVICE`) and text elsewhere |
 | `LOG_LEVEL` | no | Defaults to `INFO`. httpx/httpcore/urllib3 stay at `WARNING` regardless, so request URLs (FRED's carries its key) are never logged |
 | `VOLX_LOG_LLM_PAYLOAD=1` | no | Enables per-turn payload sizes, content-block breakdown and full message dumps |
@@ -269,8 +270,17 @@ Optional — a no-op without `SUPABASE_URL` / `SUPABASE_KEY`. `analytics/supabas
 `query_log` row per investigation through a bounded queue and a single background worker: session
 ID, ticker, question, status, `move_assessment`, tools called (live or cached), hypotheses, news-tile
 citations, `quality_flags` (`{}` = checked and clean, `NULL` = nothing to check), elapsed time, and
-the model that ran it (`llm_provider`, `llm_model`; [`docs/sql/query_log_llm_model.sql`](sql/query_log_llm_model.sql)).
+the model that ran it (`llm_provider`, `llm_model`; [`docs/sql/query_log_llm_model.sql`](sql/query_log_llm_model.sql)),
+and the visitor's country (`country`; [`docs/sql/query_log_country.sql`](sql/query_log_country.sql)).
 The reader-facing version of this list is [PRIVACY.md](../PRIVACY.md).
+
+- **Country, never the IP address.** `api/app.py` takes the right-most public address in
+  `X-Forwarded-For` (Cloud Run appends the client's; earlier entries can be forged), looks it up
+  in [`analytics/geo.py`](../backend/volatility_explainer/analytics/geo.py) and passes on only
+  the code. The lookup is local: DB-IP's free IP-to-Country Lite database (CC BY 4.0, attribution
+  in PRIVACY.md), downloaded by the Dockerfile on every backend build. A failed download doesn't
+  fail the build; the image then records no country. Put a load balancer in front of Cloud Run
+  and `client_ip` must skip its address too.
 
 - **The table's original schema isn't in the repo.** Changes made since are, as SQL in
   [`docs/sql/`](sql/), run by hand in the Supabase SQL editor.
@@ -291,7 +301,10 @@ from `api/app.py` (and from the eval CLIs). On Cloud Run each line is one JSON o
 Logging turns into a structured entry: `severity` sets the level and every other key is a
 searchable `jsonPayload` field. Locally the same lines print as text. `LOG_FORMAT` and `LOG_LEVEL`
 override both. Every line logged during an investigation carries its `run_id`, including lines from
-tool worker threads, so one run's lines can be pulled out of interleaved traffic.
+tool worker threads, so one run's lines can be pulled out of interleaved traffic. As the last step
+before a line is written, every configured secret (each `SecretStr` setting, and the password inside
+`REDIS_URL`) is replaced with `[REDACTED]`, in the message and any traceback. This is a safety net:
+each client already keeps its key out of URLs and error text.
 
 **The `run` event.** `service._log_run` writes exactly one line per investigation, whatever the
 outcome (complete, incomplete, guardrail, error):
@@ -304,8 +317,11 @@ outcome (complete, incomplete, guardrail, error):
 | `turns`, `input_tokens`, `cache_read_tokens`, `cache_write_tokens`, `output_tokens`, `reasoning_tokens`, `cost_usd`, `llm_ms`, `tool_ms`, `tool_rounds` | from `result["usage"]` (live runs only) |
 | `tools`, `tools_cached`, `quality_flags`, `answer_repairs` | what the agent fetched, what came from cache, and the measured write-up quality |
 | `origin` | the browser's `Origin` header: which sites call the API, the input for narrowing CORS later |
+| `country` | the visitor's two-letter country code (`analytics/geo.py`); `null` when unknown. Never the IP address |
 
 Never logged: the query text, the session ID, or an IP address (see [PRIVACY.md](../PRIVACY.md)).
+That includes failure lines: a failed Supabase write logs only the row's ticker and status, and a
+failed yfinance ticker search only the error type (its message repeats the search text).
 
 Useful Cloud Logging filters:
 

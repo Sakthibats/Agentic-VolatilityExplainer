@@ -107,3 +107,72 @@ def test_a_fred_api_key_never_reaches_the_log_even_at_debug():
     ))
     FredClient(settings, client=client).get_series_observations("VIXCLS", limit=1)
     assert "FREDSECRET" not in out.getvalue()
+
+
+def _settings_with(monkeypatch, **values):
+    """Real Settings as get_settings() returns them to the log redactor. Every secret not
+    given is blank, so neither .env nor an exported variable on this machine changes the test."""
+    from pydantic import SecretStr
+    from volatility_explainer import config
+
+    blank = {
+        name: "" for name, field in config.Settings.model_fields.items()
+        if field.annotation is SecretStr
+    }
+    settings = config.Settings(_env_file=None, **{**blank, **values})
+    monkeypatch.setattr(config, "get_settings", lambda: settings)
+    return settings
+
+
+@pytest.mark.parametrize("json_format", [True, False])
+def test_a_configured_secret_is_redacted_from_the_message_and_the_traceback(monkeypatch, json_format):
+    # The safety net behind the per-client guards: a future line that prints a key anyway.
+    _settings_with(monkeypatch, anthropic_api_key="sk-ant-LEAKME123456", supabase_key="eyJsupaLEAKME789")
+    out = io.StringIO()
+    configure_logging(stream=out, json_format=json_format)
+
+    try:
+        raise RuntimeError("401 for key sk-ant-LEAKME123456")
+    except RuntimeError:
+        logging.getLogger("volatility_explainer.x").exception("header was %s", "eyJsupaLEAKME789")
+
+    text = out.getvalue()
+    assert "LEAKME" not in text
+    assert text.count(observability.REDACTED) >= 3  # message, exception line, traceback
+    assert "401 for key" in text  # the rest of the line survives
+
+
+def test_only_the_password_inside_a_redis_url_is_redacted(monkeypatch):
+    _settings_with(monkeypatch, redis_url="redis://default:p%40ss-REDISPW9@cache.example:6379")
+    out = io.StringIO()
+    configure_logging(stream=out, json_format=True)
+
+    logging.getLogger("volatility_explainer.x").error(
+        "Error connecting to cache.example:6379 with p%40ss-REDISPW9 / p@ss-REDISPW9"
+    )
+
+    message = json.loads(out.getvalue())["message"]
+    assert "REDISPW9" not in message  # both the URL-encoded and the decoded spelling
+    assert "cache.example:6379" in message  # the host is not a secret: it stays debuggable
+
+
+def test_unset_or_short_settings_redact_nothing(monkeypatch):
+    # An empty key must not turn every "" into [REDACTED]; a short value would blank words.
+    _settings_with(monkeypatch, fred_api_key="", finnhub_api_key="abc")
+    assert observability.configured_secrets() == []
+    out = io.StringIO()
+    configure_logging(stream=out, json_format=False)
+    logging.getLogger("volatility_explainer.x").info("abc and more")
+    assert out.getvalue().strip() == "abc and more"
+
+
+def test_the_openai_sdks_http_fork_does_not_log_request_urls_either():
+    # The OpenAI SDK sends through httpx2, which logs each request URL at INFO like httpx.
+    httpx2 = pytest.importorskip("httpx2")
+    out = io.StringIO()
+    configure_logging(stream=out, json_format=True, level="DEBUG")
+    client = httpx2.Client(transport=httpx2.MockTransport(lambda request: httpx2.Response(200)))
+
+    client.get("https://api.example.com/v1/x?api_key=HTTPX2SECRET")
+
+    assert "HTTPX2SECRET" not in out.getvalue()

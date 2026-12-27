@@ -176,6 +176,7 @@ async def analyze(
     on_overview: Callable[[str], None] | None = None,
     provider_name: str | None = None,
     origin: str | None = None,
+    country: str | None = None,
 ) -> AnalysisResult:
     """Run one investigation end to end: scope gate → cache → orchestrator → shaping.
 
@@ -185,13 +186,14 @@ async def analyze(
     gate, Redis) run on worker threads; the orchestrator itself is awaited natively.
 
     `origin` is the browser's Origin header, logged with the run so the set of sites that
-    really call this API is known before CORS is narrowed.
+    really call this API is known before CORS is narrowed. `country` is the visitor's country
+    code from analytics/geo.py (never the IP address), recorded with the run.
     """
     bind_run_id()
     run_t0 = time.perf_counter()
     settings = get_settings()
     provider_name = provider_name or settings.llm_provider
-    base = {"provider": provider_name, "origin": (origin or "")[:200] or None}
+    base = {"provider": provider_name, "origin": (origin or "")[:200] or None, "country": country}
     if not is_configured(settings, provider_name):
         _log_run("error", (time.perf_counter() - run_t0) * 1000, **base, error="vendor_not_configured")
         # Checked up front, before any data is fetched: without a key the run can only fail,
@@ -209,7 +211,14 @@ async def analyze(
             error_message=_out_of_credits_message(provider_name),
         )
 
-    decision = await asyncio.to_thread(evaluate_query, raw_query)
+    try:
+        decision = await asyncio.to_thread(evaluate_query, raw_query)
+    except Exception as exc:  # it catches its own lookups; this keeps "never raises" true
+        _logger.error(f"[run] scope gate FAILED — {type(exc).__name__}", exc_info=exc)
+        _log_run("error", (time.perf_counter() - run_t0) * 1000, **base, error=type(exc).__name__)
+        return AnalysisResult(
+            ticker=None, query=raw_query, status="error", error_message=_FAILED_MESSAGE,
+        )
     if not decision.in_scope or not decision.ticker:
         _log_run("guardrail", (time.perf_counter() - run_t0) * 1000, **base)
         return AnalysisResult(
@@ -267,7 +276,7 @@ async def analyze(
         log_query_background(
             anonymous_id=session_id, ticker=ticker, query=raw_query.strip(),
             result=result, elapsed_ms=elapsed_ms,
-            llm_provider=provider.name, llm_model=provider.model,
+            llm_provider=provider.name, llm_model=provider.model, country=country,
         )
 
         return AnalysisResult(
@@ -302,6 +311,7 @@ async def analyze(
             result={"status": "error", "data": {}, "tiles": [], "hypotheses": []},
             elapsed_ms=elapsed_ms,
             llm_provider=provider_name, llm_model=provider.model if provider else None,
+            country=country,
         )
         return AnalysisResult(
             ticker=ticker, query=raw_query.strip(), status="error",
@@ -324,6 +334,7 @@ async def analyze(
             result={"status": "error", "data": {}, "tiles": [], "hypotheses": []},
             elapsed_ms=elapsed_ms,
             llm_provider=provider_name, llm_model=provider.model if provider else None,
+            country=country,
         )
         return AnalysisResult(
             ticker=ticker, query=raw_query.strip(), status="error",

@@ -26,6 +26,9 @@ class Settings(BaseSettings):
     supabase_url: SecretStr = SecretStr("")
     supabase_key: SecretStr = SecretStr("")
     redis_url: SecretStr = SecretStr("")
+    # The visitor-country database (analytics/geo.py). The Docker image sets it; unset, no
+    # country is recorded.
+    geoip_db_path: str = ""
 
 
 @lru_cache

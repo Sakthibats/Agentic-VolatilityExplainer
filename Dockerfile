@@ -15,16 +15,24 @@ RUN python -c "import tomllib; print('\n'.join(tomllib.load(open('pyproject.toml
 COPY backend ./backend
 RUN pip install --no-cache-dir --prefix=/install --no-deps .
 
+# The visitor-country database (analytics/geo.py): DB-IP IP-to-Country Lite, CC BY 4.0,
+# published monthly. Placed after the backend layer, so every backend deploy fetches the
+# current month's copy instead of reusing a cached one. A failed download doesn't fail the
+# build: the country is optional.
+RUN python backend/volatility_explainer/analytics/geo.py /geo/dbip-country-lite.mmdb
+
 FROM python:3.11-slim AS runtime
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     PIP_NO_CACHE_DIR=1 \
-    PORT=8080
+    PORT=8080 \
+    GEOIP_DB_PATH=/app/geo/dbip-country-lite.mmdb
 
 WORKDIR /app
 
 COPY --from=builder /install /usr/local
+COPY --from=builder /geo /app/geo
 
 RUN useradd --no-create-home --uid 1000 appuser \
     && chown -R appuser /app

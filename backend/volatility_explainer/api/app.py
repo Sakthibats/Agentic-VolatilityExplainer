@@ -11,11 +11,12 @@ import logging
 import uuid
 from typing import Annotated
 
-from fastapi import FastAPI, Header, Path
+from fastapi import FastAPI, Header, Path, Request
 from fastapi.middleware.cors import CORSMiddleware
 from sse_starlette.sse import EventSourceResponse
 
 from volatility_explainer import __version__
+from volatility_explainer.analytics.geo import client_ip, country_of
 from volatility_explainer.api import service
 from volatility_explainer.api.schemas import (
     AnalyzeRequest,
@@ -68,7 +69,11 @@ def _session_id(header_value: str | None) -> str:
 
 
 async def _analyze_event_stream(
-    raw_query: str, session_id: str, provider: str | None = None, origin: str | None = None
+    raw_query: str,
+    session_id: str,
+    provider: str | None = None,
+    origin: str | None = None,
+    country: str | None = None,
 ):
     """Yield SSE events while the investigation runs as an independent task.
 
@@ -85,6 +90,7 @@ async def _analyze_event_stream(
                 raw_query, session_id,
                 provider_name=provider,
                 origin=origin,
+                country=country,
                 on_step=lambda label: events.put_nowait(("step", Step(label=label))),
                 on_overview=lambda text: events.put_nowait(("overview", Overview(text=text))),
                 on_summary=lambda text: events.put_nowait(
@@ -121,16 +127,22 @@ async def _analyze_event_stream(
 @app.post("/v1/analyze")
 async def analyze(
     body: AnalyzeRequest,
+    request: Request,
     stream: bool = True,
     x_session_id: str | None = Header(default=None, max_length=_SESSION_ID_MAX),
     origin: str | None = Header(default=None),
+    x_forwarded_for: str | None = Header(default=None),
 ):
     session_id = _session_id(x_session_id)
+    # Only the country goes on: the IP address is used for this lookup and dropped here.
+    country = country_of(client_ip(x_forwarded_for, request.client.host if request.client else None))
     if stream:
         return EventSourceResponse(
-            _analyze_event_stream(body.query, session_id, body.provider, origin)
+            _analyze_event_stream(body.query, session_id, body.provider, origin, country)
         )
-    return await service.analyze(body.query, session_id, provider_name=body.provider, origin=origin)
+    return await service.analyze(
+        body.query, session_id, provider_name=body.provider, origin=origin, country=country
+    )
 
 
 @app.get("/v1/models", response_model=ModelCatalog)

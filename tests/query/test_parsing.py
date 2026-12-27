@@ -90,6 +90,21 @@ def test_empty_input_short_circuits_without_any_lookup():
     mock_search.assert_not_called()
 
 
+def test_a_failed_search_does_not_log_the_users_words(caplog):
+    # PRIVACY.md: no query text in the logs. The search text is most of the query here, and
+    # a real HTTP error repeats it in the request URL.
+    def outage(text, **kwargs):
+        raise RuntimeError(f"429 for url: https://query2.finance.yahoo.com/v1/finance/search?q={text}")
+
+    with patch("yfinance.Search", side_effect=outage), \
+            patch.object(p, "_resolve_ticker_llm", return_value=None), \
+            caplog.at_level("WARNING", logger=p.__name__):
+        p.parse_search_input("worried about my pension fund holdings")
+
+    assert "yfinance search FAILED — RuntimeError" in caplog.text
+    assert "pension" not in caplog.text and "holdings" not in caplog.text
+
+
 # ---------------------------------------------------------------------------
 # validate_financial_query — the out-of-scope guardrail
 # ---------------------------------------------------------------------------
