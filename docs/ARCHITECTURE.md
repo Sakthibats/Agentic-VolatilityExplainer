@@ -210,6 +210,24 @@ Pipelines are path-filtered, so a frontend commit never rebuilds the backend ima
 keyed only on `pyproject.toml`), non-root `appuser`, `/v1/health` healthcheck, honours Cloud Run's
 `$PORT`.
 
+**Cloud Run service settings** are set in the console, not in the repo. The deploy step passes only
+`--image`, so they carry over from one deploy to the next. Check them with `gcloud run services
+describe agentic-market-explainer --region=asia-southeast1`.
+
+| Setting | Value | Why |
+|---|---|---|
+| Min instances (service-wide) | **0** | Scale to zero. A warm instance cost about $13.60/month while idle (1 vCPU + 0.5 GiB, Tier 2 list price), which was most of the Cloud Run bill. *Cost:* after about 15 idle minutes, the next request waits a few seconds for a cold start. Changed from 1 on 2026-12-26 |
+| Max instances (service-wide) | 3 | Caps spend until Phase 4 adds rate limiting |
+| CPU / memory | 1 vCPU / 512 MiB | Below 1 vCPU, Cloud Run forces concurrency down to 1. One page load sends 3–4 requests at once (`/analyze` plus history, stats and models), so 3 instances would serve about one visitor at a time. The app takes about 140 MiB after imports, before any request, and a run adds DataFrames and options chains, so 256 MiB risks the instance being killed mid-run |
+| Billing | Request-based | CPU is billed only while a request is in progress |
+| Concurrency | 80 | Runs are I/O-bound (LLM and upstream APIs), so one instance can serve many at once |
+| Request timeout | 300 s | Well above a full investigation (≤7 turns, 15 s per tool) |
+| Startup CPU boost | On | Shortens cold starts, which matters with min instances at 0 |
+| Container port | 8501 | Left over from the Streamlit app. Harmless: Cloud Run passes it in `$PORT`, and uvicorn listens on that |
+
+Use `gcloud run services update … --min=N` to change the service-wide minimum. `--min-instances`
+sets a per-revision value and deploys a new revision.
+
 **Frontend** → Cloudflare Pages, project `market-explainer`. `NEXT_PUBLIC_API_URL` is inlined at
 build time, so the workflow hard-fails if the repo variable is unset rather than shipping a bundle
 that points at `localhost:8080`.
