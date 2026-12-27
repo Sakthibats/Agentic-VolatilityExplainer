@@ -13,7 +13,7 @@ The brief is enough to start any task without walking the repo:
   every file's role. Open the named files directly. Don't run repo-wide `find`/`grep`/Explore
   just to get your bearings.
 - **How does X work?** Read only the matching section of `docs/ARCHITECTURE.md`: Request
-  lifecycle · The `/v1` API · Caching · Frontend · Deployment · Configuration (env vars) · Usage
+  lifecycle · Failure modes and controls · The `/v1` API · Caching · Frontend · Deployment · Configuration (env vars) · Usage
   log (Supabase) · Observability · Testing strategy.
 - **What's left to do?** `docs/ROADMAP.md`: Phase 4, candidates, and the known-debt tables.
 - **Skip when searching:** `evals/fixtures/` (bot-committed JSON, MBs and growing),
