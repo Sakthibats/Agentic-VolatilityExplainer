@@ -21,6 +21,11 @@ import re
 _MAX_TILES = 4
 _MAX_HYPOTHESES = 3
 
+# The text fields submit_analysis defines for each entry. Nothing else a model adds is kept, so
+# a tile can't smuggle in its own `citations`.
+_TILE_FIELDS = ("agent", "title", "summary", "reasoning")
+_HYPOTHESIS_FIELDS = ("hypothesis", "evidence", "confidence", "caveat")
+
 _CITATION_MARKER = re.compile(r"\s*\[(\d+)\]")
 
 
@@ -43,13 +48,33 @@ def number_headlines(name: str, result: dict) -> dict:
     return {**result, "headlines": numbered}
 
 
+def _text_entry(raw: dict, fields: tuple[str, ...]) -> tuple[dict, bool]:
+    """One tile or hypothesis with only its schema's fields, all of them text. Returns
+    (entry, whether a field had the wrong type). A number is kept as text (evidence of 4.1);
+    null, a list or an object has no honest rendering, so it becomes empty."""
+    entry: dict = {}
+    wrong_type = False
+    for name in fields:
+        if name not in raw:
+            continue
+        value = raw[name]
+        if not isinstance(value, str):
+            wrong_type = True
+            is_number = isinstance(value, (int, float)) and not isinstance(value, bool)
+            value = str(value) if is_number else ""
+        entry[name] = value
+    return entry, wrong_type
+
+
 def normalize_answer(final_input: dict) -> tuple[list[dict], list[dict], list[str]]:
     """submit_analysis's tiles and hypotheses, held to the contract in plain code.
 
-    Malformed entries are dropped first, so they never take a slot. Then tiles and
-    hypotheses are capped in the order the model wrote them, and hypotheses are ranked by
-    that order: the model writes them most likely first, but Haiku 5.5 often numbers only the
-    first ([1, None, None] on 38% of eval runs). Position is the rank; the field is overwritten.
+    Wrong-typed fields are made text (one null title used to fail the whole run when the
+    response was built), then entries left without their main text are dropped, so they never
+    take a slot. Then tiles and hypotheses are capped in the order the model wrote them, and
+    hypotheses are ranked by that order: the model writes them most likely first, but Haiku
+    5.5 often numbers only the first ([1, None, None] on 38% of eval runs). Position is the
+    rank; the field is overwritten.
 
     Also returns what had to be repaired, so the model's own schema compliance stays
     measurable (logged per run, scored by the eval) now that the reader never sees a break.
@@ -58,8 +83,13 @@ def normalize_answer(final_input: dict) -> tuple[list[dict], list[dict], list[st
     raw_hyps = final_input.get("hypotheses")
     raw_tiles = raw_tiles if isinstance(raw_tiles, list) else []
     raw_hyps = raw_hyps if isinstance(raw_hyps, list) else []
-    valid_tiles = [t for t in raw_tiles if isinstance(t, dict) and t.get("summary")]
-    valid_hyps = [h for h in raw_hyps if isinstance(h, dict) and h.get("hypothesis")]
+    typed_tiles = [_text_entry(t, _TILE_FIELDS) for t in raw_tiles if isinstance(t, dict)]
+    typed_hyps = []
+    for raw in (h for h in raw_hyps if isinstance(h, dict)):
+        entry, wrong_type = _text_entry(raw, _HYPOTHESIS_FIELDS)
+        typed_hyps.append(({**entry, "rank": raw.get("rank")}, wrong_type))
+    valid_tiles = [t for t, _ in typed_tiles if t.get("summary")]
+    valid_hyps = [h for h, _ in typed_hyps if h.get("hypothesis")]
     tiles, hyps = valid_tiles[:_MAX_TILES], valid_hyps[:_MAX_HYPOTHESES]
 
     repairs = []
@@ -73,6 +103,8 @@ def normalize_answer(final_input: dict) -> tuple[list[dict], list[dict], list[st
         repairs.append("too_many_hypotheses")
     if [h.get("rank") for h in hyps] != list(range(1, len(hyps) + 1)):
         repairs.append("ranks_rewritten")
+    if any(wrong for _, wrong in [*typed_tiles, *typed_hyps]):
+        repairs.append("wrong_typed_field")
     return tiles, [{**h, "rank": i} for i, h in enumerate(hyps, start=1)], repairs
 
 

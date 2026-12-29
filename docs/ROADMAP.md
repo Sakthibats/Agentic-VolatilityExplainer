@@ -56,15 +56,8 @@ From a grep-based scan plus targeted reading, not a full audit. Paths are relati
 
 ### Correctness and code quality
 
-The first five are pinned by strict expected-failure tests in `tests/agent/test_loop_contract.py`.
-
 | Severity | Issue | Fix |
 |---|---|---|
-| 🟠 Medium | If the model calls a tool for another ticker (easy to prompt: "why did AAPL drop when MSFT didn't?"), that ticker's data is cached under the run's ticker, in Redis too: up to 4 hours for news, 12 for analysts. Later readers get the wrong company's data (`agent/orchestrator.py` `_execute_tool`) | Refuse a call whose ticker isn't the run's, and cache nothing for it |
-| 🟠 Medium | A tool that reports an upstream failure as `{"error": ...}` has that failure cached for its full TTL, so one blip hides the news for up to 4 hours. A tool that raises isn't cached (`_fetch_with_cache`) | Don't cache a result with an `error` key |
-| 🟠 Medium | One wrong-typed field in the model's answer (a null title, a number as evidence) fails the whole paid run. On a bare-ticker run the bad answer is also cached, so it fails for the next readers for up to 15 minutes (`agent/answer.py` `normalize_answer`, `api/service.py`) | Coerce or drop wrong-typed fields in `normalize_answer`, reported as a repair |
-| 🟡 Low | On Claude, an answer cut off by the token limit arrives without its explanation but counts as `complete`, and is cached. The OpenAI adapter drops such a call | Treat a `submit_analysis` with no explanation as `incomplete` |
-| 🟢 Low | An emoji the model writes as two `\u` escapes breaks the SSE stream if a chunk ends between them (`_partial_json_string`) | Trim a trailing unpaired surrogate |
 | 🟠 Medium | Eval fixtures from before 2026-11-13 mostly hold stale longer horizons and sector moves; `replay.normalize_price` corrects only the 1-day move ([details](EVALUATION.md#the-main-limitation-no-causal-ground-truth)) | Label later fixtures, or correct these before labelling |
 | 🟡 Low | `get_macro` prefers FRED's VIX, which is published a day late. It is dated, so not misleading, but yfinance already has the latest session | Prefer yfinance's VIX, with FRED as the fallback |
 | 🟢 Low | The About page roadmap says query history is "In progress" and crypto and multi-ticker are "Planned"; nothing here commits to them | Reword or remove |

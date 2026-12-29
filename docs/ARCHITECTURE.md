@@ -95,6 +95,8 @@ left to the prompt, and each control is pinned by tests.
 | The model calls a 1% move a "crash", or plays down an 18% drop | Significance is computed **in code** against the stock's own √time-scaled realized vol, plus an absolute floor. The model reads the verdict and can't override it. The user's wording is not treated as evidence | [`significance.py`](../backend/volatility_explainer/significance.py), framing rule in [`agent/prompts.py`](../backend/volatility_explainer/agent/prompts.py) |
 | Invented sources or links | Headlines are numbered by the server. The model may only cite `[n]`, and the server turns each number into a real URL or removes it. A link can't come from the model | [`agent/answer.py`](../backend/volatility_explainer/agent/answer.py) |
 | Free-form or unparseable output | The only ways to end a run are the `submit_analysis` or `flag_out_of_scope` tool calls, so the answer always has a schema. If the model writes prose instead, the run returns `incomplete`; the prose is never parsed | [`agent/tool_schemas.py`](../backend/volatility_explainer/agent/tool_schemas.py) |
+| One company's data served as another's | A run covers one ticker. A tool call for any other is refused with an explanation, never fetched or cached | [`agent/orchestrator.py`](../backend/volatility_explainer/agent/orchestrator.py) |
+| A malformed or cut-off answer | Wrong-typed fields are repaired and reported. An answer with no explanation is `incomplete`, so it is never cached | [`agent/answer.py`](../backend/volatility_explainer/agent/answer.py) |
 | Runaway loops and spend | At most 7 turns, a 15 s timeout per tool, a small model on each vendor, layered caching and prompt caching | [`agent/orchestrator.py`](../backend/volatility_explainer/agent/orchestrator.py) |
 | Off-topic use or advice-seeking | A scope guardrail runs before any LLM call, and the model has its own out-of-scope exit. The product describes past price action only; it never gives signals or recommendations | [`query/parsing.py`](../backend/volatility_explainer/query/parsing.py) |
 | A data source fails | Every tool falls back to yfinance. Redis, Supabase, Finnhub and FRED are all optional, and `service.analyze()` never raises | [`tools/`](../backend/volatility_explainer/tools/) |
@@ -408,9 +410,6 @@ so existing searches still match. Quality flags are also stored per run in the S
   a scripted `LLMProvider`, and each must end in bounds, answer every tool call once and in order,
   and never rewrite earlier history. The file knows nothing about the loop's internals, so it can
   also judge a rewrite of it.
-- **Known defects are strict expected failures.** Tests marked `KNOWN_DEFECT` describe the right
-  behaviour for the defects in [ROADMAP.md](ROADMAP.md#correctness-and-code-quality). Fixing one
-  turns its test red until the marker is removed.
 - **Live contract tests** (`tests/tools/test_live_contracts.py`) assert only the *shape* of upstream
   responses — the failure mode that mocked tests structurally can't catch. They skip on 5xx/429.
 - **Calendar tripwire:** `test_fomc_calendar_has_runway` fails 90 days before the static FOMC list
