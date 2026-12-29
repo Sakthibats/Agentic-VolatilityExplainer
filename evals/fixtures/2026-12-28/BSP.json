@@ -1,0 +1,288 @@
+{
+ "schema": 1,
+ "ticker": "BSP",
+ "trading_day": "2026-12-28",
+ "captured_at": "2026-12-29T03:55:35+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 4.15,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: 4.16% \u2014 typical relative to this stock's own typical volatility (expected ~3.71%, 1.12x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "BSP",
+   "price": 43.02,
+   "prev_close": 41.3,
+   "change_pct": 4.15,
+   "session_date": "2026-12-28",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 58.9,
+   "changes_pct": {
+    "1d": 4.16,
+    "1w": -2.21,
+    "2w": 5.26,
+    "1mo": -7.06,
+    "1y": null,
+    "ytd": 6.22
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: 4.16% \u2014 typical relative to this stock's own typical volatility (expected ~3.71%, 1.12x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 43.02,
+    "change_pct": 0.0,
+    "as_of": "2026-12-28 16:41 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "BSP",
+   "headlines": [
+    {
+     "headline": "Bending Spoons: A Big Bet On Future Acquisitions",
+     "summary": "Bending Spoons' acquisitions cut expenses roughly 60% and lift revenue over 30% within six quarters, while organic growth and margins need scrutiny.",
+     "datetime": 1798325735,
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=4bceb72e9b8fde1285c5fa00a37f36a7528e845ad2db29580d13f8316d2a0579"
+    },
+    {
+     "headline": "Intuit, Adobe, Salesforce Stocks Crashed on SaaSpocalypse Fears: Can They Rebound?",
+     "summary": "Top software stocks like Intuit, Adobe, and Salesforce have plunged by double digits this year. Will they rebound in the coming year?",
+     "datetime": 1798281007,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=4f2e500ec4681ef197995f299b92625ea6fa06cf6db701fd1b76678052d6b62c"
+    },
+    {
+     "headline": "The Year Of The Biggest IPO Ever: How SpaceX, ANT And Others Look On Stocktwits",
+     "summary": "Renaissance Capital\u2019s Matt Kennedy said the record IPO proceeds made 2026 appear larger than it was, despite a lower number of listings.",
+     "datetime": 1798118086,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=238ba80e73833990177b65e11d9c51ae92c8e3425a45daf9a459686250529a8a"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "BSP",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 17,
+   "atm_iv_pct": 67.3,
+   "iv_chain_percentile": 16,
+   "skew_points": 3.0,
+   "put_call_ratio": 0.5,
+   "total_put_oi": 13543,
+   "total_call_oi": 26944
+  },
+  "get_options_positioning": {
+   "ticker": "BSP",
+   "spot": 43.02,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 17,
+   "max_pain_strike": 42.0,
+   "resistance_walls": [
+    {
+     "strike": 42.0,
+     "open_interest": 9803
+    },
+    {
+     "strike": 44.0,
+     "open_interest": 9734
+    },
+    {
+     "strike": 50.0,
+     "open_interest": 1827
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 30.0,
+     "open_interest": 3555
+    },
+    {
+     "strike": 35.0,
+     "open_interest": 3114
+    },
+    {
+     "strike": 40.0,
+     "open_interest": 2421
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 17,
+     "atm_iv_pct": 67.3
+    }
+   ],
+   "term_structure_trend": "Insufficient data",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 45.0,
+     "volume": 159,
+     "open_interest": 843,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 40.0,
+     "volume": 128,
+     "open_interest": 2421,
+     "vol_oi_ratio": 0.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 44.0,
+     "volume": 190,
+     "open_interest": 9734,
+     "vol_oi_ratio": 0.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 42.0,
+     "volume": 162,
+     "open_interest": 9803,
+     "vol_oi_ratio": 0.0,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 15066,
+   "otm_put_oi": 11505,
+   "positioning_lean_score": 0.13,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "BSP",
+   "as_of": "2026-12-29",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.42,
+    "verdict": "leaning bullish",
+    "analysts": 12,
+    "counts": {
+     "strongBuy": 1,
+     "buy": 7,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 1
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.42 to 2.42)"
+   },
+   "price_target": {
+    "mean": 51.08,
+    "median": 50.0,
+    "high": 72.0,
+    "low": 39.0,
+    "current_price": 43.02,
+    "dispersion_pct": 64.6,
+    "upside_vs_mean_pct": 18.7,
+    "upside_vs_median_pct": 16.2
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "BSP",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-28",
+   "sector_session_date": "2026-12-28",
+   "comparison": {
+    "1y": {
+     "stock_change_pct": null,
+     "sector_etf_change_pct": 14.97,
+     "relative_to_sector_pct": null
+    },
+    "2w": {
+     "stock_change_pct": 5.26,
+     "sector_etf_change_pct": 7.38,
+     "relative_to_sector_pct": -2.12
+    },
+    "1w": {
+     "stock_change_pct": -2.21,
+     "sector_etf_change_pct": -0.4,
+     "relative_to_sector_pct": -1.81
+    },
+    "1d": {
+     "stock_change_pct": 4.16,
+     "sector_etf_change_pct": -0.13,
+     "relative_to_sector_pct": 4.29
+    },
+    "1mo": {
+     "stock_change_pct": -7.06,
+     "sector_etf_change_pct": 7.58,
+     "relative_to_sector_pct": -14.64
+    },
+    "ytd": {
+     "stock_change_pct": 6.22,
+     "sector_etf_change_pct": 16.56,
+     "relative_to_sector_pct": -10.34
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 14.82,
+   "vix_prev_close": 15.68,
+   "vix_change": -0.86,
+   "vix_date": "2026-12-24",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.16,
+   "sp500_date": "2026-12-28"
+  },
+  "get_events": {
+   "ticker": "BSP",
+   "as_of": "2026-12-29",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 29,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-11",
+     "description": "BSP quarterly earnings scheduled (before the open)",
+     "source": "yfinance",
+     "days_until": 44,
+     "eps_estimate": 0.36,
+     "hour": "bmo"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-19",
+     "description": "BSP reported quarterly earnings after the close \u2014 EPS 0.42 vs 0.3 expected (beat, +40.0%)",
+     "source": "yfinance",
+     "days_ago": 40,
+     "eps_actual": 0.42,
+     "eps_estimate": 0.3,
+     "surprise": "beat",
+     "surprise_pct": 40.0,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "yfinance"
+  }
+ }
+}

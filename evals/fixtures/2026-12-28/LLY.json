@@ -1,0 +1,363 @@
+{
+ "schema": 1,
+ "ticker": "LLY",
+ "trading_day": "2026-12-28",
+ "captured_at": "2026-12-29T03:55:15+00:00",
+ "selected_as": "control",
+ "change_pct": -0.26,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "LLY",
+   "price": 1346.24,
+   "prev_close": 1349.81,
+   "change_pct": -0.26,
+   "session_date": "2026-12-28",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 20.2,
+   "changes_pct": {
+    "1d": -0.26,
+    "1w": 2.38,
+    "2w": -2.08,
+    "1mo": -3.3,
+    "1y": 25.76,
+    "ytd": 25.36
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 1345.5,
+    "change_pct": -0.05,
+    "as_of": "2026-12-28 19:57 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "LLY",
+   "headlines": [
+    {
+     "headline": "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027",
+     "summary": "After winning the most recent round of the fight for the anti-obesity drugs market, Eli Lilly is getting ready to win the next round in 2027.",
+     "datetime": 1798491002,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=8123d9dc55c2b6b1742c648680ac14939b8e166adf6574f7274762b181c40708"
+    },
+    {
+     "headline": "Your AbbVie Shares Face A Slow Drug Price Risk",
+     "summary": "Most people who own AbbVie think of it as a drug company that has already come through its hardest stretch. Sales of its old best-seller Humira fell by about half in 2025, yet AbbVie's total sales...",
+     "datetime": 1798471506,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=66e3e30f30fc275662ed17bb2453e81ba4461d2771b42e1849ce60073f9db648"
+    },
+    {
+     "headline": "Hims & Hers Is Down 81% From Its High, and 27% of the Float Is Betting on More Pain",
+     "summary": "Revenue is surging, yet three guidance cuts, a first-ever subscriber drop and a growing pile of short bets have Wall Street divided. Can Lilly and Novo drugs rescue the margins before the next...",
+     "datetime": 1798471397,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=7a822fa79c513d7772eeea835502d8c55a3477a375bc35f76444011a770e3f4b"
+    },
+    {
+     "headline": "Can ABBV's Recent Move Help Establish a Foothold in the Obesity Space?",
+     "summary": "AbbVie's Raynovent deal adds late-stage obesity candidates, but can less frequent dosing help it compete with established leaders?",
+     "datetime": 1798470060,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=82600b3e6618273ab9f557b201b64bc2118516338498338a57f7350da7590f5a"
+    },
+    {
+     "headline": "My Annual Top 10 Stock Picks: 2027",
+     "summary": "James Glassman's annual stock picks for Kiplinger have had an annual return of 12.3% over the last 20 years. Here's what he recommends for 2027.",
+     "datetime": 1798468833,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=d6d571e86c9317f03459a1d63ddbe3007e7f5df932123141c23c64d34de0abdf"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "LLY",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 17,
+   "atm_iv_pct": 30.0,
+   "iv_chain_percentile": 7,
+   "skew_points": 0.6,
+   "put_call_ratio": 1.59,
+   "total_put_oi": 55449,
+   "total_call_oi": 34860
+  },
+  "get_options_positioning": {
+   "ticker": "LLY",
+   "spot": 1346.24,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 17,
+   "max_pain_strike": 1180.0,
+   "resistance_walls": [
+    {
+     "strike": 1480.0,
+     "open_interest": 1953
+    },
+    {
+     "strike": 1400.0,
+     "open_interest": 1950
+    },
+    {
+     "strike": 1500.0,
+     "open_interest": 1375
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 800.0,
+     "open_interest": 2248
+    },
+    {
+     "strike": 1000.0,
+     "open_interest": 1752
+    },
+    {
+     "strike": 600.0,
+     "open_interest": 1713
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 17,
+     "atm_iv_pct": 30.0
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 24,
+     "atm_iv_pct": 33.8
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 1350.0,
+     "volume": 179,
+     "open_interest": 40,
+     "vol_oi_ratio": 4.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 320.0,
+     "volume": 300,
+     "open_interest": 157,
+     "vol_oi_ratio": 1.9,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 1500.0,
+     "volume": 359,
+     "open_interest": 1375,
+     "vol_oi_ratio": 0.3,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 1220.0,
+     "volume": 142,
+     "open_interest": 486,
+     "vol_oi_ratio": 0.3,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 950.0,
+     "volume": 144,
+     "open_interest": 598,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 17459,
+   "otm_put_oi": 52212,
+   "positioning_lean_score": -0.5,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "LLY",
+   "as_of": "2026-12-29",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-12-08",
+     "days_ago": 21,
+     "firm": "JP Morgan",
+     "action": "maintained",
+     "from_grade": "Overweight",
+     "to_grade": "Overweight",
+     "price_target_from": 1650.0,
+     "price_target_to": 1750.0,
+     "is_rating_change": false,
+     "description": "JP Morgan maintained its Overweight rating on LLY and raised its price target from $1650.0 to $1750.0"
+    },
+    {
+     "date": "2026-12-08",
+     "days_ago": 21,
+     "firm": "TD Cowen",
+     "action": "maintained",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 1250.0,
+     "price_target_to": 1700.0,
+     "is_rating_change": false,
+     "description": "TD Cowen maintained its Buy rating on LLY and raised its price target from $1250.0 to $1700.0"
+    },
+    {
+     "date": "2026-12-07",
+     "days_ago": 22,
+     "firm": "William Blair",
+     "action": "initiated coverage",
+     "from_grade": null,
+     "to_grade": "Outperform",
+     "price_target_from": null,
+     "price_target_to": null,
+     "is_rating_change": false,
+     "description": "William Blair initiated coverage of LLY at Outperform"
+    },
+    {
+     "date": "2026-12-04",
+     "days_ago": 25,
+     "firm": "Guggenheim",
+     "action": "maintained",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 1284.0,
+     "price_target_to": 1553.0,
+     "is_rating_change": false,
+     "description": "Guggenheim maintained its Buy rating on LLY and raised its price target from $1284.0 to $1553.0"
+    },
+    {
+     "date": "2026-11-30",
+     "days_ago": 29,
+     "firm": "UBS",
+     "action": "maintained",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 1625.0,
+     "price_target_to": 1720.0,
+     "is_rating_change": false,
+     "description": "UBS maintained its Buy rating on LLY and raised its price target from $1625.0 to $1720.0"
+    }
+   ],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.12,
+    "verdict": "leaning bullish",
+    "analysts": 32,
+    "counts": {
+     "strongBuy": 5,
+     "buy": 21,
+     "hold": 4,
+     "sell": 1,
+     "strongSell": 1
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.07 to 2.12)"
+   },
+   "price_target": {
+    "mean": 1531.43,
+    "median": 1600.0,
+    "high": 1795.0,
+    "low": 960.0,
+    "current_price": 1346.24,
+    "dispersion_pct": 54.5,
+    "upside_vs_mean_pct": 13.8,
+    "upside_vs_median_pct": 18.8
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "LLY",
+   "sector": "Healthcare",
+   "sector_etf": "XLV",
+   "stock_session_date": "2026-12-28",
+   "sector_session_date": "2026-12-28",
+   "comparison": {
+    "1y": {
+     "stock_change_pct": 25.76,
+     "sector_etf_change_pct": 18.32,
+     "relative_to_sector_pct": 7.44
+    },
+    "2w": {
+     "stock_change_pct": -2.08,
+     "sector_etf_change_pct": 1.46,
+     "relative_to_sector_pct": -3.54
+    },
+    "1w": {
+     "stock_change_pct": 2.38,
+     "sector_etf_change_pct": 2.27,
+     "relative_to_sector_pct": 0.11
+    },
+    "1d": {
+     "stock_change_pct": -0.26,
+     "sector_etf_change_pct": -0.07,
+     "relative_to_sector_pct": -0.19
+    },
+    "1mo": {
+     "stock_change_pct": -3.3,
+     "sector_etf_change_pct": -0.87,
+     "relative_to_sector_pct": -2.43
+    },
+    "ytd": {
+     "stock_change_pct": 25.36,
+     "sector_etf_change_pct": 18.54,
+     "relative_to_sector_pct": 6.82
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 14.82,
+   "vix_prev_close": 15.68,
+   "vix_change": -0.86,
+   "vix_date": "2026-12-24",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.16,
+   "sp500_date": "2026-12-28"
+  },
+  "get_events": {
+   "ticker": "LLY",
+   "as_of": "2026-12-29",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 29,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-02",
+     "description": "LLY Q4 2026 earnings scheduled (before the open)",
+     "source": "finnhub",
+     "days_until": 35,
+     "eps_estimate": 11.3637,
+     "hour": "bmo"
+    },
+    {
+     "type": "ex_dividend",
+     "date": "2027-02-12",
+     "source": "yfinance",
+     "description": "LLY goes ex-dividend \u2014 expect a mechanical price drop of roughly the dividend",
+     "days_until": 45
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

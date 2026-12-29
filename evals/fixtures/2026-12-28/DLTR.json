@@ -1,0 +1,299 @@
+{
+ "schema": 1,
+ "ticker": "DLTR",
+ "trading_day": "2026-12-28",
+ "captured_at": "2026-12-29T03:55:28+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 4.26,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: 4.26% \u2014 elevated for this stock (about 1.81x its normal move for that span, expected ~2.36%)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "DLTR",
+   "price": 153.58,
+   "prev_close": 147.31,
+   "change_pct": 4.26,
+   "session_date": "2026-12-28",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 37.4,
+   "changes_pct": {
+    "1d": 4.26,
+    "1w": 1.61,
+    "2w": 3.85,
+    "1mo": 0.9,
+    "1y": 25.87,
+    "ytd": 20.27
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: 4.26% \u2014 elevated for this stock (about 1.81x its normal move for that span, expected ~2.36%)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 153.8,
+    "change_pct": 0.14,
+    "as_of": "2026-12-28 19:52 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "DLTR",
+   "headlines": [
+    {
+     "headline": "Stocks End Lower After US Attacks Cuba: Stock Market Today",
+     "summary": "The Santa Claus rally remains intact despite the S&P 500's modest Monday decline as investors scooped up defensive stocks.",
+     "datetime": 1798492280,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b2df27bea454e5fc78b817bd8ab5f352bcd5f1c9f8e02e2525c323541ca60d39"
+    },
+    {
+     "headline": "How One Firm Is Using AI to Help Retailers Source Shoe Inventory",
+     "summary": "A proprietary AI platform was built to change the thinking behind wholesale volumes.",
+     "datetime": 1798490052,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=22598a1d662a4bc1b27419fe70012ad5def2a045180cdba75fcb6151826cbb2c"
+    },
+    {
+     "headline": "FIVE Sinks 22.8% in the Past 3 Months: Buy the Dip or Stay Cautious?",
+     "summary": "Five Below tumbles 22.8% in three months as slowing sales growth and rising costs cloud the outlook, despite strong earnings and raised fiscal 2026 guidance.",
+     "datetime": 1798458960,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=c41d44f515bb9954f67720d80831ece016f86639c46a74e45a0c3d8f00e06691"
+    },
+    {
+     "headline": "Dollar Tree (DLTR) Is Pulling in Shoppers. So What\u2019s the Worry?",
+     "summary": "We just published a list of the 10 Stocks Hedge Funds Sold Too Soon in 2026 and Dollar Tree (NASDAQ:DLTR) ranked 6th on this list. On December 9, Federal Reserve Chair Kevin Warsh announced a...",
+     "datetime": 1798320628,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=11a7cfdcc46be64055d0672ff7755aaf85e3c05e4cfd7abc6f57a927bab0ef87"
+    },
+    {
+     "headline": "Dollar Tree (NASDAQ:DLTR) Tightens Base as Technical Strength Builds for Breakout",
+     "summary": "Dollar Tree (DLTR) earns 8/10 technical and 9/10 setup scores, with a tight base, defined risk, and a breakout trigger above $154.67 resistance.",
+     "datetime": 1798286469,
+     "source": "ChartMill",
+     "url": "https://finnhub.io/api/news?id=c1348b79afd51a7c1bf96bde7b366b7f690e2dd82189875621598b035094f845"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "DLTR",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 17,
+   "atm_iv_pct": 41.2,
+   "iv_chain_percentile": 11,
+   "skew_points": 8.8,
+   "put_call_ratio": 0.66,
+   "total_put_oi": 15043,
+   "total_call_oi": 22847
+  },
+  "get_options_positioning": {
+   "ticker": "DLTR",
+   "spot": 153.58,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 17,
+   "max_pain_strike": 115.0,
+   "resistance_walls": [
+    {
+     "strike": 135.0,
+     "open_interest": 6649
+    },
+    {
+     "strike": 140.0,
+     "open_interest": 3123
+    },
+    {
+     "strike": 115.0,
+     "open_interest": 2125
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 60.0,
+     "open_interest": 1760
+    },
+    {
+     "strike": 135.0,
+     "open_interest": 1717
+    },
+    {
+     "strike": 95.0,
+     "open_interest": 1648
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 17,
+     "atm_iv_pct": 41.2
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 24,
+     "atm_iv_pct": 40.0
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 139.0,
+     "volume": 386,
+     "open_interest": 2,
+     "vol_oi_ratio": 193.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 170.0,
+     "volume": 254,
+     "open_interest": 71,
+     "vol_oi_ratio": 3.6,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 140.0,
+     "volume": 613,
+     "open_interest": 3123,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 2343,
+   "otm_put_oi": 14436,
+   "positioning_lean_score": -0.72,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "DLTR",
+   "as_of": "2026-12-29",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "hold",
+    "score": 2.79,
+    "verdict": "neutral",
+    "analysts": 29,
+    "counts": {
+     "strongBuy": 3,
+     "buy": 7,
+     "hold": 15,
+     "sell": 1,
+     "strongSell": 3
+    },
+    "trend": "deteriorating",
+    "trend_detail": "consensus softened over 3 months (score 2.71 to 2.79; bearish ratings 3 to 4)"
+   },
+   "price_target": {
+    "mean": 153.42,
+    "median": 155.0,
+    "high": 180.0,
+    "low": 112.0,
+    "current_price": 153.58,
+    "dispersion_pct": 44.3,
+    "upside_vs_mean_pct": -0.1,
+    "upside_vs_median_pct": 0.9
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "DLTR",
+   "sector": "Consumer Defensive",
+   "sector_etf": "XLP",
+   "stock_session_date": "2026-12-28",
+   "sector_session_date": "2026-12-28",
+   "comparison": {
+    "1y": {
+     "stock_change_pct": 25.87,
+     "sector_etf_change_pct": 17.68,
+     "relative_to_sector_pct": 8.19
+    },
+    "2w": {
+     "stock_change_pct": 3.85,
+     "sector_etf_change_pct": 1.02,
+     "relative_to_sector_pct": 2.83
+    },
+    "1w": {
+     "stock_change_pct": 1.61,
+     "sector_etf_change_pct": 1.18,
+     "relative_to_sector_pct": 0.43
+    },
+    "1d": {
+     "stock_change_pct": 4.26,
+     "sector_etf_change_pct": 0.31,
+     "relative_to_sector_pct": 3.95
+    },
+    "1mo": {
+     "stock_change_pct": 0.9,
+     "sector_etf_change_pct": -2.28,
+     "relative_to_sector_pct": 3.18
+    },
+    "ytd": {
+     "stock_change_pct": 20.27,
+     "sector_etf_change_pct": 18.33,
+     "relative_to_sector_pct": 1.94
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 14.82,
+   "vix_prev_close": 15.68,
+   "vix_change": -0.86,
+   "vix_date": "2026-12-24",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.16,
+   "sp500_date": "2026-12-28"
+  },
+  "get_events": {
+   "ticker": "DLTR",
+   "as_of": "2026-12-29",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 29,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-15",
+     "description": "DLTR quarterly earnings scheduled (before the open)",
+     "source": "yfinance",
+     "days_until": 76,
+     "eps_estimate": 2.53,
+     "hour": "bmo"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-11-24",
+     "description": "DLTR reported quarterly earnings before the open \u2014 EPS 1.16 vs 0.92 expected (beat, +26.1%)",
+     "source": "yfinance",
+     "days_ago": 35,
+     "eps_actual": 1.16,
+     "eps_estimate": 0.92,
+     "surprise": "beat",
+     "surprise_pct": 26.1,
+     "hour": "bmo"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "yfinance"
+  }
+ }
+}

@@ -1,0 +1,306 @@
+{
+ "schema": 1,
+ "ticker": "GOOGL",
+ "trading_day": "2026-12-28",
+ "captured_at": "2026-12-29T03:55:09+00:00",
+ "selected_as": "control",
+ "change_pct": -0.94,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "GOOGL",
+   "price": 290.16,
+   "prev_close": 292.91,
+   "change_pct": -0.94,
+   "session_date": "2026-12-28",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 41.2,
+   "changes_pct": {
+    "1d": -0.94,
+    "1w": 2.72,
+    "2w": 7.93,
+    "1mo": 6.33,
+    "1y": -7.37,
+    "ytd": -7.68
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 290.14,
+    "change_pct": -0.01,
+    "as_of": "2026-12-28 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "GOOGL",
+   "headlines": [
+    {
+     "headline": "Berkshire Hathaway (BRK.A), Why Is It Getting Fresh Attention Today?",
+     "summary": "Berkshire Hathaway (BRK.A) is ending Greg Abel\u2019s first year as chief executive with investors focused on a busy 2026 that included Alphabet buys, an Occidental chemicals deal, and sizeable...",
+     "datetime": 1798506408,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=877660e8d6846cf4ef883c6b5d8b531058c15b12122626bf5251c6404ff2e40d"
+    },
+    {
+     "headline": "Alphabet\u2019s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox",
+     "summary": "Waymo indicated that driverless vehicles could appear on Philadelphia streets in the coming weeks.",
+     "datetime": 1798503801,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a25a336978df2d17679e8993cfac6454b1cb721dc26c855a14485af2e60319c7"
+    },
+    {
+     "headline": "Is Trade Desk's Cash Worth Buying While Sales Stall?",
+     "summary": "Trade Desk stock closed on Thursday, December 24, about 62% below its highest close of the past year, yet the business still produces a lot of cash for that price. Its free cash flow over the past...",
+     "datetime": 1798497988,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=9cbb08d4c068e415c8642d43aac4b50a3f5ab1417eb89eba4cf7850278cb30f2"
+    },
+    {
+     "headline": "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)",
+     "summary": "If AI cloud computing profits are going to be crimped by competition and cooling demand, we\u2019re not seeing any evidence of it yet.",
+     "datetime": 1798494721,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=6947ac88a5f510895ed46c1e00aca40efcbfe5c78f8b3e15cb793b859bff1213"
+    },
+    {
+     "headline": "Sector Update: Tech Stocks Fall Late Afternoon",
+     "summary": "Tech stocks declined late Monday afternoon, with the State Street Technology Select Sector SPDR ETF",
+     "datetime": 1798491500,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=d1a15b0fa721760915c23c0ade64b4a7a6a8eb29136abe6d9a6e6259fe57e80d"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "GOOGL",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 17,
+   "atm_iv_pct": 32.1,
+   "iv_chain_percentile": 3,
+   "skew_points": 0.1,
+   "put_call_ratio": 0.62,
+   "total_put_oi": 409452,
+   "total_call_oi": 664919
+  },
+  "get_options_positioning": {
+   "ticker": "GOOGL",
+   "spot": 290.16,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 17,
+   "max_pain_strike": 285.0,
+   "resistance_walls": [
+    {
+     "strike": 300.0,
+     "open_interest": 89615
+    },
+    {
+     "strike": 325.0,
+     "open_interest": 43001
+    },
+    {
+     "strike": 355.0,
+     "open_interest": 37922
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 225.0,
+     "open_interest": 78026
+    },
+    {
+     "strike": 220.0,
+     "open_interest": 32340
+    },
+    {
+     "strike": 250.0,
+     "open_interest": 19103
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 17,
+     "atm_iv_pct": 32.1
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 24,
+     "atm_iv_pct": 33.4
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 470.0,
+     "volume": 342,
+     "open_interest": 0,
+     "vol_oi_ratio": 342.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 312.5,
+     "volume": 222,
+     "open_interest": 0,
+     "vol_oi_ratio": 222.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 385.0,
+     "volume": 255,
+     "open_interest": 24,
+     "vol_oi_ratio": 10.6,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 375.0,
+     "volume": 153,
+     "open_interest": 27,
+     "vol_oi_ratio": 5.7,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 292.5,
+     "volume": 105,
+     "open_interest": 196,
+     "vol_oi_ratio": 0.5,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 563053,
+   "otm_put_oi": 344854,
+   "positioning_lean_score": 0.24,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "GOOGL",
+   "as_of": "2026-12-29",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.93,
+    "verdict": "leaning bullish",
+    "analysts": 61,
+    "counts": {
+     "strongBuy": 11,
+     "buy": 43,
+     "hold": 7,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "deteriorating",
+    "trend_detail": "consensus softened over 3 months (score 1.87 to 1.93; bearish ratings 0 to 0)"
+   },
+   "price_target": {
+    "mean": 391.76,
+    "median": 388.5,
+    "high": 500.0,
+    "low": 300.0,
+    "current_price": 290.16,
+    "dispersion_pct": 51.1,
+    "upside_vs_mean_pct": 35.0,
+    "upside_vs_median_pct": 33.9
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "GOOGL",
+   "sector": "Communication Services",
+   "sector_etf": "XLC",
+   "stock_session_date": "2026-12-28",
+   "sector_session_date": "2026-12-28",
+   "comparison": {
+    "1y": {
+     "stock_change_pct": -7.37,
+     "sector_etf_change_pct": 0.3,
+     "relative_to_sector_pct": -7.67
+    },
+    "2w": {
+     "stock_change_pct": 7.93,
+     "sector_etf_change_pct": 5.77,
+     "relative_to_sector_pct": 2.16
+    },
+    "1w": {
+     "stock_change_pct": 2.72,
+     "sector_etf_change_pct": 2.97,
+     "relative_to_sector_pct": -0.25
+    },
+    "1d": {
+     "stock_change_pct": -0.94,
+     "sector_etf_change_pct": -0.87,
+     "relative_to_sector_pct": -0.07
+    },
+    "1mo": {
+     "stock_change_pct": 6.33,
+     "sector_etf_change_pct": 11.39,
+     "relative_to_sector_pct": -5.06
+    },
+    "ytd": {
+     "stock_change_pct": -7.68,
+     "sector_etf_change_pct": 1.33,
+     "relative_to_sector_pct": -9.01
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 14.82,
+   "vix_prev_close": 15.68,
+   "vix_change": -0.86,
+   "vix_date": "2026-12-24",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.16,
+   "sp500_date": "2026-12-28"
+  },
+  "get_events": {
+   "ticker": "GOOGL",
+   "as_of": "2026-12-29",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 29,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-02",
+     "description": "GOOGL Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 35,
+     "eps_estimate": 3.2349,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-07",
+     "source": "yfinance",
+     "description": "GOOGL went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 22
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

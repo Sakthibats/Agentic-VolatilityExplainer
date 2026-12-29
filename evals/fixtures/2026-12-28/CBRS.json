@@ -1,0 +1,342 @@
+{
+ "schema": 1,
+ "ticker": "CBRS",
+ "trading_day": "2026-12-28",
+ "captured_at": "2026-12-29T03:55:54+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -5.15,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -5.15% \u2014 typical relative to this stock's own typical volatility (expected ~8.64%, 0.6x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "this week: -12.61% \u2014 typical relative to this stock's own typical volatility (expected ~19.31%, 0.65x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 18.27% \u2014 typical relative to this stock's own typical volatility (expected ~27.31%, 0.67x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 38.88% \u2014 typical relative to this stock's own typical volatility (expected ~39.58%, 0.98x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "CBRS",
+   "price": 124.55,
+   "prev_close": 131.31,
+   "change_pct": -5.15,
+   "session_date": "2026-12-28",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 137.1,
+   "changes_pct": {
+    "1d": -5.15,
+    "1w": -12.61,
+    "2w": 18.27,
+    "1mo": 38.88,
+    "1y": null,
+    "ytd": -59.96
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -5.15% \u2014 typical relative to this stock's own typical volatility (expected ~8.64%, 0.6x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "this week: -12.61% \u2014 typical relative to this stock's own typical volatility (expected ~19.31%, 0.65x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 18.27% \u2014 typical relative to this stock's own typical volatility (expected ~27.31%, 0.67x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 38.88% \u2014 typical relative to this stock's own typical volatility (expected ~39.58%, 0.98x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 125.0,
+    "change_pct": 0.36,
+    "as_of": "2026-12-28 19:55 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "CBRS",
+   "headlines": [
+    {
+     "headline": "Cerebras Sinks 9% as OpenAI\u2019s Reported $13.5 Billion Cash Burn and Chip Export Bill Hit AI Stocks",
+     "summary": "Key TakeawaysCerebras fell 9% after a report that OpenAI burned $13. 5 billion of cash last quarter, as the China chip-export bill hit Micron.",
+     "datetime": 1798472441,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=8d9cd9ea4e1dcb37d59819f8885ed6e1d713c96503b843ff3faafe722e5cb99a"
+    },
+    {
+     "headline": "Cerebras Stock's Biggest Risk Is Its OpenAI Delay",
+     "summary": "The case for owning Cerebras Systems usually starts with its chips, which the company says run AI models many times faster than anything else in the industry. The bigger risk to the stock sits...",
+     "datetime": 1798466705,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=073c53547af6614bb40ea5269bdb52c61ac8ec8bfb931557c548c3d0c18b3b11"
+    },
+    {
+     "headline": "Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech",
+     "summary": "One year of AI chip life could cost Big Tech $36 billion in profit. See why the Cerebras lawsuit puts it in question.",
+     "datetime": 1798408800,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=dcafca1686fccd3f07d434a31f8d20e7cc141ef6aef5b83c6ca22859b377ae72"
+    },
+    {
+     "headline": "Cerebras Systems (CBRS) Hit With IPO Class Action Over AI Chip Claims",
+     "summary": "Cerebras Systems (NasdaqGS:CBRS) faces a newly filed securities class action alleging misstatements in its IPO materials. Robbins Geller Rudman & Dowd LLP claims Cerebras overstated the durability...",
+     "datetime": 1798333526,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=008910b66ee14bac92e97fadcf1e9ed83c9733f9d385013f4eaa16de1cba0816"
+    },
+    {
+     "headline": "5 Stocks Jim Cramer Has Warned Are Too Expensive",
+     "summary": "One of the more interesting developments in the US stock market toward the end of 2026 has been the divergence between share prices and corporate earnings expectations. According to FactSet\u2019s...",
+     "datetime": 1798170442,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=45f4c1f6266b7a042e1ab25abc76cad71978c07ecd8f8eb55311816614aa00ff"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "CBRS",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 17,
+   "atm_iv_pct": 79.7,
+   "iv_chain_percentile": 12,
+   "skew_points": 1.5,
+   "put_call_ratio": 0.76,
+   "total_put_oi": 44983,
+   "total_call_oi": 58831
+  },
+  "get_options_positioning": {
+   "ticker": "CBRS",
+   "spot": 124.55,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 17,
+   "max_pain_strike": 125.0,
+   "resistance_walls": [
+    {
+     "strike": 220.0,
+     "open_interest": 3426
+    },
+    {
+     "strike": 150.0,
+     "open_interest": 3347
+    },
+    {
+     "strike": 200.0,
+     "open_interest": 3028
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 75.0,
+     "open_interest": 10677
+    },
+    {
+     "strike": 70.0,
+     "open_interest": 6022
+    },
+    {
+     "strike": 100.0,
+     "open_interest": 4336
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 17,
+     "atm_iv_pct": 79.7
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 24,
+     "atm_iv_pct": 77.6
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 155.0,
+     "volume": 552,
+     "open_interest": 1237,
+     "vol_oi_ratio": 0.4,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 110.0,
+     "volume": 274,
+     "open_interest": 1046,
+     "vol_oi_ratio": 0.3,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 230.0,
+     "volume": 223,
+     "open_interest": 1173,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 105.0,
+     "volume": 262,
+     "open_interest": 1225,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 160.0,
+     "volume": 176,
+     "open_interest": 1455,
+     "vol_oi_ratio": 0.1,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 48549,
+   "otm_put_oi": 34411,
+   "positioning_lean_score": 0.17,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "CBRS",
+   "as_of": "2026-12-29",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-12-09",
+     "days_ago": 20,
+     "firm": "Canaccord Genuity",
+     "action": "initiated coverage",
+     "from_grade": null,
+     "to_grade": "Hold",
+     "price_target_from": null,
+     "price_target_to": 105.0,
+     "is_rating_change": false,
+     "description": "Canaccord Genuity initiated coverage of CBRS at Hold with a $105.0 price target"
+    },
+    {
+     "date": "2026-12-02",
+     "days_ago": 27,
+     "firm": "Rosenblatt",
+     "action": "maintained",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 170.0,
+     "price_target_to": 170.0,
+     "is_rating_change": false,
+     "description": "Rosenblatt maintained its Buy rating on CBRS with a $170.0 price target"
+    },
+    {
+     "date": "2026-12-02",
+     "days_ago": 27,
+     "firm": "Needham",
+     "action": "reiterated",
+     "from_grade": "Buy",
+     "to_grade": "Buy",
+     "price_target_from": 200.0,
+     "price_target_to": 200.0,
+     "is_rating_change": false,
+     "description": "Needham reiterated its Buy rating on CBRS with a $200.0 price target"
+    }
+   ],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.86,
+    "verdict": "leaning bullish",
+    "analysts": 14,
+    "counts": {
+     "strongBuy": 3,
+     "buy": 10,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.82 to 1.86)"
+   },
+   "price_target": {
+    "mean": 197.29,
+    "median": 197.5,
+    "high": 280.0,
+    "low": 105.0,
+    "current_price": 124.55,
+    "dispersion_pct": 88.7,
+    "upside_vs_mean_pct": 58.4,
+    "upside_vs_median_pct": 58.6
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "CBRS",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-28",
+   "sector_session_date": "2026-12-28",
+   "comparison": {
+    "1y": {
+     "stock_change_pct": null,
+     "sector_etf_change_pct": 14.97,
+     "relative_to_sector_pct": null
+    },
+    "2w": {
+     "stock_change_pct": 18.27,
+     "sector_etf_change_pct": 7.38,
+     "relative_to_sector_pct": 10.89
+    },
+    "1w": {
+     "stock_change_pct": -12.61,
+     "sector_etf_change_pct": -0.4,
+     "relative_to_sector_pct": -12.21
+    },
+    "1d": {
+     "stock_change_pct": -5.15,
+     "sector_etf_change_pct": -0.13,
+     "relative_to_sector_pct": -5.02
+    },
+    "1mo": {
+     "stock_change_pct": 38.88,
+     "sector_etf_change_pct": 7.58,
+     "relative_to_sector_pct": 31.3
+    },
+    "ytd": {
+     "stock_change_pct": -59.96,
+     "sector_etf_change_pct": 16.56,
+     "relative_to_sector_pct": -76.52
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 14.82,
+   "vix_prev_close": 15.68,
+   "vix_change": -0.86,
+   "vix_date": "2026-12-24",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.16,
+   "sp500_date": "2026-12-28"
+  },
+  "get_events": {
+   "ticker": "CBRS",
+   "as_of": "2026-12-29",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 29,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-18",
+     "description": "CBRS quarterly earnings scheduled (after the close)",
+     "source": "yfinance",
+     "days_until": 79,
+     "eps_estimate": 0.07,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "yfinance"
+  }
+ }
+}

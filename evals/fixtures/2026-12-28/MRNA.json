@@ -1,0 +1,314 @@
+{
+ "schema": 1,
+ "ticker": "MRNA",
+ "trading_day": "2026-12-28",
+ "captured_at": "2026-12-29T03:55:48+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -6.39,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -6.39% \u2014 elevated for this stock (about 1.61x its normal move for that span, expected ~3.98%)",
+   "the past year: 617.01% \u2014 unusual for this stock (about 9.76x its normal move for that span, expected ~63.20%)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "MRNA",
+   "price": 234.82,
+   "prev_close": 250.86,
+   "change_pct": -6.39,
+   "session_date": "2026-12-28",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 63.2,
+   "changes_pct": {
+    "1d": -6.39,
+    "1w": -2.47,
+    "2w": -0.12,
+    "1mo": 6.33,
+    "1y": 617.01,
+    "ytd": 660.92
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -6.39% \u2014 elevated for this stock (about 1.61x its normal move for that span, expected ~3.98%)",
+     "the past year: 617.01% \u2014 unusual for this stock (about 9.76x its normal move for that span, expected ~63.20%)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 232.9,
+    "change_pct": -0.82,
+    "as_of": "2026-12-28 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "MRNA",
+   "headlines": [
+    {
+     "headline": "Moderna, Recordati Post Positive Results for Rare Metabolic Disorder",
+     "summary": "MRNA's mRNA-3927 reduced metabolic crises in a pivotal study, advancing its rare-disease program with Recordati.",
+     "datetime": 1798469940,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=23fbdcac2b4f506c104b6af36607313dfabbb2b6d68a5c2fc05d4f08a7798ed3"
+    },
+    {
+     "headline": "How Moderna stock soared 750% to become the S&P 500's top performer",
+     "summary": "The S&P 500's best performer so far in 2026 isn't an AI play; it's a long-neglected biotech stock that has roared on the back of progress in cancer vaccines.",
+     "datetime": 1798468035,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=fbaf533e97dba431e48891800232d50d92bfa0e9b66e3a43c4556ddbb3cdf710"
+    },
+    {
+     "headline": "Moderna-Merck Cancer Vaccine Shows Potential Beyond Melanoma, Bladder Cancer, Piper Sandler Says",
+     "summary": "The firm reiterated its \u2018Overweight\u2019 rating on Moderna with a $305 price target.",
+     "datetime": 1798467143,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=78d27a961b67d93207ca5122c3e5ed2e91c11c6019ebd325bf9d6a10d3d00a28"
+    },
+    {
+     "headline": "The Next Moderna? This Clinical-Stage Biotech Has Breakout Potential in 2027.",
+     "summary": "With its lead drug advancing across three disease areas, Dianthus may be on the verge of developing a much larger biotech business.",
+     "datetime": 1798466403,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b14aab1ea2d54d50196ec7c953215bbcae151b8998af047b43960d822fbddb3d"
+    },
+    {
+     "headline": "Why Pfizer Stock Looks Like A Business On Sale",
+     "summary": "It is easy to look at Pfizer and see a drugmaker that is still shrinking. Yet its free cash flow over the past year rose to about $12 billion, from about $10 billion a year earlier. A cash yield as...",
+     "datetime": 1798464606,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=5953391a062993de9982b0025372d1f316132639c31047b43f9a4c2355b4969e"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "MRNA",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 17,
+   "atm_iv_pct": 85.8,
+   "iv_chain_percentile": 12,
+   "skew_points": -0.9,
+   "put_call_ratio": 1.9,
+   "total_put_oi": 169901,
+   "total_call_oi": 89241
+  },
+  "get_options_positioning": {
+   "ticker": "MRNA",
+   "spot": 234.82,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 17,
+   "max_pain_strike": 100.0,
+   "resistance_walls": [
+    {
+     "strike": 100.0,
+     "open_interest": 7226
+    },
+    {
+     "strike": 240.0,
+     "open_interest": 3854
+    },
+    {
+     "strike": 75.0,
+     "open_interest": 3490
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 25.0,
+     "open_interest": 17600
+    },
+    {
+     "strike": 20.0,
+     "open_interest": 13041
+    },
+    {
+     "strike": 45.0,
+     "open_interest": 11582
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 17,
+     "atm_iv_pct": 85.8
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 24,
+     "atm_iv_pct": 82.0
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 235.0,
+     "volume": 177,
+     "open_interest": 10,
+     "vol_oi_ratio": 17.7,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 227.5,
+     "volume": 344,
+     "open_interest": 22,
+     "vol_oi_ratio": 15.6,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 237.5,
+     "volume": 254,
+     "open_interest": 21,
+     "vol_oi_ratio": 12.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 225.0,
+     "volume": 457,
+     "open_interest": 111,
+     "vol_oi_ratio": 4.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 205.0,
+     "volume": 105,
+     "open_interest": 53,
+     "vol_oi_ratio": 2.0,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 27490,
+   "otm_put_oi": 166077,
+   "positioning_lean_score": -0.72,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "MRNA",
+   "as_of": "2026-12-29",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-12-03",
+     "days_ago": 26,
+     "firm": "Deutsche Bank",
+     "action": "downgrade",
+     "from_grade": "Hold",
+     "to_grade": "Sell",
+     "price_target_from": null,
+     "price_target_to": 175.0,
+     "is_rating_change": true,
+     "description": "Deutsche Bank downgraded MRNA from Hold to Sell with a $175.0 price target"
+    }
+   ],
+   "consensus": {
+    "rating": "hold",
+    "score": 3.0,
+    "verdict": "neutral",
+    "analysts": 23,
+    "counts": {
+     "strongBuy": 1,
+     "buy": 3,
+     "hold": 15,
+     "sell": 3,
+     "strongSell": 1
+    },
+    "trend": "deteriorating",
+    "trend_detail": "consensus softened over 3 months (score 2.91 to 3.0; bearish ratings 3 to 4)"
+   },
+   "price_target": {
+    "mean": 169.89,
+    "median": 175.0,
+    "high": 305.0,
+    "low": 45.0,
+    "current_price": 234.82,
+    "dispersion_pct": 153.0,
+    "upside_vs_mean_pct": -27.7,
+    "upside_vs_median_pct": -25.5
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "MRNA",
+   "sector": "Healthcare",
+   "sector_etf": "XLV",
+   "stock_session_date": "2026-12-28",
+   "sector_session_date": "2026-12-28",
+   "comparison": {
+    "1y": {
+     "stock_change_pct": 617.01,
+     "sector_etf_change_pct": 18.32,
+     "relative_to_sector_pct": 598.69
+    },
+    "2w": {
+     "stock_change_pct": -0.12,
+     "sector_etf_change_pct": 1.46,
+     "relative_to_sector_pct": -1.58
+    },
+    "1w": {
+     "stock_change_pct": -2.47,
+     "sector_etf_change_pct": 2.27,
+     "relative_to_sector_pct": -4.74
+    },
+    "1d": {
+     "stock_change_pct": -6.39,
+     "sector_etf_change_pct": -0.07,
+     "relative_to_sector_pct": -6.32
+    },
+    "1mo": {
+     "stock_change_pct": 6.33,
+     "sector_etf_change_pct": -0.87,
+     "relative_to_sector_pct": 7.2
+    },
+    "ytd": {
+     "stock_change_pct": 660.92,
+     "sector_etf_change_pct": 18.54,
+     "relative_to_sector_pct": 642.38
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 14.82,
+   "vix_prev_close": 15.68,
+   "vix_change": -0.86,
+   "vix_date": "2026-12-24",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.16,
+   "sp500_date": "2026-12-28"
+  },
+  "get_events": {
+   "ticker": "MRNA",
+   "as_of": "2026-12-29",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 29,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-11",
+     "description": "MRNA Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 44,
+     "eps_estimate": -2.31,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

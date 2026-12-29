@@ -1,0 +1,304 @@
+{
+ "schema": 1,
+ "ticker": "ASML",
+ "trading_day": "2026-12-28",
+ "captured_at": "2026-12-29T03:55:22+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 4.28,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: 4.28% \u2014 typical relative to this stock's own typical volatility (expected ~3.17%, 1.35x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past year: 32.4% \u2014 typical relative to this stock's own typical volatility (expected ~50.30%, 0.64x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "ASML",
+   "price": 1402.11,
+   "prev_close": 1344.54,
+   "change_pct": 4.28,
+   "session_date": "2026-12-28",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 50.3,
+   "changes_pct": {
+    "1d": 4.28,
+    "1w": -2.25,
+    "2w": 6.78,
+    "1mo": 7.6,
+    "1y": 32.4,
+    "ytd": 21.22
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: 4.28% \u2014 typical relative to this stock's own typical volatility (expected ~3.17%, 1.35x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past year: 32.4% \u2014 typical relative to this stock's own typical volatility (expected ~50.30%, 0.64x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 1400.21,
+    "change_pct": -0.14,
+    "as_of": "2026-12-28 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "ASML",
+   "headlines": [
+    {
+     "headline": "Why ASML Holding Stock Triumphed Today",
+     "summary": "A pronouncement by the President was enough to juice the stock and numerous peers in the semiconductor space.",
+     "datetime": 1798505758,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=5b3af38a0af7b899c78699949477beb1457f04b3846ae5b35eaaac14e607326a"
+    },
+    {
+     "headline": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage \u2014  BE, NVDA, ASML, AAPL, IONQ In Focus",
+     "summary": "President Donald Trump on Monday directed targeted military strikes against Cuba",
+     "datetime": 1798503590,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=1ea6c5e4fe6da38763cf8e7405a7663d7fa03517a3c32ff58dc6ec143811c5ce"
+    },
+    {
+     "headline": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
+     "summary": "Recursive self-denial: Deirdre Bosa breaks down why US tech controls are at a crossroads. Plus, new data suggest cybersecurity may not be fueling AI growth as we assumed. And stocks close lower as...",
+     "datetime": 1798498234,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b99fb996ba92f50735372e9f426c9fa186079c6eeba5ed3fc0e23b84fbd9ae58"
+    },
+    {
+     "headline": "Tracking Pat Dorsey's Dorsey Asset Management 13F Portfolio - Q3 2026 Update",
+     "summary": "Dorsey Asset Management\u00e2\u0080\u0099s 13F portfolio rose from ~$1.56 billion to ~$1.71 billion in Q3 2026, with Veeva its largest new position.",
+     "datetime": 1798489353,
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=41d82af5a62a707690f6c64b990f497b9e0e2b7cc0cbeb6ef0b0bf3d78f2b868"
+    },
+    {
+     "headline": "2027: Stagflation Is Becoming A Distinct Possibility",
+     "summary": "2027 stagflation risks are rising as GDPNow growth falls to 0.8% from 1.5% and November core PCE inflation reaches 3.4% year over year.",
+     "datetime": 1798476688,
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=83e409a81b7c4d5ac0f3f320fd06df00f83b591233d7cf1868482bacff6d67ff"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "ASML",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 17,
+   "atm_iv_pct": 43.3,
+   "iv_chain_percentile": 2,
+   "skew_points": -1.5,
+   "put_call_ratio": 0.86,
+   "total_put_oi": 23658,
+   "total_call_oi": 27466
+  },
+  "get_options_positioning": {
+   "ticker": "ASML",
+   "spot": 1402.11,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 17,
+   "max_pain_strike": 1300.0,
+   "resistance_walls": [
+    {
+     "strike": 1500.0,
+     "open_interest": 1076
+    },
+    {
+     "strike": 620.0,
+     "open_interest": 973
+    },
+    {
+     "strike": 1520.0,
+     "open_interest": 968
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 1300.0,
+     "open_interest": 1852
+    },
+    {
+     "strike": 340.0,
+     "open_interest": 1325
+    },
+    {
+     "strike": 1000.0,
+     "open_interest": 930
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 17,
+     "atm_iv_pct": 43.3
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 24,
+     "atm_iv_pct": 44.4
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 580.0,
+     "volume": 292,
+     "open_interest": 0,
+     "vol_oi_ratio": 292.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 1680.0,
+     "volume": 778,
+     "open_interest": 99,
+     "vol_oi_ratio": 7.9,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 1365.0,
+     "volume": 162,
+     "open_interest": 32,
+     "vol_oi_ratio": 5.1,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 460.0,
+     "volume": 300,
+     "open_interest": 151,
+     "vol_oi_ratio": 2.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 340.0,
+     "volume": 1250,
+     "open_interest": 1325,
+     "vol_oi_ratio": 0.9,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 17805,
+   "otm_put_oi": 19444,
+   "positioning_lean_score": -0.04,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "ASML",
+   "as_of": "2026-12-29",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.93,
+    "verdict": "leaning bullish",
+    "analysts": 41,
+    "counts": {
+     "strongBuy": 7,
+     "buy": 31,
+     "hold": 2,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.95 to 1.93)"
+   },
+   "price_target": {
+    "mean": 1960.85,
+    "median": 2014.41,
+    "high": 2804.4,
+    "low": 825.39,
+    "current_price": 1402.11,
+    "dispersion_pct": 100.9,
+    "upside_vs_mean_pct": 39.8,
+    "upside_vs_median_pct": 43.7
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "ASML",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-28",
+   "sector_session_date": "2026-12-28",
+   "comparison": {
+    "1y": {
+     "stock_change_pct": 32.4,
+     "sector_etf_change_pct": 14.97,
+     "relative_to_sector_pct": 17.43
+    },
+    "2w": {
+     "stock_change_pct": 6.78,
+     "sector_etf_change_pct": 7.38,
+     "relative_to_sector_pct": -0.6
+    },
+    "1w": {
+     "stock_change_pct": -2.25,
+     "sector_etf_change_pct": -0.4,
+     "relative_to_sector_pct": -1.85
+    },
+    "1d": {
+     "stock_change_pct": 4.28,
+     "sector_etf_change_pct": -0.13,
+     "relative_to_sector_pct": 4.41
+    },
+    "1mo": {
+     "stock_change_pct": 7.6,
+     "sector_etf_change_pct": 7.58,
+     "relative_to_sector_pct": 0.02
+    },
+    "ytd": {
+     "stock_change_pct": 21.22,
+     "sector_etf_change_pct": 16.56,
+     "relative_to_sector_pct": 4.66
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 14.82,
+   "vix_prev_close": 15.68,
+   "vix_change": -0.86,
+   "vix_date": "2026-12-24",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.16,
+   "sp500_date": "2026-12-28"
+  },
+  "get_events": {
+   "ticker": "ASML",
+   "as_of": "2026-12-29",
+   "events": [
+    {
+     "type": "earnings",
+     "date": "2027-01-27",
+     "description": "ASML Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 29,
+     "eps_estimate": 15.4816,
+     "hour": "amc"
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 29,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}
