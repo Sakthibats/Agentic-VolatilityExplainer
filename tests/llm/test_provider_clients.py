@@ -54,6 +54,9 @@ from volatility_explainer.llm.base import OutOfCredits, UserMessage  # noqa: E40
 # Wire shapes as each API sends them (checked against anthropic 0.111 / openai 3.46).
 ANTHROPIC_BILLING = (402, {"type": "error", "error": {
     "type": "billing_error", "message": "Your credit balance is too low to access the Anthropic API."}})
+# Either signal alone is enough: the status without the type, as a proxy might send it.
+ANTHROPIC_402_ONLY = (402, {"type": "error", "error": {
+    "type": "api_error", "message": "Payment required."}})
 ANTHROPIC_LEGACY = (400, {"type": "error", "error": {
     "type": "invalid_request_error",
     "message": "Your credit balance is too low to access the Anthropic API."}})
@@ -90,6 +93,7 @@ async def _turn(provider):
 
 @pytest.mark.parametrize(("vendor", "response"), [
     ("anthropic", ANTHROPIC_BILLING),
+    ("anthropic", ANTHROPIC_402_ONLY),
     ("anthropic", ANTHROPIC_LEGACY),
     ("openai", OPENAI_QUOTA),
 ])

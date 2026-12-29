@@ -220,6 +220,29 @@ async def test_result_carries_token_usage_and_the_models_tool_picks(env):
     assert usage["total_ms"] >= usage["llm_ms"]
 
 
+async def test_claude_usage_counts_cached_and_written_tokens(env, monkeypatch):
+    # Every cost figure is computed from these four counts.
+    from volatility_explainer.llm.pricing import PRICES
+
+    monkeypatch.setitem(PRICES, "claude-test-model", PRICES["claude-haiku-5-5"])
+    first = fake_response([tool_use("get_news", {"ticker": "AAPL"})])
+    first.usage = SimpleNamespace(input_tokens=100, output_tokens=50,
+                                  cache_read_input_tokens=0, cache_creation_input_tokens=4000)
+    second = fake_response([tool_use("submit_analysis", SUBMIT_INPUT)])
+    second.usage = SimpleNamespace(input_tokens=700, output_tokens=600,
+                                   cache_read_input_tokens=4000, cache_creation_input_tokens=None)
+    env.responses.extend([first, second])
+
+    usage = (await orchestrator.run_explainer("AAPL"))["usage"]
+
+    assert {k: v for k, v in usage.items() if k.endswith("_tokens")} == {
+        "input_tokens": 800, "cache_read_tokens": 4000, "cache_write_tokens": 4000,
+        "output_tokens": 650, "reasoning_tokens": 0,
+    }
+    expected = (800 * 0.10 + 4000 * 0.01 + 4000 * 0.125 + 650 * 0.50) / 1_000_000
+    assert usage["cost_usd"] == pytest.approx(expected)
+
+
 async def test_news_citations_attached_from_real_headlines(env):
     env.responses.extend([
         fake_response([tool_use("get_news", {"ticker": "AAPL"})]),

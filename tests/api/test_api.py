@@ -7,6 +7,7 @@ here touches the network.
 from __future__ import annotations
 
 import json
+import time
 from types import SimpleNamespace
 from unittest.mock import patch
 
@@ -563,3 +564,66 @@ def test_runs_on_an_empty_vendor_stop_before_any_work_until_the_cooldown_ends(mo
     assert {o["provider"]: o["available"] for o in client.get("/v1/models").json()["options"]} == {
         "openai": True, "anthropic": True,
     }
+
+
+# ---------------------------------------------------------------------------
+# Shaping: what the reader is told, field by field
+# ---------------------------------------------------------------------------
+
+
+def _post(**orch_changes) -> dict:
+    p1, p2, p3, p4 = _patched(orch=lambda t, q, **cb: {**ORCH_RESULT, **orch_changes})
+    with p1, p2, p3, p4:
+        return client.post("/v1/analyze?stream=false", json={"query": "why did AAPL drop?"}).json()
+
+
+def test_confidence_reaches_the_reader_unchanged_and_an_invented_level_becomes_medium():
+    levels = ["high", "low", "medium", "certain", None]
+    body = _post(hypotheses=[{"hypothesis": f"h{c}", "confidence": c} for c in levels])
+
+    assert [h["confidence"] for h in body["hypotheses"]] == ["high", "low", "medium", "medium", "medium"]
+    assert [h["rank"] for h in body["hypotheses"]] == [1, 2, 3, 4, 5]
+
+
+def test_citations_without_a_number_are_numbered_by_position_and_need_a_url():
+    body = _post(citations=[{"url": "https://a.example"}, {"source": "no url"}, {"url": "https://c.example"}])
+
+    assert [(c["number"], c["source"], c["url"]) for c in body["citations"]] == [
+        (1, "Source", "https://a.example"), (3, "Source", "https://c.example"),
+    ]
+
+
+def test_an_unknown_run_status_is_reported_as_incomplete():
+    assert _post(status="exploded")["status"] == "incomplete"
+
+
+def test_a_query_in_scope_but_without_a_ticker_is_a_guardrail_not_a_run():
+    no_ticker = SimpleNamespace(**{**IN_SCOPE.__dict__, "ticker": None})
+    p1, p2, p3, p4 = _patched(decision=no_ticker)
+    with p1, p2 as orch, p3, p4:
+        body = client.post("/v1/analyze?stream=false", json={"query": "why?"}).json()
+
+    assert body["status"] == "guardrail" and body["error_message"]
+    orch.assert_not_called()
+
+
+@pytest.mark.parametrize("failure", [None, RuntimeError("down"), "out_of_credits"])
+def test_every_run_records_its_time_in_ms_and_the_model_it_ran_on(caplog, failure):
+    def orch(ticker, query, **callbacks):
+        time.sleep(0.02)
+        if failure == "out_of_credits":
+            _out_of_credits()(ticker, query)
+        if failure:
+            raise failure
+        return ORCH_RESULT
+
+    rows: list[dict] = []
+    p1, p2, _, p4 = _patched(orch=orch)
+    with p1, p2, p4, patch.object(service, "log_query_background", lambda **kw: rows.append(kw)), \
+            caplog.at_level("INFO"):
+        client.post("/v1/analyze?stream=false", json={"query": "why did AAPL drop?"})
+
+    [event], [row] = _run_events(caplog), rows
+    assert 20 <= event["elapsed_ms"] < 5000 and 20 <= row["elapsed_ms"] < 5000
+    assert event["model"] == row["llm_model"] == "claude-haiku-4-5-20251001"
+    assert row["result"]["status"] == event["status"] == ("error" if failure else "complete")
