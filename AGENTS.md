@@ -42,7 +42,7 @@ multi-ticker comparison, anything resembling trading advice or signals.
 | Migration | Streamlit monolith → FastAPI + Next.js. Phases 0–3 ✅. **Phase 4 (metering / rate limiting) is next and not started** |
 | Backend | FastAPI, fully async, `/v1` REST + SSE, Docker → Google Cloud Run |
 | Frontend | Next.js 16 static export → Cloudflare Pages |
-| Quality gates | 437 offline pytest tests + 26 `live` tests (20 upstream data contracts, weekly; 6 LLM-vendor checks that skip without keys). ruff, eslint (blocking), tsc all clean. Heuristic quality flags on every explanation (`[quality]` log line) |
+| Quality gates | 610 offline pytest tests (8 are strict expected failures for five known defects, listed in docs/ROADMAP.md) + 26 `live` tests (20 upstream data contracts, weekly; 6 LLM-vendor checks that skip without keys). ruff, eslint (blocking), tsc all clean. Heuristic quality flags on every explanation (`[quality]` log line) |
 | Models | Users pick the vendor per run with a model picker in the query bar: OpenAI (`OPENAI_MODEL`, default `gpt-6-luna`; the picker's default) or Claude (`ANTHROPIC_MODEL`, Haiku 5.5). Requests without `provider` use `LLM_PROVIDER` (default `anthropic`). Both run the same loop behind `llm/`; the eval harness compares models on recorded data (`evals/`, results in the README) |
 | Biggest gaps | The eval scores answers automatically but has **no labelled catalysts or judge yet**, so it can't measure whether the model found the true cause · no rate limiting and CORS `*` (deferred: traffic is low; the run log now records each request's `origin` for when it's needed) |
 
@@ -154,6 +154,8 @@ frontend/                         Next.js 16 App Router, static export (output: 
 
 tests/                            mirrors the backend; offline by default (`pytest -m live` for upstream)
 ├── agent/                        test_orchestrator (scripted fake Anthropic client pins the loop) ·
+│                                 test_loop_contract (what any engine must do: random conversations,
+│                                 malformed answers, cache safety; vendor-neutral) ·
 │                                 test_quality (real bad write-ups pinned verbatim)
 ├── api/test_api.py               routes, SSE order, client disconnect still finishes the run
 ├── conftest.py                   empties every per-process cache before each test
@@ -377,7 +379,7 @@ Backend paths are relative to `backend/volatility_explainer/`.
 | Model prices | `llm/pricing.py` (update the date in its docstring) |
 | Write-up quality checks | `agent/quality.py` + `tests/agent/test_quality.py` (add each new bad write-up as a regression case). Report over saved runs: `scripts/quality_report.py` |
 | Citations | Numbering + resolution: `agent/answer.py` (`number_headlines`, `resolve_citations`, `attach_news_citations`) → `frontend/components/md.tsx` |
-| Agent loop behaviour | `agent/orchestrator.py` (the loop) or `agent/answer.py` (what happens to the answer) + extend `tests/agent/test_orchestrator.py` |
+| Agent loop behaviour | `agent/orchestrator.py` (the loop) or `agent/answer.py` (what happens to the answer) + extend `tests/agent/test_loop_contract.py` (true of any vendor or engine) or `tests/agent/test_orchestrator.py` (Claude's wire format) |
 | Significance thresholds | `significance.py` (`_RELATIVE_BANDS`, `_ABS_THRESHOLDS_PCT`) + `tests/test_significance.py` — also changes the overview wording and the size check in `agent/quality.py` |
 | Scope guardrail / ticker resolution | `query/parsing.py` + `tests/query/test_parsing.py` |
 | API shape / SSE events | `api/schemas.py` → `api/app.py`, `api/service.py` → `frontend/lib/api.ts` → `frontend/components/investigation-provider.tsx` |

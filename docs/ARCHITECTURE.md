@@ -403,6 +403,14 @@ so existing searches still match. Quality flags are also stored per run in the S
 - **The loop is pinned with a fake Anthropic client** that replays scripted responses as real
   streaming events (including chunked `input_json_delta`s), so the partial-JSON explanation extraction
   runs for real.
+- **The loop's contract is tested apart from its implementation**
+  (`tests/agent/test_loop_contract.py`). Seeded random conversations go through `run_explainer` with
+  a scripted `LLMProvider`, and each must end in bounds, answer every tool call once and in order,
+  and never rewrite earlier history. The file knows nothing about the loop's internals, so it can
+  also judge a rewrite of it.
+- **Known defects are strict expected failures.** Tests marked `KNOWN_DEFECT` describe the right
+  behaviour for the defects in [ROADMAP.md](ROADMAP.md#correctness-and-code-quality). Fixing one
+  turns its test red until the marker is removed.
 - **Live contract tests** (`tests/tools/test_live_contracts.py`) assert only the *shape* of upstream
   responses — the failure mode that mocked tests structurally can't catch. They skip on 5xx/429.
 - **Calendar tripwire:** `test_fomc_calendar_has_runway` fails 90 days before the static FOMC list

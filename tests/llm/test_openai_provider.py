@@ -249,3 +249,32 @@ def test_complete_does_not_spend_its_budget_reasoning(monkeypatch):
     assert text == '{"ticker": "AAPL"}'
     assert seen["reasoning"] == {"effort": "none"}
     assert seen["max_output_tokens"] == 30
+    assert seen["store"] is False  # the prompt holds the user's own words
+
+
+async def test_missing_token_details_count_as_zero(env):
+    bare = response([call("submit_analysis", SUBMIT_INPUT)], input_tokens=1000, output_tokens=200)
+    bare.usage.input_tokens_details = bare.usage.output_tokens_details = None
+    env.scripted.append(bare)
+
+    usage = (await run(env))["usage"]
+
+    assert {k: v for k, v in usage.items() if k.endswith("_tokens")} == {
+        "input_tokens": 1000, "cache_read_tokens": 0, "cache_write_tokens": 0,
+        "output_tokens": 200, "reasoning_tokens": 0,
+    }
+
+
+async def test_reasoning_is_carried_to_the_next_turn_on_the_wire(env):
+    env.scripted.extend([
+        response([reasoning(), call("get_news", {"ticker": "AAPL"})]),
+        response([call("submit_analysis", SUBMIT_INPUT)]),
+    ])
+
+    await run(env)
+
+    kinds = [item.get("type", item.get("role")) for item in env.requests[1]["input"]]
+    assert kinds == [
+        "user", "function_call", "function_call", "function_call_output", "function_call_output",
+        "reasoning", "function_call", "function_call_output",
+    ]

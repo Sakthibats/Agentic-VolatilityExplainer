@@ -1,15 +1,21 @@
 """significance.py: horizon changes, realized vol, the two-axis verdict, and the overview
 paragraph the reader sees before any LLM output. Pure functions, so no mocks."""
 
+import math
+import random
 import statistics
 
 import pandas as pd
+import pytest
 from volatility_explainer.significance import (
+    HORIZON_TRADING_DAYS,
+    SEVERITY,
     _flag_text,
     _level_from_ratio,
     assess_moves,
     describe_move,
     horizon_changes,
+    horizon_levels,
     realized_vol,
 )
 
@@ -96,6 +102,17 @@ def test_realized_vol_uses_only_trailing_21_closes():
     combined = realized_vol(_make_hist(closes))
 
     assert combined == calm_only
+
+
+def test_realized_vol_needs_exactly_five_closes():
+    assert realized_vol(_make_hist([100.0, 101.0, 99.0, 100.0])) is None
+    assert realized_vol(_make_hist([100.0, 101.0, 99.0, 100.0, 102.0])) is not None
+
+
+def test_a_horizon_appears_with_the_first_close_that_reaches_back_far_enough():
+    closes = [100.0 + i for i in range(6)]
+    assert horizon_changes(_make_hist(closes[:5]))["1w"] is None
+    assert horizon_changes(_make_hist(closes))["1w"] == 5.0
 
 
 # ---------------------------------------------------------------------------
@@ -269,3 +286,93 @@ def test_describe_move_ends_with_the_after_hours_trade():
 
 def test_describe_move_on_an_older_result_reads_as_before():
     assert describe_move(_calm_price_data()).startswith("TSLA is at $390.84, up 0.3% today.")
+
+
+def test_describe_move_ends_with_the_pre_market_trade():
+    extended = {"session": "pre", "price": 402.5, "change_pct": 2.98, "as_of": "2026-11-12 08:10 ET"}
+    text = describe_move(_calm_price_data(session_date="2026-11-11", session_is_today=False,
+                                          extended_hours=extended))
+
+    assert text.endswith("In pre-market trading it is at $402.50, up 3.0% from that close.")
+
+
+def test_describe_move_calls_an_unchanged_price_flat():
+    assert ", flat today." in describe_move(_price(change_pct=0, changes={"1d": 0.0}))
+
+
+def test_describe_move_names_at_most_two_longer_horizons():
+    text = describe_move(_price(changes={"1d": -4.1, "1w": -20.0, "2w": -30.0, "1mo": -40.0}))
+
+    assert "this week" in text and "the past 2 weeks" in text
+    assert "the past month" not in text
+
+
+# ---------------------------------------------------------------------------
+# The whole verdict table: every horizon, both axes, both edges of each band
+# ---------------------------------------------------------------------------
+
+# Written out again on purpose. Importing the constants would make the test agree with any typo.
+ABSOLUTE_FLOORS = {"1d": (3, 7), "1w": (6, 12), "2w": (9, 16), "1mo": (12, 22), "1y": (30, 60)}
+TRADING_DAYS = {"1d": 1, "1w": 5, "2w": 10, "1mo": 21, "1y": 252}
+
+
+@pytest.mark.parametrize("sign", [1, -1])
+@pytest.mark.parametrize(("label", "floors"), ABSOLUTE_FLOORS.items())
+def test_absolute_floor_edges(label, floors, sign):
+    # 500% vol makes every one of these moves typical for the stock itself, so only the
+    # stock-agnostic floor decides.
+    elevated, unusual = floors
+    levels = {
+        move: horizon_levels({label: sign * move}, rv=500.0)[label][:3]
+        for move in (elevated - 0.01, elevated, unusual - 0.01, unusual)
+    }
+    assert levels == {
+        elevated - 0.01: ("typical", "typical", "typical"),
+        elevated: ("elevated", "typical", "elevated"),
+        unusual - 0.01: ("elevated", "typical", "elevated"),
+        unusual: ("unusual", "typical", "unusual"),
+    }
+
+
+@pytest.mark.parametrize(("label", "days"), TRADING_DAYS.items())
+def test_relative_bands_scale_with_the_square_root_of_time(label, days):
+    # A very quiet stock (1.6% vol, about 0.1% a day): only the relative axis can fire.
+    one_sigma = 1.6 * math.sqrt(days / 252)
+    levels = [
+        horizon_levels({label: ratio * one_sigma}, rv=1.6)[label][:3] for ratio in (1.4, 1.6, 2.4, 2.6)
+    ]
+    assert levels == [
+        ("typical", "typical", "typical"),
+        ("elevated", "elevated", "typical"),
+        ("elevated", "elevated", "typical"),
+        ("unusual", "unusual", "typical"),
+    ]
+
+
+@pytest.mark.parametrize("seed", range(40))
+def test_the_verdict_is_consistent_for_any_move(seed):
+    rng = random.Random(seed)
+    rv = rng.uniform(5, 200)
+    changes = {
+        label: round(rng.gauss(0, 2 * rv * math.sqrt(days / 252)), 2)
+        for label, days in HORIZON_TRADING_DAYS.items() if rng.random() < 0.8
+    } or {"1d": 1.0}
+
+    def severity(moves):
+        return {label: SEVERITY[v[0]] for label, v in horizon_levels(moves, rv).items()}
+
+    levels = severity(changes)
+    assert set(levels) == set(changes)
+    # The direction of a move never changes how big it is called.
+    assert severity({k: -v for k, v in changes.items()}) == levels
+    # A bigger move is never called a smaller one.
+    bigger = severity({k: v * 1.5 for k, v in changes.items()})
+    assert all(bigger[label] >= levels[label] for label in levels)
+
+    # The model is told the worst level, and gets a flag for exactly the non-typical horizons.
+    verdict = assess_moves(changes, rv)
+    assert SEVERITY[verdict["overall"]] == max(levels.values())
+    assert len(verdict["flags"]) == sum(1 for level in levels.values() if level > 0)
+    # The reader is told "all normal" only when the model is told the same.
+    overview = describe_move(_price(change_pct=changes.get("1d"), changes=changes, rv=rv))
+    assert ("Every timeframe" in overview) == (verdict["overall"] == "typical")
