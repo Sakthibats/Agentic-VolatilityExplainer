@@ -1,0 +1,310 @@
+{
+ "schema": 1,
+ "ticker": "JPM",
+ "trading_day": "2026-12-29",
+ "captured_at": "2026-12-30T02:04:37+00:00",
+ "selected_as": "control",
+ "change_pct": -0.07,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "JPM",
+   "price": 311.19,
+   "prev_close": 311.42,
+   "change_pct": -0.07,
+   "session_date": "2026-12-29",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 21.9,
+   "changes_pct": {
+    "1d": -0.07,
+    "1w": 1.72,
+    "2w": 5.81,
+    "1mo": -3.64,
+    "1y": -3.27,
+    "ytd": -2.55
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 311.13,
+    "change_pct": -0.02,
+    "as_of": "2026-12-29 18:40 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "JPM",
+   "headlines": [
+    {
+     "headline": "Banks Are Readying for \u201ca Post-Quantum Future by July of 2027,\u201d per Josh Brown. That\u2019s Great News for IBM",
+     "summary": "Key TakeawaysJPMorgan is reportedly aiming for July 1, 2027, to move parts of its business to post-quantum encryption, and Josh Brown expects other banks to follow. That\u2019s great news for IBM, which...",
+     "datetime": 1798580204,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=2acfe39236c6525dc648c07739d99ae279455f393d776e4cec08880d4e48286e"
+    },
+    {
+     "headline": "Best Value Stocks to Buy in 2027 Amid AI Growth Fears",
+     "summary": "Today we walk investors through how to find highly ranked--Zacks Rank #1 (Strong Buy) or #2 (Buy)--value stocks to buy in 2027 as AI bubble fears ramp up.",
+     "datetime": 1798569060,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=5290e2ad4acbf63492fe74f4865525076d24ec9f6bc7426f7d1df105682ec5f2"
+    },
+    {
+     "headline": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?",
+     "summary": "Nvidia, Visa and Microsoft lead the list of Wall Street's top Dow Jones stocks to buy now. Some other names might surprise you.",
+     "datetime": 1798565771,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=1f4c087b2c44ca1cfdcf748e8790b150910bf2efa9437646ea0fda106e6ca111"
+    },
+    {
+     "headline": "Goldman Sachs Stock's Worst Fall Left $106,000 Of $500,000",
+     "summary": "Many people close to living on their savings hold a big part of it in Goldman Sachs, often stock bought years ago or earned at work. Many see Goldman as the bank that comes through anything. So its...",
+     "datetime": 1798557332,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=715913fd7e69d196e2c27f888a7d860750097943eba980b4b56aac88db3ea5d9"
+    },
+    {
+     "headline": "Can TXCP's Expanding IB Franchise Drive Revenue Diversification?",
+     "summary": "Texas Capital's record Q3'26 IB and trading revenues support a higher 2026 fee income outlook, while an improving deal pipeline bodes well for 2027.",
+     "datetime": 1798553220,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ccd8bc67874caa43c68e930ec194e5a86ccabfac057ef86124864f53ec2892ef"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "JPM",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 29.8,
+   "iv_chain_percentile": 5,
+   "skew_points": 4.9,
+   "put_call_ratio": 1.59,
+   "total_put_oi": 147812,
+   "total_call_oi": 92888
+  },
+  "get_options_positioning": {
+   "ticker": "JPM",
+   "spot": 311.19,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 310.0,
+   "resistance_walls": [
+    {
+     "strike": 360.0,
+     "open_interest": 8089
+    },
+    {
+     "strike": 370.0,
+     "open_interest": 6462
+    },
+    {
+     "strike": 330.0,
+     "open_interest": 6414
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 290.0,
+     "open_interest": 48652
+    },
+    {
+     "strike": 280.0,
+     "open_interest": 9204
+    },
+    {
+     "strike": 250.0,
+     "open_interest": 8773
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 29.8
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 23,
+     "atm_iv_pct": 27.5
+    },
+    {
+     "expiry": "2027-01-29",
+     "days_to_expiry": 30,
+     "atm_iv_pct": 28.1
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 292.5,
+     "volume": 150,
+     "open_interest": 47,
+     "vol_oi_ratio": 3.2,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 265.0,
+     "volume": 213,
+     "open_interest": 133,
+     "vol_oi_ratio": 1.6,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 307.5,
+     "volume": 130,
+     "open_interest": 145,
+     "vol_oi_ratio": 0.9,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 295.0,
+     "volume": 510,
+     "open_interest": 1347,
+     "vol_oi_ratio": 0.4,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 325.0,
+     "volume": 116,
+     "open_interest": 2064,
+     "vol_oi_ratio": 0.1,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 67167,
+   "otm_put_oi": 128970,
+   "positioning_lean_score": -0.32,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "JPM",
+   "as_of": "2026-12-30",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.22,
+    "verdict": "leaning bullish",
+    "analysts": 27,
+    "counts": {
+     "strongBuy": 5,
+     "buy": 11,
+     "hold": 11,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 2.29 to 2.22; bearish ratings 0 to 0)"
+   },
+   "price_target": {
+    "mean": 369.96,
+    "median": 371.0,
+    "high": 425.0,
+    "low": 312.0,
+    "current_price": 311.19,
+    "dispersion_pct": 30.5,
+    "upside_vs_mean_pct": 18.9,
+    "upside_vs_median_pct": 19.2
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "JPM",
+   "sector": "Financial Services",
+   "sector_etf": "XLF",
+   "stock_session_date": "2026-12-29",
+   "sector_session_date": "2026-12-29",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": -2.55,
+     "sector_etf_change_pct": 3.54,
+     "relative_to_sector_pct": -6.09
+    },
+    "1d": {
+     "stock_change_pct": -0.07,
+     "sector_etf_change_pct": -0.02,
+     "relative_to_sector_pct": -0.05
+    },
+    "1w": {
+     "stock_change_pct": 1.72,
+     "sector_etf_change_pct": 1.86,
+     "relative_to_sector_pct": -0.14
+    },
+    "2w": {
+     "stock_change_pct": 5.81,
+     "sector_etf_change_pct": 4.71,
+     "relative_to_sector_pct": 1.1
+    },
+    "1mo": {
+     "stock_change_pct": -3.64,
+     "sector_etf_change_pct": -1.7,
+     "relative_to_sector_pct": -1.94
+    },
+    "1y": {
+     "stock_change_pct": -3.27,
+     "sector_etf_change_pct": 2.26,
+     "relative_to_sector_pct": -5.53
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.43,
+   "vix_prev_close": 14.82,
+   "vix_change": 0.61,
+   "vix_date": "2026-12-28",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.34,
+   "sp500_date": "2026-12-29"
+  },
+  "get_events": {
+   "ticker": "JPM",
+   "as_of": "2026-12-30",
+   "events": [
+    {
+     "type": "ex_dividend",
+     "date": "2027-01-06",
+     "source": "yfinance",
+     "description": "JPM goes ex-dividend \u2014 expect a mechanical price drop of roughly the dividend",
+     "days_until": 7
+    },
+    {
+     "type": "earnings",
+     "date": "2027-01-14",
+     "description": "JPM Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 15,
+     "eps_estimate": 5.8682,
+     "hour": "amc"
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 28,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

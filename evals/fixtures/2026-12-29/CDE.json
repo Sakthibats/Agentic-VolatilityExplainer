@@ -1,0 +1,290 @@
+{
+ "schema": 1,
+ "ticker": "CDE",
+ "trading_day": "2026-12-29",
+ "captured_at": "2026-12-30T02:05:32+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -4.52,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: -4.52% \u2014 elevated for this stock (about 1.76x its normal move for that span, expected ~2.56%)",
+   "this week: -6.96% \u2014 typical relative to this stock's own typical volatility (expected ~5.73%, 1.21x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past year: -39.23% \u2014 typical relative to this stock's own typical volatility (expected ~40.70%, 0.96x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "CDE",
+   "price": 11.63,
+   "prev_close": 12.18,
+   "change_pct": -4.52,
+   "session_date": "2026-12-29",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 40.7,
+   "changes_pct": {
+    "1d": -4.52,
+    "1w": -6.96,
+    "2w": -6.29,
+    "1mo": -8.71,
+    "1y": -39.23,
+    "ytd": -33.55
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: -4.52% \u2014 elevated for this stock (about 1.76x its normal move for that span, expected ~2.56%)",
+     "this week: -6.96% \u2014 typical relative to this stock's own typical volatility (expected ~5.73%, 1.21x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past year: -39.23% \u2014 typical relative to this stock's own typical volatility (expected ~40.70%, 0.96x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 11.63,
+    "change_pct": 0.0,
+    "as_of": "2026-12-29 19:35 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "CDE",
+   "headlines": [
+    {
+     "headline": "4 unfairly beaten-down stocks that could rebound in 2027",
+     "summary": "Investing.com -- A screen of U.S. large caps (market cap above $5B) sitting at least 35% below their 52-week high, with a financial-health score above 3 and analyst target upside above 30%, returned...",
+     "datetime": 1798549752,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=06785575cf24cdbfafd415f1e58d5209f8f8d89dc39d3cb474bf86ead5c3a3f1"
+    },
+    {
+     "headline": "Bought Silver at January\u2019s Peak? The SLV ETF Is Down 65% Since",
+     "summary": "One Friday in January erased more than a quarter of SLV's value in a single session, and the Fed is still tightening. Even the most optimistic bank forecast for silver leaves January's buyers far...",
+     "datetime": 1798063072,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=2b31298a8da75e23913d757d4ec50ed7ee974ba83ee28389417e32825626ad70"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "CDE",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 60.2,
+   "iv_chain_percentile": 26,
+   "skew_points": 54.1,
+   "put_call_ratio": 0.2,
+   "total_put_oi": 30287,
+   "total_call_oi": 148508
+  },
+  "get_options_positioning": {
+   "ticker": "CDE",
+   "spot": 11.63,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 12.5,
+   "resistance_walls": [
+    {
+     "strike": 15.0,
+     "open_interest": 20266
+    },
+    {
+     "strike": 20.0,
+     "open_interest": 18177
+    },
+    {
+     "strike": 25.0,
+     "open_interest": 15344
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 12.5,
+     "open_interest": 10676
+    },
+    {
+     "strike": 15.0,
+     "open_interest": 9291
+    },
+    {
+     "strike": 11.0,
+     "open_interest": 5520
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 60.2
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 23,
+     "atm_iv_pct": 61.2
+    },
+    {
+     "expiry": "2027-01-29",
+     "days_to_expiry": 30,
+     "atm_iv_pct": 56.5
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 12.5,
+     "volume": 1702,
+     "open_interest": 10676,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 15.0,
+     "volume": 521,
+     "open_interest": 20266,
+     "vol_oi_ratio": 0.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 12.5,
+     "volume": 105,
+     "open_interest": 8043,
+     "vol_oi_ratio": 0.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 11.0,
+     "volume": 221,
+     "open_interest": 5520,
+     "vol_oi_ratio": 0.0,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 129613,
+   "otm_put_oi": 7879,
+   "positioning_lean_score": 0.89,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "CDE",
+   "as_of": "2026-12-30",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.82,
+    "verdict": "leaning bullish",
+    "analysts": 11,
+    "counts": {
+     "strongBuy": 4,
+     "buy": 5,
+     "hold": 2,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.82 to 1.82)"
+   },
+   "price_target": {
+    "mean": 20.32,
+    "median": 19.0,
+    "high": 27.0,
+    "low": 16.0,
+    "current_price": 11.63,
+    "dispersion_pct": 54.1,
+    "upside_vs_mean_pct": 74.7,
+    "upside_vs_median_pct": 63.4
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "CDE",
+   "sector": "Basic Materials",
+   "sector_etf": "XLB",
+   "stock_session_date": "2026-12-29",
+   "sector_session_date": "2026-12-29",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": -33.55,
+     "sector_etf_change_pct": 10.67,
+     "relative_to_sector_pct": -44.22
+    },
+    "1d": {
+     "stock_change_pct": -4.52,
+     "sector_etf_change_pct": 0.22,
+     "relative_to_sector_pct": -4.74
+    },
+    "1w": {
+     "stock_change_pct": -6.96,
+     "sector_etf_change_pct": 2.31,
+     "relative_to_sector_pct": -9.27
+    },
+    "2w": {
+     "stock_change_pct": -6.29,
+     "sector_etf_change_pct": 2.63,
+     "relative_to_sector_pct": -8.92
+    },
+    "1mo": {
+     "stock_change_pct": -8.71,
+     "sector_etf_change_pct": -3.37,
+     "relative_to_sector_pct": -5.34
+    },
+    "1y": {
+     "stock_change_pct": -39.23,
+     "sector_etf_change_pct": 10.69,
+     "relative_to_sector_pct": -49.92
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.43,
+   "vix_prev_close": 14.82,
+   "vix_change": 0.61,
+   "vix_date": "2026-12-28",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.34,
+   "sp500_date": "2026-12-29"
+  },
+  "get_events": {
+   "ticker": "CDE",
+   "as_of": "2026-12-30",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 28,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-16",
+     "description": "CDE Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 48,
+     "eps_estimate": 0.299,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-11-30",
+     "source": "yfinance",
+     "description": "CDE went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 30
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

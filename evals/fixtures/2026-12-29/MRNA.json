@@ -1,0 +1,311 @@
+{
+ "schema": 1,
+ "ticker": "MRNA",
+ "trading_day": "2026-12-29",
+ "captured_at": "2026-12-30T02:05:11+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 6.89,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 6.89% \u2014 elevated for this stock (about 1.73x its normal move for that span, expected ~3.98%)",
+   "the past 2 weeks: 10.49% \u2014 typical relative to this stock's own typical volatility (expected ~12.59%, 0.83x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past year: 704.49% \u2014 unusual for this stock (about 11.15x its normal move for that span, expected ~63.20%)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "MRNA",
+   "price": 251,
+   "prev_close": 234.82,
+   "change_pct": 6.89,
+   "session_date": "2026-12-29",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 63.2,
+   "changes_pct": {
+    "1d": 6.89,
+    "1w": 2.17,
+    "2w": 10.49,
+    "1mo": 9.78,
+    "1y": 704.49,
+    "ytd": 713.35
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 6.89% \u2014 elevated for this stock (about 1.73x its normal move for that span, expected ~3.98%)",
+     "the past 2 weeks: 10.49% \u2014 typical relative to this stock's own typical volatility (expected ~12.59%, 0.83x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past year: 704.49% \u2014 unusual for this stock (about 11.15x its normal move for that span, expected ~63.20%)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 250.9,
+    "change_pct": -0.04,
+    "as_of": "2026-12-29 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "MRNA",
+   "headlines": [
+    {
+     "headline": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
+     "summary": "Geopolitical tensions and renewed pressure on technology stocks rattled Wall Street as investors reassessed the outlook for equities heading into 2027.",
+     "datetime": 1798587608,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=dbdda3dd99da1154b0ed7a61931c9aed5a351e421698e7b2e0e1966ca5ff2564"
+    },
+    {
+     "headline": "US Equity Indexes End Lower as Mega-Cap Chipmakers Decline Amid Thin Trading, Bond Yields Rise",
+     "summary": "US equity indexes ended lower Tuesday as mega-cap chipmakers declined amid thin trading volumes whil",
+     "datetime": 1798579756,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=84f1add1600e4c3539748b6cbde40a6217c808fe12df23dccfc779a709a0685c"
+    },
+    {
+     "headline": "Arbutus Biopharma and Genevant Sciences Provide Update on Federal Circuit Decision in Moderna Litigation",
+     "summary": "WARMINSTER, Pa., Dec. 29, 2026 (GLOBE NEWSWIRE) -- Arbutus Biopharma Corporation (Nasdaq: ABUS) and Genevant Sciences, a Roivant (Nasdaq: ROIV) company, today provided an update on today\u2019s decision...",
+     "datetime": 1798578900,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a8bb16d6c6d06845cf5df518d50bd1adaaafb812b47074e1e9575380a4a35a35"
+    },
+    {
+     "headline": "Sector Update: Healthcare Stocks Higher Late Afternoon",
+     "summary": "Healthcare stocks edged up late Tuesday afternoon, with the NYSE Healthcare Index gaining 0.1% and t",
+     "datetime": 1798577606,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=013f658d49ca38ab80cd8d69d1166cad0baede9f8695dc37c6fc691be57d3ba6"
+    },
+    {
+     "headline": "Sector Update: Healthcare Stocks Mixed in Afternoon Trading",
+     "summary": "Healthcare stocks were mixed Tuesday afternoon, with the NYSE Healthcare Index decreasing 0.2% and t",
+     "datetime": 1798570254,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0535622e4608382fc1ff5def513228da611e977cbb76160653c7b856626e8a1b"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "MRNA",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 83.8,
+   "iv_chain_percentile": 11,
+   "skew_points": -0.3,
+   "put_call_ratio": 1.89,
+   "total_put_oi": 170516,
+   "total_call_oi": 90244
+  },
+  "get_options_positioning": {
+   "ticker": "MRNA",
+   "spot": 251.0,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 100.0,
+   "resistance_walls": [
+    {
+     "strike": 100.0,
+     "open_interest": 7226
+    },
+    {
+     "strike": 240.0,
+     "open_interest": 3854
+    },
+    {
+     "strike": 75.0,
+     "open_interest": 3490
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 25.0,
+     "open_interest": 17600
+    },
+    {
+     "strike": 20.0,
+     "open_interest": 13041
+    },
+    {
+     "strike": 45.0,
+     "open_interest": 11582
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 83.8
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 23,
+     "atm_iv_pct": 82.9
+    },
+    {
+     "expiry": "2027-01-29",
+     "days_to_expiry": 30,
+     "atm_iv_pct": 82.3
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 275.0,
+     "volume": 234,
+     "open_interest": 288,
+     "vol_oi_ratio": 0.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 215.0,
+     "volume": 176,
+     "open_interest": 247,
+     "vol_oi_ratio": 0.7,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 220.0,
+     "volume": 1067,
+     "open_interest": 1563,
+     "vol_oi_ratio": 0.7,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 245.0,
+     "volume": 234,
+     "open_interest": 569,
+     "vol_oi_ratio": 0.4,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 190.0,
+     "volume": 150,
+     "open_interest": 475,
+     "vol_oi_ratio": 0.3,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 20232,
+   "otm_put_oi": 169438,
+   "positioning_lean_score": -0.79,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "MRNA",
+   "as_of": "2026-12-30",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "hold",
+    "score": 3.0,
+    "verdict": "neutral",
+    "analysts": 23,
+    "counts": {
+     "strongBuy": 1,
+     "buy": 3,
+     "hold": 15,
+     "sell": 3,
+     "strongSell": 1
+    },
+    "trend": "deteriorating",
+    "trend_detail": "consensus softened over 3 months (score 2.91 to 3.0; bearish ratings 3 to 4)"
+   },
+   "price_target": {
+    "mean": 169.89,
+    "median": 175.0,
+    "high": 305.0,
+    "low": 45.0,
+    "current_price": 251.0,
+    "dispersion_pct": 153.0,
+    "upside_vs_mean_pct": -32.3,
+    "upside_vs_median_pct": -30.3
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "MRNA",
+   "sector": "Healthcare",
+   "sector_etf": "XLV",
+   "stock_session_date": "2026-12-29",
+   "sector_session_date": "2026-12-29",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": 713.35,
+     "sector_etf_change_pct": 18.77,
+     "relative_to_sector_pct": 694.58
+    },
+    "1d": {
+     "stock_change_pct": 6.89,
+     "sector_etf_change_pct": 0.2,
+     "relative_to_sector_pct": 6.69
+    },
+    "1w": {
+     "stock_change_pct": 2.17,
+     "sector_etf_change_pct": 2.05,
+     "relative_to_sector_pct": 0.12
+    },
+    "2w": {
+     "stock_change_pct": 10.49,
+     "sector_etf_change_pct": 2.27,
+     "relative_to_sector_pct": 8.22
+    },
+    "1mo": {
+     "stock_change_pct": 9.78,
+     "sector_etf_change_pct": -0.95,
+     "relative_to_sector_pct": 10.73
+    },
+    "1y": {
+     "stock_change_pct": 704.49,
+     "sector_etf_change_pct": 18.36,
+     "relative_to_sector_pct": 686.13
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.43,
+   "vix_prev_close": 14.82,
+   "vix_change": 0.61,
+   "vix_date": "2026-12-28",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.34,
+   "sp500_date": "2026-12-29"
+  },
+  "get_events": {
+   "ticker": "MRNA",
+   "as_of": "2026-12-30",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 28,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-11",
+     "description": "MRNA Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 43,
+     "eps_estimate": -2.31,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

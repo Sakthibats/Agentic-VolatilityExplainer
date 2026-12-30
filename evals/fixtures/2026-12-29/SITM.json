@@ -1,0 +1,275 @@
+{
+ "schema": 1,
+ "ticker": "SITM",
+ "trading_day": "2026-12-29",
+ "captured_at": "2026-12-30T02:05:25+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -5.22,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -5.22% \u2014 typical relative to this stock's own typical volatility (expected ~6.36%, 0.82x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "this week: -13.03% \u2014 typical relative to this stock's own typical volatility (expected ~14.21%, 0.92x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "SITM",
+   "price": 149.89,
+   "prev_close": 158.15,
+   "change_pct": -5.22,
+   "session_date": "2026-12-29",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 100.9,
+   "changes_pct": {
+    "1d": -5.22,
+    "1w": -13.03,
+    "2w": 6.25,
+    "1mo": 8.8,
+    "1y": 19.24,
+    "ytd": 21.55
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -5.22% \u2014 typical relative to this stock's own typical volatility (expected ~6.36%, 0.82x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "this week: -13.03% \u2014 typical relative to this stock's own typical volatility (expected ~14.21%, 0.92x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 149.4,
+    "change_pct": -0.33,
+    "as_of": "2026-12-29 19:49 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "SITM",
+   "headlines": [
+    {
+     "headline": "SITM Stock's Dip Pays Only If The Cash Follows",
+     "summary": "Buying SiTime after a sharp fall has usually paid off, so a slip from its December high can look like another chance. The stock closed at about $158 on December 24, about 10% below its December 17...",
+     "datetime": 1798498397,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=aa30236d9f23f5bdf0206f6efea092e704eeb72a4bba3cf6d8c9bf9e06309598"
+    },
+    {
+     "headline": "Does SiTime (SITM) Have the Potential to Rally 42.98% as Wall Street Analysts Expect?",
+     "summary": "The average of price targets set by Wall Street analysts indicates a potential upside of 43% in SiTime (SITM). While the effectiveness of this highly sought-after metric is questionable, the positive...",
+     "datetime": 1798466102,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b33eabb31b920b167dfdef45eceae789f4fc8145503e894c704feb9b487cef32"
+    },
+    {
+     "headline": "SiTime (SITM) Position Initiated as Silicon Timing Solutions Displace Legacy Quartz in AI Infrastructure",
+     "summary": "ClearBridge Investments, a global equity manager, recently published third-quarter 2026 commentary for its \u201cSelect Strategy\u201d. The letter can be downloaded here. The Strategy underperformed due to...",
+     "datetime": 1798207859,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=53d2f7141587d7c764ca841a6f8018e9bc21da8cfd4ea0a5680875e987ccf212"
+    },
+    {
+     "headline": "What's Under Wall Street's Tree? 3 Stocks With Unanimous Buy Ratings",
+     "summary": "Korro Bio, Damora Therapeutics and SiTime hold unanimous analyst Buy ratings heading into 2027, backed by clinical pipeline progress and SiTime's strong revenue growth in precision timing technology.",
+     "datetime": 1798206000,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=4710f7784a7ab54ebec7400830d7dfeef33a4df68cb319d269ac7394315f1d71"
+    },
+    {
+     "headline": "SiTime\u2019s 257% Revenue Surge Offers Another Perspective on Jim Cramer\u2019s Valuation Concerns",
+     "summary": "We just published the list of 10 Stocks Jim Cramer Has Warned Are Too Expensive, and SiTime Corporation (NASDAQ:SITM) ranked 6th on this list. One of the more interesting developments in the US stock...",
+     "datetime": 1798170396,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a6ae6f923c6f72123ba3df55aa41ef40fee9999555558c4918a2a7efb6abb68f"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "SITM",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 63.2,
+   "iv_chain_percentile": 4,
+   "skew_points": 3.0,
+   "put_call_ratio": 0.78,
+   "total_put_oi": 1514,
+   "total_call_oi": 1950
+  },
+  "get_options_positioning": {
+   "ticker": "SITM",
+   "spot": 149.89,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 160.0,
+   "resistance_walls": [
+    {
+     "strike": 200.0,
+     "open_interest": 343
+    },
+    {
+     "strike": 190.0,
+     "open_interest": 341
+    },
+    {
+     "strike": 83.33,
+     "open_interest": 177
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 146.67,
+     "open_interest": 222
+    },
+    {
+     "strike": 130.0,
+     "open_interest": 141
+    },
+    {
+     "strike": 58.33,
+     "open_interest": 86
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 63.2
+    }
+   ],
+   "term_structure_trend": "Insufficient data",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 180.0,
+     "volume": 156,
+     "open_interest": 50,
+     "vol_oi_ratio": 3.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 190.0,
+     "volume": 307,
+     "open_interest": 341,
+     "vol_oi_ratio": 0.9,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 1640,
+   "otm_put_oi": 999,
+   "positioning_lean_score": 0.24,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "SITM",
+   "as_of": "2026-12-30",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.67,
+    "verdict": "leaning bullish",
+    "analysts": 12,
+    "counts": {
+     "strongBuy": 4,
+     "buy": 8,
+     "hold": 0,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 1.73 to 1.67; bearish ratings 0 to 0)"
+   },
+   "price_target": {
+    "mean": 232.97,
+    "median": 231.5,
+    "high": 300.0,
+    "low": 141.67,
+    "current_price": 149.89,
+    "dispersion_pct": 68.0,
+    "upside_vs_mean_pct": 55.4,
+    "upside_vs_median_pct": 54.4
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "SITM",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-29",
+   "sector_session_date": "2026-12-29",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": 21.55,
+     "sector_etf_change_pct": 15.84,
+     "relative_to_sector_pct": 5.71
+    },
+    "1d": {
+     "stock_change_pct": -5.22,
+     "sector_etf_change_pct": -0.62,
+     "relative_to_sector_pct": -4.6
+    },
+    "1w": {
+     "stock_change_pct": -13.03,
+     "sector_etf_change_pct": -1.36,
+     "relative_to_sector_pct": -11.67
+    },
+    "2w": {
+     "stock_change_pct": 6.25,
+     "sector_etf_change_pct": 8.72,
+     "relative_to_sector_pct": -2.47
+    },
+    "1mo": {
+     "stock_change_pct": 8.8,
+     "sector_etf_change_pct": 4.0,
+     "relative_to_sector_pct": 4.8
+    },
+    "1y": {
+     "stock_change_pct": 19.24,
+     "sector_etf_change_pct": 14.08,
+     "relative_to_sector_pct": 5.16
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.43,
+   "vix_prev_close": 14.82,
+   "vix_change": 0.61,
+   "vix_date": "2026-12-28",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.34,
+   "sp500_date": "2026-12-29"
+  },
+  "get_events": {
+   "ticker": "SITM",
+   "as_of": "2026-12-30",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 28,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-02",
+     "description": "SITM Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 34,
+     "eps_estimate": 1.6227,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

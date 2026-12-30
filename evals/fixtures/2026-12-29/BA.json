@@ -1,0 +1,303 @@
+{
+ "schema": 1,
+ "ticker": "BA",
+ "trading_day": "2026-12-29",
+ "captured_at": "2026-12-30T02:04:44+00:00",
+ "selected_as": "control",
+ "change_pct": -0.54,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "BA",
+   "price": 160.87,
+   "prev_close": 161.74,
+   "change_pct": -0.54,
+   "session_date": "2026-12-29",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 32.3,
+   "changes_pct": {
+    "1d": -0.54,
+    "1w": -0.19,
+    "2w": 6.42,
+    "1mo": -3.81,
+    "1y": -25.67,
+    "ytd": -29.37
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 160.6,
+    "change_pct": -0.17,
+    "as_of": "2026-12-29 19:58 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "BA",
+   "headlines": [
+    {
+     "headline": "Should You Buy Boeing Stock Now Or Wait?",
+     "summary": "Boeing stock has lost more than a third of its value since its late-January high, and it has not bounced back. At about $162 a share, the price appears to assume Boeing could soon turn its sales into...",
+     "datetime": 1798586944,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=c2e556f6df3d968ab6500bca263b2cc89e674b5c794f174464e7ec7355ca0d0a"
+    },
+    {
+     "headline": "Trump Thanks Air India \u201cfor Buying Boeing.\u201d Is the 787 Finally Turning Boeing Around?",
+     "summary": "Key TakeawaysBoeing (BA) received praise from President Donald Trump following Air India\u2019s acquisition of new 787-9 Dreamliners. GE Aerospace (GE) reported 38% commercial engine equipment revenue...",
+     "datetime": 1798585097,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e659a7a710220af4447fac4f41f2420934f1dfc751056587c18d89b40089ffd5"
+    },
+    {
+     "headline": "Aviation Capital Group Delivers Boeing 737-8 to Trinity Airways, Completing Seven-Aircraft Mandate",
+     "summary": "Aviation Capital Group LLC (\"ACG\"), a premier global full-service aircraft asset manager, today announced the delivery of a Boeing 737-8 aircraft to Trinity Airways (\"Trinity\").",
+     "datetime": 1798582080,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=5372ddfb4800309fa0842839908b55836f75d58fd04a4de21cb10e76199d8cc1"
+    },
+    {
+     "headline": "Top Research Reports for Dell, BHP & Boeing",
+     "summary": "DELL benefits from booming AI infrastructure demand, BHP leverages low-cost mining operations, while BA navigates production bottlenecks and debt pressures.",
+     "datetime": 1798575660,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=60ce31bb3da347379ae4b51cb4d7cace4a0b09dcc43e8772c965dd1c28af103f"
+    },
+    {
+     "headline": "Southwest Airlines Has Gone Nowhere in a Decade. $1,000 Invested in 2016 Is Still Worth About $1,000",
+     "summary": "Grounded jets, a pandemic, a holiday meltdown and an activist investor all hit Southwest, and now a bold new playbook is finally showing up in earnings. One thing could still undo it, and it burns at...",
+     "datetime": 1798569440,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0b29e8474cbb057dd09a46bca67dd399330e2765b9e67c018bfd88c63ac3eb17"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "BA",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 33.6,
+   "iv_chain_percentile": 14,
+   "skew_points": 0.9,
+   "put_call_ratio": 0.66,
+   "total_put_oi": 102975,
+   "total_call_oi": 156302
+  },
+  "get_options_positioning": {
+   "ticker": "BA",
+   "spot": 160.87,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 170.0,
+   "resistance_walls": [
+    {
+     "strike": 200.0,
+     "open_interest": 20019
+    },
+    {
+     "strike": 300.0,
+     "open_interest": 8897
+    },
+    {
+     "strike": 185.0,
+     "open_interest": 8096
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 150.0,
+     "open_interest": 17515
+    },
+    {
+     "strike": 155.0,
+     "open_interest": 12676
+    },
+    {
+     "strike": 145.0,
+     "open_interest": 8520
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 33.6
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 23,
+     "atm_iv_pct": 31.8
+    },
+    {
+     "expiry": "2027-01-29",
+     "days_to_expiry": 30,
+     "atm_iv_pct": 39.9
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 200.0,
+     "volume": 9797,
+     "open_interest": 2626,
+     "vol_oi_ratio": 3.7,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 225.0,
+     "volume": 7616,
+     "open_interest": 2137,
+     "vol_oi_ratio": 3.6,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 230.0,
+     "volume": 11607,
+     "open_interest": 3325,
+     "vol_oi_ratio": 3.5,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 162.5,
+     "volume": 192,
+     "open_interest": 171,
+     "vol_oi_ratio": 1.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 195.0,
+     "volume": 738,
+     "open_interest": 2388,
+     "vol_oi_ratio": 0.3,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 141874,
+   "otm_put_oi": 71686,
+   "positioning_lean_score": 0.33,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "BA",
+   "as_of": "2026-12-30",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.97,
+    "verdict": "leaning bullish",
+    "analysts": 29,
+    "counts": {
+     "strongBuy": 5,
+     "buy": 20,
+     "hold": 4,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 1.93 to 1.97)"
+   },
+   "price_target": {
+    "mean": 229.75,
+    "median": 232.5,
+    "high": 305.0,
+    "low": 153.0,
+    "current_price": 160.87,
+    "dispersion_pct": 66.2,
+    "upside_vs_mean_pct": 42.8,
+    "upside_vs_median_pct": 44.5
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "BA",
+   "sector": "Industrials",
+   "sector_etf": "XLI",
+   "stock_session_date": "2026-12-29",
+   "sector_session_date": "2026-12-29",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": -29.37,
+     "sector_etf_change_pct": 8.27,
+     "relative_to_sector_pct": -37.64
+    },
+    "1d": {
+     "stock_change_pct": -0.54,
+     "sector_etf_change_pct": -0.31,
+     "relative_to_sector_pct": -0.23
+    },
+    "1w": {
+     "stock_change_pct": -0.19,
+     "sector_etf_change_pct": 1.43,
+     "relative_to_sector_pct": -1.62
+    },
+    "2w": {
+     "stock_change_pct": 6.42,
+     "sector_etf_change_pct": 4.65,
+     "relative_to_sector_pct": 1.77
+    },
+    "1mo": {
+     "stock_change_pct": -3.81,
+     "sector_etf_change_pct": 2.49,
+     "relative_to_sector_pct": -6.3
+    },
+    "1y": {
+     "stock_change_pct": -25.67,
+     "sector_etf_change_pct": 8.8,
+     "relative_to_sector_pct": -34.47
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.43,
+   "vix_prev_close": 14.82,
+   "vix_change": 0.61,
+   "vix_date": "2026-12-28",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.34,
+   "sp500_date": "2026-12-29"
+  },
+  "get_events": {
+   "ticker": "BA",
+   "as_of": "2026-12-30",
+   "events": [
+    {
+     "type": "earnings",
+     "date": "2027-01-25",
+     "description": "BA Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 26,
+     "eps_estimate": -0.8553,
+     "hour": "amc"
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 28,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

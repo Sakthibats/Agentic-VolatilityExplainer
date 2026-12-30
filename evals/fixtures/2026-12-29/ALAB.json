@@ -1,0 +1,309 @@
+{
+ "schema": 1,
+ "ticker": "ALAB",
+ "trading_day": "2026-12-29",
+ "captured_at": "2026-12-30T02:05:18+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -5.31,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: -5.31% \u2014 typical relative to this stock's own typical volatility (expected ~6.44%, 0.82x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "this week: -11.91% \u2014 typical relative to this stock's own typical volatility (expected ~14.41%, 0.83x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "ALAB",
+   "price": 197.75,
+   "prev_close": 208.85,
+   "change_pct": -5.31,
+   "session_date": "2026-12-29",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 102.3,
+   "changes_pct": {
+    "1d": -5.31,
+    "1w": -11.91,
+    "2w": 7.27,
+    "1mo": -4.39,
+    "1y": 18.23,
+    "ytd": 10.13
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: -5.31% \u2014 typical relative to this stock's own typical volatility (expected ~6.44%, 0.82x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "this week: -11.91% \u2014 typical relative to this stock's own typical volatility (expected ~14.41%, 0.83x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 197.9,
+    "change_pct": 0.07,
+    "as_of": "2026-12-29 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "ALAB",
+   "headlines": [
+    {
+     "headline": "Astera Labs, Inc. (ALAB) Suffers a Larger Drop Than the General Market: Key Insights",
+     "summary": "Astera Labs, Inc. (ALAB) concluded the recent trading session at $197.75, signifying a -5.31% move from its prior day's close.",
+     "datetime": 1798582503,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3daddb2bfe27fb8770f30b7f5791799af2d0f74c7b4474e659de48b41ad57165"
+    },
+    {
+     "headline": "Astera Labs Is Down 58% From Its June High. What Will It Take to Get Back to $490?",
+     "summary": "Key TakeawaysAstera Labs is down 58% from its June 30 high, even though its third-quarter revenue jumped 154% to $584. 9 million.",
+     "datetime": 1798557275,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=5b98785218d2ed333f645a7d270f08a73152066333ac7e2524ce43f718baf3b4"
+    },
+    {
+     "headline": "TER Rides on Strong AI Infrastructure Demand: Can It Beat ALAB & KLAC?",
+     "summary": "Teradyne derives more than 60% of its third-quarter revenue from AI, and two hyperscalers' spending timelines can shape its 2027 growth.",
+     "datetime": 1798554420,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=6e4535ae441b021b7edb3f5a48dc7804c5bbe8f19e06ffc019c95339e6ab0c9f"
+    },
+    {
+     "headline": "World shares advance despite losses in US technology stocks after strikes on Cuba",
+     "summary": "HONG KONG (AP) \u2014 World shares were mostly higher Tuesday, despite losses in technology stocks on Wall Street following U. strikes on Cuba\u2019s drone and missile program.",
+     "datetime": 1798517855,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=9052227b1a27c0b50adb403a68d850d8aacc8a1958419712585d871497a5ae01"
+    },
+    {
+     "headline": "One Small-Cap Stock That Could Outperform the S&P 500 Through 2030",
+     "summary": "Credo has doubled its revenue and beaten earnings nine quarters running, yet its stock has lost more than half its value in three months. Why is the market punishing a company that keeps winning, and...",
+     "datetime": 1798477459,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=c0772c623a232871b4c2f1623f06c2a3e1f9a1ff8a7fc036d35e09f9beca5e74"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "ALAB",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 79.8,
+   "iv_chain_percentile": 11,
+   "skew_points": -0.9,
+   "put_call_ratio": 0.84,
+   "total_put_oi": 31301,
+   "total_call_oi": 37361
+  },
+  "get_options_positioning": {
+   "ticker": "ALAB",
+   "spot": 197.75,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 190.0,
+   "resistance_walls": [
+    {
+     "strike": 100.0,
+     "open_interest": 2955
+    },
+    {
+     "strike": 250.0,
+     "open_interest": 1940
+    },
+    {
+     "strike": 300.0,
+     "open_interest": 1864
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 160.0,
+     "open_interest": 2735
+    },
+    {
+     "strike": 100.0,
+     "open_interest": 2616
+    },
+    {
+     "strike": 250.0,
+     "open_interest": 1890
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 79.8
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 23,
+     "atm_iv_pct": 79.6
+    },
+    {
+     "expiry": "2027-01-29",
+     "days_to_expiry": 30,
+     "atm_iv_pct": 80.9
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 42.5,
+     "volume": 101,
+     "open_interest": 19,
+     "vol_oi_ratio": 5.3,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 185.0,
+     "volume": 1084,
+     "open_interest": 251,
+     "vol_oi_ratio": 4.3,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 350.0,
+     "volume": 335,
+     "open_interest": 90,
+     "vol_oi_ratio": 3.7,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 37.5,
+     "volume": 105,
+     "open_interest": 31,
+     "vol_oi_ratio": 3.4,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 220.0,
+     "volume": 313,
+     "open_interest": 1122,
+     "vol_oi_ratio": 0.3,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 26540,
+   "otm_put_oi": 22246,
+   "positioning_lean_score": 0.09,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "ALAB",
+   "as_of": "2026-12-30",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.0,
+    "verdict": "leaning bullish",
+    "analysts": 28,
+    "counts": {
+     "strongBuy": 7,
+     "buy": 14,
+     "hold": 7,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.0 to 2.0)"
+   },
+   "price_target": {
+    "mean": 326.3,
+    "median": 313.0,
+    "high": 465.0,
+    "low": 200.0,
+    "current_price": 197.75,
+    "dispersion_pct": 81.2,
+    "upside_vs_mean_pct": 65.0,
+    "upside_vs_median_pct": 58.3
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "ALAB",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-29",
+   "sector_session_date": "2026-12-29",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": 10.13,
+     "sector_etf_change_pct": 15.84,
+     "relative_to_sector_pct": -5.71
+    },
+    "1d": {
+     "stock_change_pct": -5.31,
+     "sector_etf_change_pct": -0.62,
+     "relative_to_sector_pct": -4.69
+    },
+    "1w": {
+     "stock_change_pct": -11.91,
+     "sector_etf_change_pct": -1.36,
+     "relative_to_sector_pct": -10.55
+    },
+    "2w": {
+     "stock_change_pct": 7.27,
+     "sector_etf_change_pct": 8.72,
+     "relative_to_sector_pct": -1.45
+    },
+    "1mo": {
+     "stock_change_pct": -4.39,
+     "sector_etf_change_pct": 4.0,
+     "relative_to_sector_pct": -8.39
+    },
+    "1y": {
+     "stock_change_pct": 18.23,
+     "sector_etf_change_pct": 14.08,
+     "relative_to_sector_pct": 4.15
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.43,
+   "vix_prev_close": 14.82,
+   "vix_change": 0.61,
+   "vix_date": "2026-12-28",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.34,
+   "sp500_date": "2026-12-29"
+  },
+  "get_events": {
+   "ticker": "ALAB",
+   "as_of": "2026-12-30",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 28,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-08",
+     "description": "ALAB Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 40,
+     "eps_estimate": 1.6799,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

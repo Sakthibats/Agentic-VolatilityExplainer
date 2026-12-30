@@ -1,0 +1,247 @@
+{
+ "schema": 1,
+ "ticker": "BEP",
+ "trading_day": "2026-12-29",
+ "captured_at": "2026-12-30T02:05:04+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 6.92,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 6.92% \u2014 unusual relative to this stock's own typical volatility (expected ~2.23%, 3.1x), but elevated in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 19.6% \u2014 elevated for this stock (about 1.92x its normal move for that span, expected ~10.22%)",
+   "the past year: 41.95% \u2014 typical relative to this stock's own typical volatility (expected ~35.40%, 1.19x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "BEP",
+   "price": 37.07,
+   "prev_close": 34.67,
+   "change_pct": 6.92,
+   "session_date": "2026-12-29",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 35.4,
+   "changes_pct": {
+    "1d": 6.92,
+    "1w": 2.15,
+    "2w": 5.91,
+    "1mo": 19.6,
+    "1y": 41.95,
+    "ytd": 39.05
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 6.92% \u2014 unusual relative to this stock's own typical volatility (expected ~2.23%, 3.1x), but elevated in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 19.6% \u2014 elevated for this stock (about 1.92x its normal move for that span, expected ~10.22%)",
+     "the past year: 41.95% \u2014 typical relative to this stock's own typical volatility (expected ~35.40%, 1.19x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 37.13,
+    "change_pct": 0.17,
+    "as_of": "2026-12-29 17:26 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "BEP",
+   "headlines": [
+    {
+     "headline": "Canadian Stock Market Today: TSX Futures Flat As Traders Price Fed January Hike",
+     "summary": "The Morning Bull - Canadian Market Morning Update Tuesday, 29 Dec 2026 Canadian stocks look set for a cautious open, with the dominant driver outside our borders. A sharply higher implied chance of a...",
+     "datetime": 1798549610,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b0f3ca2241ee9fba2a0af0a65b2676dfcf7af8effafbbcdf94b5053c51bfd004"
+    },
+    {
+     "headline": "Brookfield Renewable Subsidiaries to Renew Normal Course Issuer Bids (NYSE/TSX:BEP)",
+     "summary": "BROOKFIELD, News, December 29, 2026 \u2014 Leads & Copy \u2014 Brookfield Renewable announced today that the Toronto Stock Exchange (TSX) has accepted notices from its subsidiaries regarding normal course...",
+     "datetime": 1798545607,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a24b90e3fa5bb7f16d3e39f67b087c3cbfc751ee3daaf1816aefe36ba86af430"
+    },
+    {
+     "headline": "Brookfield Renewable Announces Renewal of Normal Course Issuer Bids",
+     "summary": "All amounts in US dollars unless otherwise indicated BROOKFIELD, News, Dec. 29, 2026 (GLOBE NEWSWIRE) -- Brookfield Renewable today announced that the Toronto Stock Exchange (the \u201cTSX\u201d) has accepted...",
+     "datetime": 1798545600,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=8c5b4868af1b0658b5acfc0f8466dfa2dd079cf75e3b14e3e63da5c377ab3ef6"
+    },
+    {
+     "headline": "$25 Preferreds Selling For Less: 2 I'd Buy For Retirement",
+     "summary": "",
+     "datetime": 1798535700,
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=5624804d64c1d844658b8dcb0328d68dba3b95a2a90fb64a96e238395db41b8a"
+    },
+    {
+     "headline": "Brookfield Renewable Partners (TSX:BEP) Stock Could Be 45% Overvalued On Its Dividend Outlook",
+     "summary": "Brookfield Renewable Partners has delivered a strong share price run in recent years, which naturally puts a spotlight on what investors are really paying for in its future payouts. With the units...",
+     "datetime": 1798355197,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3841d43d5d10e6f52db6aa55cbfecde9da1088f250fe53c7c5685335c805ef8e"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "BEP",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 16,
+   "atm_iv_pct": 44.7,
+   "iv_chain_percentile": 5,
+   "skew_points": 12.1,
+   "put_call_ratio": 0.05,
+   "total_put_oi": 22,
+   "total_call_oi": 436
+  },
+  "get_options_positioning": {
+   "ticker": "BEP",
+   "spot": 37.07,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 16,
+   "max_pain_strike": 30.0,
+   "resistance_walls": [
+    {
+     "strike": 40.0,
+     "open_interest": 244
+    },
+    {
+     "strike": 35.0,
+     "open_interest": 150
+    },
+    {
+     "strike": 30.0,
+     "open_interest": 42
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 35.0,
+     "open_interest": 21
+    },
+    {
+     "strike": 30.0,
+     "open_interest": 1
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 16,
+     "atm_iv_pct": 44.7
+    }
+   ],
+   "term_structure_trend": "Insufficient data",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 35.0,
+     "volume": 2790,
+     "open_interest": 150,
+     "vol_oi_ratio": 18.6,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 244,
+   "otm_put_oi": 22,
+   "positioning_lean_score": 0.83,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "BEP",
+   "as_of": "2026-12-30",
+   "analyst_coverage": "none",
+   "notes": [
+    "No analyst coverage for BEP \u2014 expected for an ETF or fund, not a data failure."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "BEP",
+   "sector": "Utilities",
+   "sector_etf": "XLU",
+   "stock_session_date": "2026-12-29",
+   "sector_session_date": "2026-12-29",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": 39.05,
+     "sector_etf_change_pct": 3.9,
+     "relative_to_sector_pct": 35.15
+    },
+    "1d": {
+     "stock_change_pct": 6.92,
+     "sector_etf_change_pct": -0.09,
+     "relative_to_sector_pct": 7.01
+    },
+    "1w": {
+     "stock_change_pct": 2.15,
+     "sector_etf_change_pct": 1.75,
+     "relative_to_sector_pct": 0.4
+    },
+    "2w": {
+     "stock_change_pct": 5.91,
+     "sector_etf_change_pct": 4.27,
+     "relative_to_sector_pct": 1.64
+    },
+    "1mo": {
+     "stock_change_pct": 19.6,
+     "sector_etf_change_pct": 0.5,
+     "relative_to_sector_pct": 19.1
+    },
+    "1y": {
+     "stock_change_pct": 41.95,
+     "sector_etf_change_pct": 4.87,
+     "relative_to_sector_pct": 37.08
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.43,
+   "vix_prev_close": 14.82,
+   "vix_change": 0.61,
+   "vix_date": "2026-12-28",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.34,
+   "sp500_date": "2026-12-29"
+  },
+  "get_events": {
+   "ticker": "BEP",
+   "as_of": "2026-12-30",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 28,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-01-28",
+     "description": "BEP Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 29,
+     "eps_estimate": -0.1818,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-08",
+     "source": "yfinance",
+     "description": "BEP went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 22
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}
