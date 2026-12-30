@@ -105,6 +105,18 @@ _PREFETCH_TOOLS: tuple[str, ...] = ("get_price_data", "get_events")
 _STREAMED_FIELD = "explanation"
 
 
+def _is_failed_fetch(result: dict) -> bool:
+    """Whether a tool is reporting that its upstream failed, rather than an answer.
+
+    Tools catch their own errors, so a failure arrives as a normal result: an `error`, or
+    "unavailable" from the two tools that can still say something useful without their main
+    source. ("none" is an answer: an ETF has no earnings and no analysts.)
+    """
+    return bool(result.get("error")) or "unavailable" in (
+        result.get("earnings_status"), result.get("analyst_coverage")
+    )
+
+
 def _fetch_with_cache(name: str, ticker: str, fetch_fn: Callable[[], dict]) -> tuple[dict, bool]:
     """Check the caches for this one tool's result before calling its live fetch_fn.
 
@@ -114,7 +126,9 @@ def _fetch_with_cache(name: str, ticker: str, fetch_fn: Callable[[], dict]) -> t
     batch — so a tool the investigation never needs is never checked at all.
 
     Returns (result, was_cache_hit). A miss fetches fresh and populates both tiers
-    immediately so the next request for this ticker can hit.
+    immediately so the next request for this ticker can hit. A failed fetch is not cached:
+    the TTLs run to hours, and one upstream blip would hide that data from every reader
+    until then.
     """
     memoized = get_memoized_tool_data(ticker, name)
     if memoized is not None:
@@ -126,6 +140,8 @@ def _fetch_with_cache(name: str, ticker: str, fetch_fn: Callable[[], dict]) -> t
         return cached[name], True
 
     result = fetch_fn()
+    if _is_failed_fetch(result):
+        return result, False
     set_cached_tool_data(ticker, {name: result})
     set_memoized_tool_data(ticker, name, result)
     return result, False
@@ -136,7 +152,10 @@ def _execute_tool(name: str, inputs: dict, ticker: str) -> tuple[dict, bool]:
     if fn is None:
         return {"error": f"Unknown tool: {name}"}, False
     try:
-        return _fetch_with_cache(name, ticker, lambda: fn(inputs))
+        # Always the run's own ticker, since that is what the result is cached under. The
+        # model's spelling may differ ("BRK.B"); a different company never gets this far
+        # (_other_ticker).
+        return _fetch_with_cache(name, ticker, lambda: fn({**inputs, "ticker": ticker}))
     except Exception as exc:
         return {"error": str(exc)}, False
 
@@ -228,7 +247,8 @@ def _partial_json_string(buffer: str, field: str) -> str | None:
 
     Escapes are decoded via json.loads on the isolated value, and a trailing half-written
     escape (`\\u00` with the rest still in flight) is trimmed until it parses — so the
-    caller never sees a mangled character.
+    caller never sees a mangled character. An emoji can be written as two escapes; half of
+    one parses, but to a lone surrogate that can't be encoded, so it is dropped too.
     """
     key = f'"{field}"'
     start = buffer.find(key)
@@ -261,7 +281,7 @@ def _partial_json_string(buffer: str, field: str) -> str | None:
     raw = "".join(chars)
     while raw:
         try:
-            return json.loads(f'"{raw}"')
+            return json.loads(f'"{raw}"').encode("utf-8", "ignore").decode("utf-8")
         except ValueError:
             raw = raw[:-1]  # trailing escape still arriving — drop it and retry
     return ""
@@ -426,6 +446,18 @@ def _log_response(turn: int, response: AssistantTurn, elapsed: float, final: boo
     _logger.info(f"[llm]   turn {turn + 1} {'(final)' if final else '(tool selection)':<17} {elapsed * 1000:6.0f}ms")
 
 
+def _other_ticker(call: ToolCall, ticker: str) -> str | None:
+    """The ticker a call asks for when it isn't the one under investigation, else None."""
+    asked = call.input.get("ticker") if isinstance(call.input, dict) else None
+    if not isinstance(asked, str) or not asked.strip():
+        return None
+
+    def canonical(symbol: str) -> str:
+        return symbol.strip().lstrip("$").upper().replace(".", "-")
+
+    return asked if canonical(asked) != canonical(ticker) else None
+
+
 async def _run_tool_round(
     tool_calls: list[ToolCall], tool_data: dict[str, dict], ticker: str, stats: _RunStats
 ) -> ToolResults:
@@ -433,12 +465,24 @@ async def _run_tool_round(
     to send back to the model (one per call, in call order)."""
     results_by_id: dict[str, dict] = {}
 
+    # A question that names a second company ("why did AAPL drop when MSFT didn't?") invites
+    # calls for it. Everything about a run is keyed by its one ticker (caches, citations, the
+    # overview), so those are refused, and kept out of tool_data: a refusal recorded there
+    # would be served as the answer to a later, valid call.
+    #
     # The model occasionally re-requests a tool it already called this run (despite the
     # system prompt instruction not to) — serve those from the in-memory result instead of
     # paying for a redundant fetch or even a redundant Redis round trip.
     fresh_calls = []
     for call in tool_calls:
-        if call.name in tool_data:
+        other = _other_ticker(call, ticker)
+        if other is not None:
+            _logger.info(f"[agent] {call.name:<25}   refused (asked for another ticker)")
+            results_by_id[call.id] = {"error": (
+                f"This investigation covers {ticker} only, so there is no data for {other}. "
+                "For context use get_sector_comparison or get_macro."
+            )}
+        elif call.name in tool_data:
             _logger.info(f"[agent] {call.name:<25}   cached (duplicate call skipped)")
             results_by_id[call.id] = tool_data[call.name]
         else:
@@ -507,8 +551,12 @@ def _analysis_result(
     """The run's answer, held to the contract in code (agent/answer.py) and quality-checked.
 
     completed is False when the model never called submit_analysis (it wrote prose or ran out
-    of turns): the result is then "incomplete", built from whatever final_input holds.
+    of turns), or its explanation is missing: the result is then "incomplete", built from
+    whatever final_input holds. The explanation is written last, so it is what goes missing
+    when the token limit cuts an answer off; the Anthropic SDK returns the finished fields
+    with no error (the OpenAI adapter drops such a call).
     """
+    completed = completed and bool(_raw_explanation(final_input).strip())
     summary, citations, removed = resolve_citations(_raw_explanation(final_input), tool_data)
     tiles, hypotheses, answer_repairs = normalize_answer(final_input)
     tiles = attach_news_citations(tiles, tool_data)

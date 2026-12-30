@@ -7,9 +7,6 @@ so they hold for any vendor, and for any other engine put behind the same functi
 The centrepiece replays seeded random conversations: tools called twice, unknown tools, tools
 that raise, prose replies, endings mixed with data calls. After each it checks what must
 always be true, instead of one hand-written path at a time.
-
-Tests marked KNOWN_DEFECT describe the right behaviour for a confirmed bug. They are strict:
-fixing the bug turns the test red until the marker is removed.
 """
 
 from __future__ import annotations
@@ -33,8 +30,6 @@ from volatility_explainer.llm.base import (
     Usage,
     UserMessage,
 )
-
-KNOWN_DEFECT = "known defect, see docs/ROADMAP.md: "
 
 ANSWER = {
     "tiles": [{"agent": "price", "title": "Price", "summary": "Down 4%.", "reasoning": "Core."}],
@@ -314,13 +309,11 @@ async def test_a_complete_answer_to_a_bare_ticker_is_cached_and_to_a_question_is
 # ── Answers that break the schema ────────────────────────────────────────────
 
 # Claude doesn't validate tool input it streams, so any of these can arrive.
-SURVIVED = [
+BROKEN = [
     {"tiles": None}, {"tiles": "none"}, {"tiles": [None, "x", {}]},
     {"hypotheses": None}, {"hypotheses": [{"rank": "first"}]},
     {"hypotheses": [{"hypothesis": "Guidance cut", "rank": "first", "confidence": "certain"}]},
     {"explanation": None}, {"explanation": 5},
-]
-NOT_SURVIVED = [
     {"tiles": [{"agent": "price", "title": None, "summary": "Down 4%."}]},
     {"tiles": [{"agent": "price", "title": "Price", "summary": {"text": "Down 4%."}}]},
     {"hypotheses": [{"hypothesis": "Guidance cut", "evidence": 4.1}]},
@@ -328,11 +321,33 @@ NOT_SURVIVED = [
 ]
 
 
-@pytest.mark.parametrize("broken", [
-    *SURVIVED,
-    *(pytest.param(b, marks=pytest.mark.xfail(strict=True, reason=(
-        KNOWN_DEFECT + "a wrong-typed field fails the whole run"))) for b in NOT_SURVIVED),
-], ids=lambda b: json.dumps(b)[:60])
+async def test_wrong_typed_fields_are_repaired_and_reported(tools):
+    provider = ScriptedProvider([submit(
+        tiles=[
+            {"agent": "price", "title": None, "summary": "Down 4%."},
+            {"agent": "news", "title": "News", "summary": {"text": "no honest rendering"}},
+        ],
+        hypotheses=[{"rank": 1, "hypothesis": "Guidance cut", "evidence": 4.1, "confidence": "high"}],
+    )])
+
+    result = await orchestrator.run_explainer("AAPL", provider=provider)
+
+    assert result["tiles"] == [{"agent": "price", "title": "", "summary": "Down 4%."}]
+    assert result["hypotheses"] == [
+        {"rank": 1, "hypothesis": "Guidance cut", "evidence": "4.1", "confidence": "high"}
+    ]
+    assert result["answer_repairs"] == ["malformed_tile_dropped", "wrong_typed_field"]
+
+
+async def test_a_link_the_model_puts_on_a_tile_never_reaches_the_reader(tools, monkeypatch):
+    tile = {**ANSWER["tiles"][0], "citations": [{"number": 1, "source": "x", "url": "https://made.up"}]}
+
+    result, _ = await analyze(monkeypatch, ScriptedProvider([submit(tiles=[tile])]))
+
+    assert "made.up" not in result.model_dump_json()
+
+
+@pytest.mark.parametrize("broken", BROKEN, ids=lambda b: json.dumps(b)[:60])
 async def test_a_malformed_field_never_costs_the_reader_the_run(tools, monkeypatch, broken):
     result, _ = await analyze(monkeypatch, ScriptedProvider([submit(**broken)]))
 
@@ -340,7 +355,6 @@ async def test_a_malformed_field_never_costs_the_reader_the_run(tools, monkeypat
     result.model_dump_json()
 
 
-@pytest.mark.xfail(strict=True, reason=KNOWN_DEFECT + "an answer cut off by the token limit counts as complete")
 async def test_an_answer_without_an_explanation_is_not_complete_or_cached(tools, monkeypatch):
     # What the Anthropic SDK returns when max_tokens cuts submit_analysis off: the fields
     # finished so far. The explanation is written last, so it is the one that goes missing.
@@ -355,7 +369,6 @@ async def test_an_answer_without_an_explanation_is_not_complete_or_cached(tools,
 # ── What goes into the caches ────────────────────────────────────────────────
 
 
-@pytest.mark.xfail(strict=True, reason=KNOWN_DEFECT + "another ticker's data is cached under the run's ticker")
 async def test_a_call_for_another_ticker_never_poisons_this_tickers_cache(tools):
     # "Why did AAPL drop when MSFT didn't?" invites exactly this call.
     provider = ScriptedProvider([call("get_news", "MSFT")], [submit()])
@@ -367,7 +380,79 @@ async def test_a_call_for_another_ticker_never_poisons_this_tickers_cache(tools)
     assert result["data"]["get_news"]["ticker"] == "AAPL"
 
 
-@pytest.mark.xfail(strict=True, reason=KNOWN_DEFECT + "a tool's reported failure is cached like a result")
+@pytest.mark.parametrize("same_turn", [True, False])
+async def test_a_refused_ticker_never_stands_in_for_the_real_result(tools, same_turn):
+    other, own = call("get_news", "MSFT"), call("get_news", "AAPL")
+    script = [[own, other], [submit()]] if same_turn else [[other], [own], [submit()]]
+    provider = ScriptedProvider(*script)
+
+    result = await orchestrator.run_explainer("AAPL", provider=provider)
+
+    assert result["data"]["get_news"]["ticker"] == "AAPL"
+    assert ("get_news", "MSFT") not in tools.fetched
+    answers = [
+        json.loads(content)
+        for item in provider.histories[-1][3:] if isinstance(item, ToolResults)
+        for _, content in item.results
+    ]
+    [refusal] = [a["error"] for a in answers if "error" in a]
+    assert "AAPL only" in refusal and "MSFT" in refusal
+
+
+@pytest.mark.parametrize("tool_input", [
+    {"ticker": "BRK.B"}, {"ticker": " $brk-b "}, {"ticker": ""}, {"ticker": None}, {},
+], ids=str)
+async def test_the_runs_ticker_is_fetched_however_the_model_spells_it(tools, tool_input):
+    provider = ScriptedProvider([("get_news", tool_input)], [submit()])
+
+    result = await orchestrator.run_explainer("BRK-B", provider=provider)
+
+    assert result["data"]["get_news"]["ticker"] == "BRK-B"
+
+
+@pytest.mark.parametrize(("name", "failure"), [
+    ("get_events", {"earnings_status": "unavailable", "events": [{"type": "fomc"}]}),
+    ("get_analyst_sentiment", {"analyst_coverage": "unavailable"}),
+])
+async def test_an_unavailable_source_is_shown_to_the_model_but_not_cached(tools, name, failure):
+    tools.behaviour[name] = lambda _t: failure
+    first = await orchestrator.run_explainer("AAPL", provider=ScriptedProvider([call(name)], [submit()]))
+    del tools.behaviour[name]
+    second = await orchestrator.run_explainer("AAPL", provider=ScriptedProvider([call(name)], [submit()]))
+
+    assert first["data"][name] == failure
+    assert second["data"][name]["tool"] == name
+
+
+def test_an_etf_without_analysts_or_earnings_is_an_answer_not_a_failure():
+    assert not orchestrator._is_failed_fetch({"analyst_coverage": "none"})
+    assert not orchestrator._is_failed_fetch({"earnings_status": "none"})
+
+
+@pytest.mark.parametrize("name", DATA_TOOLS)
+def test_no_real_tool_gets_a_total_outage_cached(monkeypatch, name):
+    # The real fetchers with every upstream down: whatever shape each one reports that in
+    # has to be recognised, or the failure is served for hours.
+    def down(*_args, **_kwargs):
+        raise ConnectionError("upstream down")
+
+    class DeadTicker:  # like yfinance's, it fails when read, not when created
+        def __init__(self, _symbol): ...
+        __getattr__ = down
+
+    cached: list[str] = []
+    monkeypatch.setattr("yfinance.Ticker", DeadTicker)
+    monkeypatch.setattr("httpx.Client.request", down)
+    monkeypatch.setattr("time.sleep", lambda _s: None)  # the retry backoff
+    monkeypatch.setattr(orchestrator, "get_cached_tool_data", lambda _t, _names: {})
+    monkeypatch.setattr(orchestrator, "set_cached_tool_data", lambda _t, data: cached.extend(data))
+
+    result, _ = orchestrator._execute_tool(name, {}, "AAPL")
+
+    assert orchestrator._is_failed_fetch(result)
+    assert cached == []
+
+
 async def test_a_failed_fetch_is_tried_again_on_the_next_run(tools):
     # The tools report an upstream failure as {"error": ...} rather than raising, and
     # get_news is cached for 4 hours: one blip hides the news from every reader until then.
@@ -470,6 +555,7 @@ EXPLANATIONS = [
     "Zürich — 日本 ▲ 4%",
     '"explanation": "a decoy key inside the value"',
     "ends with a backslash \\",
+    "Up 🚀 today 📈",  # each is written as two \\u escapes, and half of one can't be encoded
 ]
 
 
@@ -487,17 +573,9 @@ def test_every_prefix_of_the_stream_reads_as_a_prefix_of_the_text(text, ascii_on
 
     shown = [s for s in seen if s is not None]
     assert all(text.startswith(s) for s in shown)
+    "".join(shown).encode("utf-8")  # raises on half an emoji
     assert [len(s) for s in shown] == sorted(len(s) for s in shown)
     assert shown[-1] == text
-
-
-@pytest.mark.xfail(strict=True, reason=KNOWN_DEFECT + "half of an escaped emoji breaks the SSE encoder")
-def test_an_escaped_emoji_cut_in_half_can_still_be_sent():
-    payload = json.dumps({"explanation": "Up 🚀 today"})  # 🚀 is written as two \u escapes
-
-    for end in range(len(payload) + 1):
-        partial = orchestrator._partial_json_string(payload[:end], "explanation")
-        (partial or "").encode("utf-8")
 
 
 # ── Wiring ───────────────────────────────────────────────────────────────────

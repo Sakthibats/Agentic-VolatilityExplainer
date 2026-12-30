@@ -59,7 +59,7 @@ class ScriptedProvider:
         self.seen.append(json.dumps([vars(h) for h in history], default=str))
         await asyncio.sleep(0)  # let concurrent replays interleave
         if len(self.seen) == 1:
-            return AssistantTurn(tool_calls=[ToolCall("c1", "get_news", {"ticker": "X"})], usage=Usage())
+            return AssistantTurn(tool_calls=[ToolCall("c1", "get_news", {})], usage=Usage())
         return AssistantTurn(tool_calls=[ToolCall("c2", "submit_analysis", self.submit)], usage=Usage())
 
     def complete(self, prompt, *, max_tokens):
