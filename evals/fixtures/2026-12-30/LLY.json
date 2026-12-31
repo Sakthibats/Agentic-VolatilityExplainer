@@ -1,0 +1,302 @@
+{
+ "schema": 1,
+ "ticker": "LLY",
+ "trading_day": "2026-12-30",
+ "captured_at": "2026-12-31T01:51:36+00:00",
+ "selected_as": "control",
+ "change_pct": -0.82,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "LLY",
+   "price": 1339.25,
+   "prev_close": 1350.39,
+   "change_pct": -0.82,
+   "session_date": "2026-12-30",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 20.3,
+   "changes_pct": {
+    "1d": -0.82,
+    "1w": 1.33,
+    "2w": -0.61,
+    "1mo": -3.95,
+    "1y": 24.9,
+    "ytd": 24.71
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 1340.76,
+    "change_pct": 0.11,
+    "as_of": "2026-12-30 19:52 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "LLY",
+   "headlines": [
+    {
+     "headline": "Amgen vs. Eli Lilly: Which Pharmaceutical Stock Is a Better Buy for 2027?",
+     "summary": "Amgen's Tavneos has been pulled from shelves in Japan and Europe, while Mounjaro and Zepbound made up about 56% of Eli Lilly's revenue.",
+     "datetime": 1798671902,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=d553217bef074b0fed8617ba3437072f0499f33088ca6d2b4b904893822e378e"
+    },
+    {
+     "headline": "Forget Novo Nordisk. This Weight Loss Stock Is the Smarter Buy Heading Into 2027.",
+     "summary": "This company is one of the smaller players in the weight loss industry and carries risk, but on balance, the risk/reward profile is attractive.",
+     "datetime": 1798656602,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=60cbe113838182322b788d038c14febf3dfea9d6ec2603ecd50f8e168b9047a9"
+    },
+    {
+     "headline": "Merck, Lilly, Teva and United Therapeutics emerge as BofA's top picks for 2027",
+     "summary": "Merck & Co Inc (NYSE:MRK, XETRA:6MK), Eli Lilly and Co (NYSE:LLY), Teva Pharmaceutical Industries (NASDAQ:TEVA) and United Therapeutics Corporation (NASDAQ:UTHR) are Bank of America's top picks among...",
+     "datetime": 1798650600,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=7714cfec367b87aa03433a6731bf81b02691f4abed123a72449eeec595d30dba"
+    },
+    {
+     "headline": "Grab Holdings (GRAB): Significant Insider Buys and $900M Capital Return Plan Support Bullish Thesis",
+     "summary": "Alpha Wealth Funds, LLC, an investment management company, released its Q3 2026 investor letter for the \u201cInsiders Fund\u201d. A copy of the letter can be downloaded here. The Fund lost 3.99% in September,...",
+     "datetime": 1798646820,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=92d7c565c2152268aa261518ce26138b5d34c682a5dc3d44025781eb4a6404aa"
+    },
+    {
+     "headline": "Rockwell Automation (ROK) Positioned at the Intersection of U.S. Reshoring and AI Automation",
+     "summary": "Alpha Wealth Funds, LLC, an investment management company, released its Q3 2026 investor letter for the \u201cInsiders Fund\u201d. A copy of the letter can be downloaded here. The Fund lost 3.99% in September,...",
+     "datetime": 1798646340,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=48277343d6ac86f25d4f76f965acf9cac31ed63a42149832d841aaf5ada3147c"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "LLY",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 32.5,
+   "iv_chain_percentile": 7,
+   "skew_points": 3.2,
+   "put_call_ratio": 1.59,
+   "total_put_oi": 55532,
+   "total_call_oi": 35014
+  },
+  "get_options_positioning": {
+   "ticker": "LLY",
+   "spot": 1339.25,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 1180.0,
+   "resistance_walls": [
+    {
+     "strike": 1480.0,
+     "open_interest": 1953
+    },
+    {
+     "strike": 1400.0,
+     "open_interest": 1950
+    },
+    {
+     "strike": 1500.0,
+     "open_interest": 1375
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 800.0,
+     "open_interest": 2248
+    },
+    {
+     "strike": 1000.0,
+     "open_interest": 1752
+    },
+    {
+     "strike": 600.0,
+     "open_interest": 1713
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 32.5
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 32.5
+    },
+    {
+     "expiry": "2027-01-29",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 36.8
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 320.0,
+     "volume": 300,
+     "open_interest": 157,
+     "vol_oi_ratio": 1.9,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 1340.0,
+     "volume": 312,
+     "open_interest": 713,
+     "vol_oi_ratio": 0.4,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 1700.0,
+     "volume": 111,
+     "open_interest": 563,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 1200.0,
+     "volume": 118,
+     "open_interest": 1140,
+     "vol_oi_ratio": 0.1,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 18346,
+   "otm_put_oi": 51565,
+   "positioning_lean_score": -0.48,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "LLY",
+   "as_of": "2026-12-31",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.12,
+    "verdict": "leaning bullish",
+    "analysts": 32,
+    "counts": {
+     "strongBuy": 5,
+     "buy": 21,
+     "hold": 4,
+     "sell": 1,
+     "strongSell": 1
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.07 to 2.12)"
+   },
+   "price_target": {
+    "mean": 1531.43,
+    "median": 1600.0,
+    "high": 1795.0,
+    "low": 960.0,
+    "current_price": 1339.25,
+    "dispersion_pct": 54.5,
+    "upside_vs_mean_pct": 14.3,
+    "upside_vs_median_pct": 19.5
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "LLY",
+   "sector": "Healthcare",
+   "sector_etf": "XLV",
+   "stock_session_date": "2026-12-30",
+   "sector_session_date": "2026-12-30",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": 24.71,
+     "sector_etf_change_pct": 18.11,
+     "relative_to_sector_pct": 6.6
+    },
+    "1y": {
+     "stock_change_pct": 24.9,
+     "sector_etf_change_pct": 17.89,
+     "relative_to_sector_pct": 7.01
+    },
+    "2w": {
+     "stock_change_pct": -0.61,
+     "sector_etf_change_pct": 3.15,
+     "relative_to_sector_pct": -3.76
+    },
+    "1w": {
+     "stock_change_pct": 1.33,
+     "sector_etf_change_pct": 1.21,
+     "relative_to_sector_pct": 0.12
+    },
+    "1d": {
+     "stock_change_pct": -0.82,
+     "sector_etf_change_pct": -0.56,
+     "relative_to_sector_pct": -0.26
+    },
+    "1mo": {
+     "stock_change_pct": -3.95,
+     "sector_etf_change_pct": -1.02,
+     "relative_to_sector_pct": -2.93
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.55,
+   "vix_prev_close": 15.43,
+   "vix_change": 0.12,
+   "vix_date": "2026-12-29",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.84,
+   "sp500_date": "2026-12-30"
+  },
+  "get_events": {
+   "ticker": "LLY",
+   "as_of": "2026-12-31",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 27,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-02",
+     "description": "LLY Q4 2026 earnings scheduled (before the open)",
+     "source": "finnhub",
+     "days_until": 33,
+     "eps_estimate": 11.3637,
+     "hour": "bmo"
+    },
+    {
+     "type": "ex_dividend",
+     "date": "2027-02-12",
+     "source": "yfinance",
+     "description": "LLY goes ex-dividend \u2014 expect a mechanical price drop of roughly the dividend",
+     "days_until": 43
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "schema": 1,
+ "ticker": "TSLA",
+ "trading_day": "2026-12-30",
+ "captured_at": "2026-12-31T01:51:43+00:00",
+ "selected_as": "control",
+ "change_pct": 0.86,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "TSLA",
+   "price": 387.54,
+   "prev_close": 384.24,
+   "change_pct": 0.86,
+   "session_date": "2026-12-30",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 51.0,
+   "changes_pct": {
+    "1d": 0.86,
+    "1w": -1.18,
+    "2w": 5.83,
+    "1mo": -6.33,
+    "1y": -15.69,
+    "ytd": -11.53
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 386.6,
+    "change_pct": -0.24,
+    "as_of": "2026-12-30 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "TSLA",
+   "headlines": [
+    {
+     "headline": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.",
+     "summary": "Nvidia, Alphabet, and Tesla could experience major rebounds.",
+     "datetime": 1798672861,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=2600a106464fb121300d2d43a7e27c868cc78bf0ebd27c25c316bb11d29d24e3"
+    },
+    {
+     "headline": "Musk: Sun-Powered AI Could Be \u201cQuadrillions More Than Human.\u201d SpaceX\u2019s Valuation Rides on Putting It in Orbit",
+     "summary": "Key TakeawaysElon Musk said AI running on a meaningful share of the sun\u2019s power could be \u201cquadrillions more than human,\u201d and SpaceX plans its first data-center satellite launch for late 2027....",
+     "datetime": 1798672839,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=87c35a62687dded43fc35416bf1a6af447407f469d93ff6bd16d40046c54d6b5"
+    },
+    {
+     "headline": "Cathie Wood's $3.3 Million Tesla Stock Sale Hides a Big Twist",
+     "summary": "ARK Invest's sole Tuesday trade was tiny--yet the timing right before Saturday's delivery report says plenty",
+     "datetime": 1798672369,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b884fea8ec7c33ad33f083ec8cb5cbed36568d0c983af728785741f4bf357a31"
+    },
+    {
+     "headline": "What Tesla (TSLA)'s Door Handle Safety Probe Means For Shareholders",
+     "summary": "U.S. regulators have expanded a National Highway Traffic Safety Administration engineering analysis into Tesla\u2019s electronic door handles to about 3.7 million vehicles, covering all five core models...",
+     "datetime": 1798672336,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=eb0c8ad8da30e35f987775f1b0e4a5087aba933d6e92716cb194650be66c1d38"
+    },
+    {
+     "headline": "Roundhill CEO Delivers Blunt Warning to Tesla Stock Investors",
+     "summary": "Tesla's $20 Billion AI Gamble Puts Stock on Track for First Loss Since 2022",
+     "datetime": 1798672039,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=134201087249aae6de3f3d6b99c53f6184f1ddf88bb661b2552c774ff18d85c1"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "TSLA",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 42.1,
+   "iv_chain_percentile": 3,
+   "skew_points": 1.2,
+   "put_call_ratio": 0.58,
+   "total_put_oi": 466115,
+   "total_call_oi": 798989
+  },
+  "get_options_positioning": {
+   "ticker": "TSLA",
+   "spot": 387.54,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 360.0,
+   "resistance_walls": [
+    {
+     "strike": 960.0,
+     "open_interest": 114165
+    },
+    {
+     "strike": 940.0,
+     "open_interest": 93338
+    },
+    {
+     "strike": 500.0,
+     "open_interest": 35040
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 300.0,
+     "open_interest": 23433
+    },
+    {
+     "strike": 150.0,
+     "open_interest": 21666
+    },
+    {
+     "strike": 330.0,
+     "open_interest": 21209
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 42.1
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 41.2
+    },
+    {
+     "expiry": "2027-01-29",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 48.8
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 640.0,
+     "volume": 3542,
+     "open_interest": 0,
+     "vol_oi_ratio": 3542.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 550.0,
+     "volume": 356,
+     "open_interest": 1,
+     "vol_oi_ratio": 356.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 500.0,
+     "volume": 540,
+     "open_interest": 118,
+     "vol_oi_ratio": 4.6,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 382.5,
+     "volume": 287,
+     "open_interest": 232,
+     "vol_oi_ratio": 1.2,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 397.5,
+     "volume": 396,
+     "open_interest": 377,
+     "vol_oi_ratio": 1.1,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 662218,
+   "otm_put_oi": 407208,
+   "positioning_lean_score": 0.24,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "TSLA",
+   "as_of": "2026-12-31",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "hold",
+    "score": 2.53,
+    "verdict": "neutral",
+    "analysts": 47,
+    "counts": {
+     "strongBuy": 6,
+     "buy": 15,
+     "hold": 23,
+     "sell": 1,
+     "strongSell": 2
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 2.61 to 2.53; bearish ratings 4 to 3)"
+   },
+   "price_target": {
+    "mean": 407.37,
+    "median": 430.0,
+    "high": 600.0,
+    "low": 128.11,
+    "current_price": 387.54,
+    "dispersion_pct": 115.8,
+    "upside_vs_mean_pct": 5.1,
+    "upside_vs_median_pct": 11.0
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "TSLA",
+   "sector": "Consumer Cyclical",
+   "sector_etf": "XLY",
+   "stock_session_date": "2026-12-30",
+   "sector_session_date": "2026-12-30",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": -11.53,
+     "sector_etf_change_pct": 0.28,
+     "relative_to_sector_pct": -11.81
+    },
+    "1y": {
+     "stock_change_pct": -15.69,
+     "sector_etf_change_pct": -1.79,
+     "relative_to_sector_pct": -13.9
+    },
+    "2w": {
+     "stock_change_pct": 5.83,
+     "sector_etf_change_pct": 3.78,
+     "relative_to_sector_pct": 2.05
+    },
+    "1w": {
+     "stock_change_pct": -1.18,
+     "sector_etf_change_pct": -0.34,
+     "relative_to_sector_pct": -0.84
+    },
+    "1d": {
+     "stock_change_pct": 0.86,
+     "sector_etf_change_pct": -0.62,
+     "relative_to_sector_pct": 1.48
+    },
+    "1mo": {
+     "stock_change_pct": -6.33,
+     "sector_etf_change_pct": -1.94,
+     "relative_to_sector_pct": -4.39
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.55,
+   "vix_prev_close": 15.43,
+   "vix_change": 0.12,
+   "vix_date": "2026-12-29",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.84,
+   "sp500_date": "2026-12-30"
+  },
+  "get_events": {
+   "ticker": "TSLA",
+   "as_of": "2026-12-31",
+   "events": [
+    {
+     "type": "earnings",
+     "date": "2027-01-26",
+     "description": "TSLA Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 26,
+     "eps_estimate": 0.472,
+     "hour": "amc"
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 27,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

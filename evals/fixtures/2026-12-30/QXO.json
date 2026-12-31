@@ -1,0 +1,291 @@
+{
+ "schema": 1,
+ "ticker": "QXO",
+ "trading_day": "2026-12-30",
+ "captured_at": "2026-12-31T01:52:22+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -5.02,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: -5.02% \u2014 typical relative to this stock's own typical volatility (expected ~3.99%, 1.26x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past month: -14.99% \u2014 typical relative to this stock's own typical volatility (expected ~18.30%, 0.82x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past year: -51.5% \u2014 typical relative to this stock's own typical volatility (expected ~63.40%, 0.81x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "QXO",
+   "price": 10.21,
+   "prev_close": 10.75,
+   "change_pct": -5.02,
+   "session_date": "2026-12-30",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 63.4,
+   "changes_pct": {
+    "1d": -5.02,
+    "1w": -3.04,
+    "2w": -3.77,
+    "1mo": -14.99,
+    "1y": -51.5,
+    "ytd": -48.23
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: -5.02% \u2014 typical relative to this stock's own typical volatility (expected ~3.99%, 1.26x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past month: -14.99% \u2014 typical relative to this stock's own typical volatility (expected ~18.30%, 0.82x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past year: -51.5% \u2014 typical relative to this stock's own typical volatility (expected ~63.40%, 0.81x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 10.22,
+    "change_pct": 0.07,
+    "as_of": "2026-12-30 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "QXO",
+   "headlines": [
+    {
+     "headline": "5 Best Industrial Distribution Stocks to Invest In According to Hedge Funds",
+     "summary": "It isn\u2019t very often that industrial distributors grab headlines. But the segment comprises businesses that are deeply embedded within the modern economy. These companies supply integral components of...",
+     "datetime": 1798660247,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e629281ba75aef448325ff4268b6ce8f5d176774f4137d5de30bbd5b30dc43d1"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "QXO",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 65.9,
+   "iv_chain_percentile": 4,
+   "skew_points": 6.2,
+   "put_call_ratio": 0.35,
+   "total_put_oi": 37179,
+   "total_call_oi": 107351
+  },
+  "get_options_positioning": {
+   "ticker": "QXO",
+   "spot": 10.21,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 12.0,
+   "resistance_walls": [
+    {
+     "strike": 25.0,
+     "open_interest": 16416
+    },
+    {
+     "strike": 20.0,
+     "open_interest": 15916
+    },
+    {
+     "strike": 30.0,
+     "open_interest": 12412
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 10.0,
+     "open_interest": 20511
+    },
+    {
+     "strike": 13.0,
+     "open_interest": 4646
+    },
+    {
+     "strike": 12.0,
+     "open_interest": 3651
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 65.9
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 60.1
+    },
+    {
+     "expiry": "2027-01-29",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 61.2
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 12.5,
+     "volume": 200,
+     "open_interest": 99,
+     "vol_oi_ratio": 2.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 21.0,
+     "volume": 250,
+     "open_interest": 270,
+     "vol_oi_ratio": 0.9,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 8.0,
+     "volume": 250,
+     "open_interest": 599,
+     "vol_oi_ratio": 0.4,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 13.0,
+     "volume": 281,
+     "open_interest": 4646,
+     "vol_oi_ratio": 0.1,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 10.0,
+     "volume": 758,
+     "open_interest": 20511,
+     "vol_oi_ratio": 0.0,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 101470,
+   "otm_put_oi": 22595,
+   "positioning_lean_score": 0.64,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "QXO",
+   "as_of": "2026-12-31",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.86,
+    "verdict": "leaning bullish",
+    "analysts": 21,
+    "counts": {
+     "strongBuy": 4,
+     "buy": 16,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "deteriorating",
+    "trend_detail": "consensus softened over 3 months (score 1.78 to 1.86; bearish ratings 0 to 0)"
+   },
+   "price_target": {
+    "mean": 22.53,
+    "median": 20.0,
+    "high": 50.0,
+    "low": 15.0,
+    "current_price": 10.21,
+    "dispersion_pct": 155.3,
+    "upside_vs_mean_pct": 120.7,
+    "upside_vs_median_pct": 95.9
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "QXO",
+   "sector": "Industrials",
+   "sector_etf": "XLI",
+   "stock_session_date": "2026-12-30",
+   "sector_session_date": "2026-12-30",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": -48.23,
+     "sector_etf_change_pct": 7.47,
+     "relative_to_sector_pct": -55.7
+    },
+    "1y": {
+     "stock_change_pct": -51.5,
+     "sector_etf_change_pct": 8.23,
+     "relative_to_sector_pct": -59.73
+    },
+    "2w": {
+     "stock_change_pct": -3.77,
+     "sector_etf_change_pct": 5.81,
+     "relative_to_sector_pct": -9.58
+    },
+    "1w": {
+     "stock_change_pct": -3.04,
+     "sector_etf_change_pct": 0.87,
+     "relative_to_sector_pct": -3.91
+    },
+    "1d": {
+     "stock_change_pct": -5.02,
+     "sector_etf_change_pct": -0.73,
+     "relative_to_sector_pct": -4.29
+    },
+    "1mo": {
+     "stock_change_pct": -14.99,
+     "sector_etf_change_pct": 0.89,
+     "relative_to_sector_pct": -15.88
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.55,
+   "vix_prev_close": 15.43,
+   "vix_change": 0.12,
+   "vix_date": "2026-12-29",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.84,
+   "sp500_date": "2026-12-30"
+  },
+  "get_events": {
+   "ticker": "QXO",
+   "as_of": "2026-12-31",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 27,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-23",
+     "description": "QXO Q4 2026 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 54,
+     "eps_estimate": 0.0433
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-03",
+     "description": "QXO quarterly earnings scheduled (after the close)",
+     "source": "yfinance",
+     "days_until": 62,
+     "eps_estimate": 0.04,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

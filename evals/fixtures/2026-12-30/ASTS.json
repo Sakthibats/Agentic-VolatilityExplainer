@@ -1,0 +1,313 @@
+{
+ "schema": 1,
+ "ticker": "ASTS",
+ "trading_day": "2026-12-30",
+ "captured_at": "2026-12-31T01:52:29+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -4.84,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -4.84% \u2014 typical relative to this stock's own typical volatility (expected ~6.54%, 0.74x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "this week: -16.37% \u2014 typical relative to this stock's own typical volatility (expected ~14.62%, 1.12x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 9.62% \u2014 typical relative to this stock's own typical volatility (expected ~20.68%, 0.47x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past year: -64.75% \u2014 typical relative to this stock's own typical volatility (expected ~103.80%, 0.62x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "ASTS",
+   "price": 25.19,
+   "prev_close": 26.47,
+   "change_pct": -4.84,
+   "session_date": "2026-12-30",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 103.8,
+   "changes_pct": {
+    "1d": -4.84,
+    "1w": -16.37,
+    "2w": 9.62,
+    "1mo": -11.89,
+    "1y": -64.75,
+    "ytd": -69.82
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -4.84% \u2014 typical relative to this stock's own typical volatility (expected ~6.54%, 0.74x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "this week: -16.37% \u2014 typical relative to this stock's own typical volatility (expected ~14.62%, 1.12x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 9.62% \u2014 typical relative to this stock's own typical volatility (expected ~20.68%, 0.47x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past year: -64.75% \u2014 typical relative to this stock's own typical volatility (expected ~103.80%, 0.62x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 25.07,
+    "change_pct": -0.5,
+    "as_of": "2026-12-30 19:58 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "ASTS",
+   "headlines": [
+    {
+     "headline": "Elon Musk Called AI \u2018Labs\u2019 \u2018Extremely Pretentious\u2019 This Morning. Now SpaceX Is Sliding 3% on a Report It Used Anthropic\u2019s AI to Train Grok",
+     "summary": "Hours before a bombshell report landed, Elon Musk was mocking rival AI companies for playing scientist. Now SpaceX shareholders are asking whose homework Grok copied, and why a smaller space peer is...",
+     "datetime": 1798649848,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=9b22a0a2ed95633c0caf558c0da8ca9b0f0b02b669e9108dfac865e73aef8163"
+    },
+    {
+     "headline": "AST SpaceMobile Is Down 7% Today and 66% This Year as Its Carrier-Deal Rally Fades. What Will It Take to Get ASTS Stock Back to $30?",
+     "summary": "A blockbuster deal with the three biggest U.S. carriers sent AST SpaceMobile soaring, then the rally cracked. With SpaceX closing in, heavy debt and costly launches ahead, one checkpoint could decide...",
+     "datetime": 1798649662,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3f41e93ad7d318e6c8c3f252e8000cfc5d0bc1bc4fb642b8c2d506aae2b97826"
+    },
+    {
+     "headline": "A $40 Billion Hedge Fund Has 55% of Its Stock Portfolio in SpaceX. Its Next-Biggest Holding Is Just 3%",
+     "summary": "Key TakeawaysA $40 billion hedge fund\u2019s latest 13F shows $17. 61 billion in SpaceX at Sept.",
+     "datetime": 1798630590,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=5600a2f117970da86ac691f355653a6552c815c7f6bf737fda4e680763f12449"
+    },
+    {
+     "headline": "AST SpaceMobile: Abandon Ship",
+     "summary": "The bear case on AST SpaceMobile: it pushed its 45-satellite target to mid-2027, and long-term debt now exceeds $4 billion.",
+     "datetime": 1798619400,
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=9a051d4bccabccae8e9827f0f7183555da71a12305a604e7c1cc99501a1881c6"
+    },
+    {
+     "headline": "Kratos vs Rocket Lab: how the two space stocks compare",
+     "summary": "Investing.com -- The space sector is in a rebuilding phase, not a collapse. The Sep 22, 2026 Investing.com outlook described a hangover after the SpaceX IPO: space stocks ran 50\u2013100% into the...",
+     "datetime": 1798578654,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ddcb8413f0e7d45a7c0068bba06b2394f6ae9b11708875e5ef7624e6d916fef7"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "ASTS",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 95.3,
+   "iv_chain_percentile": 8,
+   "skew_points": -11.3,
+   "put_call_ratio": 0.35,
+   "total_put_oi": 80629,
+   "total_call_oi": 232433
+  },
+  "get_options_positioning": {
+   "ticker": "ASTS",
+   "spot": 25.19,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 32.0,
+   "resistance_walls": [
+    {
+     "strike": 50.0,
+     "open_interest": 16284
+    },
+    {
+     "strike": 90.0,
+     "open_interest": 15078
+    },
+    {
+     "strike": 100.0,
+     "open_interest": 14570
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 25.0,
+     "open_interest": 8854
+    },
+    {
+     "strike": 17.5,
+     "open_interest": 8770
+    },
+    {
+     "strike": 40.0,
+     "open_interest": 8738
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 95.3
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 89.0
+    },
+    {
+     "expiry": "2027-01-29",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 88.6
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 25.5,
+     "volume": 168,
+     "open_interest": 1,
+     "vol_oi_ratio": 168.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 19.0,
+     "volume": 113,
+     "open_interest": 3,
+     "vol_oi_ratio": 37.7,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 26.0,
+     "volume": 876,
+     "open_interest": 34,
+     "vol_oi_ratio": 25.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 21.0,
+     "volume": 212,
+     "open_interest": 11,
+     "vol_oi_ratio": 19.3,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 24.5,
+     "volume": 131,
+     "open_interest": 14,
+     "vol_oi_ratio": 9.4,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 214171,
+   "otm_put_oi": 39310,
+   "positioning_lean_score": 0.69,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "ASTS",
+   "as_of": "2026-12-31",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "hold",
+    "score": 2.64,
+    "verdict": "neutral",
+    "analysts": 14,
+    "counts": {
+     "strongBuy": 1,
+     "buy": 4,
+     "hold": 8,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 2.79 to 2.64; bearish ratings 2 to 1)"
+   },
+   "price_target": {
+    "mean": 53.32,
+    "median": 44.0,
+    "high": 108.0,
+    "low": 25.0,
+    "current_price": 25.19,
+    "dispersion_pct": 155.7,
+    "upside_vs_mean_pct": 111.7,
+    "upside_vs_median_pct": 74.7
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "ASTS",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-30",
+   "sector_session_date": "2026-12-30",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": -69.82,
+     "sector_etf_change_pct": 15.11,
+     "relative_to_sector_pct": -84.93
+    },
+    "1y": {
+     "stock_change_pct": -64.75,
+     "sector_etf_change_pct": 13.87,
+     "relative_to_sector_pct": -78.62
+    },
+    "2w": {
+     "stock_change_pct": 9.62,
+     "sector_etf_change_pct": 8.88,
+     "relative_to_sector_pct": 0.74
+    },
+    "1w": {
+     "stock_change_pct": -16.37,
+     "sector_etf_change_pct": 0.31,
+     "relative_to_sector_pct": -16.68
+    },
+    "1d": {
+     "stock_change_pct": -4.84,
+     "sector_etf_change_pct": -0.63,
+     "relative_to_sector_pct": -4.21
+    },
+    "1mo": {
+     "stock_change_pct": -11.89,
+     "sector_etf_change_pct": 2.26,
+     "relative_to_sector_pct": -14.15
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.55,
+   "vix_prev_close": 15.43,
+   "vix_change": 0.12,
+   "vix_date": "2026-12-29",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.84,
+   "sp500_date": "2026-12-30"
+  },
+  "get_events": {
+   "ticker": "ASTS",
+   "as_of": "2026-12-31",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 27,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-01",
+     "description": "ASTS Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 60,
+     "eps_estimate": -0.3835,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

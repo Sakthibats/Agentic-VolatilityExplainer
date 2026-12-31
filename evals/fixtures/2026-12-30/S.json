@@ -1,0 +1,328 @@
+{
+ "schema": 1,
+ "ticker": "S",
+ "trading_day": "2026-12-30",
+ "captured_at": "2026-12-31T01:52:09+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 7.74,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 7.74% \u2014 elevated relative to this stock's own typical volatility (expected ~5.08%, 1.52x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 15.84% \u2014 typical relative to this stock's own typical volatility (expected ~11.37%, 1.39x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 23.81% \u2014 typical relative to this stock's own typical volatility (expected ~16.08%, 1.48x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 52.22% \u2014 elevated relative to this stock's own typical volatility (expected ~23.30%, 2.24x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past year: 162.21% \u2014 elevated relative to this stock's own typical volatility (expected ~80.70%, 2.01x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "S",
+   "price": 39.41,
+   "prev_close": 36.58,
+   "change_pct": 7.74,
+   "session_date": "2026-12-30",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 80.7,
+   "changes_pct": {
+    "1d": 7.74,
+    "1w": 15.84,
+    "2w": 23.81,
+    "1mo": 52.22,
+    "1y": 162.21,
+    "ytd": 169.19
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 7.74% \u2014 elevated relative to this stock's own typical volatility (expected ~5.08%, 1.52x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 15.84% \u2014 typical relative to this stock's own typical volatility (expected ~11.37%, 1.39x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 23.81% \u2014 typical relative to this stock's own typical volatility (expected ~16.08%, 1.48x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 52.22% \u2014 elevated relative to this stock's own typical volatility (expected ~23.30%, 2.24x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past year: 162.21% \u2014 elevated relative to this stock's own typical volatility (expected ~80.70%, 2.01x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 39.88,
+    "change_pct": 1.2,
+    "as_of": "2026-12-30 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "S",
+   "headlines": [
+    {
+     "headline": "What Moved SentinelOne Stock On Tuesday?",
+     "summary": "SentinelOne stock climbed 5% to close at a 52-week high of $36.58 on Tuesday, December 29, far outpacing the S&P 500\u2019s 0.3% dip and a modest 0.6% median gain across software peers. With no...",
+     "datetime": 1798670234,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a4585ab19ce7e504e66726461148a5dd9c9a7ee68a19e6934c1da5bc0400f6df"
+    },
+    {
+     "headline": "SentinelOne Stock Jumps 11.7% to a One-Year High as Its Losses Shrink",
+     "summary": "The rally followed Google's code theft, while SentinelOne's own last quarter showed much smaller operating losses.",
+     "datetime": 1798667649,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a64d1eaca52e87e7d3cd52698464bfae60197a1b289d52af10be018374f569d8"
+    },
+    {
+     "headline": "Monday.com vs. SentinelOne: Which Stock Is a Better Buy for 2027?",
+     "summary": "Monday.com reached $143 million in net income over the 12 months ended Sept. 30, while SentinelOne still reported a net loss of more than $320 million.",
+     "datetime": 1798666501,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=81443c244ea8de22007ffcf03fdc60e5259cc520c60e50b15fc5dd4ea181c789"
+    },
+    {
+     "headline": "Sector Update: Tech Stocks Fall Late Afternoon",
+     "summary": "Tech stocks were lower late Wednesday afternoon, with the State Street Technology Select Sector SPDR",
+     "datetime": 1798664336,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=dd5aaf025d048ddbfb4a27cb5670eda811b7807aa9cc5a4f8b9c35601573d5f4"
+    },
+    {
+     "headline": "Cisco Stock Hits Record High \u2013 Is More Upside Ahead in 2027?",
+     "summary": "Cisco Systems (CSCO) stock rose 2% in Tuesday\u2019s regular trading, hitting a new all-time high. The stock is up another 1.5% in premarket trading today. The gain came as cybersecurity stocks rallied...",
+     "datetime": 1798655340,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=97b472235cb8e5a6075712739b9a3c8c2b9bac599de3aa715031ae436c7eea6b"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "S",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 64.1,
+   "iv_chain_percentile": 8,
+   "skew_points": -2.1,
+   "put_call_ratio": 0.26,
+   "total_put_oi": 24148,
+   "total_call_oi": 91655
+  },
+  "get_options_positioning": {
+   "ticker": "S",
+   "spot": 39.41,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 15.0,
+   "resistance_walls": [
+    {
+     "strike": 15.0,
+     "open_interest": 13687
+    },
+    {
+     "strike": 25.0,
+     "open_interest": 11861
+    },
+    {
+     "strike": 40.0,
+     "open_interest": 9696
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 15.0,
+     "open_interest": 2533
+    },
+    {
+     "strike": 21.0,
+     "open_interest": 2090
+    },
+    {
+     "strike": 22.0,
+     "open_interest": 1967
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 64.1
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 63.2
+    },
+    {
+     "expiry": "2027-01-29",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 68.5
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 40.0,
+     "volume": 571,
+     "open_interest": 1,
+     "vol_oi_ratio": 571.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 43.0,
+     "volume": 787,
+     "open_interest": 7,
+     "vol_oi_ratio": 112.4,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 46.0,
+     "volume": 108,
+     "open_interest": 1,
+     "vol_oi_ratio": 108.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 41.0,
+     "volume": 367,
+     "open_interest": 17,
+     "vol_oi_ratio": 21.6,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 35.0,
+     "volume": 1159,
+     "open_interest": 66,
+     "vol_oi_ratio": 17.6,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 15491,
+   "otm_put_oi": 24147,
+   "positioning_lean_score": -0.22,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "S",
+   "as_of": "2026-12-31",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.44,
+    "verdict": "leaning bullish",
+    "analysts": 34,
+    "counts": {
+     "strongBuy": 3,
+     "buy": 15,
+     "hold": 15,
+     "sell": 0,
+     "strongSell": 1
+    },
+    "trend": "deteriorating",
+    "trend_detail": "consensus softened over 3 months (score 2.35 to 2.44; bearish ratings 0 to 1)"
+   },
+   "price_target": {
+    "mean": 32.8,
+    "median": 34.0,
+    "high": 40.0,
+    "low": 20.0,
+    "current_price": 39.41,
+    "dispersion_pct": 61.0,
+    "upside_vs_mean_pct": -16.8,
+    "upside_vs_median_pct": -13.7
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "S",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-30",
+   "sector_session_date": "2026-12-30",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": 169.19,
+     "sector_etf_change_pct": 15.11,
+     "relative_to_sector_pct": 154.08
+    },
+    "1y": {
+     "stock_change_pct": 162.21,
+     "sector_etf_change_pct": 13.87,
+     "relative_to_sector_pct": 148.34
+    },
+    "2w": {
+     "stock_change_pct": 23.81,
+     "sector_etf_change_pct": 8.88,
+     "relative_to_sector_pct": 14.93
+    },
+    "1w": {
+     "stock_change_pct": 15.84,
+     "sector_etf_change_pct": 0.31,
+     "relative_to_sector_pct": 15.53
+    },
+    "1d": {
+     "stock_change_pct": 7.74,
+     "sector_etf_change_pct": -0.63,
+     "relative_to_sector_pct": 8.37
+    },
+    "1mo": {
+     "stock_change_pct": 52.22,
+     "sector_etf_change_pct": 2.26,
+     "relative_to_sector_pct": 49.96
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.55,
+   "vix_prev_close": 15.43,
+   "vix_change": 0.12,
+   "vix_date": "2026-12-29",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.84,
+   "sp500_date": "2026-12-30"
+  },
+  "get_events": {
+   "ticker": "S",
+   "as_of": "2026-12-31",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 27,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-10",
+     "description": "S Q4 2027 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 69,
+     "eps_estimate": 0.1137,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-03",
+     "description": "S reported Q3 2027 earnings after the close \u2014 EPS 0.11 vs 0.0941 expected (beat, +16.9%)",
+     "source": "finnhub",
+     "days_ago": 28,
+     "eps_actual": 0.11,
+     "eps_estimate": 0.0941,
+     "surprise": "beat",
+     "surprise_pct": 16.9,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "schema": 1,
+ "ticker": "NTSK",
+ "trading_day": "2026-12-30",
+ "captured_at": "2026-12-31T01:52:03+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 8.17,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 8.17% \u2014 typical relative to this stock's own typical volatility (expected ~7.78%, 1.05x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "this week: 15.4% \u2014 typical relative to this stock's own typical volatility (expected ~17.40%, 0.89x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past 2 weeks: 31.81% \u2014 typical relative to this stock's own typical volatility (expected ~24.60%, 1.29x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past month: 56.7% \u2014 elevated relative to this stock's own typical volatility (expected ~35.65%, 1.59x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past year: 147.0% \u2014 typical relative to this stock's own typical volatility (expected ~123.50%, 1.19x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "NTSK",
+   "price": 44.88,
+   "prev_close": 41.49,
+   "change_pct": 8.17,
+   "session_date": "2026-12-30",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 123.5,
+   "changes_pct": {
+    "1d": 8.17,
+    "1w": 15.4,
+    "2w": 31.81,
+    "1mo": 56.7,
+    "1y": 147.0,
+    "ytd": 165.56
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 8.17% \u2014 typical relative to this stock's own typical volatility (expected ~7.78%, 1.05x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "this week: 15.4% \u2014 typical relative to this stock's own typical volatility (expected ~17.40%, 0.89x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past 2 weeks: 31.81% \u2014 typical relative to this stock's own typical volatility (expected ~24.60%, 1.29x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past month: 56.7% \u2014 elevated relative to this stock's own typical volatility (expected ~35.65%, 1.59x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past year: 147.0% \u2014 typical relative to this stock's own typical volatility (expected ~123.50%, 1.19x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 44.91,
+    "change_pct": 0.08,
+    "as_of": "2026-12-30 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "NTSK",
+   "headlines": [
+    {
+     "headline": "Cisco Stock Leads a Surprising Wall Street Shift for 2027",
+     "summary": "Cybersecurity and networking companies dominate Wall Street's momentum rankings.",
+     "datetime": 1798644752,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=205558b921462e3543f0705b4d8ab7e552a31d92b3c6160b318e339cee8d4198"
+    },
+    {
+     "headline": "Netskope (NASDAQ:NTSK) Fits Minervini Trend and High-Growth Momentum, but Setup Quality Lags",
+     "summary": "Netskope (NTSK) fits Minervini Trend Template and High Growth Momentum with strong uptrend, 52-week highs, rising EPS/revenue, but extended setup.",
+     "datetime": 1798626045,
+     "source": "ChartMill",
+     "url": "https://finnhub.io/api/news?id=d1e27577bcb64eac72378ec4852995f2630d91aaef0801ec10d22aa4bbd9074e"
+    },
+    {
+     "headline": "3 Cybersecurity Stocks Gaining Attention as AI Security Spending Comes Into Focus",
+     "summary": "Google\u2019s Gemini 4 code theft is a reminder that the real battleground for AI sits inside data centers and security logs, not glossy product launches. Every high profile breach threat tests the...",
+     "datetime": 1798614516,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=b5dd0d2d0710a643fc7e1f9208ad97d933cc997417d0475a0a98e50dfb839bf6"
+    },
+    {
+     "headline": "Cybersecurity ETFs to Buy Before 2027 as AI Chaos Reshapes Threat Landscape",
+     "summary": "AI-driven cyberattacks are surging fast. Discover four top cybersecurity ETFs poised for long-term growth heading into 2027.",
+     "datetime": 1798464060,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a8f572c2b97ea199c57dfaf2215c302657c5392720af45e1b4789592a8dee1d1"
+    },
+    {
+     "headline": "Vetr Upgrades Hewlett Packard To 4.5 Stars",
+     "summary": "",
+     "datetime": 1798117925,
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=77d1279b9e7f7199b27ec4a35db84adcd10dd37ea7c20b61a78890a3b4851456"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "NTSK",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 76.0,
+   "iv_chain_percentile": 3,
+   "skew_points": 3.0,
+   "put_call_ratio": 0.31,
+   "total_put_oi": 8676,
+   "total_call_oi": 28275
+  },
+  "get_options_positioning": {
+   "ticker": "NTSK",
+   "spot": 44.88,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 25.0,
+   "resistance_walls": [
+    {
+     "strike": 35.0,
+     "open_interest": 3305
+    },
+    {
+     "strike": 40.0,
+     "open_interest": 2870
+    },
+    {
+     "strike": 30.0,
+     "open_interest": 2683
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 35.0,
+     "open_interest": 1159
+    },
+    {
+     "strike": 32.0,
+     "open_interest": 1157
+    },
+    {
+     "strike": 33.0,
+     "open_interest": 944
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 76.0
+    }
+   ],
+   "term_structure_trend": "Insufficient data",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 45.0,
+     "volume": 195,
+     "open_interest": 1,
+     "vol_oi_ratio": 195.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 48.0,
+     "volume": 575,
+     "open_interest": 16,
+     "vol_oi_ratio": 35.9,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 50.0,
+     "volume": 1226,
+     "open_interest": 175,
+     "vol_oi_ratio": 7.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 55.0,
+     "volume": 1041,
+     "open_interest": 274,
+     "vol_oi_ratio": 3.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 40.0,
+     "volume": 267,
+     "open_interest": 84,
+     "vol_oi_ratio": 3.2,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 3033,
+   "otm_put_oi": 8674,
+   "positioning_lean_score": -0.48,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "NTSK",
+   "as_of": "2026-12-31",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.95,
+    "verdict": "leaning bullish",
+    "analysts": 19,
+    "counts": {
+     "strongBuy": 4,
+     "buy": 12,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "deteriorating",
+    "trend_detail": "consensus softened over 3 months (score 1.83 to 1.95; bearish ratings 0 to 0)"
+   },
+   "price_target": {
+    "mean": 35.42,
+    "median": 36.0,
+    "high": 48.0,
+    "low": 27.0,
+    "current_price": 44.88,
+    "dispersion_pct": 59.3,
+    "upside_vs_mean_pct": -21.1,
+    "upside_vs_median_pct": -19.8
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "NTSK",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-30",
+   "sector_session_date": "2026-12-30",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": 165.56,
+     "sector_etf_change_pct": 15.11,
+     "relative_to_sector_pct": 150.45
+    },
+    "1y": {
+     "stock_change_pct": 147.0,
+     "sector_etf_change_pct": 13.87,
+     "relative_to_sector_pct": 133.13
+    },
+    "2w": {
+     "stock_change_pct": 31.81,
+     "sector_etf_change_pct": 8.88,
+     "relative_to_sector_pct": 22.93
+    },
+    "1w": {
+     "stock_change_pct": 15.4,
+     "sector_etf_change_pct": 0.31,
+     "relative_to_sector_pct": 15.09
+    },
+    "1d": {
+     "stock_change_pct": 8.17,
+     "sector_etf_change_pct": -0.63,
+     "relative_to_sector_pct": 8.8
+    },
+    "1mo": {
+     "stock_change_pct": 56.7,
+     "sector_etf_change_pct": 2.26,
+     "relative_to_sector_pct": 54.44
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.55,
+   "vix_prev_close": 15.43,
+   "vix_change": 0.12,
+   "vix_date": "2026-12-29",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.84,
+   "sp500_date": "2026-12-30"
+  },
+  "get_events": {
+   "ticker": "NTSK",
+   "as_of": "2026-12-31",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 27,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-03-09",
+     "description": "NTSK Q4 2027 earnings scheduled",
+     "source": "finnhub",
+     "days_until": 68,
+     "eps_estimate": -0.0107
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "earnings",
+     "date": "2026-12-02",
+     "description": "NTSK reported Q3 2027 earnings after the close \u2014 EPS -0.01 vs -0.0349 expected (beat, +71.3%)",
+     "source": "finnhub",
+     "days_ago": 29,
+     "eps_actual": -0.01,
+     "eps_estimate": -0.0349,
+     "surprise": "beat",
+     "surprise_pct": 71.3,
+     "hour": "amc"
+    }
+   ],
+   "earnings_status": "reported",
+   "earnings_source": "finnhub"
+  }
+ }
+}

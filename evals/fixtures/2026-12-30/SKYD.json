@@ -1,0 +1,319 @@
+{
+ "schema": 1,
+ "ticker": "SKYD",
+ "trading_day": "2026-12-30",
+ "captured_at": "2026-12-31T01:52:16+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -6.34,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -6.34% \u2014 elevated for this stock (about 1.7x its normal move for that span, expected ~3.74%)",
+   "the past month: 25.02% \u2014 typical relative to this stock's own typical volatility (expected ~17.12%, 1.46x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+   "the past year: -38.54% \u2014 typical relative to this stock's own typical volatility (expected ~59.30%, 0.65x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "SKYD",
+   "price": 8.13,
+   "prev_close": 8.68,
+   "change_pct": -6.34,
+   "session_date": "2026-12-30",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 59.3,
+   "changes_pct": {
+    "1d": -6.34,
+    "1w": -5.36,
+    "2w": 5.37,
+    "1mo": 25.02,
+    "1y": -38.54,
+    "ytd": -37.05
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -6.34% \u2014 elevated for this stock (about 1.7x its normal move for that span, expected ~3.74%)",
+     "the past month: 25.02% \u2014 typical relative to this stock's own typical volatility (expected ~17.12%, 1.46x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)",
+     "the past year: -38.54% \u2014 typical relative to this stock's own typical volatility (expected ~59.30%, 0.65x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 8.1,
+    "change_pct": -0.37,
+    "as_of": "2026-12-30 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "SKYD",
+   "headlines": [
+    {
+     "headline": "\u2018Harry Potter\u2019 Series The Ankler's Sean McNulty on Skydance's Strategy",
+     "summary": "Sean McNulty, Columnist at The Ankler, joins NYSE Live host Ashley Mastronardi to discuss the blockbuster debut of HBO's new Harry Potter and the Philosopher's Stone series, its impact on Skydance's...",
+     "datetime": 1798644871,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e67622c05b441003af5da491851eb16958e50da023fedc560aacadd6e1319db8"
+    },
+    {
+     "headline": "S&P 500 Top Movers: Today's US Session Gainers and Losers",
+     "summary": "S&P 500 market movers for today's US session: Moderna rose 7.06% as the top gainer, while Micron fell 3.27% as the top loser among the index's strongest movers.",
+     "datetime": 1798565734,
+     "source": "ChartMill",
+     "url": "https://finnhub.io/api/news?id=c3f7ad88458f9376168164db2f46e80153d056a039c501eb24dc7c78cc7ba175"
+    },
+    {
+     "headline": "Skydance Stock At $9 Is No Bargain Yet",
+     "summary": "It's easy to look at Skydance stock and see a bargain. The owner of Paramount took over Warner Bros. on October 6, yet its shares closed at about $9 on Monday, roughly a third below their high of the...",
+     "datetime": 1798559104,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=5505ff9094b360018c61c332875988ea4f40875c81b0a03c1fddda8042170322"
+    },
+    {
+     "headline": "HBO's Harry Potter Success Reveals a Bigger Streaming Bet",
+     "summary": "- HBO's record-breaking premiere delivers more than impressive television ratings.",
+     "datetime": 1798550182,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=8d7bc2579e04860f46ecda4e47aedcd00a95a2d080630124e473555c1d6104f4"
+    },
+    {
+     "headline": "HBO's 'Harry Potter' premiere sets record",
+     "summary": "CNBC\u2019s \u201cSquawk Box\u201d team discusses HBO's new premiere record for its \"Harry Potter and the Philosopher's Stone\" series.",
+     "datetime": 1798526179,
+     "source": "CNBC",
+     "url": "https://finnhub.io/api/news?id=c405f3b7729e18e374383457d361e1e365464ac7ca9a227708632d8f388d8553"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "SKYD",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 15,
+   "atm_iv_pct": 54.0,
+   "iv_chain_percentile": 10,
+   "skew_points": -0.8,
+   "put_call_ratio": 0.63,
+   "total_put_oi": 102840,
+   "total_call_oi": 163168
+  },
+  "get_options_positioning": {
+   "ticker": "SKYD",
+   "spot": 8.13,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 15,
+   "max_pain_strike": 17.0,
+   "resistance_walls": [
+    {
+     "strike": 17.0,
+     "open_interest": 57940
+    },
+    {
+     "strike": 35.0,
+     "open_interest": 21330
+    },
+    {
+     "strike": 20.0,
+     "open_interest": 19860
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 20.0,
+     "open_interest": 33024
+    },
+    {
+     "strike": 17.0,
+     "open_interest": 25498
+    },
+    {
+     "strike": 7.0,
+     "open_interest": 17418
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 15,
+     "atm_iv_pct": 54.0
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 22,
+     "atm_iv_pct": 58.9
+    },
+    {
+     "expiry": "2027-01-29",
+     "days_to_expiry": 29,
+     "atm_iv_pct": 56.2
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 7.5,
+     "volume": 166,
+     "open_interest": 8,
+     "vol_oi_ratio": 20.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 8.5,
+     "volume": 568,
+     "open_interest": 230,
+     "vol_oi_ratio": 2.5,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 8.0,
+     "volume": 2413,
+     "open_interest": 7092,
+     "vol_oi_ratio": 0.3,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 10.0,
+     "volume": 596,
+     "open_interest": 3589,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 8.0,
+     "volume": 1585,
+     "open_interest": 9712,
+     "vol_oi_ratio": 0.2,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 146677,
+   "otm_put_oi": 32038,
+   "positioning_lean_score": 0.64,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "SKYD",
+   "as_of": "2026-12-31",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "hold",
+    "score": 3.04,
+    "verdict": "neutral",
+    "analysts": 26,
+    "counts": {
+     "strongBuy": 3,
+     "buy": 3,
+     "hold": 13,
+     "sell": 4,
+     "strongSell": 3
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 3 months (score 3.23 to 3.04; bearish ratings 9 to 7)"
+   },
+   "price_target": {
+    "mean": 8.71,
+    "median": 8.19,
+    "high": 12.65,
+    "low": 4.2,
+    "current_price": 8.13,
+    "dispersion_pct": 97.0,
+    "upside_vs_mean_pct": 7.1,
+    "upside_vs_median_pct": 0.7
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "SKYD",
+   "sector": "Communication Services",
+   "sector_etf": "XLC",
+   "stock_session_date": "2026-12-30",
+   "sector_session_date": "2026-12-30",
+   "comparison": {
+    "ytd": {
+     "stock_change_pct": -37.05,
+     "sector_etf_change_pct": -0.84,
+     "relative_to_sector_pct": -36.21
+    },
+    "1y": {
+     "stock_change_pct": -38.54,
+     "sector_etf_change_pct": -1.67,
+     "relative_to_sector_pct": -36.87
+    },
+    "2w": {
+     "stock_change_pct": 5.37,
+     "sector_etf_change_pct": 6.35,
+     "relative_to_sector_pct": -0.98
+    },
+    "1w": {
+     "stock_change_pct": -5.36,
+     "sector_etf_change_pct": -1.49,
+     "relative_to_sector_pct": -3.87
+    },
+    "1d": {
+     "stock_change_pct": -6.34,
+     "sector_etf_change_pct": -1.31,
+     "relative_to_sector_pct": -5.03
+    },
+    "1mo": {
+     "stock_change_pct": 25.02,
+     "sector_etf_change_pct": 5.14,
+     "relative_to_sector_pct": 19.88
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 15.55,
+   "vix_prev_close": 15.43,
+   "vix_change": 0.12,
+   "vix_date": "2026-12-29",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.84,
+   "sp500_date": "2026-12-30"
+  },
+  "get_events": {
+   "ticker": "SKYD",
+   "as_of": "2026-12-31",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 27,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-23",
+     "description": "SKYD Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 54,
+     "eps_estimate": -0.1329,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-28",
+     "source": "yfinance",
+     "description": "SKYD went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 3
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}
