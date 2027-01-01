@@ -1,0 +1,302 @@
+{
+ "schema": 1,
+ "ticker": "ANT",
+ "trading_day": "2026-12-31",
+ "captured_at": "2027-01-01T02:01:15+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -5.65,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: -5.65% \u2014 typical relative to this stock's own typical volatility (expected ~5.34%, 1.06x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past 2 weeks: 10.12% \u2014 typical relative to this stock's own typical volatility (expected ~16.89%, 0.6x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+   "the past month: 30.64% \u2014 typical relative to this stock's own typical volatility (expected ~24.48%, 1.25x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "ANT",
+   "price": 144.7,
+   "prev_close": 153.37,
+   "change_pct": -5.65,
+   "session_date": "2026-12-31",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 84.8,
+   "changes_pct": {
+    "1d": -5.65,
+    "1w": -5.37,
+    "2w": 10.12,
+    "1mo": 30.64,
+    "1y": null,
+    "ytd": 48.91
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: -5.65% \u2014 typical relative to this stock's own typical volatility (expected ~5.34%, 1.06x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past 2 weeks: 10.12% \u2014 typical relative to this stock's own typical volatility (expected ~16.89%, 0.6x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)",
+     "the past month: 30.64% \u2014 typical relative to this stock's own typical volatility (expected ~24.48%, 1.25x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 143.01,
+    "change_pct": -1.17,
+    "as_of": "2026-12-31 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "ANT",
+   "headlines": [
+    {
+     "headline": "Elon Musk has a lot riding on Anthropic, and now it shows",
+     "summary": "Musk answered allegations that SpaceX used Claude models to train Grok.",
+     "datetime": 1798759020,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=fdf55399598b14b13828226ae47426bbbf4bfda31b9779add066653feb66887d"
+    },
+    {
+     "headline": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
+     "summary": "Investors in Vanguard's popular index fund have missed out on surprisingly little so far.",
+     "datetime": 1798757581,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=3f775bf2ed34a39130109d4d81111422f1c8ac57e0a37554d35e17c0e6942a4c"
+    },
+    {
+     "headline": "Anthropic's privacy problem just hit Wall Street",
+     "summary": "Anthropic (ANT) shares are sinking on the last trading day of 2026 as claims that Claude's desktop app sent private chat titles to a third-party tracker spill from X onto Wall Street. It's awkward...",
+     "datetime": 1798754849,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=439833691eb7c32c281dce63fd1f6368cef5b06f6bcbe0a5d312e488376de595"
+    },
+    {
+     "headline": "GOP aide: House Democrats' AI agenda will be 'very aggressive'",
+     "summary": "Bijan Koohmarale, policy director for House Majority Leader Steve Scalise (R-La.), joins Yahoo Finance's Deirdre Bosa to discuss the Democrats' House majority and its plans for AI regulation, and the...",
+     "datetime": 1798754578,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=2b421796cc3d7f819e4827445ca538aba248792f66024b1d0edd54ef0b06afb0"
+    },
+    {
+     "headline": "Musk: \u201cDynamic Looping Is Next\u201d for Grok. That\u2019s Good News for SpaceX\u2019s Serving Bill",
+     "summary": "Key TakeawaysOn Dec. 26, Elon Musk said SpaceX\u2019s next step after Grok 4.",
+     "datetime": 1798753823,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=dc0e08111e0ddee1531f1dfd0c5db4ec979492c85916c6fde091d96bb6ba5d7f"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "ANT",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 14,
+   "atm_iv_pct": 69.4,
+   "iv_chain_percentile": 0,
+   "skew_points": 0.7,
+   "put_call_ratio": 1.62,
+   "total_put_oi": 452103,
+   "total_call_oi": 278486
+  },
+  "get_options_positioning": {
+   "ticker": "ANT",
+   "spot": 144.7,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 14,
+   "max_pain_strike": 125.0,
+   "resistance_walls": [
+    {
+     "strike": 130.0,
+     "open_interest": 43047
+    },
+    {
+     "strike": 140.0,
+     "open_interest": 18914
+    },
+    {
+     "strike": 125.0,
+     "open_interest": 17007
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 55.0,
+     "open_interest": 56126
+    },
+    {
+     "strike": 100.0,
+     "open_interest": 53542
+    },
+    {
+     "strike": 80.0,
+     "open_interest": 36443
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 14,
+     "atm_iv_pct": 69.4
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 68.8
+    },
+    {
+     "expiry": "2027-01-29",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 68.4
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 149.0,
+     "volume": 4218,
+     "open_interest": 246,
+     "vol_oi_ratio": 17.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 142.0,
+     "volume": 4261,
+     "open_interest": 644,
+     "vol_oi_ratio": 6.6,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 143.0,
+     "volume": 557,
+     "open_interest": 180,
+     "vol_oi_ratio": 3.1,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 142.0,
+     "volume": 523,
+     "open_interest": 243,
+     "vol_oi_ratio": 2.2,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "put",
+     "strike": 144.0,
+     "volume": 825,
+     "open_interest": 403,
+     "vol_oi_ratio": 2.0,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 128494,
+   "otm_put_oi": 423123,
+   "positioning_lean_score": -0.53,
+   "positioning_lean": "Bearish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "ANT",
+   "as_of": "2027-01-01",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.91,
+    "verdict": "leaning bullish",
+    "analysts": 47,
+    "counts": {
+     "strongBuy": 11,
+     "buy": 31,
+     "hold": 4,
+     "sell": 0,
+     "strongSell": 1
+    }
+   },
+   "price_target": {
+    "mean": 149.52,
+    "median": 150.0,
+    "high": 300.0,
+    "low": 90.0,
+    "current_price": 144.7,
+    "dispersion_pct": 140.4,
+    "upside_vs_mean_pct": 3.3,
+    "upside_vs_median_pct": 3.7
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "ANT",
+   "sector": "Technology",
+   "sector_etf": "XLK",
+   "stock_session_date": "2026-12-31",
+   "sector_session_date": "2026-12-31",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": 30.64,
+     "sector_etf_change_pct": -1.39,
+     "relative_to_sector_pct": 32.03
+    },
+    "1w": {
+     "stock_change_pct": -5.37,
+     "sector_etf_change_pct": -2.29,
+     "relative_to_sector_pct": -3.08
+    },
+    "ytd": {
+     "stock_change_pct": 48.91,
+     "sector_etf_change_pct": 13.53,
+     "relative_to_sector_pct": 35.38
+    },
+    "1d": {
+     "stock_change_pct": -5.65,
+     "sector_etf_change_pct": -1.37,
+     "relative_to_sector_pct": -4.28
+    },
+    "1y": {
+     "stock_change_pct": null,
+     "sector_etf_change_pct": 12.67,
+     "relative_to_sector_pct": null
+    },
+    "2w": {
+     "stock_change_pct": 10.12,
+     "sector_etf_change_pct": 4.28,
+     "relative_to_sector_pct": 5.84
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 16.82,
+   "vix_prev_close": 15.55,
+   "vix_change": 1.27,
+   "vix_date": "2026-12-30",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.9,
+   "sp500_date": "2026-12-31"
+  },
+  "get_events": {
+   "ticker": "ANT",
+   "as_of": "2027-01-01",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 26,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "none",
+   "notes": [
+    "No earnings calendar for ANT \u2014 expected for an ETF or fund, not a data failure."
+   ]
+  }
+ }
+}

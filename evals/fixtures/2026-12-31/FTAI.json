@@ -1,0 +1,294 @@
+{
+ "schema": 1,
+ "ticker": "FTAI",
+ "trading_day": "2026-12-31",
+ "captured_at": "2027-01-01T02:01:08+00:00",
+ "selected_as": "top_mover",
+ "change_pct": -6.2,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: -6.2% \u2014 elevated for this stock (about 1.82x its normal move for that span, expected ~3.41%)",
+   "this week: -9.15% \u2014 typical relative to this stock's own typical volatility (expected ~7.62%, 1.2x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "FTAI",
+   "price": 181.34,
+   "prev_close": 193.32,
+   "change_pct": -6.2,
+   "session_date": "2026-12-31",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 54.1,
+   "changes_pct": {
+    "1d": -6.2,
+    "1w": -9.15,
+    "2w": 1.23,
+    "1mo": 3.2,
+    "1y": -7.52,
+    "ytd": -13.09
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: -6.2% \u2014 elevated for this stock (about 1.82x its normal move for that span, expected ~3.41%)",
+     "this week: -9.15% \u2014 typical relative to this stock's own typical volatility (expected ~7.62%, 1.2x), but elevated in plain magnitude terms regardless of whose stock it is (overall: elevated)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 180.62,
+    "change_pct": -0.4,
+    "as_of": "2026-12-31 19:56 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "FTAI",
+   "headlines": [
+    {
+     "headline": "Pre-Christmas Rally Soothes Jolted Nerves For Now",
+     "summary": "After an autumn selloff and mid-December turbulence, buyers staged a broad and decisive pre-holiday comeback. DJIA (+5.2% YTD), S&P 500 (+8.6% YTD) and Nasdaq Composite (+8.6% YTD) did well.",
+     "datetime": 1798605000,
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=5da84e33807683f0b357bc6a538fe3b0bf0882cea3d8d031cc73cae23b9c3bca"
+    },
+    {
+     "headline": "FTAI Aviation: Aircraft Engines Power The Next Wave Of Growth",
+     "summary": "The bull case for FTAI Aviation Ltd.: FTAI Power drives 2027 business EBITDA guidance in the $300 million range, with commissioning risks.",
+     "datetime": 1798472043,
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=e270e6168503d75ba35b1de7dc9435a852a4d2f33822cf0c52b54ac49a952a60"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "FTAI",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 14,
+   "atm_iv_pct": 59.3,
+   "iv_chain_percentile": 3,
+   "skew_points": 0.4,
+   "put_call_ratio": 0.74,
+   "total_put_oi": 6050,
+   "total_call_oi": 8123
+  },
+  "get_options_positioning": {
+   "ticker": "FTAI",
+   "spot": 181.34,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 14,
+   "max_pain_strike": 180.0,
+   "resistance_walls": [
+    {
+     "strike": 240.0,
+     "open_interest": 711
+    },
+    {
+     "strike": 200.0,
+     "open_interest": 707
+    },
+    {
+     "strike": 190.0,
+     "open_interest": 648
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 120.0,
+     "open_interest": 872
+    },
+    {
+     "strike": 160.0,
+     "open_interest": 740
+    },
+    {
+     "strike": 190.0,
+     "open_interest": 718
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 14,
+     "atm_iv_pct": 59.3
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 56.6
+    },
+    {
+     "expiry": "2027-01-29",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 57.5
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 420.0,
+     "volume": 450,
+     "open_interest": 0,
+     "vol_oi_ratio": 450.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 430.0,
+     "volume": 211,
+     "open_interest": 220,
+     "vol_oi_ratio": 1.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 410.0,
+     "volume": 227,
+     "open_interest": 283,
+     "vol_oi_ratio": 0.8,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 6332,
+   "otm_put_oi": 4372,
+   "positioning_lean_score": 0.18,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "FTAI",
+   "as_of": "2027-01-01",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-12-03",
+     "days_ago": 29,
+     "firm": "RBC Capital",
+     "action": "maintained",
+     "from_grade": "Outperform",
+     "to_grade": "Outperform",
+     "price_target_from": 265.0,
+     "price_target_to": 250.0,
+     "is_rating_change": false,
+     "description": "RBC Capital maintained its Outperform rating on FTAI and cut its price target from $265.0 to $250.0"
+    },
+    {
+     "date": "2026-12-02",
+     "days_ago": 30,
+     "firm": "Citigroup",
+     "action": "initiated coverage",
+     "from_grade": null,
+     "to_grade": "Buy",
+     "price_target_from": null,
+     "price_target_to": 250.0,
+     "is_rating_change": false,
+     "description": "Citigroup initiated coverage of FTAI at Buy with a $250.0 price target"
+    }
+   ],
+   "consensus": {
+    "rating": "buy",
+    "score": 1.67,
+    "verdict": "leaning bullish",
+    "analysts": 12,
+    "counts": {
+     "strongBuy": 4,
+     "buy": 8,
+     "hold": 0,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 2 months (score 1.64 to 1.67)"
+   },
+   "price_target": {
+    "mean": 326.75,
+    "median": 305.0,
+    "high": 481.0,
+    "low": 250.0,
+    "current_price": 181.34,
+    "dispersion_pct": 70.7,
+    "upside_vs_mean_pct": 80.2,
+    "upside_vs_median_pct": 68.2
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "FTAI",
+   "sector": "Industrials",
+   "sector_etf": "XLI",
+   "stock_session_date": "2026-12-31",
+   "sector_session_date": "2026-12-31",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": 3.2,
+     "sector_etf_change_pct": -2.4,
+     "relative_to_sector_pct": 5.6
+    },
+    "1w": {
+     "stock_change_pct": -9.15,
+     "sector_etf_change_pct": -1.89,
+     "relative_to_sector_pct": -7.26
+    },
+    "ytd": {
+     "stock_change_pct": -13.09,
+     "sector_etf_change_pct": 5.87,
+     "relative_to_sector_pct": -18.96
+    },
+    "1d": {
+     "stock_change_pct": -6.2,
+     "sector_etf_change_pct": -1.49,
+     "relative_to_sector_pct": -4.71
+    },
+    "1y": {
+     "stock_change_pct": -7.52,
+     "sector_etf_change_pct": 6.93,
+     "relative_to_sector_pct": -14.45
+    },
+    "2w": {
+     "stock_change_pct": 1.23,
+     "sector_etf_change_pct": 3.63,
+     "relative_to_sector_pct": -2.4
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 16.82,
+   "vix_prev_close": 15.55,
+   "vix_change": 1.27,
+   "vix_date": "2026-12-30",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.9,
+   "sp500_date": "2026-12-31"
+  },
+  "get_events": {
+   "ticker": "FTAI",
+   "as_of": "2027-01-01",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 26,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-23",
+     "description": "FTAI Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 53,
+     "eps_estimate": 1.6843,
+     "hour": "amc"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

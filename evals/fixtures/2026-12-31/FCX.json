@@ -1,0 +1,318 @@
+{
+ "schema": 1,
+ "ticker": "FCX",
+ "trading_day": "2026-12-31",
+ "captured_at": "2027-01-01T02:00:45+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 12.53,
+ "move_assessment": {
+  "overall": "unusual",
+  "flags": [
+   "today: 12.53% \u2014 unusual for this stock (about 5.54x its normal move for that span, expected ~2.26%)",
+   "this week: 9.26% \u2014 elevated for this stock (about 1.83x its normal move for that span, expected ~5.06%)",
+   "the past 2 weeks: 17.02% \u2014 elevated relative to this stock's own typical volatility (expected ~7.15%, 2.38x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "FCX",
+   "price": 56.3,
+   "prev_close": 50.03,
+   "change_pct": 12.53,
+   "session_date": "2026-12-31",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 35.9,
+   "changes_pct": {
+    "1d": 12.53,
+    "1w": 9.26,
+    "2w": 17.02,
+    "1mo": 7.4,
+    "1y": 10.53,
+    "ytd": 9.42
+   },
+   "move_assessment": {
+    "overall": "unusual",
+    "flags": [
+     "today: 12.53% \u2014 unusual for this stock (about 5.54x its normal move for that span, expected ~2.26%)",
+     "this week: 9.26% \u2014 elevated for this stock (about 1.83x its normal move for that span, expected ~5.06%)",
+     "the past 2 weeks: 17.02% \u2014 elevated relative to this stock's own typical volatility (expected ~7.15%, 2.38x), but unusual in plain magnitude terms regardless of whose stock it is (overall: unusual)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 56.0,
+    "change_pct": -0.53,
+    "as_of": "2026-12-31 19:59 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "FCX",
+   "headlines": [
+    {
+     "headline": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
+     "summary": "A sharp rise in oil prices and renewed geopolitical uncertainty rattled markets, complicating the outlook for stocks heading into the new year.",
+     "datetime": 1798753781,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=836b01e1481ffd02130ef48a2337c4237d9e2f2d4b83fc13eb08dd38d52cee79"
+    },
+    {
+     "headline": "Dow Slides 441 Points in Final Session of 2026: Stock Market Today",
+     "summary": "Stocks closed out 2026 on a down note, with the S&P 500 notching its worst monthly losing streak since 2011. Still, the main indexes finished the year higher.",
+     "datetime": 1798751355,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=fb0ede2f8f48cdd8fba0fb1b12211bf54baf1e2508d11f6d0e66ac70ae20c842"
+    },
+    {
+     "headline": "Copper Tariffs Just Changed The Case For Freeport McMoRan Stock",
+     "summary": "Copper just went from a background metal to front-page story, with new U.S. tariffs and a spike in COMEX prices suddenly reshaping how investors think about refined supply, domestic production and...",
+     "datetime": 1798751317,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=ea01324020445c1ee6fe7e344ab3a2118ef2f9772707bd105f9ac8e2c07c1c83"
+    },
+    {
+     "headline": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
+     "summary": "Stocks are sliding midday, weighed down by rate-hike bets and rising crude amid concerns that tensions in Iran may re-escalate, today, Dec. 31, 2026.",
+     "datetime": 1798738765,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=de1677a90404157e0a6015b6962a2685b8baa86dbad28cd8e375cf96d0ff9677"
+    },
+    {
+     "headline": "Copper prices jump after Trump imposes new tariff",
+     "summary": "Trump ordered a 15% tariff on refined copper imports, rising to 30% in 2028.",
+     "datetime": 1798734884,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=bec838c3ef472e3bc7f1d1934dea48603fa133a576b7f98e4a02bda9fee9bd6f"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "FCX",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 14,
+   "atm_iv_pct": 46.3,
+   "iv_chain_percentile": 15,
+   "skew_points": 5.0,
+   "put_call_ratio": 0.82,
+   "total_put_oi": 186301,
+   "total_call_oi": 227313
+  },
+  "get_options_positioning": {
+   "ticker": "FCX",
+   "spot": 56.3,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 14,
+   "max_pain_strike": 53.0,
+   "resistance_walls": [
+    {
+     "strike": 55.0,
+     "open_interest": 32916
+    },
+    {
+     "strike": 80.0,
+     "open_interest": 26001
+    },
+    {
+     "strike": 60.0,
+     "open_interest": 24938
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 35.0,
+     "open_interest": 30264
+    },
+    {
+     "strike": 45.0,
+     "open_interest": 23354
+    },
+    {
+     "strike": 33.0,
+     "open_interest": 18254
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 14,
+     "atm_iv_pct": 46.3
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 48.6
+    },
+    {
+     "expiry": "2027-01-29",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 49.1
+    }
+   ],
+   "term_structure_trend": "Rising \u2014 market pricing in a later catalyst within the horizon",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 53.0,
+     "volume": 125,
+     "open_interest": 1,
+     "vol_oi_ratio": 125.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 62.0,
+     "volume": 118,
+     "open_interest": 1,
+     "vol_oi_ratio": 118.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 105.0,
+     "volume": 112,
+     "open_interest": 0,
+     "vol_oi_ratio": 112.0,
+     "moneyness": "ITM"
+    },
+    {
+     "side": "call",
+     "strike": 63.0,
+     "volume": 110,
+     "open_interest": 1,
+     "vol_oi_ratio": 110.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 57.0,
+     "volume": 311,
+     "open_interest": 4,
+     "vol_oi_ratio": 77.8,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 158687,
+   "otm_put_oi": 162892,
+   "positioning_lean_score": -0.01,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "FCX",
+   "as_of": "2027-01-01",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.0,
+    "verdict": "leaning bullish",
+    "analysts": 23,
+    "counts": {
+     "strongBuy": 7,
+     "buy": 11,
+     "hold": 4,
+     "sell": 0,
+     "strongSell": 1
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 3 months (score 2.0 to 2.0)"
+   },
+   "price_target": {
+    "mean": 73.68,
+    "median": 76.0,
+    "high": 90.0,
+    "low": 33.0,
+    "current_price": 56.3,
+    "dispersion_pct": 77.4,
+    "upside_vs_mean_pct": 30.9,
+    "upside_vs_median_pct": 35.0
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "FCX",
+   "sector": "Basic Materials",
+   "sector_etf": "XLB",
+   "stock_session_date": "2026-12-31",
+   "sector_session_date": "2026-12-31",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": 7.4,
+     "sector_etf_change_pct": -4.6,
+     "relative_to_sector_pct": 12.0
+    },
+    "1w": {
+     "stock_change_pct": 9.26,
+     "sector_etf_change_pct": -0.79,
+     "relative_to_sector_pct": 10.05
+    },
+    "ytd": {
+     "stock_change_pct": 9.42,
+     "sector_etf_change_pct": 8.32,
+     "relative_to_sector_pct": 1.1
+    },
+    "1d": {
+     "stock_change_pct": 12.53,
+     "sector_etf_change_pct": -0.43,
+     "relative_to_sector_pct": 12.96
+    },
+    "1y": {
+     "stock_change_pct": 10.53,
+     "sector_etf_change_pct": 9.24,
+     "relative_to_sector_pct": 1.29
+    },
+    "2w": {
+     "stock_change_pct": 17.02,
+     "sector_etf_change_pct": 2.89,
+     "relative_to_sector_pct": 14.13
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 16.82,
+   "vix_prev_close": 15.55,
+   "vix_change": 1.27,
+   "vix_date": "2026-12-30",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.9,
+   "sp500_date": "2026-12-31"
+  },
+  "get_events": {
+   "ticker": "FCX",
+   "as_of": "2027-01-01",
+   "events": [
+    {
+     "type": "ex_dividend",
+     "date": "2027-01-15",
+     "source": "yfinance",
+     "description": "FCX goes ex-dividend \u2014 expect a mechanical price drop of roughly the dividend",
+     "days_until": 14
+    },
+    {
+     "type": "earnings",
+     "date": "2027-01-20",
+     "description": "FCX Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 19,
+     "eps_estimate": 0.9868,
+     "hour": "amc"
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 26,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}

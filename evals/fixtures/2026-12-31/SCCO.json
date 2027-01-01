@@ -1,0 +1,270 @@
+{
+ "schema": 1,
+ "ticker": "SCCO",
+ "trading_day": "2026-12-31",
+ "captured_at": "2027-01-01T02:00:54+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 4.53,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: 4.53% \u2014 elevated for this stock (about 2.0x its normal move for that span, expected ~2.27%)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "SCCO",
+   "price": 145.92,
+   "prev_close": 139.6,
+   "change_pct": 4.53,
+   "session_date": "2026-12-31",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 36.0,
+   "changes_pct": {
+    "1d": 4.53,
+    "1w": 1.55,
+    "2w": 8.98,
+    "1mo": -1.92,
+    "1y": 6.01,
+    "ytd": 3.72
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: 4.53% \u2014 elevated for this stock (about 2.0x its normal move for that span, expected ~2.27%)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 146.7,
+    "change_pct": 0.53,
+    "as_of": "2026-12-31 18:04 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "SCCO",
+   "headlines": [
+    {
+     "headline": "Southern Copper (SCCO) Registers a Bigger Fall Than the Market: Important Facts to Note",
+     "summary": "The latest trading day saw Southern Copper (SCCO) settling at $140.91, representing a -1.32% change from its previous close.",
+     "datetime": 1798581005,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=474c7ef7419a9d4ea292dcca7c239334b7b2008b7b2fb9f286385e6a3b25b3fe"
+    },
+    {
+     "headline": "These 3 Mining Stocks Pay Dividends and One Is Selling Copper for Nearly 40% More Than a Year Ago",
+     "summary": "Copper prices are surging, but a dividend is only as safe as the price drop it can survive. Three NYSE miners promise income, and one hides a Brazilian tax twist that could shrink your payout.",
+     "datetime": 1798546650,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=913b5a3db1503dd1c3496f19e9c629828b1a0fc663dcb0ae115adba18531dffe"
+    },
+    {
+     "headline": "Will Southern Copper's Investment Plan Drive Production Growth?",
+     "summary": "SCCO is advancing projects in Peru and Mexico to support its long-term production targets.",
+     "datetime": 1798463160,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=c95f8e35cf988ed64be62d1f5fa501d29d81800003d62201dc8a2a459f6d643d"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "SCCO",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 14,
+   "atm_iv_pct": 52.6,
+   "iv_chain_percentile": 3,
+   "skew_points": -1.0,
+   "put_call_ratio": 0.64,
+   "total_put_oi": 5608,
+   "total_call_oi": 8703
+  },
+  "get_options_positioning": {
+   "ticker": "SCCO",
+   "spot": 145.92,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 14,
+   "max_pain_strike": 150.0,
+   "resistance_walls": [
+    {
+     "strike": 220.0,
+     "open_interest": 1423
+    },
+    {
+     "strike": 200.0,
+     "open_interest": 902
+    },
+    {
+     "strike": 155.0,
+     "open_interest": 739
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 150.0,
+     "open_interest": 1071
+    },
+    {
+     "strike": 140.0,
+     "open_interest": 789
+    },
+    {
+     "strike": 145.0,
+     "open_interest": 630
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 14,
+     "atm_iv_pct": 52.6
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 55.4
+    },
+    {
+     "expiry": "2027-01-29",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 50.7
+    }
+   ],
+   "term_structure_trend": "Flat across the horizon",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 175.0,
+     "volume": 500,
+     "open_interest": 633,
+     "vol_oi_ratio": 0.8,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 7601,
+   "otm_put_oi": 3704,
+   "positioning_lean_score": 0.34,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "SCCO",
+   "as_of": "2027-01-01",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "sell",
+    "score": 3.72,
+    "verdict": "leaning bearish",
+    "analysts": 18,
+    "counts": {
+     "strongBuy": 0,
+     "buy": 1,
+     "hold": 8,
+     "sell": 4,
+     "strongSell": 5
+    },
+    "trend": "improving",
+    "trend_detail": "consensus firmed up over 2 months (score 3.89 to 3.72; bearish ratings 11 to 9)"
+   },
+   "price_target": {
+    "mean": 168.91,
+    "median": 160.0,
+    "high": 235.0,
+    "low": 143.48,
+    "current_price": 145.92,
+    "dispersion_pct": 54.2,
+    "upside_vs_mean_pct": 15.8,
+    "upside_vs_median_pct": 9.6
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "SCCO",
+   "sector": "Basic Materials",
+   "sector_etf": "XLB",
+   "stock_session_date": "2026-12-31",
+   "sector_session_date": "2026-12-31",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": -1.92,
+     "sector_etf_change_pct": -4.6,
+     "relative_to_sector_pct": 2.68
+    },
+    "1w": {
+     "stock_change_pct": 1.55,
+     "sector_etf_change_pct": -0.79,
+     "relative_to_sector_pct": 2.34
+    },
+    "ytd": {
+     "stock_change_pct": 3.72,
+     "sector_etf_change_pct": 8.32,
+     "relative_to_sector_pct": -4.6
+    },
+    "1d": {
+     "stock_change_pct": 4.53,
+     "sector_etf_change_pct": -0.43,
+     "relative_to_sector_pct": 4.96
+    },
+    "1y": {
+     "stock_change_pct": 6.01,
+     "sector_etf_change_pct": 9.24,
+     "relative_to_sector_pct": -3.23
+    },
+    "2w": {
+     "stock_change_pct": 8.98,
+     "sector_etf_change_pct": 2.89,
+     "relative_to_sector_pct": 6.09
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 16.82,
+   "vix_prev_close": 15.55,
+   "vix_change": 1.27,
+   "vix_date": "2026-12-30",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.9,
+   "sp500_date": "2026-12-31"
+  },
+  "get_events": {
+   "ticker": "SCCO",
+   "as_of": "2027-01-01",
+   "events": [
+    {
+     "type": "earnings",
+     "date": "2027-01-25",
+     "description": "SCCO Q4 2026 earnings scheduled (after the close)",
+     "source": "finnhub",
+     "days_until": 24,
+     "eps_estimate": 1.9234,
+     "hour": "amc"
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 26,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-02",
+     "description": "SCCO quarterly earnings scheduled (before the open)",
+     "source": "yfinance",
+     "days_until": 32,
+     "eps_estimate": 1.89,
+     "hour": "bmo"
+    }
+   ],
+   "recent_events": [],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub+yfinance"
+  }
+ }
+}

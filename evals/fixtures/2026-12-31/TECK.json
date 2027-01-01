@@ -1,0 +1,291 @@
+{
+ "schema": 1,
+ "ticker": "TECK",
+ "trading_day": "2026-12-31",
+ "captured_at": "2027-01-01T02:01:01+00:00",
+ "selected_as": "top_mover",
+ "change_pct": 4.35,
+ "move_assessment": {
+  "overall": "elevated",
+  "flags": [
+   "today: 4.35% \u2014 elevated for this stock (about 1.52x its normal move for that span, expected ~2.85%)"
+  ]
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "TECK",
+   "price": 50.43,
+   "prev_close": 48.33,
+   "change_pct": 4.35,
+   "session_date": "2026-12-31",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 45.3,
+   "changes_pct": {
+    "1d": 4.35,
+    "1w": 3.62,
+    "2w": -0.81,
+    "1mo": -10.19,
+    "1y": 5.78,
+    "ytd": 5.65
+   },
+   "move_assessment": {
+    "overall": "elevated",
+    "flags": [
+     "today: 4.35% \u2014 elevated for this stock (about 1.52x its normal move for that span, expected ~2.85%)"
+    ]
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 50.43,
+    "change_pct": 0.0,
+    "as_of": "2026-12-31 17:15 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "TECK",
+   "headlines": [
+    {
+     "headline": "3 Canadian Exporter Stocks Beyond Tariff Risk Including Teck Resources Stock",
+     "summary": "Trade headlines between Washington and Ottawa are no longer background noise, they now shape what exporters can earn and what investors might miss. As tariffs hit autos, metals and even cheese,...",
+     "datetime": 1798747749,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=9090740afd0003c4c18d6f36f92279519207b0bacd802ada0c3c7e54aaede591"
+    },
+    {
+     "headline": "Copper miners rally as Trump tariff surprise sends prices soaring",
+     "summary": "Copper stocks rallied on Thursday after President Donald Trump announced a 15% tariff on refined copper imports into the US, sending domestic copper prices sharply higher and giving investors fresh...",
+     "datetime": 1798730940,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=5ce4993dae080e499290d461c75a41efcc448630fbc9d6c7eac5e869d4bbe649"
+    },
+    {
+     "headline": "Copper Stocks Rally as Trump Imposes Tariffs on Refined Copper Imports",
+     "summary": "US-listed shares of copper miners rallied Thursday after President Donald Trump imposed a 15% tariff",
+     "datetime": 1798728045,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=677a3b0123c8d4f06469cf5c7738c9dc89d0f3a5c9e309a2deec350a51e5919a"
+    },
+    {
+     "headline": "What's The One Risk Freeport-McMoRan Investors Should Know?",
+     "summary": "Freeport-McMoRan, which calls itself a leading global supplier of refined copper, expects its copper sales to grow by more than 20% in 2027. Most of that growth is meant to come from one mine in...",
+     "datetime": 1798723512,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=7ee0cb4341374973a2f84bb76b6db5b69388e8bc50e121071c9593dd153ea238"
+    },
+    {
+     "headline": "Snowline Gold Strengthens Mangement Team with Appointment of VP Business Development and Investor Relations",
+     "summary": "VANCOUVER, British Columbia, Dec. 31, 2026 (GLOBE NEWSWIRE) -- SNOWLINE GOLD CORP. (TSX: SGD) (OTCQB: SNWGF) (the \u201cCompany\u201d or \u201cSnowline\u201d) is pleased to announce the appointment of Edwin Shadeo as...",
+     "datetime": 1798714800,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=5aa4b84ed414ace8266c8801e9056b993a07f9524c45783a9f99706771702810"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "TECK",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 14,
+   "atm_iv_pct": 68.3,
+   "iv_chain_percentile": 6,
+   "skew_points": 11.7,
+   "put_call_ratio": 1.09,
+   "total_put_oi": 15723,
+   "total_call_oi": 14446
+  },
+  "get_options_positioning": {
+   "ticker": "TECK",
+   "spot": 50.43,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 14,
+   "max_pain_strike": 50.0,
+   "resistance_walls": [
+    {
+     "strike": 75.0,
+     "open_interest": 3096
+    },
+    {
+     "strike": 65.0,
+     "open_interest": 2225
+    },
+    {
+     "strike": 55.0,
+     "open_interest": 1633
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 20.0,
+     "open_interest": 3252
+    },
+    {
+     "strike": 15.0,
+     "open_interest": 2875
+    },
+    {
+     "strike": 55.0,
+     "open_interest": 2340
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 14,
+     "atm_iv_pct": 68.3
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 52.2
+    },
+    {
+     "expiry": "2027-01-29",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 55.1
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "put",
+     "strike": 46.0,
+     "volume": 124,
+     "open_interest": 4,
+     "vol_oi_ratio": 31.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 15.0,
+     "volume": 2847,
+     "open_interest": 2875,
+     "vol_oi_ratio": 1.0,
+     "moneyness": "OTM"
+    }
+   ],
+   "otm_call_oi": 11070,
+   "otm_put_oi": 12891,
+   "positioning_lean_score": -0.08,
+   "positioning_lean": "Balanced / hedged"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "TECK",
+   "as_of": "2027-01-01",
+   "analyst_coverage": "covered",
+   "recent_actions": [],
+   "consensus": {
+    "rating": "hold",
+    "score": 2.88,
+    "verdict": "neutral",
+    "analysts": 17,
+    "counts": {
+     "strongBuy": 1,
+     "buy": 6,
+     "hold": 6,
+     "sell": 2,
+     "strongSell": 2
+    },
+    "trend": "stable",
+    "trend_detail": "consensus essentially unchanged over 2 months (score 2.88 to 2.88)"
+   },
+   "price_target": {
+    "mean": 54.4,
+    "median": 55.35,
+    "high": 66.57,
+    "low": 40.33,
+    "current_price": 50.43,
+    "dispersion_pct": 48.2,
+    "upside_vs_mean_pct": 7.9,
+    "upside_vs_median_pct": 9.8
+   },
+   "notes": [
+    "No analyst rating changes in the last 30 days \u2014 the consensus below is standing opinion, not a recent catalyst."
+   ]
+  },
+  "get_sector_comparison": {
+   "ticker": "TECK",
+   "sector": "Basic Materials",
+   "sector_etf": "XLB",
+   "stock_session_date": "2026-12-31",
+   "sector_session_date": "2026-12-31",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": -10.19,
+     "sector_etf_change_pct": -4.6,
+     "relative_to_sector_pct": -5.59
+    },
+    "1w": {
+     "stock_change_pct": 3.62,
+     "sector_etf_change_pct": -0.79,
+     "relative_to_sector_pct": 4.41
+    },
+    "ytd": {
+     "stock_change_pct": 5.65,
+     "sector_etf_change_pct": 8.32,
+     "relative_to_sector_pct": -2.67
+    },
+    "1d": {
+     "stock_change_pct": 4.35,
+     "sector_etf_change_pct": -0.43,
+     "relative_to_sector_pct": 4.78
+    },
+    "1y": {
+     "stock_change_pct": 5.78,
+     "sector_etf_change_pct": 9.24,
+     "relative_to_sector_pct": -3.46
+    },
+    "2w": {
+     "stock_change_pct": -0.81,
+     "sector_etf_change_pct": 2.89,
+     "relative_to_sector_pct": -3.7
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 16.82,
+   "vix_prev_close": 15.55,
+   "vix_change": 1.27,
+   "vix_date": "2026-12-30",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.9,
+   "sp500_date": "2026-12-31"
+  },
+  "get_events": {
+   "ticker": "TECK",
+   "as_of": "2027-01-01",
+   "events": [
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 26,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    },
+    {
+     "type": "earnings",
+     "date": "2027-02-25",
+     "description": "TECK quarterly earnings scheduled (before the open)",
+     "source": "yfinance",
+     "days_until": 55,
+     "eps_estimate": 1.06,
+     "hour": "bmo"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-15",
+     "source": "yfinance",
+     "description": "TECK went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 17
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "yfinance"
+  }
+ }
+}

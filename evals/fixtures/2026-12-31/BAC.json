@@ -1,0 +1,333 @@
+{
+ "schema": 1,
+ "ticker": "BAC",
+ "trading_day": "2026-12-31",
+ "captured_at": "2027-01-01T02:00:36+00:00",
+ "selected_as": "control",
+ "change_pct": -0.45,
+ "move_assessment": {
+  "overall": "typical",
+  "flags": []
+ },
+ "keys_configured": {
+  "finnhub": true,
+  "fred": true
+ },
+ "tools": {
+  "get_price_data": {
+   "ticker": "BAC",
+   "price": 46.49,
+   "prev_close": 46.7,
+   "change_pct": -0.45,
+   "session_date": "2026-12-31",
+   "session_is_today": true,
+   "realized_vol_annualized_pct": 20.7,
+   "changes_pct": {
+    "1d": -0.45,
+    "1w": -0.85,
+    "2w": 3.82,
+    "1mo": -3.89,
+    "1y": -13.97,
+    "ytd": -15.0
+   },
+   "move_assessment": {
+    "overall": "typical",
+    "flags": []
+   },
+   "extended_hours": {
+    "session": "post",
+    "price": 46.33,
+    "change_pct": -0.34,
+    "as_of": "2026-12-31 19:53 ET"
+   }
+  },
+  "get_news": {
+   "ticker": "BAC",
+   "headlines": [
+    {
+     "headline": "Claude Predicts How Much Bitcoin Could Gain in the Next Halving Cycle",
+     "summary": "Banks keep slashing their Bitcoin targets while an AI model sketches a far bolder peak for the 2028 halving cycle. Quantum threats, ETF outflows, and one make-or-break price level will decide whether...",
+     "datetime": 1798750605,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=6fdf77e13bc6c4c6dff52bd9c7791041844a2dfa2c8992e04066006724680e49"
+    },
+    {
+     "headline": "94% Upside for SK hynix? Bank of America Thinks So, and Here\u2019s How",
+     "summary": "Key TakeawaysBank of America cut its SK hynix target to $225 from $268 on Dec. 30 and kept its Buy rating.",
+     "datetime": 1798739476,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=0dc3e939dc54534f3ecb9aac5f9d0ce7596839c13ea639f842cdee6ce3e404c9"
+    },
+    {
+     "headline": "Bank of America sees $1.6 trillion in S&P 500 passive fund outflows by 2030 \u2014 and names sectors to buy instead",
+     "summary": "With more Americans retiring and AI hampering hiring, Bank of America forecasts an epic outflow in passive index funds. Find out what BofA\u2019s research says about the future of S&P investing.",
+     "datetime": 1798727400,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=575e2c564655764aee331139e6b5746a3092dad7919186e0d97e9f6a000e26e7"
+    },
+    {
+     "headline": "Citi Cut Its Bank of America Target to $57. It Still Sees 22% Upside",
+     "summary": "Key TakeawaysBank of America (BAC) closed at $46. 70 on December 30.",
+     "datetime": 1798725829,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=83bc52627fbf3c022e2e15e75ce0e3969d3d736e12212a7ebde848446143f6db"
+    },
+    {
+     "headline": "ServiceNow Could Be Sitting on a Massive Opportunity as AI Moves Into Enterprise Workflows",
+     "summary": "ServiceNow shed nearly half its value this year while its AI business kept accelerating. A securities lawsuit, shrinking margins, and renewal fears fuel the bears, but one valuation comparison with...",
+     "datetime": 1798725782,
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=510479fac28ff098499b327b2a36e479438e828e73637b4d8eb4918df38b7faa"
+    }
+   ]
+  },
+  "get_options_data": {
+   "ticker": "BAC",
+   "expiry": "2027-01-15",
+   "days_to_expiry": 14,
+   "atm_iv_pct": 39.0,
+   "iv_chain_percentile": 11,
+   "skew_points": 3.2,
+   "put_call_ratio": 0.9,
+   "total_put_oi": 308373,
+   "total_call_oi": 340909
+  },
+  "get_options_positioning": {
+   "ticker": "BAC",
+   "spot": 46.49,
+   "horizon_days": "12-30",
+   "primary_expiry": "2027-01-15",
+   "primary_days_to_expiry": 14,
+   "max_pain_strike": 49.0,
+   "resistance_walls": [
+    {
+     "strike": 57.5,
+     "open_interest": 42769
+    },
+    {
+     "strike": 50.0,
+     "open_interest": 40830
+    },
+    {
+     "strike": 55.0,
+     "open_interest": 33977
+    }
+   ],
+   "support_walls": [
+    {
+     "strike": 45.0,
+     "open_interest": 52035
+    },
+    {
+     "strike": 50.0,
+     "open_interest": 42759
+    },
+    {
+     "strike": 47.0,
+     "open_interest": 37435
+    }
+   ],
+   "term_structure": [
+    {
+     "expiry": "2027-01-15",
+     "days_to_expiry": 14,
+     "atm_iv_pct": 39.0
+    },
+    {
+     "expiry": "2027-01-22",
+     "days_to_expiry": 21,
+     "atm_iv_pct": 34.5
+    },
+    {
+     "expiry": "2027-01-29",
+     "days_to_expiry": 28,
+     "atm_iv_pct": 34.9
+    }
+   ],
+   "term_structure_trend": "Falling \u2014 near-term risk dominates, expected to cool",
+   "unusual_activity": [
+    {
+     "side": "call",
+     "strike": 57.0,
+     "volume": 200,
+     "open_interest": 1,
+     "vol_oi_ratio": 200.0,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 48.5,
+     "volume": 10155,
+     "open_interest": 606,
+     "vol_oi_ratio": 16.8,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "call",
+     "strike": 47.5,
+     "volume": 10191,
+     "open_interest": 1126,
+     "vol_oi_ratio": 9.1,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 43.5,
+     "volume": 122,
+     "open_interest": 38,
+     "vol_oi_ratio": 3.2,
+     "moneyness": "OTM"
+    },
+    {
+     "side": "put",
+     "strike": 60.0,
+     "volume": 2335,
+     "open_interest": 1107,
+     "vol_oi_ratio": 2.1,
+     "moneyness": "ITM"
+    }
+   ],
+   "otm_call_oi": 304583,
+   "otm_put_oi": 187017,
+   "positioning_lean_score": 0.24,
+   "positioning_lean": "Bullish lean"
+  },
+  "get_analyst_sentiment": {
+   "ticker": "BAC",
+   "as_of": "2027-01-01",
+   "analyst_coverage": "covered",
+   "recent_actions": [
+    {
+     "date": "2026-12-08",
+     "days_ago": 24,
+     "firm": "Wells Fargo",
+     "action": "maintained",
+     "from_grade": "Overweight",
+     "to_grade": "Overweight",
+     "price_target_from": 64.0,
+     "price_target_to": 58.0,
+     "is_rating_change": false,
+     "description": "Wells Fargo maintained its Overweight rating on BAC and cut its price target from $64.0 to $58.0"
+    },
+    {
+     "date": "2026-12-04",
+     "days_ago": 28,
+     "firm": "Morgan Stanley",
+     "action": "downgrade",
+     "from_grade": "Overweight",
+     "to_grade": "Equal-Weight",
+     "price_target_from": 61.0,
+     "price_target_to": 58.0,
+     "is_rating_change": true,
+     "description": "Morgan Stanley downgraded BAC from Overweight to Equal-Weight and cut its price target from $61.0 to $58.0"
+    }
+   ],
+   "consensus": {
+    "rating": "buy",
+    "score": 2.0,
+    "verdict": "leaning bullish",
+    "analysts": 26,
+    "counts": {
+     "strongBuy": 5,
+     "buy": 16,
+     "hold": 5,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "trend": "deteriorating",
+    "trend_detail": "consensus softened over 2 months (score 1.88 to 2.0; bearish ratings 0 to 0)"
+   },
+   "price_target": {
+    "mean": 61.07,
+    "median": 60.0,
+    "high": 71.0,
+    "low": 54.0,
+    "current_price": 46.49,
+    "dispersion_pct": 27.8,
+    "upside_vs_mean_pct": 31.4,
+    "upside_vs_median_pct": 29.1
+   }
+  },
+  "get_sector_comparison": {
+   "ticker": "BAC",
+   "sector": "Financial Services",
+   "sector_etf": "XLF",
+   "stock_session_date": "2026-12-31",
+   "sector_session_date": "2026-12-31",
+   "comparison": {
+    "1mo": {
+     "stock_change_pct": -3.89,
+     "sector_etf_change_pct": -3.04,
+     "relative_to_sector_pct": -0.85
+    },
+    "1w": {
+     "stock_change_pct": -0.85,
+     "sector_etf_change_pct": -1.12,
+     "relative_to_sector_pct": 0.27
+    },
+    "ytd": {
+     "stock_change_pct": -15.0,
+     "sector_etf_change_pct": 1.56,
+     "relative_to_sector_pct": -16.56
+    },
+    "1d": {
+     "stock_change_pct": -0.45,
+     "sector_etf_change_pct": -0.96,
+     "relative_to_sector_pct": 0.51
+    },
+    "1y": {
+     "stock_change_pct": -13.97,
+     "sector_etf_change_pct": 1.1,
+     "relative_to_sector_pct": -15.07
+    },
+    "2w": {
+     "stock_change_pct": 3.82,
+     "sector_etf_change_pct": 3.66,
+     "relative_to_sector_pct": 0.16
+    }
+   }
+  },
+  "get_macro": {
+   "vix_current": 16.82,
+   "vix_prev_close": 15.55,
+   "vix_change": 1.27,
+   "vix_date": "2026-12-30",
+   "vix_source": "fred",
+   "sp500_change_pct": -0.9,
+   "sp500_date": "2026-12-31"
+  },
+  "get_events": {
+   "ticker": "BAC",
+   "as_of": "2027-01-01",
+   "events": [
+    {
+     "type": "earnings",
+     "date": "2027-01-15",
+     "description": "BAC Q4 2026 earnings scheduled (before the open)",
+     "source": "finnhub",
+     "days_until": 14,
+     "eps_estimate": 1.0998,
+     "hour": "bmo"
+    },
+    {
+     "type": "fomc",
+     "date": "2027-01-27",
+     "days_until": 26,
+     "description": "FOMC interest rate decision",
+     "source": "static"
+    }
+   ],
+   "recent_events": [
+    {
+     "type": "ex_dividend",
+     "date": "2026-12-04",
+     "source": "yfinance",
+     "description": "BAC went ex-dividend \u2014 the price drops by roughly the dividend on this date mechanically, with no news behind it",
+     "days_ago": 28
+    }
+   ],
+   "earnings_status": "scheduled",
+   "earnings_source": "finnhub"
+  }
+ }
+}
